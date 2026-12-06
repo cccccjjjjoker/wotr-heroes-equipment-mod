@@ -1,0 +1,54 @@
+{
+ "AssetId": "9703c8bed9855af5b33fc19bb487ba14",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "55fe7baceabf04c4ca1e392b9090c291",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": {
+   "AssetId": ""
+  },
+  "FxOnRemove": {
+   "AssetId": ""
+  },
+  "ResourceAssetIds": [],
+  "EmulateAbilityContext": false,
+  "name": "Legacy013m_StaffRod_Support_heartrending-song_Buff"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

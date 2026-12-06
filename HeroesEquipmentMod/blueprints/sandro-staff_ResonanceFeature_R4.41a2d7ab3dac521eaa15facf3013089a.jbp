@@ -1,0 +1,68 @@
+{
+ "AssetId": "41a2d7ab3dac521eaa15facf3013089a",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_d769049ca67057bd84fb78e72e180596"
+    ],
+    "name": "$AddFacts$55b58aa5-dbe0-5078-97a8-2620969b94cd"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_7501105ca67f504a900c198c17e1ff9d",
+    "name": "$AddAbilityResources$6596c992-b63d-5166-9351-3c16be8b431c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "30a2a271-698a-5780-b2e3-71cbf4add109",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sandro-staff_ResonanceFeature_R4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

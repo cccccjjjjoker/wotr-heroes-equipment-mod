@@ -1,0 +1,108 @@
+{
+ "AssetId": "c5619093e539516bae5ea19fe45fa23e",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Deflection",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ad025d76-925a-561d-b7c5-f6416f79213c"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 3,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$4e749ff6-bd44-50e2-bb75-ff7a5862bd96"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "Profane",
+    "School": "Conjuration",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$0d25ef3d-2607-5773-b2e4-787c07b7caf7"
+   },
+   {
+    "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
+    "Bonus": 50,
+    "UseContextValue": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddFortification$b06bd648-ea92-5516-aacd-431402375611"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_eb0219f378f95665aed6f2b0d1117e61"
+    ],
+    "name": "$AddFacts$77648ea9-f777-5266-a616-e3338edde2ce"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_bf985ccc271658c2b636a39fbf2ebae1",
+    "name": "$AddAbilityResources$7c945d0e-a3a1-57e3-8dd9-b750076c9b89"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "149e5893-5515-5a94-aee2-41a36c8e5bc5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "6ca58704-7fae-501d-affe-2ca1b692cf25",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "ring-of-the-unrepentant_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

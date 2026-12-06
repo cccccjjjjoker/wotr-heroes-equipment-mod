@@ -1,0 +1,68 @@
+{
+ "AssetId": "06340a04854655ba947d50d82b938b36",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_8132492adb22502aa3632ec4e9a37d58"
+    ],
+    "name": "$AddFacts$799ade7d-452e-5edc-9b94-2e5abd10dfef"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_dc8a9a432c4850a2a0578d2a47a4a4fc",
+    "name": "$AddAbilityResources$d712ac9e-e4d1-599b-a2a2-be14c445fda6"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3c2bab00-407b-5c54-adfc-ad3f340b0426",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "batu-totem_ResonanceFeature_R4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

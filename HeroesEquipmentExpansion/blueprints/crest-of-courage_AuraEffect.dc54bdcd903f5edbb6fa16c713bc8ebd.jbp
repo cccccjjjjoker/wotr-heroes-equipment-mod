@@ -1,0 +1,76 @@
+{
+ "AssetId": "dc54bdcd903f5edbb6fa16c713bc8ebd",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$fb10bb51-dd40-59e5-b115-cb4d94ea53f9"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$953ef9a9-bd31-584d-a0a0-51baed5c8e07"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$8015de3f-adf7-5309-9079-930f1b8007d1"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "ce70d960-c390-5fa2-83ad-8633b2538e18",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "e2d1e9ec-d64e-5b3a-b02a-191c0084f640",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "b356247bc3fe82046af11e0eca266884",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "crest-of-courage_AuraEffect"
+ }
+}

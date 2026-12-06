@@ -1,0 +1,139 @@
+{
+ "AssetId": "b7373e5a1dbc5d7ea9b9bf58e3e1d049",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$54283587-dac4-5847-9b33-138ec4dfec3f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "BonusCasterLevel",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$bd249139-21d9-5e35-82ab-9c3129180330"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Abjuration",
+    "BonusLevel": 2,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$c14c3744-5ee8-570c-aed0-58c269200d67"
+   },
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 5,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$ae1ed67d-ff38-5d64-ac1b-80e4f754cc2d"
+   },
+   {
+    "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
+    "Value": {
+     "Property": "None",
+     "Value": 6,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$DispelCasterLevelCheckBonus$d3320e2a-88c6-515c-aee2-392f6067f8c6"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_644e419f29685b679e21b7f692917be4",
+     "!bp_312e2e8f3ac35f8295a8049249ec2f03"
+    ],
+    "name": "$AddFacts$47ff3fae-d1bc-5012-b632-202e51a553f4"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_f51d2a1e64ff5f70b0896ae75b447324",
+    "name": "$AddAbilityResources$d9efd82c-8f64-50f7-a4f6-7abc849203b2"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$70065d4c-667e-5715-8bcb-dfead004ac66"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9835b9c2-fd0e-53cf-98f7-53834a39d68f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "9b3984db-e957-5b72-b34d-318b818633cf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "the-oblivion_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

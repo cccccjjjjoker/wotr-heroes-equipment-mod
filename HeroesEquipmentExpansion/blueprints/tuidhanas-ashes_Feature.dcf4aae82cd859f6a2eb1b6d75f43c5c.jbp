@@ -1,0 +1,126 @@
+{
+ "AssetId": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "Insight",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$856a5726-48ee-54ca-9520-158cb0948f88"
+   },
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$739e6c20-d001-5d79-8f5b-08a461431252"
+   },
+   {
+    "$type": "88936dcd2e649e6418757b6b0595d16a, AddImmunityToEnergyDrain",
+    "m_Flags": 0,
+    "name": "$AddImmunityToEnergyDrain$54646784-a8be-51e4-8514-966c7a1dc983"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 536870912
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$01656f9e-80db-5229-96f2-8e9aee617fce"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 536870912
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$5b87c340-f68b-5b89-b6e9-4560e69cb91b"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_3c0550a7d68e59369d8ec0fd6be46e4a"
+    ],
+    "name": "$AddFacts$c7a666d0-f2af-5b5f-9136-21959dffc3fa"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_959b0587d3be5893854cfa6a5bb2bbf4",
+    "name": "$AddAbilityResources$c591d413-bd43-5a07-b2a4-6ec7177e4d55"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9da676cc-8a48-5522-9c20-d0b4d52a81c5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "34468e64-36b4-5ca0-9395-b293215c2254",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "tuidhanas-ashes_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

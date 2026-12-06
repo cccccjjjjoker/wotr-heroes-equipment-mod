@@ -1,0 +1,1892 @@
+{
+ "mod_id": "HeroesEquipmentExpansion",
+ "version": "0.2.0",
+ "items_count": 35,
+ "items": [
+  {
+   "slug": "crystal-eyeglass",
+   "name": "crystal-eyeglass",
+   "guid": "1b88ddc3bec15d7aaba769a0a52e1475",
+   "cn": "水晶目镜",
+   "en": "Crystal Eyeglass",
+   "shop": "C2Scroll",
+   "cost": 48000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "c5b73fc2d76b535a8bcfa4bbe102e7e3",
+   "enchant": "a1113c8289bf57cbbe1f994f609b14c3",
+   "static": {
+    "feature": "c5b73fc2d76b535a8bcfa4bbe102e7e3",
+    "enchant": "a1113c8289bf57cbbe1f994f609b14c3",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sandals-of-the-prophet",
+   "name": "sandals-of-the-prophet",
+   "guid": "52f4364ec4815c0a9526f47a76b00034",
+   "cn": "先知便鞋",
+   "en": "Sandals of the Prophet",
+   "shop": "C2Scroll",
+   "cost": 45000,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "438ea8794bf55836ab4f29e73bf5a161",
+   "enchant": "7e3a9ddc11b05b7f8745c5fb14fb10df",
+   "static": {
+    "feature": "438ea8794bf55836ab4f29e73bf5a161",
+    "enchant": "7e3a9ddc11b05b7f8745c5fb14fb10df",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "archmage-gauntlets",
+   "name": "archmage-gauntlets",
+   "guid": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "cn": "大法师护手",
+   "en": "Gauntlets of the Archmage",
+   "shop": "C3Arsinoe",
+   "cost": 95000,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "enchant": "08cac2f370895feab217c3392cf66c7a",
+   "static": {
+    "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+    "enchant": "08cac2f370895feab217c3392cf66c7a",
+    "abilities": [
+     "3a65ab069572528cb96ac3c69c98dd9c"
+    ],
+    "ability_resources": [
+     "cb4c5eb7cd4b5f1a9f053341a7b94a65"
+    ]
+   }
+  },
+  {
+   "slug": "archmages-codex",
+   "name": "archmages-codex",
+   "guid": "baa4177aa555582fb856163f550a53ce",
+   "cn": "大法师法典",
+   "en": "Archmage's Codex",
+   "shop": "C3Arsinoe",
+   "cost": 115000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+   "enchant": "54f6b2addd255235814d4f4a3e4690d8",
+   "static": {
+    "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+    "enchant": "54f6b2addd255235814d4f4a3e4690d8",
+    "abilities": [
+     "7bc944c4b58959aabfc5f234e2b38d66",
+     "0f275ef61b7f5a329266e8ada1e802bb",
+     "f4ad72653f89525d97bf1ed204007f6f"
+    ],
+    "ability_resources": [
+     "3c27a674fbfe5ff5a66d3d0ffcd7445d",
+     "2446a2bd3de452d5a5181d5ff1332e55",
+     "f1ba0a8389605498813c73474a8438ed"
+    ]
+   }
+  },
+  {
+   "slug": "supreme-crown-magister",
+   "name": "supreme-crown-magister",
+   "guid": "0708278278fc5283928971ee9c14fe00",
+   "cn": "至高魔导师王冠",
+   "en": "Supreme Crown of the Magister",
+   "shop": "C4Storyteller",
+   "cost": 145000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "5247d0e1887f5a89858048bf0ca88b73",
+   "enchant": "49010d0a4e5b514795a5780b062cad72",
+   "static": {
+    "feature": "5247d0e1887f5a89858048bf0ca88b73",
+    "enchant": "49010d0a4e5b514795a5780b062cad72",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "robe-of-sar-issus",
+   "name": "robe-of-sar-issus",
+   "guid": "0d72cd79f1ae564396d24b32210e8479",
+   "cn": "萨-伊苏斯法袍",
+   "en": "Robe of Sar-Issus",
+   "shop": "C4Storyteller",
+   "cost": 150000,
+   "stock": 1,
+   "kind": "shirt",
+   "slot": "shirt",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "93f3816c84685d92a2015bed37ed44fa",
+   "enchant": "4d257846676551c294e9bc2fe2a19f49",
+   "static": {
+    "feature": "93f3816c84685d92a2015bed37ed44fa",
+    "enchant": "4d257846676551c294e9bc2fe2a19f49",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "crest-of-courage",
+   "name": "crest-of-courage",
+   "guid": "f2330b9091d65b3ca3617fb42757016a",
+   "cn": "勇气徽章",
+   "en": "Crest of Courage",
+   "shop": "C1Jorum",
+   "cost": 24000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "a0e543e666155a6daeed655ec564976e",
+   "enchant": "fd92cb81cae4539a9d5961ab001a321e",
+   "static": {
+    "feature": "a0e543e666155a6daeed655ec564976e",
+    "enchant": "fd92cb81cae4539a9d5961ab001a321e",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "lions-shield",
+   "name": "lions-shield",
+   "guid": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "cn": "雄狮盾",
+   "en": "Lion's Shield",
+   "shop": "C2Wilcer",
+   "cost": 45000,
+   "stock": 1,
+   "kind": "shield",
+   "slot": "shield",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "bfc8a6f413aa58aa9ee6485ce7a4bca6",
+   "enchant": "36d8e7bb640556ed8ea8954ecfbd47a7",
+   "static": {
+    "feature": "bfc8a6f413aa58aa9ee6485ce7a4bca6",
+    "enchant": "36d8e7bb640556ed8ea8954ecfbd47a7",
+    "abilities": [],
+    "ability_resources": [],
+    "armor_component": "addad8eb321451e2be554b1d637b6819"
+   },
+   "armor_component": "addad8eb321451e2be554b1d637b6819"
+  },
+  {
+   "slug": "guardians-helm",
+   "name": "guardians-helm",
+   "guid": "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "cn": "守护者头盔",
+   "en": "Guardian's Helm",
+   "shop": "C2Wilcer",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "092cce74f3345ca1afb53a5cdf36d2a8",
+   "enchant": "2d027067c2ab5ba8b8296ecbc8b43a16",
+   "static": {
+    "feature": "092cce74f3345ca1afb53a5cdf36d2a8",
+    "enchant": "2d027067c2ab5ba8b8296ecbc8b43a16",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-elrath",
+   "name": "cloak-of-elrath",
+   "guid": "d77190ce4f365807b32b2d7d47a7586f",
+   "cn": "艾尔拉思披风",
+   "en": "Cloak of Elrath",
+   "shop": "C3Arsinoe",
+   "cost": 98000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "5755340c8e5359babec41f1b7f64982e",
+   "enchant": "ddebf84f4af5549c899fb6b1338c388c",
+   "static": {
+    "feature": "5755340c8e5359babec41f1b7f64982e",
+    "enchant": "ddebf84f4af5549c899fb6b1338c388c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "celestial-shield",
+   "name": "celestial-shield",
+   "guid": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "cn": "天界壁垒",
+   "en": "Celestial Shield",
+   "shop": "C3Arsinoe",
+   "cost": 115000,
+   "stock": 1,
+   "kind": "shield",
+   "slot": "shield",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "dcc103b926595e44a5238375e876fc77",
+   "enchant": "a89f4afb3e9a56de860f61be4106e176",
+   "static": {
+    "feature": "dcc103b926595e44a5238375e876fc77",
+    "enchant": "a89f4afb3e9a56de860f61be4106e176",
+    "abilities": [
+     "a311a434cb205b9dbef21e1c936fccfd"
+    ],
+    "ability_resources": [
+     "946f7b378e5f540aa5ad5c0bfac674c0"
+    ],
+    "armor_component": "76a1f07a520e5f5296f4a9cbad455426"
+   },
+   "armor_component": "76a1f07a520e5f5296f4a9cbad455426"
+  },
+  {
+   "slug": "guardians-breastplate",
+   "name": "guardians-breastplate",
+   "guid": "5afdc7efdcb75edea1024b5e28082ec4",
+   "cn": "守护者胸甲",
+   "en": "Guardian's Breastplate",
+   "shop": "C4Innkeeper",
+   "cost": 155000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "39f4819e3cac5d4bb00efc28fdb25a82",
+   "enchant": "1492494d377e5e01af6dbe6318a64437",
+   "static": {
+    "feature": "39f4819e3cac5d4bb00efc28fdb25a82",
+    "enchant": "1492494d377e5e01af6dbe6318a64437",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sun-cross",
+   "name": "sun-cross",
+   "guid": "b655cc280bc25b4a814cc87589c21281",
+   "cn": "太阳十字",
+   "en": "Sun Cross",
+   "shop": "C4Storyteller",
+   "cost": 155000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "enchant": "75cb975134955f64a9e68eaef27763dd",
+   "static": {
+    "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+    "enchant": "75cb975134955f64a9e68eaef27763dd",
+    "abilities": [],
+    "ability_resources": [
+     "664b1122da555f688a928212617a53b2"
+    ]
+   }
+  },
+  {
+   "slug": "amulet-of-the-jaguar",
+   "name": "amulet-of-the-jaguar",
+   "guid": "8cc6cc5b493651529230a54c9fda6803",
+   "cn": "美洲豹护符",
+   "en": "Amulet of the Jaguar",
+   "shop": "C2Wilcer",
+   "cost": 48000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "0a3638f77d84577d9d21549081d63f4e",
+   "enchant": "e85dbdad8cf45083b9fdc5b0c86dffc5",
+   "static": {
+    "feature": "0a3638f77d84577d9d21549081d63f4e",
+    "enchant": "e85dbdad8cf45083b9fdc5b0c86dffc5",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "legions-war-banner",
+   "name": "legions-war-banner",
+   "guid": "0e396b4029775910b7b4ba4a01c1b379",
+   "cn": "军团战旗",
+   "en": "Legion's War Banner",
+   "shop": "C3Exotic",
+   "cost": 105000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "enchant": "cb8bdad76ad15c0f84c18ff542b8075b",
+   "static": {
+    "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+    "enchant": "cb8bdad76ad15c0f84c18ff542b8075b",
+    "abilities": [
+     "ea241b3683635326921e053cc8f08eb2"
+    ],
+    "ability_resources": [
+     "7aca488928d0522da7ca36707276147b"
+    ]
+   }
+  },
+  {
+   "slug": "crag-hack-helmet",
+   "name": "crag-hack-helmet",
+   "guid": "1c9941ee972e5143bd7e7b8d21975c2c",
+   "cn": "克拉格·哈克之盔",
+   "en": "Crag Hack's Helmet",
+   "shop": "C3Exotic",
+   "cost": 108000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "977e711b0fba5edf91d44b8c955150b4",
+   "enchant": "dc6cfd9c2ea257128473c2b3b2d95752",
+   "static": {
+    "feature": "977e711b0fba5edf91d44b8c955150b4",
+    "enchant": "dc6cfd9c2ea257128473c2b3b2d95752",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "primal-rage-belt",
+   "name": "primal-rage-belt",
+   "guid": "10a0ccfc65e35f0d8c9da24f83872265",
+   "cn": "原始狂怒腰链",
+   "en": "Belt of Primal Rage",
+   "shop": "C4Innkeeper",
+   "cost": 140000,
+   "stock": 1,
+   "kind": "belt",
+   "slot": "belt",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "d2e137c45ddf5db6b3309af4a66ca3f4",
+   "enchant": "65ad3b6ebdb05c21b1e3c9649bc9b85a",
+   "static": {
+    "feature": "d2e137c45ddf5db6b3309af4a66ca3f4",
+    "enchant": "65ad3b6ebdb05c21b1e3c9649bc9b85a",
+    "abilities": [
+     "2fac321983e053b1b19f5ce2b91f81c2"
+    ],
+    "ability_resources": [
+     "9ac9f95083a15393807a4bc1db5f3d14"
+    ]
+   }
+  },
+  {
+   "slug": "gauntlets-of-the-cyclops",
+   "name": "gauntlets-of-the-cyclops",
+   "guid": "5f02ace2b5c856219a1903322dfe6ee1",
+   "cn": "独眼巨人护手",
+   "en": "Gauntlets of the Cyclops",
+   "shop": "C4Innkeeper",
+   "cost": 148000,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "c995f7dd784f507ebaf228bf7543189e",
+   "enchant": "d335966541ad574284130f23769dd16c",
+   "static": {
+    "feature": "c995f7dd784f507ebaf228bf7543189e",
+    "enchant": "d335966541ad574284130f23769dd16c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "pauldrons-of-the-avenger",
+   "name": "pauldrons-of-the-avenger",
+   "guid": "6555c82fe3e0564989a805e3d11931ba",
+   "cn": "复仇者护腕",
+   "en": "Bracers of the Avenger",
+   "shop": "C4Innkeeper",
+   "cost": 152000,
+   "stock": 1,
+   "kind": "wrist",
+   "slot": "wrist",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "27a60543faaf59f2b3b07fb32661e175",
+   "enchant": "6b30ae7176c351b297c852fbd7fa80dc",
+   "static": {
+    "feature": "27a60543faaf59f2b3b07fb32661e175",
+    "enchant": "6b30ae7176c351b297c852fbd7fa80dc",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "vial-of-poison",
+   "name": "vial-of-poison",
+   "guid": "f78da19c83cb5008a0468e22a98a0591",
+   "cn": "毒液瓶",
+   "en": "Vial of Poison",
+   "shop": "C2Wilcer",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "850198acf6875a37ab1c9467bf672bed",
+   "enchant": "75ce297871495196b6b27515e4e97880",
+   "static": {
+    "feature": "850198acf6875a37ab1c9467bf672bed",
+    "enchant": "75ce297871495196b6b27515e4e97880",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "assassins-gloves",
+   "name": "assassins-gloves",
+   "guid": "35f5c981fd405a7ebdc1e430b61adfef",
+   "cn": "刺客手套",
+   "en": "Assassin's Gloves",
+   "shop": "C2Wilcer",
+   "cost": 54000,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "53fdcaf3fdcc589cac8b853863bff6a2",
+   "enchant": "611343efd0d053bebfff7357cd6a7402",
+   "static": {
+    "feature": "53fdcaf3fdcc589cac8b853863bff6a2",
+    "enchant": "611343efd0d053bebfff7357cd6a7402",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "assassins-boots",
+   "name": "assassins-boots",
+   "guid": "2c365df3bf985a1395a6402510f651ee",
+   "cn": "刺客战靴",
+   "en": "Assassin's Boots",
+   "shop": "C3Exotic",
+   "cost": 88000,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "fd9e0eecb1bd51b9a65611ee6f40bacb",
+   "enchant": "e22efa465af6557ebca43300f8c9064d",
+   "static": {
+    "feature": "fd9e0eecb1bd51b9a65611ee6f40bacb",
+    "enchant": "e22efa465af6557ebca43300f8c9064d",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "assassins-mask",
+   "name": "assassins-mask",
+   "guid": "ded46df357375bae824336e610494300",
+   "cn": "刺客面具",
+   "en": "Assassin's Mask",
+   "shop": "C3Exotic",
+   "cost": 96000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "e50e438474ba5dd58be27a7a52fad72a",
+   "enchant": "e1ecaf264d9e5eeea16b4512c4f0f39f",
+   "static": {
+    "feature": "e50e438474ba5dd58be27a7a52fad72a",
+    "enchant": "e1ecaf264d9e5eeea16b4512c4f0f39f",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "unicorn-horn-bow",
+   "name": "unicorn-horn-bow",
+   "guid": "f03fd2dc44635fec8f2ed533c39394c0",
+   "cn": "独角兽角弓",
+   "en": "Unicorn Horn Bow",
+   "shop": "C3Exotic",
+   "cost": 105000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "enchant": "39e79c8b1cb759e5b8bd69ba4479ef07",
+   "static": {
+    "feature": "48235920baac54b2b8cd4100a24a96f8",
+    "enchant": "39e79c8b1cb759e5b8bd69ba4479ef07",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "ring-of-celerity",
+   "name": "ring-of-celerity",
+   "guid": "3e3f4614bcfb567ab9f1cc986c360c27",
+   "cn": "迅捷之戒",
+   "en": "Ring of Celerity",
+   "shop": "C4Innkeeper",
+   "cost": 135000,
+   "stock": 1,
+   "kind": "ring",
+   "slot": "ring",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "96d7598b8b635fcaa39010cee9fae296",
+   "enchant": "99e8f7b4337959dbbde795cb04b09acf",
+   "static": {
+    "feature": "96d7598b8b635fcaa39010cee9fae296",
+    "enchant": "99e8f7b4337959dbbde795cb04b09acf",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "dragon-eye-pendant",
+   "name": "dragon-eye-pendant",
+   "guid": "af8934e6efc25aeb9aca610b46ab451b",
+   "cn": "龙眼坠饰",
+   "en": "Dragon Eye Pendant",
+   "shop": "C4Storyteller",
+   "cost": 160000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "360bc79d95bc5dc895f8c198781929eb",
+   "enchant": "4ba176ef9d7b5a5ab9c81c6474675629",
+   "static": {
+    "feature": "360bc79d95bc5dc895f8c198781929eb",
+    "enchant": "4ba176ef9d7b5a5ab9c81c6474675629",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "dragonscale-armor",
+   "name": "dragonscale-armor",
+   "guid": "f73eaf01105b5e6996d905f12a432a54",
+   "cn": "龙鳞甲",
+   "en": "Dragonscale Armor",
+   "shop": "C4Innkeeper",
+   "cost": 165000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "ea92eb82275550559121498efdc52739",
+   "enchant": "19124c73cdc25d858d0c9734533e6660",
+   "static": {
+    "feature": "ea92eb82275550559121498efdc52739",
+    "enchant": "19124c73cdc25d858d0c9734533e6660",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-shalassa",
+   "name": "cloak-of-shalassa",
+   "guid": "2107d2e61d13566b9afc1cfe59c441c1",
+   "cn": "水龙披风",
+   "en": "Cloak of Shalassa",
+   "shop": "C4Storyteller",
+   "cost": 170000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "e9ab6c21818453b5b80d2b208f731353",
+   "enchant": "6a69c9b5e6205dc684fe9a964a39ff2a",
+   "static": {
+    "feature": "e9ab6c21818453b5b80d2b208f731353",
+    "enchant": "6a69c9b5e6205dc684fe9a964a39ff2a",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "elemental-ring",
+   "name": "elemental-ring",
+   "guid": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "cn": "元素龙戒",
+   "en": "Elemental Ring",
+   "shop": "C4Innkeeper",
+   "cost": 172000,
+   "stock": 1,
+   "kind": "ring",
+   "slot": "ring",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "659a206764bd5228a19094cbfcea2161",
+   "enchant": "3fb28dbe3c4a509e9343535419cbe58c",
+   "static": {
+    "feature": "659a206764bd5228a19094cbfcea2161",
+    "enchant": "3fb28dbe3c4a509e9343535419cbe58c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cup-of-thunder",
+   "name": "cup-of-thunder",
+   "guid": "13abbafed6da5b5995ba6c244309f1be",
+   "cn": "雷霆圣杯",
+   "en": "Cup of Thunder",
+   "shop": "C4Innkeeper",
+   "cost": 175000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "92347613c4c5541092f11cc07fdaaa5f",
+   "enchant": "48c44d6950d65cecaca6c765a0e6c24a",
+   "static": {
+    "feature": "92347613c4c5541092f11cc07fdaaa5f",
+    "enchant": "48c44d6950d65cecaca6c765a0e6c24a",
+    "abilities": [
+     "65ceb930a2a7546a9e502bf966110f58"
+    ],
+    "ability_resources": [
+     "7a7ba23b18e65b84989cc7d6ec9f2fdc"
+    ]
+   }
+  },
+  {
+   "slug": "tear-of-asha",
+   "name": "tear-of-asha",
+   "guid": "88f3f0e1cd0f58ab8a806c20ae931381",
+   "cn": "亚莎之泪",
+   "en": "Tear of Asha",
+   "shop": "C4Storyteller",
+   "cost": 195000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "5627fcd7dc855ffba968bae990dab62a",
+   "enchant": "324673fffbe55130b29899f2fedaef58",
+   "static": {
+    "feature": "5627fcd7dc855ffba968bae990dab62a",
+    "enchant": "324673fffbe55130b29899f2fedaef58",
+    "abilities": [
+     "de5963f87bef599e92a722e0464896c3"
+    ],
+    "ability_resources": [
+     "dfa63f53778252c286ed22285a3afd74"
+    ]
+   }
+  },
+  {
+   "slug": "dragon-skull",
+   "name": "dragon-skull",
+   "guid": "13190942d47d5162a73633699446efd5",
+   "cn": "亡龙颅骨",
+   "en": "Skull of the Fallen Dragon",
+   "shop": "C3Arsinoe",
+   "cost": 115000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "UniversalNecroWildcard"
+   ],
+   "feature": "0a17f54fc71f5343bd477ff23b73bfc1",
+   "enchant": "6c435e563d2a501ea942aa9981ad3be2",
+   "static": {
+    "feature": "0a17f54fc71f5343bd477ff23b73bfc1",
+    "enchant": "6c435e563d2a501ea942aa9981ad3be2",
+    "abilities": [
+     "7a4d83b55409517c8a77c94741897991"
+    ],
+    "ability_resources": [
+     "3d72245bdfe5507397c7e922a704720c"
+    ]
+   }
+  },
+  {
+   "slug": "tuidhanas-ashes",
+   "name": "tuidhanas-ashes",
+   "guid": "e611992fe940566ba8121877758e6d4b",
+   "cn": "图德哈娜之灰",
+   "en": "Ashes of Tuidhana",
+   "shop": "C4Storyteller",
+   "cost": 158000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "UniversalNecroWildcard"
+   ],
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "enchant": "e1657c0330c7544d946857b1222a2497",
+   "static": {
+    "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+    "enchant": "e1657c0330c7544d946857b1222a2497",
+    "abilities": [
+     "3c0550a7d68e59369d8ec0fd6be46e4a"
+    ],
+    "ability_resources": [
+     "959b0587d3be5893854cfa6a5bb2bbf4"
+    ]
+   }
+  },
+  {
+   "slug": "madmans-mask",
+   "name": "madmans-mask",
+   "guid": "ad0926ae95bb578ca23591fdeb5f2171",
+   "cn": "疯子面具",
+   "en": "Madman's Mask",
+   "shop": "C3Exotic",
+   "cost": 98000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "7ab475c1ec69559ea69c08f22a22a991",
+   "enchant": "078f33644d6f51949dc962eb0d3796ba",
+   "static": {
+    "feature": "7ab475c1ec69559ea69c08f22a22a991",
+    "enchant": "078f33644d6f51949dc962eb0d3796ba",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "mask-of-false-face",
+   "name": "mask-of-false-face",
+   "guid": "fde2c403ef805606a57f23bff522950d",
+   "cn": "假面面具",
+   "en": "Mask of the False Face",
+   "shop": "C3Arsinoe",
+   "cost": 96000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [
+    "UniversalNecroWildcard"
+   ],
+   "feature": "53a9df9aed3c544a9ed7f8ec6276e8a3",
+   "enchant": "7ae86bbfc413598a93d411e18eb79163",
+   "static": {
+    "feature": "53a9df9aed3c544a9ed7f8ec6276e8a3",
+    "enchant": "7ae86bbfc413598a93d411e18eb79163",
+    "abilities": [],
+    "ability_resources": []
+   }
+  }
+ ],
+ "sets": [
+  {
+   "id": "MagisterSet",
+   "name": "魔导师与先知套装",
+   "cn": "魔导师与先知套装",
+   "en": "Vestments of the Magister and Prophet",
+   "member_slugs": [
+    "crystal-eyeglass",
+    "sandals-of-the-prophet",
+    "archmage-gauntlets",
+    "archmages-codex",
+    "supreme-crown-magister",
+    "robe-of-sar-issus"
+   ],
+   "member_guids": [
+    "1b88ddc3bec15d7aaba769a0a52e1475",
+    "52f4364ec4815c0a9526f47a76b00034",
+    "7cc134748e885ad7b9bb9b470cd0ce79",
+    "baa4177aa555582fb856163f550a53ce",
+    "0708278278fc5283928971ee9c14fe00",
+    "0d72cd79f1ae564396d24b32210e8479"
+   ],
+   "extra_member_guids": [],
+   "weapon_pool_slugs": [
+    "thunder-staff",
+    "staff-of-the-tides",
+    "will-of-urgash",
+    "staff-of-sar-aggreth",
+    "staff-of-ashas-eightfold",
+    "staff-of-cleansing",
+    "nameless-staff",
+    "the-oblivion",
+    "heartrending-song",
+    "staff-of-crystal-roses",
+    "batu-totem",
+    "staff-of-heaven"
+   ],
+   "weapon_pool_guids": [
+    "08413993c4bf5dd7952bce7761e1f160",
+    "b2cfbc25d7e656db9501372edb350ce8",
+    "0f218e5482e65ade96fdf8b53aa4ea30",
+    "913de4119a935f96b52d816a6d6e916b",
+    "e3599597ee705ca5b2acbbfd69646572",
+    "70627866e1d553618b046fa42b49dea9",
+    "f474705c381b5c149cc6cf193204c171",
+    "f94f8254e7b850748d6a0258f3ae41be",
+    "c6e1f260f4a15ee881632c4e32ee788c",
+    "db4e4651df0e56508b3c7670d3abbcbf",
+    "09c667e0838b52b8bbf9244add52d837",
+    "860038fabb3c5be6baa88e92c2fc94a6"
+   ],
+   "resonance_guids": [
+    "08413993c4bf5dd7952bce7761e1f160",
+    "b2cfbc25d7e656db9501372edb350ce8",
+    "0f218e5482e65ade96fdf8b53aa4ea30",
+    "913de4119a935f96b52d816a6d6e916b",
+    "e3599597ee705ca5b2acbbfd69646572",
+    "70627866e1d553618b046fa42b49dea9",
+    "f474705c381b5c149cc6cf193204c171",
+    "f94f8254e7b850748d6a0258f3ae41be",
+    "c6e1f260f4a15ee881632c4e32ee788c",
+    "db4e4651df0e56508b3c7670d3abbcbf",
+    "09c667e0838b52b8bbf9244add52d837",
+    "860038fabb3c5be6baa88e92c2fc94a6"
+   ],
+   "weapon_pool_cap": 1,
+   "resonance_cap": 1,
+   "require_base_member": true,
+   "tiers": [
+    {
+     "count": 2,
+     "feature": "2743ae9f16e75f75a6a4f7ac0016deaa",
+     "name": "魔导师与先知（2 件）"
+    },
+    {
+     "count": 4,
+     "feature": "65a80bb589db51b1883e623aa85ca745",
+     "name": "魔导师与先知（4 件）"
+    },
+    {
+     "count": 6,
+     "feature": "8d1db70e083c5422a780034e55900029",
+     "name": "魔导师与先知（6 件）· 大法师真传"
+    }
+   ]
+  },
+  {
+   "id": "GuardianAllianceSet",
+   "name": "圣堂守护与天使联盟套装",
+   "cn": "圣堂守护与天使联盟套装",
+   "en": "Regalia of the Guardian Alliance",
+   "member_slugs": [
+    "crest-of-courage",
+    "lions-shield",
+    "guardians-helm",
+    "cloak-of-elrath",
+    "celestial-shield",
+    "guardians-breastplate",
+    "sun-cross"
+   ],
+   "member_guids": [
+    "f2330b9091d65b3ca3617fb42757016a",
+    "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+    "8fccbc83ee6153ad8f8e5457b8519ce9",
+    "d77190ce4f365807b32b2d7d47a7586f",
+    "ab1608583aee5c0b8bb14e7b3348b0e4",
+    "5afdc7efdcb75edea1024b5e28082ec4",
+    "b655cc280bc25b4a814cc87589c21281"
+   ],
+   "extra_member_guids": [],
+   "weapon_pool_slugs": [
+    "angelic-alliance",
+    "staff-of-heaven",
+    "sword-of-the-griffin",
+    "staff-of-cleansing"
+   ],
+   "weapon_pool_guids": [
+    "39f6414c886c57c48c249f3746da0055",
+    "860038fabb3c5be6baa88e92c2fc94a6",
+    "85639cfb746756c2ae1ea3dc12a37a97",
+    "70627866e1d553618b046fa42b49dea9"
+   ],
+   "resonance_guids": [
+    "39f6414c886c57c48c249f3746da0055",
+    "860038fabb3c5be6baa88e92c2fc94a6",
+    "85639cfb746756c2ae1ea3dc12a37a97",
+    "70627866e1d553618b046fa42b49dea9"
+   ],
+   "weapon_pool_cap": 1,
+   "resonance_cap": 1,
+   "require_base_member": true,
+   "tiers": [
+    {
+     "count": 2,
+     "feature": "c5a588703e965c24a24af2366d1e39c0",
+     "name": "圣堂守护与天使联盟（2 件）"
+    },
+    {
+     "count": 4,
+     "feature": "7efa21fc39fa536ea41ebda50681faae",
+     "name": "圣堂守护与天使联盟（4 件）"
+    },
+    {
+     "count": 6,
+     "feature": "d6556a722ed350edbb18f6cc383b2542",
+     "name": "圣堂守护与天使联盟（6 件）· 天使联盟降临"
+    }
+   ]
+  },
+  {
+   "id": "WarlordSet",
+   "name": "军阀战神套装",
+   "cn": "军阀战神套装",
+   "en": "Panoply of the Warlord",
+   "member_slugs": [
+    "amulet-of-the-jaguar",
+    "legions-war-banner",
+    "crag-hack-helmet",
+    "primal-rage-belt",
+    "gauntlets-of-the-cyclops",
+    "pauldrons-of-the-avenger"
+   ],
+   "member_guids": [
+    "8cc6cc5b493651529230a54c9fda6803",
+    "0e396b4029775910b7b4ba4a01c1b379",
+    "1c9941ee972e5143bd7e7b8d21975c2c",
+    "10a0ccfc65e35f0d8c9da24f83872265",
+    "5f02ace2b5c856219a1903322dfe6ee1",
+    "6555c82fe3e0564989a805e3d11931ba"
+   ],
+   "extra_member_guids": [],
+   "weapon_pool_slugs": [
+    "sword-of-the-wolf",
+    "iron-feather",
+    "dragon-flame-tongue",
+    "edge-of-chaos",
+    "malathua-cleaver",
+    "sword-of-nemesis",
+    "sword-of-whistlebone",
+    "shadow-axe",
+    "sword-of-the-pirate-king"
+   ],
+   "weapon_pool_guids": [
+    "3a0913fb6e785bc49b58ee204da6a559",
+    "97823967b2df5e8caacade5e594f4937",
+    "2fab2f3bb089590582f4056fecc8676b",
+    "8bf121dad7435190ab0142f54fb1b418",
+    "5ec26e0f4fe153dc8814c065defb1ab5",
+    "3712f5d43a885ccb81e415a1dc21d157",
+    "9e88be5801ce579798fcf99c15d9a598",
+    "8db148b598e6590dad7bf695a386956c",
+    "6fb9c16c5614537eb7c697fd7a46312e"
+   ],
+   "resonance_guids": [
+    "3a0913fb6e785bc49b58ee204da6a559",
+    "97823967b2df5e8caacade5e594f4937",
+    "2fab2f3bb089590582f4056fecc8676b",
+    "8bf121dad7435190ab0142f54fb1b418",
+    "5ec26e0f4fe153dc8814c065defb1ab5",
+    "3712f5d43a885ccb81e415a1dc21d157",
+    "9e88be5801ce579798fcf99c15d9a598",
+    "8db148b598e6590dad7bf695a386956c",
+    "6fb9c16c5614537eb7c697fd7a46312e"
+   ],
+   "weapon_pool_cap": 1,
+   "resonance_cap": 1,
+   "require_base_member": true,
+   "tiers": [
+    {
+     "count": 2,
+     "feature": "fb7c5f5ded725917986acc5c1a783a9e",
+     "name": "军阀战神（2 件）"
+    },
+    {
+     "count": 4,
+     "feature": "ea26ede5d8eb5d8c9ebd92702286af1a",
+     "name": "军阀战神（4 件）· 战神无双"
+    }
+   ]
+  },
+  {
+   "id": "ShadowHunterSet",
+   "name": "暗影刺客与精灵射手套装",
+   "cn": "暗影刺客与精灵射手套装",
+   "en": "Garb of the Shadow Hunter",
+   "member_slugs": [
+    "vial-of-poison",
+    "assassins-gloves",
+    "assassins-boots",
+    "assassins-mask",
+    "unicorn-horn-bow",
+    "ring-of-celerity"
+   ],
+   "member_guids": [
+    "f78da19c83cb5008a0468e22a98a0591",
+    "35f5c981fd405a7ebdc1e430b61adfef",
+    "2c365df3bf985a1395a6402510f651ee",
+    "ded46df357375bae824336e610494300",
+    "f03fd2dc44635fec8f2ed533c39394c0",
+    "3e3f4614bcfb567ab9f1cc986c360c27"
+   ],
+   "extra_member_guids": [],
+   "weapon_pool_slugs": [
+    "cloak-of-darkness",
+    "assassins-blade",
+    "perfect-silksword",
+    "silksword-of-the-kirin",
+    "dwarven-crossbow"
+   ],
+   "weapon_pool_guids": [
+    "2b9ab85e5dbe536b922befde72cffbde",
+    "de8b4c90bc205ee7b603e23da1ac6bba",
+    "ed5257c5600150888e57c55fc98c9a02",
+    "5ffcee527b595371adcc42df09b5981b",
+    "1493644d77cb52bd9e31e8d12b5444ea"
+   ],
+   "resonance_guids": [
+    "2b9ab85e5dbe536b922befde72cffbde",
+    "de8b4c90bc205ee7b603e23da1ac6bba",
+    "ed5257c5600150888e57c55fc98c9a02",
+    "5ffcee527b595371adcc42df09b5981b",
+    "1493644d77cb52bd9e31e8d12b5444ea"
+   ],
+   "weapon_pool_cap": 1,
+   "resonance_cap": 1,
+   "require_base_member": true,
+   "tiers": [
+    {
+     "count": 2,
+     "feature": "477082997a2458caa344011e1480c495",
+     "name": "暗影刺客与精灵射手（2 件）"
+    },
+    {
+     "count": 4,
+     "feature": "d1903bc19caa581fbcbe9dba44c5430f",
+     "name": "暗影刺客与精灵射手（4 件）· 暗影猎手"
+    }
+   ]
+  },
+  {
+   "id": "DragonBlessingSet",
+   "name": "龙之祝福终局套装",
+   "cn": "龙之祝福终局套装",
+   "en": "Blessing of the Dragon Gods",
+   "member_slugs": [
+    "dragon-eye-pendant",
+    "dragonscale-armor",
+    "cloak-of-shalassa",
+    "elemental-ring",
+    "cup-of-thunder"
+   ],
+   "member_guids": [
+    "af8934e6efc25aeb9aca610b46ab451b",
+    "f73eaf01105b5e6996d905f12a432a54",
+    "2107d2e61d13566b9afc1cfe59c441c1",
+    "3e4ac5f5a0ce50d1ae566fad19a8f167",
+    "13abbafed6da5b5995ba6c244309f1be"
+   ],
+   "extra_member_guids": [],
+   "weapon_pool_slugs": [
+    "dragon-flame-tongue",
+    "dragonbone-staff",
+    "titan-trident",
+    "staff-of-ashas-eightfold"
+   ],
+   "weapon_pool_guids": [
+    "2fab2f3bb089590582f4056fecc8676b",
+    "0bcefa933f20511bb4173284cc28aa2a",
+    "0031acc2eb4e5ad29e1f7bb64098a180",
+    "e3599597ee705ca5b2acbbfd69646572"
+   ],
+   "resonance_guids": [
+    "2fab2f3bb089590582f4056fecc8676b",
+    "0bcefa933f20511bb4173284cc28aa2a",
+    "0031acc2eb4e5ad29e1f7bb64098a180",
+    "e3599597ee705ca5b2acbbfd69646572"
+   ],
+   "weapon_pool_cap": 1,
+   "resonance_cap": 1,
+   "require_base_member": true,
+   "tiers": [
+    {
+     "count": 2,
+     "feature": "9207d995869d514681b09f0c1d0724bd",
+     "name": "龙之祝福（2 件）"
+    },
+    {
+     "count": 4,
+     "feature": "63d39d14bfed5076b6f3bd0478323423",
+     "name": "龙之祝福（4 件）· 龙神降福"
+    }
+   ]
+  }
+ ],
+ "necro_wildcards": [
+  {
+   "slug": "dragon-skull",
+   "guid": "13190942d47d5162a73633699446efd5"
+  },
+  {
+   "slug": "tuidhanas-ashes",
+   "guid": "e611992fe940566ba8121877758e6d4b"
+  },
+  {
+   "slug": "mask-of-false-face",
+   "guid": "fde2c403ef805606a57f23bff522950d"
+  }
+ ],
+ "codex_rods": [
+  {
+   "mode": "masterpiece",
+   "rod_ability": "7bc944c4b58959aabfc5f234e2b38d66",
+   "buff": "9636132cc8da59c1a4b2fab022d7c5a1",
+   "resource": "3c27a674fbfe5ff5a66d3d0ffcd7445d",
+   "max_spell_level": 10
+  },
+  {
+   "mode": "quicken",
+   "rod_ability": "0f275ef61b7f5a329266e8ada1e802bb",
+   "buff": "23147c0b4252571f949dbbad09ebed05",
+   "resource": "2446a2bd3de452d5a5181d5ff1332e55",
+   "max_spell_level": 10
+  }
+ ],
+ "weapon_ranges": {
+  "f03fd2dc44635fec8f2ed533c39394c0": 100
+ },
+ "dynamic_abilities": [
+  {
+   "guid": "65ceb930a2a7546a9e502bf966110f58",
+   "slug": "cup-of-thunder",
+   "native": "ConeOfCold",
+   "cl_mode": "dyn",
+   "cl_value": 0,
+   "cl_bonus": 0,
+   "dc_mode": "dyn",
+   "dc_value": 0,
+   "dc_bonus": 0,
+   "spell_level": 8
+  },
+  {
+   "guid": "7a4d83b55409517c8a77c94741897991",
+   "slug": "dragon-skull",
+   "native": "ConeOfCold",
+   "cl_mode": "dyn",
+   "cl_value": 0,
+   "cl_bonus": 0,
+   "dc_mode": "dyn",
+   "dc_value": 0,
+   "dc_bonus": 0,
+   "spell_level": 8
+  }
+ ],
+ "mechanics": [
+  {
+   "kind": "cast_no_interrupt",
+   "slug": "sandals-of-the-prophet",
+   "feature": "438ea8794bf55836ab4f29e73bf5a161",
+   "item": "52f4364ec4815c0a9526f47a76b00034",
+   "weapon": "52f4364ec4815c0a9526f47a76b00034"
+  },
+  {
+   "kind": "sr_feedback_empower",
+   "slug": "archmage-gauntlets",
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "item": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "weapon": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "buff": "fcb6fd9c9bb2556690b332dbbcde233f",
+   "rounds": 2,
+   "per_round": 1
+  },
+  {
+   "kind": "spell_damage_pct_buff",
+   "slug": "archmage-gauntlets",
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "item": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "weapon": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "buff": "8d14940e640651e5bbd1287d951a310d",
+   "dmg_pct": 35
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "archmage-gauntlets",
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "item": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "resource": "cb4c5eb7cd4b5f1a9f053341a7b94a65",
+   "per_combat_res": "cb4c5eb7cd4b5f1a9f053341a7b94a65",
+   "ability": "3a65ab069572528cb96ac3c69c98dd9c"
+  },
+  {
+   "kind": "kill_recharge_resource",
+   "slug": "archmages-codex",
+   "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+   "item": "baa4177aa555582fb856163f550a53ce",
+   "weapon": "baa4177aa555582fb856163f550a53ce",
+   "resource": "2446a2bd3de452d5a5181d5ff1332e55",
+   "max_per_combat": 2,
+   "amount": 1
+  },
+  {
+   "kind": "mana_recall",
+   "slug": "archmages-codex",
+   "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+   "item": "baa4177aa555582fb856163f550a53ce",
+   "weapon": "baa4177aa555582fb856163f550a53ce",
+   "ability": "f4ad72653f89525d97bf1ed204007f6f",
+   "resource": "f1ba0a8389605498813c73474a8438ed",
+   "max_level": 9
+  },
+  {
+   "kind": "spell_duration_cl_bonus",
+   "slug": "supreme-crown-magister",
+   "feature": "5247d0e1887f5a89858048bf0ca88b73",
+   "item": "0708278278fc5283928971ee9c14fe00",
+   "weapon": "0708278278fc5283928971ee9c14fe00",
+   "cl_bonus": 4
+  },
+  {
+   "kind": "spell_heal_holy_pct",
+   "slug": "crest-of-courage",
+   "feature": "a0e543e666155a6daeed655ec564976e",
+   "item": "f2330b9091d65b3ca3617fb42757016a",
+   "weapon": "f2330b9091d65b3ca3617fb42757016a",
+   "pct": 30,
+   "holy_pct": 0
+  },
+  {
+   "kind": "on_being_hit_retaliate",
+   "slug": "lions-shield",
+   "feature": "bfc8a6f413aa58aa9ee6485ce7a4bca6",
+   "item": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "weapon": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "attacker_buff": "542444754391551386ec3ed22fdb7cdf",
+   "rounds": 2,
+   "melee_only": true
+  },
+  {
+   "kind": "class_ability_level_bonus",
+   "slug": "guardians-helm",
+   "feature": "092cce74f3345ca1afb53a5cdf36d2a8",
+   "item": "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "weapon": "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "bonus": 4
+  },
+  {
+   "kind": "low_hp_heal_wave",
+   "slug": "cloak-of-elrath",
+   "feature": "5755340c8e5359babec41f1b7f64982e",
+   "item": "d77190ce4f365807b32b2d7d47a7586f",
+   "weapon": "d77190ce4f365807b32b2d7d47a7586f",
+   "threshold_pct": 25,
+   "radius": 30,
+   "dice": 10,
+   "flat": 20
+  },
+  {
+   "kind": "on_being_hit_retaliate",
+   "slug": "celestial-shield",
+   "feature": "dcc103b926595e44a5238375e876fc77",
+   "item": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "weapon": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "radius": 15,
+   "dice": 3,
+   "damage_type": "Holy",
+   "evil_only": true
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "celestial-shield",
+   "feature": "dcc103b926595e44a5238375e876fc77",
+   "item": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "resource": "946f7b378e5f540aa5ad5c0bfac674c0",
+   "per_combat_res": "946f7b378e5f540aa5ad5c0bfac674c0",
+   "ability": "a311a434cb205b9dbef21e1c936fccfd"
+  },
+  {
+   "kind": "spell_heal_holy_pct",
+   "slug": "sun-cross",
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "item": "b655cc280bc25b4a814cc87589c21281",
+   "weapon": "b655cc280bc25b4a814cc87589c21281",
+   "pct": 40,
+   "holy_pct": 40
+  },
+  {
+   "kind": "aura_holy_vs_evil_undead",
+   "slug": "sun-cross",
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "item": "b655cc280bc25b4a814cc87589c21281",
+   "weapon": "b655cc280bc25b4a814cc87589c21281",
+   "buff": "14404920206d51dabe97583ac7621a92",
+   "dice": 2
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "sun-cross",
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "item": "b655cc280bc25b4a814cc87589c21281",
+   "weapon": "b655cc280bc25b4a814cc87589c21281",
+   "trigger": "crit_or_divine_spell",
+   "on_crit": true,
+   "spell_min_level": 6,
+   "holy_or_divine_only": true,
+   "resource": "664b1122da555f688a928212617a53b2",
+   "per_round": true,
+   "radius": 30,
+   "dice": 20,
+   "damage_type": "Holy",
+   "save_type": "Reflex",
+   "half_on_save": true,
+   "evil_only": true,
+   "dc_mode": "dyn",
+   "dc_stat": "mental",
+   "enemy_buff": "62d6e48a11a556b187893e3f4c82085e",
+   "enemy_rounds": 2,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "charge_bonus_extra_attack",
+   "slug": "amulet-of-the-jaguar",
+   "feature": "0a3638f77d84577d9d21549081d63f4e",
+   "item": "8cc6cc5b493651529230a54c9fda6803",
+   "weapon": "8cc6cc5b493651529230a54c9fda6803",
+   "charge_atk": 4,
+   "charge_dice": 3,
+   "damage_type": "Slashing"
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "legions-war-banner",
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "item": "0e396b4029775910b7b4ba4a01c1b379",
+   "weapon": "",
+   "scope": "weapon",
+   "dice": 3,
+   "damage_type": "Force"
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "legions-war-banner",
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "item": "0e396b4029775910b7b4ba4a01c1b379",
+   "weapon": "0e396b4029775910b7b4ba4a01c1b379",
+   "trigger": "crit_or_kill",
+   "on_crit": true,
+   "on_kill": true,
+   "max_per_combat": 5,
+   "per_round": true,
+   "radius": 30,
+   "dice": 15,
+   "damage_type": "Sonic",
+   "save_type": "Fortitude",
+   "half_on_save": false,
+   "evil_only": false,
+   "prone_on_fail": true,
+   "ally_buff": "f6051c011dc15fb280a1854314f455e9",
+   "ally_rounds": 2
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "legions-war-banner",
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "item": "0e396b4029775910b7b4ba4a01c1b379",
+   "resource": "7aca488928d0522da7ca36707276147b",
+   "per_combat_res": "7aca488928d0522da7ca36707276147b",
+   "ability": "ea241b3683635326921e053cc8f08eb2"
+  },
+  {
+   "kind": "cc_downgrade",
+   "slug": "crag-hack-helmet",
+   "feature": "977e711b0fba5edf91d44b8c955150b4",
+   "item": "1c9941ee972e5143bd7e7b8d21975c2c",
+   "weapon": "1c9941ee972e5143bd7e7b8d21975c2c",
+   "max_per_combat": 2,
+   "staggered_buff": "df3950af5a783bd4d91ab73eb8fa0fd3"
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "primal-rage-belt",
+   "feature": "d2e137c45ddf5db6b3309af4a66ca3f4",
+   "item": "10a0ccfc65e35f0d8c9da24f83872265",
+   "resource": "9ac9f95083a15393807a4bc1db5f3d14",
+   "per_combat_res": "9ac9f95083a15393807a4bc1db5f3d14",
+   "ability": "2fac321983e053b1b19f5ce2b91f81c2"
+  },
+  {
+   "kind": "non_fighter_weapon_fallback",
+   "slug": "gauntlets-of-the-cyclops",
+   "feature": "c995f7dd784f507ebaf228bf7543189e",
+   "item": "5f02ace2b5c856219a1903322dfe6ee1",
+   "weapon": "5f02ace2b5c856219a1903322dfe6ee1",
+   "atk": 2,
+   "dmg": 4,
+   "weapon_training_bonus": 2
+  },
+  {
+   "kind": "ignore_physical_dr",
+   "slug": "gauntlets-of-the-cyclops",
+   "feature": "c995f7dd784f507ebaf228bf7543189e",
+   "item": "5f02ace2b5c856219a1903322dfe6ee1",
+   "weapon": "5f02ace2b5c856219a1903322dfe6ee1",
+   "amount": 10,
+   "melee_only": true
+  },
+  {
+   "kind": "melee_hit_free_riposte",
+   "slug": "pauldrons-of-the-avenger",
+   "feature": "27a60543faaf59f2b3b07fb32661e175",
+   "item": "6555c82fe3e0564989a805e3d11931ba",
+   "weapon": "6555c82fe3e0564989a805e3d11931ba"
+  },
+  {
+   "kind": "corrosive_poison_stack",
+   "slug": "vial-of-poison",
+   "feature": "850198acf6875a37ab1c9467bf672bed",
+   "item": "f78da19c83cb5008a0468e22a98a0591",
+   "weapon": "f78da19c83cb5008a0468e22a98a0591",
+   "buff": "ffd865eae510511bb41993bd2ba0298b",
+   "max_stacks": 5,
+   "rounds": 3,
+   "hit_dice": 3
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "vial-of-poison",
+   "feature": "850198acf6875a37ab1c9467bf672bed",
+   "item": "f78da19c83cb5008a0468e22a98a0591",
+   "weapon": "f78da19c83cb5008a0468e22a98a0591",
+   "trigger": "crit_or_poison_max",
+   "on_crit": true,
+   "on_poison_max": true,
+   "per_round": true,
+   "radius": 15,
+   "dice": 12,
+   "damage_type": "Direct",
+   "ignore_res": true,
+   "ignore_imm": true,
+   "enemy_buff": "4e42460798665fd4cb9173ffa7ada323",
+   "enemy_rounds": 1,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "weapon_category_bonus",
+   "slug": "assassins-gloves",
+   "feature": "53fdcaf3fdcc589cac8b853863bff6a2",
+   "item": "35f5c981fd405a7ebdc1e430b61adfef",
+   "weapon": "35f5c981fd405a7ebdc1e430b61adfef",
+   "finesse_or_ranged": true,
+   "atk_bonus": 3,
+   "dmg_bonus": 4,
+   "descriptor": "Insight"
+  },
+  {
+   "kind": "reflex_evasion_upgrade",
+   "slug": "assassins-boots",
+   "feature": "fd9e0eecb1bd51b9a65611ee6f40bacb",
+   "item": "2c365df3bf985a1395a6402510f651ee",
+   "weapon": "2c365df3bf985a1395a6402510f651ee"
+  },
+  {
+   "kind": "flatfooted_atk_crit_bonus",
+   "slug": "assassins-mask",
+   "feature": "e50e438474ba5dd58be27a7a52fad72a",
+   "item": "ded46df357375bae824336e610494300",
+   "weapon": "ded46df357375bae824336e610494300",
+   "atk_bonus": 4,
+   "crit_range": 1
+  },
+  {
+   "kind": "ignore_concealment",
+   "slug": "unicorn-horn-bow",
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "item": "f03fd2dc44635fec8f2ed533c39394c0",
+   "weapon": "f03fd2dc44635fec8f2ed533c39394c0"
+  },
+  {
+   "kind": "first_shot_extra_arrow",
+   "slug": "unicorn-horn-bow",
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "item": "f03fd2dc44635fec8f2ed533c39394c0",
+   "weapon": "f03fd2dc44635fec8f2ed533c39394c0",
+   "dice": 3,
+   "damage_type": "Force"
+  },
+  {
+   "kind": "weapon_range",
+   "slug": "unicorn-horn-bow",
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "item": "f03fd2dc44635fec8f2ed533c39394c0",
+   "weapon": "f03fd2dc44635fec8f2ed533c39394c0",
+   "range_feet": 100
+  },
+  {
+   "kind": "combat_round1_invis_extra_atk",
+   "slug": "ring-of-celerity",
+   "feature": "96d7598b8b635fcaa39010cee9fae296",
+   "item": "3e3f4614bcfb567ab9f1cc986c360c27",
+   "weapon": "3e3f4614bcfb567ab9f1cc986c360c27",
+   "invis_buff": "e6b35473a237a6045969253beb09777c",
+   "extra_atk": 1
+  },
+  {
+   "kind": "element_absorb_temp_hp",
+   "slug": "cloak-of-shalassa",
+   "feature": "e9ab6c21818453b5b80d2b208f731353",
+   "item": "2107d2e61d13566b9afc1cfe59c441c1",
+   "weapon": "2107d2e61d13566b9afc1cfe59c441c1",
+   "pct": 30
+  },
+  {
+   "kind": "all_spell_die_bonus",
+   "slug": "elemental-ring",
+   "feature": "659a206764bd5228a19094cbfcea2161",
+   "item": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "weapon": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "per_die": 2,
+   "elements": [
+    "Fire",
+    "Cold",
+    "Acid",
+    "Electricity"
+   ]
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "elemental-ring",
+   "feature": "659a206764bd5228a19094cbfcea2161",
+   "item": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "weapon": "",
+   "scope": "weapon",
+   "dice": 3,
+   "damage_type": "Direct",
+   "ignore_res": true
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "cup-of-thunder",
+   "feature": "92347613c4c5541092f11cc07fdaaa5f",
+   "item": "13abbafed6da5b5995ba6c244309f1be",
+   "weapon": "",
+   "scope": "weapon_or_spell",
+   "dice": 3,
+   "damage_type": "Electricity",
+   "ignore_res": true
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "cup-of-thunder",
+   "feature": "92347613c4c5541092f11cc07fdaaa5f",
+   "item": "13abbafed6da5b5995ba6c244309f1be",
+   "weapon": "13abbafed6da5b5995ba6c244309f1be",
+   "trigger": "crit_or_kill",
+   "on_crit": true,
+   "on_kill": true,
+   "per_round": true,
+   "radius": 30,
+   "max_targets": 3,
+   "dice": 12,
+   "damage_type": "Electricity",
+   "ignore_res": true
+  },
+  {
+   "kind": "custom_active_effect",
+   "slug": "tear-of-asha",
+   "feature": "5627fcd7dc855ffba968bae990dab62a",
+   "item": "88f3f0e1cd0f58ab8a806c20ae931381",
+   "weapon": "88f3f0e1cd0f58ab8a806c20ae931381",
+   "effect": "asha_blessing",
+   "ability": "de5963f87bef599e92a722e0464896c3",
+   "resource": "dfa63f53778252c286ed22285a3afd74",
+   "radius": 30,
+   "heal": 150,
+   "temp_hp": 120,
+   "max_spell_level": 8
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "dragon-skull",
+   "feature": "0a17f54fc71f5343bd477ff23b73bfc1",
+   "item": "13190942d47d5162a73633699446efd5",
+   "weapon": "13190942d47d5162a73633699446efd5",
+   "trigger": "necro_dmg_or_kill",
+   "on_necro_damage": true,
+   "on_kill": true,
+   "per_round": true,
+   "radius": 20,
+   "dice": 6,
+   "damage_type": "Direct",
+   "enemy_buff": "d12de9ff8f025bfdb7714bfc3942c0cb",
+   "enemy_rounds": 2,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "necro_control_kill_temp_hp_pierce",
+   "slug": "tuidhanas-ashes",
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "item": "e611992fe940566ba8121877758e6d4b",
+   "weapon": "e611992fe940566ba8121877758e6d4b",
+   "temp_hp": 30,
+   "pierce_sr_buff": "516e6213d36b5e63ae2f939565bbba56",
+   "rounds": 2
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "tuidhanas-ashes",
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "item": "e611992fe940566ba8121877758e6d4b",
+   "resource": "959b0587d3be5893854cfa6a5bb2bbf4",
+   "per_combat_res": "959b0587d3be5893854cfa6a5bb2bbf4",
+   "ability": "3c0550a7d68e59369d8ec0fd6be46e4a"
+  },
+  {
+   "kind": "custom_active_effect",
+   "slug": "tuidhanas-ashes",
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "item": "e611992fe940566ba8121877758e6d4b",
+   "weapon": "e611992fe940566ba8121877758e6d4b",
+   "effect": "tuidhana_ashes_aura",
+   "ability": "3c0550a7d68e59369d8ec0fd6be46e4a",
+   "enemy_buff": "edec2ff945ef56759973910bceb41a82"
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "madmans-mask",
+   "feature": "7ab475c1ec69559ea69c08f22a22a991",
+   "item": "ad0926ae95bb578ca23591fdeb5f2171",
+   "weapon": "",
+   "scope": "weapon",
+   "dice": 2,
+   "damage_type": "Force"
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "madmans-mask",
+   "feature": "7ab475c1ec69559ea69c08f22a22a991",
+   "item": "ad0926ae95bb578ca23591fdeb5f2171",
+   "weapon": "ad0926ae95bb578ca23591fdeb5f2171",
+   "trigger": "crit",
+   "on_crit": true,
+   "per_round": true,
+   "radius": 20,
+   "dice": 10,
+   "damage_type": "Sonic",
+   "enemy_buff": "25ec6cb6ab1845c48a95f9c20b034220",
+   "enemy_rounds": 2,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "all_spell_die_bonus",
+   "bonus": 2,
+   "damage_type": "Force",
+   "feature": "65a80bb589db51b1883e623aa85ca745",
+   "slug": "set-magisterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "first_high_spell_save_penalty",
+   "min_spell_level": 6,
+   "save_penalty": 3,
+   "feature": "65a80bb589db51b1883e623aa85ca745",
+   "slug": "set-magisterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "arcane_echo_bounce",
+   "radius": 30,
+   "feature": "8d1db70e083c5422a780034e55900029",
+   "slug": "set-magisterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "first_hit_holy_shockwave",
+   "radius": 15,
+   "dice": 6,
+   "heal": 30,
+   "feature": "d6556a722ed350edbb18f6cc383b2542",
+   "slug": "set-guardianallianceset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "party_death_breath_of_life",
+   "radius": 50,
+   "heal_dice": 9,
+   "heal_flat": 45,
+   "feature": "d6556a722ed350edbb18f6cc383b2542",
+   "slug": "set-guardianallianceset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "crit_heal_next_touch_surge",
+   "heal": 40,
+   "dmg_pct": 35,
+   "feature": "ea26ede5d8eb5d8c9ebd92702286af1a",
+   "slug": "set-warlordset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "ignore_concealment",
+   "partial_only": true,
+   "feature": "477082997a2458caa344011e1480c495",
+   "slug": "set-shadowhunterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "combat_round1_flatfooted",
+   "feature": "d1903bc19caa581fbcbe9dba44c5430f",
+   "slug": "set-shadowhunterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "execute_damage_bonus",
+   "hp_threshold_pct": 50,
+   "dmg_pct": 30,
+   "feature": "d1903bc19caa581fbcbe9dba44c5430f",
+   "slug": "set-shadowhunterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "last_stand_guard",
+   "heal": 120,
+   "rounds": 1,
+   "feature": "63d39d14bfed5076b6f3bd0478323423",
+   "slug": "set-dragonblessingset",
+   "item": "",
+   "weapon": "",
+   "buff": "031fda618a3c573f835841f133e8e4fd",
+   "cd_buff": "552cbc04e2cd5016b4b04a7c2c732c4f"
+  },
+  {
+   "kind": "ignore_elemental_resistance",
+   "feature": "63d39d14bfed5076b6f3bd0478323423",
+   "slug": "set-dragonblessingset",
+   "item": "",
+   "weapon": ""
+  }
+ ],
+ "v1_sets": {
+  "lich": {
+   "f2": "e03425714a9357ecb40a10fbae467132",
+   "f4": "99540a78675a548bbffa58f87f93c24a",
+   "f6": "353a15fa8f4b5c6783bf8d90e3729973"
+  },
+  "undead_king": {
+   "f2": "7481182d395a517bb8dcc1ec2a94172c",
+   "f3": "f7b68fca8f705503893af89361d1a619",
+   "f4": "2732b39fdc035b8cbb1b965b78123cb2"
+  },
+  "cursed_armor": {
+   "f2": "af8a0e39dd1a528e80aa9333406f781c",
+   "f3": "a528bdee5ca6568eacde2ef67694f86f",
+   "f4_staff": "bcea395867295deb94f853116791bb8f",
+   "f4_sword": "02e65fdd5b9a5fc09975df4207a4eb37"
+  }
+ }
+}

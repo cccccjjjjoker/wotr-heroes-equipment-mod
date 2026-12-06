@@ -1,0 +1,253 @@
+{
+ "AssetId": "2e0f07be6cc35755a2499c38572c053f",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$SpellComponent$4a106222-d22d-4fac-a2e1-50036ab334e9",
+   "$AbilitySpawnFx$e025876f-1f57-4e8a-9a14-5db93e083402",
+   "$AbilityEffectRunAction$e22277f5-7022-422f-97a0-fc061eb83ece",
+   "$AbilityRankConfig$f0e26304-366b-49c1-865f-02f269e8d043",
+   "$AbilityDeliverTouch$97539b39-1fba-4643-91eb-3156635ffae1"
+  ],
+  "Components": [
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "m_Flags": 0,
+    "name": "$SpellComponent$4a106222-d22d-4fac-a2e1-50036ab334e9",
+    "m_Overrides": [],
+    "School": "Abjuration"
+   },
+   {
+    "$type": "c788cf748ec86bc45b986ac4de28cf45, AbilitySpawnFx",
+    "m_Flags": 0,
+    "name": "$AbilitySpawnFx$e025876f-1f57-4e8a-9a14-5db93e083402",
+    "m_Overrides": [],
+    "PrefabLink": {
+     "AssetId": "7a401ecd81c12364c92b7b6551031cdb"
+    },
+    "Time": "OnApplyEffect",
+    "Anchor": "ClickedTarget",
+    "WeaponTarget": "None",
+    "DestroyOnCast": false,
+    "Delay": 0.0,
+    "PositionAnchor": "None",
+    "OrientationAnchor": "None",
+    "OrientationMode": "Copy"
+   },
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "m_Flags": 0,
+    "name": "$AbilityEffectRunAction$e22277f5-7022-422f-97a0-fc061eb83ece",
+    "m_Overrides": [],
+    "SavingThrowType": "Unknown",
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$AbilityActionApplyBuff$40e4820a-6d9d-4a3d-9583-a8df6e49511d",
+       "m_Buff": "!bp_1533e782fca42b84ea370fc1dcbf4fc1",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "TenMinutes",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "ValueType": "Rank",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null
+        },
+        "m_IsExtendable": true
+       },
+       "DurationSeconds": 0.0,
+       "IsFromSpell": true,
+       "IsNotDispelable": false,
+       "ToCaster": false,
+       "AsChild": false,
+       "SameDuration": false
+      }
+     ]
+    }
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Flags": 0,
+    "name": "$AbilityRankConfig$f0e26304-366b-49c1-865f-02f269e8d043",
+    "m_Overrides": [],
+    "m_Type": "Default",
+    "m_BaseValueType": "CasterLevel",
+    "m_Feature": null,
+    "m_FeatureList": [],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 0,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "Archetype": null,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": []
+   },
+   {
+    "$type": "adebf26e6552f8840b0e2d1d61a21ef4, AbilityDeliverTouch",
+    "m_Flags": 0,
+    "name": "$AbilityDeliverTouch$97539b39-1fba-4643-91eb-3156635ffae1",
+    "m_Overrides": [],
+    "m_TouchWeapon": "!bp_bb337517547de1a4189518d404ec49d4"
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_b9b140a40d595d47b80ba774b2da9860",
+    "name": "$AbilityResourceLogic$4854b17d-0e8e-5930-9d88-5db67b7f0745"
+   },
+   {
+    "$type": "c5e4f1f8df4efb84dac8de636b9e8c7b, ContextSetAbilityParams",
+    "Add10ToDC": false,
+    "CasterLevel": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Concentration": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "SpellLevel": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$ContextSetAbilityParams$bc9225f4-7ff9-5505-8bbb-0c0de6f3e85e"
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "name": "$HideDCFromTooltip$6488f375-36ff-5e5e-a7b1-7bc4a04ed879"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "13c450fa-2e86-51cb-820a-7f019c463724",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "bda083d4-e314-5b41-8f47-ae13ea915aa7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "b571fe5defdcf67489e23c8f115f1f2c",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "Type": "Spell",
+  "Range": "Touch",
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "SpellResistance": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Touch",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionTouch",
+  "m_TargetMapObjects": false,
+  "ActionType": "Swift",
+  "AvailableMetamagic": "Quicken, Extend, Heighten, Reach, CompletelyNormal",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": {
+    "assetguid": "fac24ed088af2924d90c65ce3a19a3f4",
+    "stringkey": "9178f928-579f-43d0-bd80-e67e478c7bfc"
+   }
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "7a401ecd81c12364c92b7b6551031cdb",
+   "1a36d2e3b70f70a4ca57fca372b2e6ed"
+  ],
+  "name": "heartrending-song_FreedomOfMovement_T3_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

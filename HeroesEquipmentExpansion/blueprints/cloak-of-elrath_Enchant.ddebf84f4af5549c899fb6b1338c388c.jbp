@@ -1,0 +1,49 @@
+{
+ "AssetId": "ddebf84f4af5549c899fb6b1338c388c",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_5755340c8e5359babec41f1b7f64982e",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$25bd273f-95c4-55bd-b1a2-745fadc722ba"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "3ba5578e-fa1e-5264-91fd-c787c8d6f399",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "537fc857-291a-5cb6-bc5b-9468012ed833",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 10,
+  "name": "cloak-of-elrath_Enchant"
+ }
+}

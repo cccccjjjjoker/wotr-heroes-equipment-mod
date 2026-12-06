@@ -1,0 +1,251 @@
+{
+ "AssetId": "eb0219f378f95665aed6f2b0d1117e61",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$fc5e40aa-bd42-4d50-8d40-aabdb71b361a",
+   "$AbilityCustomDimensionDoor$f04d29df-b493-44d1-8cc7-b912f22d0db8",
+   "$CraftInfoComponent$3b501337-b210-44bb-8da1-cabf91b40979"
+  ],
+  "Components": [
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "m_Flags": 0,
+    "name": "$SpellComponent$fc5e40aa-bd42-4d50-8d40-aabdb71b361a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "School": "Conjuration"
+   },
+   {
+    "$type": "8b78916f3ef04702a5773a7b14bb3adc, AbilityCustomDimensionDoor",
+    "m_Flags": 0,
+    "name": "$AbilityCustomDimensionDoor$f04d29df-b493-44d1-8cc7-b912f22d0db8",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Radius": {
+     "m_Value": 0.0
+    },
+    "PortalFromPrefab": {
+     "guid": "382a57043c80f914681c0b0f04fe63ec",
+     "fileid": 1886751171485164
+    },
+    "PortalToPrefab": {
+     "guid": "dde3273425ddf5f4b902116fdf27edb9",
+     "fileid": 1886751171485164
+    },
+    "PortalBone": "Offset",
+    "CasterDisappearFx": {
+     "guid": "9535b8cda5cb3164eb9e53a621e53a60",
+     "fileid": 1588132095308112
+    },
+    "CasterAppearFx": {
+     "guid": "7e864434489d2ac4da4d4eb22793e5d3",
+     "fileid": 1886751171485164
+    },
+    "SideDisappearFx": {
+     "guid": "9535b8cda5cb3164eb9e53a621e53a60",
+     "fileid": 1588132095308112
+    },
+    "SideAppearFx": {
+     "guid": "7e864434489d2ac4da4d4eb22793e5d3",
+     "fileid": 1886751171485164
+    },
+    "m_CasterDisappearProjectile": "!bp_b9a3f1855ab08bf42a8b119818bcc6dd",
+    "m_CasterAppearProjectile": "!bp_4125f30c999bddc4492bf91d73c4cf64",
+    "m_SideDisappearProjectile": "!bp_cdaff4fd8665656409ddffe42fbc07c1",
+    "m_SideAppearProjectile": "!bp_6c72207ef86803543b4b13352bcc5cf6"
+   },
+   {
+    "$type": "faae7c00f379e66488a537d47a2919ad, CraftInfoComponent",
+    "m_Flags": 0,
+    "name": "$CraftInfoComponent$3b501337-b210-44bb-8da1-cabf91b40979",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SpellType": "Other",
+    "SavingThrow": "None",
+    "AOEType": "None"
+   },
+   {
+    "$type": "69435a4864124221ae7376c64a745024, LineOfSightIgnorance",
+    "m_Flags": 0,
+    "name": "$LineOfSightIgnorance$1fe645bf-50ac-4a4c-bf9c-76215c5eb059",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": []
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_bf985ccc271658c2b636a39fbf2ebae1",
+    "name": "$AbilityResourceLogic$e1997227-15f8-5667-999a-3ab0bb884275"
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Type": "Default",
+    "m_BaseValueType": "CasterLevel",
+    "m_Feature": null,
+    "m_FeatureList": [],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_BuffRankMultiplier": 1,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 1,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 0,
+    "m_ExceptClasses": false,
+    "Archetype": null,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": [],
+    "name": "$ContextRankConfig$cc4235d1-35f3-5643-8e66-90e9541a74a0"
+   },
+   {
+    "$type": "c5e4f1f8df4efb84dac8de636b9e8c7b, ContextSetAbilityParams",
+    "Add10ToDC": false,
+    "CasterLevel": {
+     "Property": "None",
+     "Value": 15,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Concentration": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "SpellLevel": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$ContextSetAbilityParams$9365a26e-7f20-520a-b665-f49c1d797e18"
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "name": "$HideDCFromTooltip$03b1bb7a-f780-54ff-bb5f-c8b930ed9b9f"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "d6b605dd-194c-50af-a3be-8f95fbf3bae3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "73978b6c-0203-5e47-aa72-656a7266d092",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "fbca144bd0f43c543932158f73a6130a",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "Type": "Spell",
+  "Range": "Long",
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": true,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": false,
+  "CanTargetSelf": true,
+  "SpellResistance": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": "!bp_4a648b57935a59547b7a2ee86fb4f26a",
+  "Animation": "Directional",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionDirectional",
+  "m_TargetMapObjects": false,
+  "ActionType": "Swift",
+  "AvailableMetamagic": "Quicken, Heighten, CompletelyNormal",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "29bb4058eb646dd49b909be89934d70a",
+   "c8e3b1d56312507489007bd0dfd62338",
+   "f000417116d576b49ac3c4636d51888b",
+   "29bb4058eb646dd49b909be89934d70a",
+   "29bb4058eb646dd49b909be89934d70a",
+   "5db167178f0854f438e4a184c79fc49f"
+  ],
+  "name": "ring-of-the-unrepentant_DimensionDoorCasterOnly_T1_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

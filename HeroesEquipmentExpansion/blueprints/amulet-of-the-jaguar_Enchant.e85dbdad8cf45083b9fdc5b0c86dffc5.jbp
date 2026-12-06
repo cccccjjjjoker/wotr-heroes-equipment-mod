@@ -1,0 +1,49 @@
+{
+ "AssetId": "e85dbdad8cf45083b9fdc5b0c86dffc5",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_0a3638f77d84577d9d21549081d63f4e",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$2e292d49-24f5-5f0f-add4-606a489e8506"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "081bbb2a-17de-5914-bece-2d4f8ab104ff",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "8acbc625-8b99-584b-acbc-28d935ed8bfe",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 10,
+  "name": "amulet-of-the-jaguar_Enchant"
+ }
+}

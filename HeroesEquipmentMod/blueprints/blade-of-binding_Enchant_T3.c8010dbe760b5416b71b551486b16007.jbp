@@ -1,0 +1,77 @@
+{
+ "AssetId": "c8010dbe760b5416b71b551486b16007",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 4,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$8ec51b49-2ee1-574f-ab3e-ae3e2a964e0c"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
+    "name": "$WeaponAlignment$eba7092b-1bde-43b5-8cf4-6d0359ceb46d",
+    "m_Overrides": [],
+    "Alignment": "Lawful"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_16e8a2840a9d5f63b493733361cba218",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$c1df4b15-9da1-559c-a74b-b374ab3f8dd5"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "7fade346-05a3-5610-9caf-23eda3055aa8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "770b6d96-484f-5170-b0f0-b456e4bdb36e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 70,
+  "m_IdentifyDC": 8,
+  "WeaponFxPrefab": null,
+  "name": "blade-of-binding_Enchant_T3",
+  "m_DisplayName": {
+   "m_Key": "7fade346-05a3-5610-9caf-23eda3055aa8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

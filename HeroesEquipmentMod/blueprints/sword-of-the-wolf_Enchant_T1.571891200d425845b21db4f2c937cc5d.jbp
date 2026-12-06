@@ -1,0 +1,65 @@
+{
+ "AssetId": "571891200d425845b21db4f2c937cc5d",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 2,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$7087d7cb-1b85-5867-86b3-1020cfb4cc1e"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_9d83e3f48e105717966b4cfe38d24627",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$c70e1981-49b5-5c16-abb2-5c4c192a8c1e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "202fb3dc-6389-54d5-9a50-3f11c0be7821",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f431ef49-5355-5abc-9f17-eb753df03103",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 50,
+  "m_IdentifyDC": 4,
+  "WeaponFxPrefab": null,
+  "name": "sword-of-the-wolf_Enchant_T1",
+  "m_DisplayName": {
+   "m_Key": "202fb3dc-6389-54d5-9a50-3f11c0be7821",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

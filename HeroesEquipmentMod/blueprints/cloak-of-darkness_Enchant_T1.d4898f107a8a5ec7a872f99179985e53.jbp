@@ -1,0 +1,49 @@
+{
+ "AssetId": "d4898f107a8a5ec7a872f99179985e53",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_9bad96bf39405dffb7c836dc1a0de78c",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$f5bdf24d-a1e5-5a40-b173-3a32106c72ae"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "97ce5048-9d39-5ffa-acae-5abab7e2a1dc",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "4d32fe06-7fdc-5853-ae27-904e7bff26ff",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 115,
+  "m_IdentifyDC": 10,
+  "name": "cloak-of-darkness_Enchant_T1"
+ }
+}

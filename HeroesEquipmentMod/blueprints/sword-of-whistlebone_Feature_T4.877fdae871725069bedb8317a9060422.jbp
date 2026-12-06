@@ -1,0 +1,156 @@
+{
+ "AssetId": "877fdae871725069bedb8317a9060422",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$18c4b89f-a455-557e-83cc-5102fe60ed98"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$3b107e65-f360-5428-99f8-62f92d371c5a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a6c864b6-89d2-5a04-bdb5-6b4bba87c623"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b12352d0-2f6c-5052-9bd8-e906f1e921ac"
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$0d6fb60b-934d-5b19-8a87-4f465777d743",
+    "WaitForAttackResolve": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "CheckWeaponBlueprint": true,
+    "m_WeaponBlueprint": "!bp_9e88be5801ce579798fcf99c15d9a598",
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "ReduceHPToZero": false,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "ActionsOnInitiator": false,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$ContextActionApplyBuff$302c6ff3-5cfe-5853-828b-bb90bcfe3b95",
+       "m_Buff": "!bp_f613dbd939fc5d4f8b0f4d32e9f05582",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "Rounds",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 10,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "m_IsExtendable": false
+       },
+       "DurationSeconds": 0.0,
+       "IsFromSpell": false,
+       "IsNotDispelable": true,
+       "ToCaster": false,
+       "AsChild": false,
+       "SameDuration": false
+      }
+     ]
+    }
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "428bed0b-3eee-54f6-8d4f-3e7b99454faf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f5948c62-ec04-55f7-85c7-c6293e1d13cb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sword-of-whistlebone_Feature_T4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

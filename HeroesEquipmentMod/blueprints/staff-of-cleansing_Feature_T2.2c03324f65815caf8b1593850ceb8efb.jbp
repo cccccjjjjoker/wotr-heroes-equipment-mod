@@ -1,0 +1,110 @@
+{
+ "AssetId": "2c03324f65815caf8b1593850ceb8efb",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$41d1c077-5d92-5bdf-951f-e25fcb8aa58a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4718377d-c5d6-503f-b5e6-a885329ff771"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d47decf9-8403-51ce-a0b1-abc440d42373"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d134a427-e924-503d-9191-39ed6417db8a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$973702bf-7676-5b93-8f85-12ba480d1a0f"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Abjuration",
+    "BonusLevel": 3,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$17a4101c-4cdb-58e7-935e-1843c606ce76"
+   },
+   {
+    "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
+    "Value": {
+     "Property": "None",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$DispelCasterLevelCheckBonus$d1d0e740-cab7-5556-81c7-77e7965f0a02"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "49205d51-1d42-567e-8880-62148d799901",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "1a8003a1-6972-52b6-af96-b529618d39cd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "staff-of-cleansing_Feature_T2"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

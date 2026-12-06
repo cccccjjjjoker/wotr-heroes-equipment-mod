@@ -1,0 +1,82 @@
+{
+ "AssetId": "10a0ccfc65e35f0d8c9da24f83872265",
+ "Data": {
+  "$type": "87033c9b4dda76a4a937ec969cc16112, BlueprintItemEquipmentBelt",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "3d7d938e-dd52-5861-8d60-5a0bb8eb27a2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "b6836ca1-0e61-56c8-b36c-7d62e8c9d277",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "69e861e9-96fd-5599-b4ec-a73efc6e328e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "e89414fc73fa261498c8e5babf313cd5",
+   "fileid": 21300000
+  },
+  "m_Cost": 140000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_8aa99f8c38c34c4d9d93ed8c05a91c1e",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "BeltPut",
+  "m_InventoryTakeSound": "BeltTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 17,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_65ad3b6ebdb05c21b1e3c9649bc9b85a"
+  ],
+  "m_InventoryEquipSound": "BeltPut",
+  "name": "primal-rage-belt"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

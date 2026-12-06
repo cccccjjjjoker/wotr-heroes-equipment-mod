@@ -1,0 +1,99 @@
+{
+ "AssetId": "fec5f1b2388b5f098dcdd78af19c27de",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$b382cabe-c94f-4496-b167-c3db24617c72",
+   "$AbilityEffectRunAction$4380c705-37fd-42fc-a83e-5feceb5ef5c8",
+   "$CraftInfoComponent$eccb2944-f326-41ff-bbc2-93fb84fe95b8"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "c9f183e1d73013c4e871045c7e6b48a9",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Medium",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": false,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "Harmful",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Directional",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionOmni",
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Quicken, Heighten, Reach, CompletelyNormal",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "3eda0e7f710821045a35ebe432af667c"
+  ],
+  "name": "Legacy013m_the-oblivion_oblivion_dispel_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

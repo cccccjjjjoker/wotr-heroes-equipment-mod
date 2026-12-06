@@ -1,0 +1,78 @@
+{
+ "AssetId": "272f1221402f5d04a9c7aa1b3280db5b",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Dodge",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$11ae53df-fd4f-510f-9aa6-84ffeb11d9d1"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "BypassedByMaterial": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 3,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$c9882472-53f1-54ea-ae06-9badcd7c9e10"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "c29ef69d-dcf2-5a56-9609-8a3c45399362",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "c027f45b-f3ab-51f7-bd45-e3406e6817a6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "iron-feather_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "AssetId": "6875ab28a3ad54aca1c24bd01bf82075",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 5,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$44d0ae94-c9f8-5bae-8ab5-bf4a372f543a"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_e47541a8776c59c09a455edfce49e016",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$0fbc4503-9a8b-500a-ab32-c27b3f88e17d"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "2f6326ca-e171-51b7-9ed0-6d54cad47f8d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "14cbea43-b61d-598d-87b2-a9347bdfee36",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 50,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "heartrending-song_Enchant_T1",
+  "m_DisplayName": {
+   "m_Key": "2f6326ca-e171-51b7-9ed0-6d54cad47f8d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

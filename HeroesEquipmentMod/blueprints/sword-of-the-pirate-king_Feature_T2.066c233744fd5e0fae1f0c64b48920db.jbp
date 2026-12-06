@@ -1,0 +1,73 @@
+{
+ "AssetId": "066c233744fd5e0fae1f0c64b48920db",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6a6d3611-f97c-524f-82e4-96e4529537d9"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Dodge",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e43eea46-9d95-56c9-8a16-ab94e3988caf"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Initiative",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b26d69d3-e830-5249-87c9-240dc3b82eb1"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "6862c145-27fa-590a-a463-dc72fbfdc1a9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "278a6205-2093-5458-93d3-6d211808e2cf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sword-of-the-pirate-king_Feature_T2"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

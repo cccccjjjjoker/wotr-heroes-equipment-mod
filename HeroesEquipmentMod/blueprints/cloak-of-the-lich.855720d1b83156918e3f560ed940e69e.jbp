@@ -1,0 +1,82 @@
+{
+ "AssetId": "855720d1b83156918e3f560ed940e69e",
+ "Data": {
+  "$type": "d2b20f73f4e701d4e9e34b8b67465048, BlueprintItemEquipmentShoulders",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "f7dcfdcd-0bd4-5734-bab3-4827b391f964",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "63fa4448-216d-5ea2-b7a8-91016f4baf23",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "0145e51a-75c1-5726-bae5-a5bff3b29909",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "4debd4e64398f84469b6d42e01e2466d",
+   "fileid": 21300000
+  },
+  "m_Cost": 98000,
+  "m_Weight": 5.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_1d1a2ff4200e4dd088c5a37a077c9584",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CloakPut",
+  "m_InventoryTakeSound": "CloakTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 18,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 2,
+  "SpellLevel": 3,
+  "DC": 0,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_e1aca21e1207461195f4f6e7f9d5f413",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_c9f74c21f0c45dababaa10a952cde00f"
+  ],
+  "m_InventoryEquipSound": "CloakPut",
+  "name": "cloak-of-the-lich"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

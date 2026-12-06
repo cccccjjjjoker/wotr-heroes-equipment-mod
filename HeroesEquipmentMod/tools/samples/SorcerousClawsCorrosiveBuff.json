@@ -1,0 +1,95 @@
+{
+  "AssetId": "2304ae0d23e54eba8e67dc42b1f07b11",
+  "Data": {
+    "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "61ca4e5e1523a8f4083c2d9df5c274af, BuffEnchantSpecificWeaponWorn",
+        "m_Flags": 0,
+        "name": "$BuffEnchantSpecificWeaponWorn$c5f1fdc5-a982-426b-a3d7-9bd4d28ce82e",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_EnchantmentBlueprint": "!bp_633b38ff1d11de64a91d490c683ab1c8",
+        "m_WeaponBlueprint": "!bp_118fdd03e569a66459ab01a20af6811a"
+      },
+      {
+        "$type": "61ca4e5e1523a8f4083c2d9df5c274af, BuffEnchantSpecificWeaponWorn",
+        "m_Flags": 0,
+        "name": "$BuffEnchantSpecificWeaponWorn$6e1735e9-ba1f-4ade-bd18-b537dab3c13f",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_EnchantmentBlueprint": "!bp_633b38ff1d11de64a91d490c683ab1c8",
+        "m_WeaponBlueprint": "!bp_94b72a33c4134918895cb052649d0eab"
+      },
+      {
+        "$type": "61ca4e5e1523a8f4083c2d9df5c274af, BuffEnchantSpecificWeaponWorn",
+        "m_Flags": 0,
+        "name": "$BuffEnchantSpecificWeaponWorn$e0e84b80-e8c3-4311-9d37-b2b671156ebf",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_EnchantmentBlueprint": "!bp_633b38ff1d11de64a91d490c683ab1c8",
+        "m_WeaponBlueprint": "!bp_65eb73689b94d894080d33a768cdf645"
+      },
+      {
+        "$type": "61ca4e5e1523a8f4083c2d9df5c274af, BuffEnchantSpecificWeaponWorn",
+        "m_Flags": 0,
+        "name": "$BuffEnchantSpecificWeaponWorn$b26e49e4-5dbb-4aa3-95d4-efb3980048b3",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_EnchantmentBlueprint": "!bp_633b38ff1d11de64a91d490c683ab1c8",
+        "m_WeaponBlueprint": "!bp_4e695e809ebb48d09611412cc029fdc2"
+      }
+    ],
+    "Comment": "",
+    "m_AllowNonContextActions": false,
+    "m_DisplayName": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_DescriptionShort": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": null,
+    "IsClassFeature": false,
+    "m_Flags": "StayOnDeath",
+    "Stacking": "Replace",
+    "Ranks": 0,
+    "TickEachSecond": false,
+    "Frequency": "Rounds",
+    "FxOnStart": null,
+    "FxOnRemove": null,
+    "ResourceAssetIds": [],
+    "EmulateAbilityContext": false
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

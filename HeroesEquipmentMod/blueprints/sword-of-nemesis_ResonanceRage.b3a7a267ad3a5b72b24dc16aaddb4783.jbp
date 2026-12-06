@@ -1,0 +1,52 @@
+{
+ "AssetId": "b3a7a267ad3a5b72b24dc16aaddb4783",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "f2efec85de75f5e4894158b16f8441ec, IncreaseResourceAmount",
+    "m_Resource": "!bp_f3bf174f0f86b4f45a823e9ed6ccc7a5",
+    "Value": 2,
+    "name": "$IncreaseResourceAmount$dbca91be-1b6c-5132-8bf6-9a199c11e2a9"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "58915938-fa8c-51fd-95b2-9a82840e4d3f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "60b63012-deb2-5c39-821a-3df0d1b251c7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sword-of-nemesis_ResonanceRage"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

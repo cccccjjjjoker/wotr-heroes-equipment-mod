@@ -1,0 +1,53 @@
+{
+ "AssetId": "5a2cc76a7ffa5a95ad581f75a3971cce",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "c5b3b6002404ca249add2943e99f366a, ContextConditionIsAlly",
+       "Not": false,
+       "name": "$ContextConditionIsAlly$39d45f09-b59b-5a5b-8e91-da3072567df8"
+      }
+     ]
+    },
+    "CheckConditionEveryRound": false,
+    "m_Buff": "!bp_eb69d39ffa97582a9f449375f6e61a8c",
+    "name": "$AbilityAreaEffectBuff$19f3383e-89b4-57d2-8d12-585d41c1a2c6"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Ally",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": false,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "tear-of-asha_AuraArea"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

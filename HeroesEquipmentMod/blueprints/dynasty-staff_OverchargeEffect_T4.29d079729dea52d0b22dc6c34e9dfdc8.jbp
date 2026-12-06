@@ -1,0 +1,152 @@
+{
+ "AssetId": "29d079729dea52d0b22dc6c34e9dfdc8",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$5858f9e9-bab4-553a-bfd2-ab7d04286e03"
+   },
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$2c15a5b7-3801-5895-95b0-d9f0a783ab75"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "BonusCasterLevel",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e9dd15af-8184-5ce4-bd22-88e0e230dab2"
+   },
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 25,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$9ae9dcfe-e14d-5296-8041-1d2eff4ce469"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4ee30881-a5a2-50cc-b568-2d8b6a942c8b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$f1988ef2-b4b9-5064-83bd-dc85abd72933"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$2b11157c-2325-571e-a6d1-8094e56d5ea6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a9638cef-66d7-5505-8a27-9266540e68f1"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$bf0f051d-264a-55d2-a65a-b0c5aa979702"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4ef02565-b22e-5545-aaae-5f0bef2af825"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "b797e46f-e6d4-5d64-a0be-579b3d26e847",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "fc8f79d2-b6c3-530b-a15c-86ce20344e2a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "5895704fc09cae446b64117e3c52e06b",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "dynasty-staff_OverchargeEffect_T4"
+ }
+}

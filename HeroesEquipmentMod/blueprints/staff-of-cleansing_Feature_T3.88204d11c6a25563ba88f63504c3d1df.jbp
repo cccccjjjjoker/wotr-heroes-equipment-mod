@@ -1,0 +1,152 @@
+{
+ "AssetId": "88204d11c6a25563ba88f63504c3d1df",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$233a4ae7-f4b2-5dbb-8a1f-940df8fd6c0b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b7246f7e-9a5d-567c-8337-2fca6d33bb0e"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4ac1ea89-f33b-57f3-8207-87849784237d"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6792ff00-da81-5a14-a8c1-7c5d34d042ba"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$5ba301df-9a3a-5604-b993-95c241778dd5"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Abjuration",
+    "BonusLevel": 4,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$b126fbb3-5b2d-5cce-958f-1fd3cf6439eb"
+   },
+   {
+    "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
+    "Value": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$DispelCasterLevelCheckBonus$6e92cf9b-1356-5a7b-b504-5bd924da9491"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_e745e737eb5e50e1a06b5e62f8d0d0ab",
+     "!bp_a99ab55713a054179e380aa905ec909e",
+     "!bp_312e2e8f3ac35f8295a8049249ec2f03"
+    ],
+    "name": "$AddFacts$cf5461bd-cf79-5941-8014-411b85c6aca1"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_061c75512173538ab13408e8632a0ee8",
+    "name": "$AddAbilityResources$a4d45466-7d80-53f8-b353-001d7b946338"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_428cae96bc6f592a83062b6038ef89e3",
+    "name": "$AddAbilityResources$ab09ea39-b5b2-565e-a5ea-e0b5784b2269"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$934f0bb5-7a62-52b3-b56c-c3c086e2ec52"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "49e3b4c3-205f-5f63-8a0a-e79fcded1b73",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "9c1a60b4-75fb-512d-8efd-a9c02504a922",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "staff-of-cleansing_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "AssetId": "d2e137c45ddf5db6b3309af4a66ca3f4",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$7c853425-01d9-5c20-b919-391ccec8a4fc"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d6d0afed-ab1e-5ef0-ad29-671ce1a9bafa"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$53c5c59c-f95e-5b6b-ac90-5a4b40c9a500"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "Condition": "Fatigued",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$80c85d0f-ff14-5a73-8b4f-027cf995da3b"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "Condition": "Exhausted",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$6c229889-9425-5868-8b55-32908131fdfc"
+   },
+   {
+    "$type": "f2efec85de75f5e4894158b16f8441ec, IncreaseResourceAmount",
+    "m_Resource": "!bp_24353fcf8096ea54684a72bf58dedbc9",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$IncreaseResourceAmount$d688e0c4-da00-5ef7-9824-5ca957ae5a34"
+   },
+   {
+    "$type": "f2efec85de75f5e4894158b16f8441ec, IncreaseResourceAmount",
+    "m_Resource": "!bp_ea99fe417bf54b90835c7bd0b8128b95",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$IncreaseResourceAmount$d00f7ff2-9e83-5607-be77-a7011fb43d73"
+   },
+   {
+    "$type": "f2efec85de75f5e4894158b16f8441ec, IncreaseResourceAmount",
+    "m_Resource": "!bp_4aec9ec9d9cd5e24a95da90e56c72e37",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$IncreaseResourceAmount$cb3a9bd9-cbbc-5a57-b50e-22e2e0d9d1de"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_2fac321983e053b1b19f5ce2b91f81c2"
+    ],
+    "name": "$AddFacts$fe5e1174-3e5a-5b88-823f-dd0296bdb0bc"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_9ac9f95083a15393807a4bc1db5f3d14",
+    "name": "$AddAbilityResources$473d3a36-759c-5686-88c1-cb29f4d46c56"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "0ae72e4c-b997-5608-83f0-636f11fc2897",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "7d4ad7a4-e155-5da6-abce-cd59afb16a1b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "primal-rage-belt_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

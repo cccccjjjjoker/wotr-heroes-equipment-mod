@@ -1,0 +1,112 @@
+{
+ "AssetId": "99991b62a282541480d156c80b1cb8c4",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$7f529ead-2064-57da-a5c5-ffc517b258d6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a6a550db-c949-5d19-b275-6bb6a5b977dd"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$270d5079-3dab-5ffd-a3dc-1f748d18681a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$3ec969e2-b654-5735-bb8c-07ce0a33513f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$57380c4d-a5e1-5a79-99d5-e2273a467b9f"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$73975f7c-14ab-5528-b20c-b70b2f982c6a"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$a0fe4c88-e23c-5d0a-9e7c-bfc316752733"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e2cd0059-0128-5f8f-9059-731c1ea3af47",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "5884c21a-68f3-59ed-b443-38d0fffd080c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "109e63c1855cf67419097c0cbca68adc",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "angelic-alliance_AuraEffect_S4"
+ }
+}

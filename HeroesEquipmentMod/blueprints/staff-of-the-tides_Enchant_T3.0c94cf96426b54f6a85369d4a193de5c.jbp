@@ -1,0 +1,65 @@
+{
+ "AssetId": "0c94cf96426b54f6a85369d4a193de5c",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 5,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$a017d40a-ef38-5e15-b2e7-1a03eff86463"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_fc50b9d19c635369b7e1b03e988a2769",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$183d11f7-f845-5f6c-ad20-f4e14e6e5ba1"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "30db7c5e-9cf5-5296-8abb-59920a22479a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "b8ce90f7-7f48-5e1b-93ae-652e3592af53",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 70,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "staff-of-the-tides_Enchant_T3",
+  "m_DisplayName": {
+   "m_Key": "30db7c5e-9cf5-5296-8abb-59920a22479a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

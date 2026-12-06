@@ -1,0 +1,95 @@
+{
+ "AssetId": "c16c84b4813858c2950e6264227aaa62",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$AbilityEffectRunAction$dc0a3d9a-a66a-485a-a1db-4bd0c1d23bf5",
+   "$AbilityRankConfig$860ce90a-4d8c-4293-9e5b-6c0bce1b0645",
+   "$SpellComponent$be4c1231-2334-4273-9c21-a89c8de0d7f4",
+   "$SpellDescriptorComponent$bde225bb-28ed-40d4-92fb-15981f6f871f",
+   "$CraftInfoComponent$58ca6213-6794-4500-9306-76f06f14bd08"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "2c0315de04c98744b81d8b6bbef4f241",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "Type": "Spell",
+  "Range": "Close",
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": true,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": false,
+  "CanTargetSelf": true,
+  "SpellResistance": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Omni",
+  "HasFastAnimation": false,
+  "AnimationStyle": 0,
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "AvailableMetamagic": "Quicken, Extend, Heighten, Reach, CompletelyNormal",
+  "m_IsFullRoundAction": true,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "59b49d11a7ba9794394f92654190f712"
+  ],
+  "name": "Legacy013m_blade-of-binding_SummonMonsterVSingle_T5_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

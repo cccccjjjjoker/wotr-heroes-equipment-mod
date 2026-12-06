@@ -1,0 +1,31 @@
+== soulreaver-staff 灵魂掠夺法杖
+  T1 enh+1 sdc={'Enchantment': 1}
+  T2 enh+2 sdc={'Enchantment': 1} pen=2
+  T3 enh+3 scl={'Enchantment': 1} sdc={'Enchantment': 1} pen=2 abil:HoldMonster
+  T4 enh+4 scl={'Enchantment': 2} sdc={'Enchantment': 2} pen=2
+  T5 enh+5 scl={'Enchantment': 3} sdc={'Enchantment': 3} pen=2 abil:HoldMonster,HoldMonsterMass
+== staff-of-the-tides 潮汐法杖
+  T1 enh+1 ddc={4: 1}
+  T2 enh+2 ddc={4: 2}
+  T3 enh+3 ddc={4: 3} abil:IceStorm
+  T4 enh+4 ddc={4: 3} die={4: 1} abil:IceStorm,Tsunami
+  T5 enh+5 ddc={4: 4} die={4: 2} abil:IceStorm,Tsunami
+== staff-of-sar-aggreth 萨－艾格里忒法杖
+  T1 enh+1 allcl=1
+  T2 enh+2 allcl=1 st_desc={'Wisdom': ('Insight', 2)}
+  T3 enh+3 allcl=1 alldc=1 st_desc={'Wisdom': ('Insight', 2)} abil:HeroismGreater
+  T4 enh+4 allcl=2 alldc=1 st_desc={'Wisdom': ('Insight', 4)} abil:HeroismGreater,HeroicInvocation
+  T5 enh+5 allcl=3 alldc=2 st_desc={'Wisdom': ('Insight', 6)} abil:HeroismGreater,HeroicInvocation
+== staff-of-ashas-eightfold 亚莎八蛇杖
+  T1 enh+1 pen=2
+  T2 enh+2 allcl=1 pen=2
+  T3 enh+3 allcl=1 alldc=1 pen=2
+  T4 enh+4 allcl=2 alldc=1 pen=2 st_desc={'Wisdom': ('Insight', 2), 'Intelligence': ('Insight', 2), 'Charisma': ('Insight', 2)}
+  T5 enh+5 allcl=4 alldc=2 pen=2 st_desc={'Wisdom': ('Insight', 4), 'Intelligence': ('Insight', 4), 'Charisma': ('Insight', 4)}
+== staff-of-cleansing 净化法杖
+  T1 enh+1 scl={'Abjuration': 1}
+  T2 enh+2 scl={'Abjuration': 2} st_desc={'SaveWill': ('Insight', 2)}
+  T3 enh+3 scl={'Abjuration': 3} st_desc={'SaveWill': ('Insight', 2)} abil:BreakEnchantment
+  T4 enh+4 scl={'Abjuration': 3} dispel=3 abil:BreakEnchantment
+  T5 enh+5 scl={'Abjuration': 3} dispel=5 abil:BreakEnchantment,DispelMagicGreater
+== staff-of-heaven 天堂法杖

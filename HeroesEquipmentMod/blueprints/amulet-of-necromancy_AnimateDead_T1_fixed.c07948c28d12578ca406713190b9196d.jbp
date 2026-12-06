@@ -1,0 +1,632 @@
+{
+ "AssetId": "c07948c28d12578ca406713190b9196d",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$AbilityEffectRunAction$dc0a3d9a-a66a-485a-a1db-4bd0c1d23bf5",
+   "$AbilityRankConfig$860ce90a-4d8c-4293-9e5b-6c0bce1b0645",
+   "$SpellComponent$900236cf-3794-45d4-a98d-5d7920dc101b",
+   "$SpellDescriptorComponent$98e21a48-58e6-486a-8974-bcdffd2df667",
+   "$SpellListComponent$b2605c8e-de3c-4df8-8175-3bf53f76161a",
+   "$SpellListComponent$92e18ce7-6bbb-4012-8eb9-4cd35d756d68",
+   "$SpellListComponent$04a40825-0093-49ce-92ef-89748c682c4c",
+   "$CraftInfoComponent$bb92cea1-5204-4f7e-97c6-0aea8cbdf078"
+  ],
+  "Components": [
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "m_Flags": 0,
+    "name": "$AbilityEffectRunAction$dc0a3d9a-a66a-485a-a1db-4bd0c1d23bf5",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SavingThrowType": "Unknown",
+    "IgnoreCaster": false,
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "c7a3b2de9c37f154797b063a5730e307, ContextActionSpawnMonster",
+       "name": "$AbilityActionSpawnMonster$0c6cd818-bd45-4b06-8062-1b8d6ab45c40",
+       "m_Blueprint": "!bp_53e228ba7fe18104c93dc4b7294a1b30",
+       "AfterSpawn": {
+        "Actions": [
+         {
+          "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+          "name": "$Conditional$f219f0bf-5dd5-41a7-9f65-64cdd46b0dfb",
+          "Comment": "",
+          "ConditionsChecker": {
+           "Operation": "And",
+           "Conditions": [
+            {
+             "$type": "43f75bd73450e1f4aa1f6163f51956e3, ContextConditionCasterHasFact",
+             "name": "$ContextConditionCasterHasFact$b0d3938b-1893-4c0d-aab3-099038160ca4",
+             "Not": false,
+             "m_Fact": "!bp_406711ebdd8f4f419e95c9b4778b5927"
+            }
+           ]
+          },
+          "IfTrue": {
+           "Actions": [
+            {
+             "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+             "name": "$ContextActionApplyBuff$cf16392e-6359-4a21-b51b-67b666400d43",
+             "m_Buff": "!bp_169d03bbccdbdc542ae1a57d83673d80",
+             "Permanent": true,
+             "UseDurationSeconds": false,
+             "DurationValue": {
+              "Rate": "Rounds",
+              "DiceType": "Zero",
+              "DiceCountValue": {
+               "ValueType": "Simple",
+               "Value": 0,
+               "ValueRank": "Default",
+               "ValueShared": "Damage",
+               "Property": "None",
+               "m_CustomProperty": null,
+               "m_AbilityParameter": "Level",
+               "PropertyName": "Value1"
+              },
+              "BonusValue": {
+               "ValueType": "Simple",
+               "Value": 0,
+               "ValueRank": "Default",
+               "ValueShared": "Damage",
+               "Property": "None",
+               "m_CustomProperty": null,
+               "m_AbilityParameter": "Level",
+               "PropertyName": "Value1"
+              },
+              "m_IsExtendable": true
+             },
+             "DurationSeconds": 0.0,
+             "IsFromSpell": false,
+             "IsNotDispelable": true,
+             "ToCaster": false,
+             "AsChild": false,
+             "SameDuration": false,
+             "NotLinkToAreaEffect": false,
+             "IgnoreParentContext": false
+            }
+           ]
+          },
+          "IfFalse": {
+           "Actions": []
+          }
+         },
+         {
+          "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+          "name": "$ContextActionApplyBuff$d92050cf-c837-423b-9292-005fc2140b5a",
+          "m_Buff": "!bp_50d51854cf6a3434d96a87d050e1d09a",
+          "Permanent": true,
+          "UseDurationSeconds": false,
+          "DurationValue": {
+           "Rate": "Rounds",
+           "DiceType": "Zero",
+           "DiceCountValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "BonusValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "m_IsExtendable": false
+          },
+          "DurationSeconds": 0.0,
+          "IsFromSpell": false,
+          "IsNotDispelable": true,
+          "ToCaster": false,
+          "AsChild": false,
+          "SameDuration": false,
+          "NotLinkToAreaEffect": false,
+          "IgnoreParentContext": false
+         },
+         {
+          "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+          "name": "$Conditional$32348ce4-ac3d-460e-ae18-650517a14241",
+          "Comment": "Reanimator",
+          "ConditionsChecker": {
+           "Operation": "And",
+           "Conditions": [
+            {
+             "$type": "43f75bd73450e1f4aa1f6163f51956e3, ContextConditionCasterHasFact",
+             "name": "$ContextConditionCasterHasFact$7d2607ec-08f0-4e40-b6c4-041ae22cfd00",
+             "Not": false,
+             "m_Fact": "!bp_d45a818a74b842f3912adc22419b2760"
+            }
+           ]
+          },
+          "IfTrue": {
+           "Actions": [
+            {
+             "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+             "name": "$ContextActionApplyBuff$8031dff5-675c-4150-a47d-36b542f6c98c",
+             "m_Buff": "!bp_621c0d208a6e4ef4b3e2c0e50421082a",
+             "Permanent": true,
+             "UseDurationSeconds": false,
+             "DurationValue": {
+              "Rate": "Rounds",
+              "DiceType": "Zero",
+              "DiceCountValue": {
+               "ValueType": "Simple",
+               "Value": 0,
+               "ValueRank": "Default",
+               "ValueShared": "Damage",
+               "Property": "None",
+               "m_CustomProperty": null,
+               "m_AbilityParameter": "Level",
+               "PropertyName": "Value1"
+              },
+              "BonusValue": {
+               "ValueType": "Simple",
+               "Value": 0,
+               "ValueRank": "Default",
+               "ValueShared": "Damage",
+               "Property": "None",
+               "m_CustomProperty": null,
+               "m_AbilityParameter": "Level",
+               "PropertyName": "Value1"
+              },
+              "m_IsExtendable": true
+             },
+             "DurationSeconds": 0.0,
+             "IsFromSpell": false,
+             "IsNotDispelable": true,
+             "ToCaster": false,
+             "AsChild": false,
+             "SameDuration": false,
+             "NotLinkToAreaEffect": false,
+             "IgnoreParentContext": false
+            }
+           ]
+          },
+          "IfFalse": {
+           "Actions": []
+          }
+         }
+        ]
+       },
+       "m_SummonPool": "!bp_d94c93e7240f10e41ae41db4c83d1cbe",
+       "DurationValue": {
+        "Rate": "Rounds",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level",
+         "PropertyName": "Value1"
+        },
+        "BonusValue": {
+         "ValueType": "Rank",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level",
+         "PropertyName": "Value1"
+        },
+        "m_IsExtendable": true
+       },
+       "CountValue": {
+        "DiceType": "D4",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 1,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level",
+         "PropertyName": "Value1"
+        },
+        "BonusValue": {
+         "ValueType": "Rank",
+         "Value": 2,
+         "ValueRank": "ProjectilesCount",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level",
+         "PropertyName": "Value1"
+        }
+       },
+       "LevelValue": {
+        "ValueType": "Simple",
+        "Value": 0,
+        "ValueRank": "Default",
+        "ValueShared": "Damage",
+        "Property": "None",
+        "m_CustomProperty": null,
+        "m_AbilityParameter": "Level",
+        "PropertyName": "Value1"
+       },
+       "DoNotLinkToCaster": false,
+       "IsDirectlyControllable": false,
+       "UseLimitFromSummonPool": false,
+       "TargetTransform": null,
+       "Offset": "0|0|0"
+      }
+     ]
+    }
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Flags": 0,
+    "name": "$AbilityRankConfig$860ce90a-4d8c-4293-9e5b-6c0bce1b0645",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Type": "Default",
+    "m_BaseValueType": "CasterLevel",
+    "useArmorBaseAc": false,
+    "useArmorBonusAc": false,
+    "useArmorFocusAc": false,
+    "userShieldBaseAc": false,
+    "useShieldBonusAc": false,
+    "useShieldFocusAc": false,
+    "m_OnlyFromItems": false,
+    "m_OnlyForItemTypes": false,
+    "m_ItemsTypes": [],
+    "m_Feature": null,
+    "m_FeatureList": [],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_BuffRankMultiplier": 1,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 0,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_AffectedByIntensifiedMetamagic": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "Archetype": null,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": [],
+    "m_DisableRankBonus": false
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Flags": 0,
+    "name": "$ContextRankConfig$8be31728-2d20-47f3-b5f0-abbe11622a94",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Type": "ProjectilesCount",
+    "m_BaseValueType": "CustomProperty",
+    "useArmorBaseAc": false,
+    "useArmorBonusAc": false,
+    "useArmorFocusAc": false,
+    "userShieldBaseAc": false,
+    "useShieldBonusAc": false,
+    "useShieldFocusAc": false,
+    "m_OnlyFromItems": false,
+    "m_OnlyForItemTypes": false,
+    "m_ItemsTypes": [],
+    "m_Feature": "!bp_0477936c0f74841498b5c8753a8062a3",
+    "m_FeatureList": [
+     "!bp_0477936c0f74841498b5c8753a8062a3",
+     "!bp_de24d9e57d7bad24dbada7389eebcd65"
+    ],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_BuffRankMultiplier": 1,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 2,
+    "m_StepLevel": 1,
+    "m_UseMin": false,
+    "m_Min": 2,
+    "m_UseMax": false,
+    "m_AffectedByIntensifiedMetamagic": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "Archetype": null,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": "!bp_7797b8f47b0f44369abef797e472acf0",
+    "m_CustomPropertyList": [],
+    "m_DisableRankBonus": false
+   },
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "m_Flags": 0,
+    "name": "$SpellComponent$900236cf-3794-45d4-a98d-5d7920dc101b",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "School": "Necromancy"
+   },
+   {
+    "$type": "91216784d99a12e428bf782c8a8c7f5c, SpellDescriptorComponent",
+    "m_Flags": 0,
+    "name": "$SpellDescriptorComponent$98e21a48-58e6-486a-8974-bcdffd2df667",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 2560
+    }
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$b2605c8e-de3c-4df8-8175-3bf53f76161a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_8443ce803d2d31347897a3d85cc32f53",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$c8c0a055-ec6b-4f33-acfc-99b7f0091da0",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_ba0401fdeb4062f40a7aa95b6f07fe89",
+    "SpellLevel": 4
+   },
+   {
+    "$type": "4b6c2ac95f357d845ae3a30d6fc6641a, RecommendationNoFeatFromGroup",
+    "m_Flags": 0,
+    "name": "$RecommendationNoFeatFromGroup$95eff617-adae-4c84-b27b-d5e913b0d1da",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Features": [
+     "!bp_a1a8bf61cadaa4143b2d4966f2d1142e"
+    ],
+    "m_FeaturesExlude": [
+     "!bp_30493b3bd627435aa6b1cf3011dc762c"
+    ],
+    "GoodIfNoFeature": false
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$92e18ce7-6bbb-4012-8eb9-4cd35d756d68",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_c0c40e42f07ff104fa85492da464ac69",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$04a40825-0093-49ce-92ef-89748c682c4c",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_24dc5eb552a9e2c4cb9a17c355a80d2e",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$4909068f-7e45-4439-89a9-0f5b6f1d70c1",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_7d5987082120bb943ac96cde7b2257ad",
+    "SpellLevel": 4
+   },
+   {
+    "$type": "faae7c00f379e66488a537d47a2919ad, CraftInfoComponent",
+    "m_Flags": 0,
+    "name": "$CraftInfoComponent$bb92cea1-5204-4f7e-97c6-0aea8cbdf078",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SpellType": "Other",
+    "SavingThrow": "None",
+    "AOEType": "None"
+   },
+   {
+    "$type": "4b6c2ac95f357d845ae3a30d6fc6641a, RecommendationNoFeatFromGroup",
+    "m_Flags": 0,
+    "name": "$RecommendationNoFeatFromGroup$33266dec-a5e9-440f-8b3c-9758b1aab46f",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Features": [
+     "!bp_067b175d3df0d1a408efd7eee2b36b9b"
+    ],
+    "m_FeaturesExlude": [],
+    "GoodIfNoFeature": false
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_42e1de9ade6155caaf1bb9c4fc43c763",
+    "name": "$AbilityResourceLogic$4ca8c769-515b-5b1e-b5eb-4a4f60ee01d6"
+   },
+   {
+    "$type": "c5e4f1f8df4efb84dac8de636b9e8c7b, ContextSetAbilityParams",
+    "Add10ToDC": false,
+    "CasterLevel": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Concentration": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "SpellLevel": {
+     "Property": "None",
+     "Value": 3,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$ContextSetAbilityParams$a1681bb2-1585-5880-8907-d99c753e2496"
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "name": "$HideDCFromTooltip$93d894fb-1cbd-5068-8f30-9ae8a35f79bd"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "a97bee54-a4ff-594b-ac32-cd6077699864",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "23c434d7-ccd8-51d8-9150-22c0e2886e96",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "a31a3c21d99e33f459a8b91ed61e5df1",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Close",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": true,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": false,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": false,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Point",
+  "HasFastAnimation": false,
+  "AnimationStyle": 0,
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Empower, Maximize, Quicken, Extend, Heighten, Reach, CompletelyNormal",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": {
+    "assetguid": "ce23d48c23024d84b8d5f2f0fa9b6abb",
+    "stringkey": "6250ccf0-1ed0-460f-8ce7-094c2da7e198"
+   }
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "59b49d11a7ba9794394f92654190f712"
+  ],
+  "IsDomainAbility": false,
+  "name": "amulet-of-necromancy_AnimateDead_T1_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

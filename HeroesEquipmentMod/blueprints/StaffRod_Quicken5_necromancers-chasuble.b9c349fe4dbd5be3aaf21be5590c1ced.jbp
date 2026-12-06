@@ -1,0 +1,76 @@
+{
+ "AssetId": "b9c349fe4dbd5be3aaf21be5590c1ced",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a"
+  ],
+  "Components": [
+   {
+    "$type": "22c7a9a55d4f5724b89759d342784915, ActivatableAbilityResourceLogic",
+    "m_Flags": 0,
+    "name": "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SpendType": "Never",
+    "m_RequiredResource": "!bp_6678ac3574dc5c83b677764ecc336a4a",
+    "m_FreeBlueprint": null,
+    "Categories": [],
+    "m_ResourceCostIncreasingFacts": [],
+    "m_ResourceCostDecreasingFacts": []
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "17eed25c-3943-55b1-a275-2f7905ffc441",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "795c8f36-8b25-53db-afec-f44bc54510b1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ed900c6a7b1c40341b9aa325c6068e37",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_7dca1616e74f551aa32e58c55335ab3d",
+  "Group": "MetamagicRod",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": true,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": false,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "StaffRod_Quicken5_necromancers-chasuble"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

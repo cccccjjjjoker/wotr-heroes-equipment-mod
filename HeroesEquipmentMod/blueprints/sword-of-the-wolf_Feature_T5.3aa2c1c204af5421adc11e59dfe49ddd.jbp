@@ -1,0 +1,80 @@
+{
+ "AssetId": "3aa2c1c204af5421adc11e59dfe49ddd",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$bb3330f6-b05f-54b4-89b0-a922ae1fe90a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Initiative",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$729eb81f-9697-55fc-a941-12845b4fa52a"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_2479395977cfeeb46b482bc3385f4647",
+    "m_Feature": "!bp_2479395977cfeeb46b482bc3385f4647",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$0ec8121a-a765-545d-9eac-8c3e696199f7"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_422dab7309e1ad343935f33a4d6e9f11",
+    "m_Feature": "!bp_422dab7309e1ad343935f33a4d6e9f11",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$68b3dc32-75ea-5a32-995e-fb11b2c4c3e7"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "bb6ce6f8-6f7a-5c38-ae44-d03e6a1ac33e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "492fc684-4c86-5190-a477-0125aeb85ff0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sword-of-the-wolf_Feature_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

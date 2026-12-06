@@ -1,0 +1,104 @@
+{
+ "AssetId": "03208888254e548db21fa79b2463c96e",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$0e7f1c94-5ca8-42a6-9aa0-c4c411542fc2",
+   "$SpellListComponent$57b4dac9-3261-498a-ba48-ab5b0558cd17",
+   "$AbilityTargetsAround$755ba157-576c-4aa7-b3b0-c85ecfa99cf7",
+   "$AbilitySpawnFx$6d084ed4-c467-4931-baa8-125633928741",
+   "$AbilityEffectRunAction$c01dc895-eef8-43c8-ade7-c592f5460a89",
+   "$SpellListComponent$196efa25-cf59-4972-bc13-731a3c9be591",
+   "$SpellListComponent$2d749ba9-b90c-43f3-bd95-0ecc5a903f58",
+   "$CraftInfoComponent$e9d431cd-06ea-41ae-afa1-8d0fd3f6e33a"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d2d07f0dfe9fade448b004e36c4306a5",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Personal",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": true,
+  "IgnoreSpellResistanceForAlly": true,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Omni",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionOmni",
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Quicken, Heighten, CompletelyNormal, Selective, Piercing",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "e5b78b0ec59e47045a4569cfc2002b4e"
+  ],
+  "name": "Legacy013m_heartrending-song_Prayer_T3_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "AssetId": "986badfb69d158d6b0a2f466d107e302",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "853cad01823c4104da3a3f14d0f301e4, BuffExtraAttack",
+    "Number": 1,
+    "Haste": false,
+    "m_Flags": 0,
+    "name": "$BuffExtraAttack$9a0c6bc9-39b8-5e6b-af15-e3fda8c5c9e9"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "5893112d-7e48-5ff8-917c-c257677c7e11",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "c6172d17-b650-5d49-a542-c76fe24e9675",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "5895704fc09cae446b64117e3c52e06b",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "malathua-cleaver_frenzy4"
+ }
+}

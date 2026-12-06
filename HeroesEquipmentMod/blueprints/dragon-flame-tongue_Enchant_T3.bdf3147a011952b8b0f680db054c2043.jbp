@@ -1,0 +1,86 @@
+{
+ "AssetId": "bdf3147a011952b8b0f680db054c2043",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 4,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$315f39f1-940f-5b36-87d9-ccb1be350a73"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
+    "m_Flags": 0,
+    "name": "$WeaponEnergyDamageDice$077d2129-bb6a-4092-ae10-554f046d1f4f",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "EnergyDamageDice": {
+     "m_Rolls": 1,
+     "m_Dice": "D6"
+    },
+    "Element": "Fire"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_842b3d07d6fc56738baf57452858d32e",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$bc9eed71-37e8-5cc4-aa4a-981c2ad8e1aa"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "fc156236-9715-5ffa-adc7-6995f455b0c2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "e0eb6cb9-e8cd-5e45-9bb0-c066c64422a4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 70,
+  "m_IdentifyDC": 8,
+  "WeaponFxPrefab": null,
+  "name": "dragon-flame-tongue_Enchant_T3",
+  "m_DisplayName": {
+   "m_Key": "fc156236-9715-5ffa-adc7-6995f455b0c2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

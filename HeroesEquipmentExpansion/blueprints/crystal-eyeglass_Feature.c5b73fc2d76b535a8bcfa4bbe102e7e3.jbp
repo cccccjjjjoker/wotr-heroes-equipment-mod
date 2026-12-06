@@ -1,0 +1,103 @@
+{
+ "AssetId": "c5b73fc2d76b535a8bcfa4bbe102e7e3",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$2ef01542-29a0-524c-a4ed-8a7022a22306"
+   },
+   {
+    "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
+    "Value": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$DispelCasterLevelCheckBonus$81587394-bb55-5014-a1e6-d1b4bcdf2766"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_09b4b69169304474296484c74aa12027"
+    ],
+    "name": "$AddFacts$90bd3a7a-c23e-5d54-be88-ffa33fdcd452"
+   },
+   {
+    "$type": "149337b6a93e55a4a81aa2010c8e1c58, ModifyD20",
+    "Rule": "SpellResistance, DispelMagic",
+    "Replace": false,
+    "RollsAmount": 1,
+    "TakeBest": true,
+    "AddBonus": false,
+    "WithChance": false,
+    "RerollOnlyIfFailed": false,
+    "RerollOnlyIfSuccess": false,
+    "RollCondition": "None",
+    "m_Flags": 0,
+    "name": "$ModifyD20$15a124cd-19b7-51ad-822a-e0da8d99dad0"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e9a775eb-4842-5abe-a08c-b311e0fdad53",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "c04b87f2-c99e-560c-92e0-6c71481bb2aa",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "crystal-eyeglass_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "AssetId": "9397a5173e1b54eca777678a6a816754",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
+    "BonusDC": 2,
+    "Descriptor": {
+     "m_IntValue": 4
+    },
+    "ModifierDescriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellDescriptorDC$6c04a4c6-f8b9-5728-8e02-c7f3bcff1716"
+   },
+   {
+    "$type": "880972ba5502be24893f9a7d3eaf308e, IncreaseSpellDescriptorCasterLevel",
+    "Descriptor": {
+     "m_IntValue": 4
+    },
+    "BonusCasterLevel": 1,
+    "ModifierDescriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellDescriptorCasterLevel$8fd8e6f1-3b4a-51f4-b712-4fcc2ed314df"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "074acc7a-2f1f-5148-b314-34e0a08e21b8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "8fac84c4-8a11-53b4-bffb-988e6b3dd620",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "staff-of-the-tides_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

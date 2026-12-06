@@ -1,0 +1,52 @@
+{
+ "AssetId": "c884b95b079d5e95a403fe7b4a2b24fc",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "f2efec85de75f5e4894158b16f8441ec, IncreaseResourceAmount",
+    "m_Resource": "!bp_a708945b17c56fa4196e8d20f8af1b0d",
+    "Value": 7,
+    "name": "$IncreaseResourceAmount$fbecedbc-1f03-5141-9601-7dbd326c2cf3"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "a3eedec6-bed8-57ac-8594-4ce156b532b0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "c8f1894d-1f18-59fb-8bf7-8a646c168757",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "the-oblivion_PathResource_Aeon_r10"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

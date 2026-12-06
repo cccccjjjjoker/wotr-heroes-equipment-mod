@@ -1,0 +1,81 @@
+{
+ "AssetId": "52f4364ec4815c0a9526f47a76b00034",
+ "Data": {
+  "$type": "ed54f6f482fd846419c0d7be48c8db92, BlueprintItemEquipmentFeet",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "53575434-61e2-55d0-9294-9c3a9c2d44de",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "bda4119d-4baa-5888-b29e-31bce83167d0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "87cf5e36-79d8-54a8-a527-673171a770c7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "96876140c300eec4188fea1868678823",
+   "fileid": 21300000
+  },
+  "m_Cost": 45000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_8aa99f8c38c34c4d9d93ed8c05a91c1e",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "BootPut",
+  "m_InventoryTakeSound": "BootTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 16,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_5e58fb4ecc13e3149967196c2c06ebbc",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_7e3a9ddc11b05b7f8745c5fb14fb10df"
+  ],
+  "m_InventoryEquipSound": "BootPut",
+  "name": "sandals-of-the-prophet"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "AssetId": "9bbeeae4d0225630a5790a0b6e87e303",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$44d8e0a8-08eb-5b53-98d7-82400bccbe01"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$788339b5-c29c-5c9c-94ec-a24cccbb8fc2"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$75f3a6e2-cb27-5207-a20b-f71428c0c8aa"
+   },
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$731949e4-dc69-5ede-a43a-0d225d30e391"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "BonusCasterLevel",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b851b556-babc-557d-9976-4727ac609fca"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Abjuration",
+    "BonusLevel": 3,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$dc3c8cc2-9a7e-5103-bdb7-a6655d52cc79"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Conjuration",
+    "BonusLevel": 3,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$b5a8b355-0cc9-5cac-a3d5-f5320dcacb91"
+   },
+   {
+    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
+    "m_Overrides": [],
+    "m_Buff": "!bp_58a8bbdeeece501a967b0d1c22b28f88",
+    "name": "$AuraFeatureComponent$d696ce01-8319-5b00-a22c-c741700f0869"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "aa2139d1-c8e2-5b99-bdaa-0d8cafb64fd2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "6f5f0ca9-7beb-5e52-925c-7a31e0784e4d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "staff-of-heaven_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

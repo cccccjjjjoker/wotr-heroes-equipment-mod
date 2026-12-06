@@ -1,0 +1,49 @@
+{
+ "AssetId": "4bcadf3f0e0e51e09abf93193ccb199c",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_e7748cb48ad7577abc1b7cc6a67f9f65",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$f6f3c70a-4846-5edc-a6ec-e86b12f2613b"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "0346e83b-e3fe-5b1b-bfd2-fc309974c5f5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "4f205888-9217-50f8-9358-f45acc9a02f5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 115,
+  "m_IdentifyDC": 10,
+  "name": "hourglass-of-order_Enchant_T1"
+ }
+}

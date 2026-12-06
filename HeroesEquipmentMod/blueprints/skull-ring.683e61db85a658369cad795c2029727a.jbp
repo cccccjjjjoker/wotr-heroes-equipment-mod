@@ -1,0 +1,83 @@
+{
+ "AssetId": "683e61db85a658369cad795c2029727a",
+ "Data": {
+  "$type": "54663362c56fb114c9dc709407dcfc82, BlueprintItemEquipmentRing",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "d2dec8f6-84d8-520b-8f87-645772adfb06",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "baebf882-2319-591d-8ea7-4874a8b15117",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "543e0fe5-bf5d-59b9-afaa-4922c3fea89d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "17388f29d3d6b58499a5bb74f6802d5f",
+   "fileid": 21300000
+  },
+  "m_Cost": 96000,
+  "m_Weight": 0.05,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "RingPut",
+  "m_InventoryTakeSound": "RingTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 18,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_c0263aed73fe5506813da845c62505e4"
+  ],
+  "m_InventoryEquipSound": "RingPut",
+  "name": "skull-ring"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

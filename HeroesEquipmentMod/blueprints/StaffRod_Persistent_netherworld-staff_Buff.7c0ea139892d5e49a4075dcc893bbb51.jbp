@@ -1,0 +1,75 @@
+{
+ "AssetId": "7c0ea139892d5e49a4075dcc893bbb51",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a0867cbb551bf6d48a90b28a30193a2e, MetamagicRodMechanics",
+    "m_Flags": 0,
+    "name": "$MetamagicRodMechanics$e253ff47-fc32-462b-a0eb-000209e6fa9f",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Metamagic": "Persistent",
+    "DontSpendResource": false,
+    "ForceIgnoreSpellResist": false,
+    "MaxSpellLevel": 10,
+    "m_RodAbility": "!bp_70095ee633e955e4a028e8b7d7080afe",
+    "m_AbilitiesWhiteList": [
+     "!bp_cc51242ff01192b49a2e25adf096e2d0",
+     "!bp_24067ba8e0e69a14e83ff397826f6c6d",
+     "!bp_291524731e8b8f440b44915be833ae07",
+     "!bp_cc74245ba989480488925214dd925100",
+     "!bp_d2aeac47450c76347aebbc02e4f463e0",
+     "!bp_6f1dcf6cfa92d1948a740195707c0dbe",
+     "!bp_b24583190f36a8442b212e45226c54fc"
+    ]
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "61675a4e-89d0-5c07-b66b-0aff90f74f5a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "4918079b-a108-5307-9bfd-45cb4fa97af4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "4f9b12a296f30a54b810db86c58e75a3",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "EmulateAbilityContext": false,
+  "name": "StaffRod_Persistent_netherworld-staff_Buff"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

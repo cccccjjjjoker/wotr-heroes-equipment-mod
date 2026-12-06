@@ -1,0 +1,81 @@
+{
+ "AssetId": "f1d719f36e4f5e31afdeda69d8735759",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a0867cbb551bf6d48a90b28a30193a2e, MetamagicRodMechanics",
+    "m_Flags": 0,
+    "name": "$MetamagicRodMechanics$e253ff47-fc32-462b-a0eb-000209e6fa9f",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Metamagic": "Extend, Maximize",
+    "DontSpendResource": false,
+    "ForceIgnoreSpellResist": false,
+    "MaxSpellLevel": 10,
+    "m_RodAbility": "!bp_05eb2f78936859e196f9ad4c3086ed72",
+    "m_AbilitiesWhiteList": [
+     "!bp_faabd2cc67efa4646ac58c7bb3e40fcc",
+     "!bp_0413915f355a38146bc6ad40cdf27b3f",
+     "!bp_4c349361d720e844e846ad8c19959b1e",
+     "!bp_e15e5e7045fda2244b98c8f010adfe31",
+     "!bp_55a037e514c0ee14a8e3ed14b47061de",
+     "!bp_03a9630394d10164a9410882d31572f0",
+     "!bp_7a5b5bf845779a941a67251539545762",
+     "!bp_dc6af3b4fd149f841912d8a3ce0983de",
+     "!bp_5b77d7cc65b8ab74688e74a37fc2f553",
+     "!bp_c66e86905f7606c4eaa5c774f0357b2b",
+     "!bp_ff8f1534f66559c478448723e16b6624",
+     "!bp_d5847cad0b0e54c4d82d6c59a3cda6b0",
+     "!bp_5d3d689392e4ff740a761ef346815074"
+    ]
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "4fc1f768-c74d-560f-a453-fdf1e4e7c302",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "e26f61eb-db4d-5c8e-a110-6e14e8256453",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "65eabd49f60e1db489d49db509235be1",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "EmulateAbilityContext": false,
+  "name": "StaffRod_SupportHymn_heartrending-song_Buff"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "AssetId": "27265f08b31553d99a5b6048015e6627",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$45b8a380-27f2-5df8-b5fe-518d9ad92231"
+   },
+   {
+    "$type": "ed134c3349f647269ca648a850a41ebf, AscendantElement",
+    "Element": "Electricity",
+    "m_Flags": 0,
+    "name": "$AscendantElement$15cb86c2-5432-5069-94c2-cd4e28bf3566"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "5767069f-47c4-5d71-a3e8-7e5264f40bbe",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ab02e8e1-88d1-5cc5-b2e6-647ff0d3d615",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sword-of-nemesis_Feature_T4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

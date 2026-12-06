@@ -1,0 +1,82 @@
+{
+ "AssetId": "2b9ab85e5dbe536b922befde72cffbde",
+ "Data": {
+  "$type": "d2b20f73f4e701d4e9e34b8b67465048, BlueprintItemEquipmentShoulders",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "2668b1de-9a72-55bb-9a80-45330b675eb1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "294c7dc6-e077-5d8c-be8c-98fa62fe819b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "bb2d6f2a-40c1-5e83-a047-2a7a2096a4ba",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "f06d40ef6a607dc408693734ae8a80d0",
+   "fileid": 21300000
+  },
+  "m_Cost": 110000,
+  "m_Weight": 3.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_1d1a2ff4200e4dd088c5a37a077c9584",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CloakPut",
+  "m_InventoryTakeSound": "CloakTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 18,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_21d733c2019c4db780a172680e16198c",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_d4898f107a8a5ec7a872f99179985e53"
+  ],
+  "m_InventoryEquipSound": "CloakPut",
+  "name": "cloak-of-darkness"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

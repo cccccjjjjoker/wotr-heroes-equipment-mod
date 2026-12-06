@@ -1,0 +1,82 @@
+{
+ "AssetId": "83ace5830ae450d3b076261a7b933b8f",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 6,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$2dbe7324-d87e-5bdc-8a87-c9bb3d08f90a"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "271fc6f7786c7bf4087c196cc8556738, WeaponReality",
+    "m_Flags": 0,
+    "name": "$WeaponReality$7e3ed999-10f0-4de4-a256-40e79a586e63",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "Reality": "Ghost"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_4abe75a4bd3354d788d515fb5cae321f",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$920f2974-0be7-50ff-9abb-da25aaf9e952"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "1086b9cd-f980-5959-9347-f007a709ff7a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "c6da5f75-59ca-5a32-b952-2d59d3e87912",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 100,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "sword-of-the-pirate-king_Enchant_T5",
+  "m_DisplayName": {
+   "m_Key": "1086b9cd-f980-5959-9347-f007a709ff7a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

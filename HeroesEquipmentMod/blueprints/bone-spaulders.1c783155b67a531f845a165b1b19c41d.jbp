@@ -1,0 +1,77 @@
+{
+ "AssetId": "1c783155b67a531f845a165b1b19c41d",
+ "Data": {
+  "$type": "ef955c4834e9e224b98936726b7348a8, BlueprintItemEquipmentGloves",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "e634b564-f302-5690-94e7-c1688d757e6c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "17c21eb7-25ca-517b-ac33-deb76d49077e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "918c3ace-1c6a-5c8c-a847-cf578b14f9a8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "69db2ab801caf2a458f2b741fefa3b63",
+   "fileid": 21300000
+  },
+  "m_Cost": 62000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_8aa99f8c38c34c4d9d93ed8c05a91c1e",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CommonPut",
+  "m_InventoryTakeSound": "CommonTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 15,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_804b9579f1170c24687e6a18d72f6f2e",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_9f3092c76c235c309eddb2f00d11821a"
+  ],
+  "m_InventoryEquipSound": "CommonPut",
+  "name": "bone-spaulders"
+ }
+}

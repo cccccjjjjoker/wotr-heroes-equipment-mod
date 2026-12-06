@@ -1,0 +1,49 @@
+{
+ "AssetId": "7ae86bbfc413598a93d411e18eb79163",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_53a9df9aed3c544a9ed7f8ec6276e8a3",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$d334020a-3c2f-574b-9f99-72e291b7eb59"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "c61a7d32-1292-5126-9189-b37bf69d2e2e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "02c6b410-c3af-507e-975a-e3b6a7a66bbe",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 10,
+  "name": "mask-of-false-face_Enchant"
+ }
+}

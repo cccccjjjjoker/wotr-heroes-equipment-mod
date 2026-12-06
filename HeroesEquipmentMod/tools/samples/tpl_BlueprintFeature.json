@@ -1,0 +1,75 @@
+{
+ "AssetId": "e44e483c864349cf8eda2ac753ef0171",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
+    "m_Flags": 0,
+    "name": "$AuraFeatureComponent$9c26ce17-fc95-4e86-a8a9-f010a30111a2",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Buff": "!bp_15a277b2cf8c448ca2822f7c76891223"
+   },
+   {
+    "$type": "a17b42b051744bf5a5ae5a452ae9569a, TacticalCombatVisibleFeature",
+    "m_Flags": 0,
+    "name": "$TacticalCombatVisibleFeature$e6eab42e-7118-419e-baf8-eefa37fe510d",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": []
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": {
+    "assetguid": "7ed41a8a3050c7441a5d14a9ed2caece",
+    "stringkey": "e6bc3409-ec36-4671-bd5e-409a8dbe3332"
+   }
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": {
+    "assetguid": "0fd4a772198805b46a0614a3da753307",
+    "stringkey": "80e3af32-1563-4ff1-aed3-5a29c745fdaa"
+   }
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "947d46e9682034d4a9175668f7d14cd6",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": []
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

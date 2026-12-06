@@ -1,0 +1,53 @@
+{
+ "AssetId": "487fcd18855959fc94b35f5ddb48f9a5",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "name": "$AbilityAreaEffectBuff$7123233d-6757-5234-b9e1-a80b4327b758",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "c5b3b6002404ca249add2943e99f366a, ContextConditionIsAlly",
+       "name": "$ContextConditionIsAlly$428c0135-39b3-5743-b502-850734ac24cc",
+       "Not": false
+      }
+     ]
+    },
+    "CheckConditionEveryRound": false,
+    "m_Buff": "!bp_99991b62a282541480d156c80b1cb8c4"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Ally",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": false,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "angelic-alliance_AuraArea_S4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

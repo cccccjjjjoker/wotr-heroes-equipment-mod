@@ -1,0 +1,72 @@
+{
+ "AssetId": "9afb90b84bcc5975b43228f6fc7cd9ea",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Deflection",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$33f57a52-711a-5055-bb0a-be19c36a418e"
+   },
+   {
+    "$type": "38adc11b2c4afa94f89cbd55107c1962, ArmorClassBonusAgainstAlignment",
+    "alignment": "Evil",
+    "Value": 6,
+    "Bonus": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Descriptor": "Deflection",
+    "m_Flags": 0,
+    "name": "$ArmorClassBonusAgainstAlignment$f0256e7a-5541-55a7-9620-cf86c7068a93"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "1d021323-aa7b-5af9-a4f0-407cac068daa",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "dd08f8ff-7a48-52fe-bafb-777b0afc4d42",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d539b4dbcdf2b494a9b550c65ddb7179",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "celestial-shield_AuraEffect"
+ }
+}

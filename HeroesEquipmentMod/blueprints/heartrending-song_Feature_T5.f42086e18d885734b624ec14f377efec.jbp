@@ -1,0 +1,189 @@
+{
+ "AssetId": "f42086e18d885734b624ec14f377efec",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$236b9fc6-7105-5833-821d-857f78d0b347"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$2eeb07e3-5f47-5b70-86d1-d8745ea1660f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$7ccff112-2c36-51e6-a8d2-271805d1ded5"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Abjuration",
+    "BonusLevel": 3,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$6766bc63-47d5-5264-aa10-de78f71fcad0"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Conjuration",
+    "BonusLevel": 3,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$62781e05-3fc5-510d-81df-78dfad29e851"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 3,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_faabd2cc67efa4646ac58c7bb3e40fcc",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$1ed96789-7692-570f-9c90-b836ae5aa2e4"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 3,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_0413915f355a38146bc6ad40cdf27b3f",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$c385e54f-8106-5ca8-a623-d03495b28ce1"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 3,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_4c349361d720e844e846ad8c19959b1e",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$fd017243-987c-5763-9c48-607cfba80f72"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 3,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_e15e5e7045fda2244b98c8f010adfe31",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$90af3b31-7b0a-5ed2-a5f4-4e2f3a48c31e"
+   },
+   {
+    "$type": "0a53ee09075a237408f1347648c1e91a, AddFeatureOnApply",
+    "name": "$AddFeatureOnApply$8c1fc693-bfe3-5238-bd75-76c3ae7729ab",
+    "m_Feature": "!bp_8806a32952e850c0b7385cec44138c25"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_05eb2f78936859e196f9ad4c3086ed72"
+    ],
+    "name": "$AddFacts$9a657c1c-1dab-5fc0-8e54-913db16cf2ad"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_a7fe423dae5956df89bc309623aaed68",
+     "!bp_1caf8cfff329581db62751545fced11d",
+     "!bp_7737c3746ded5409a9a5f4d9d5de6435",
+     "!bp_ece0a2b71a6b5a469876da53b2dbe379"
+    ],
+    "name": "$AddFacts$e9d0409e-2a83-5069-9767-47a6e78b8430"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_14d66c3fbb8a5b928f6fd9ccc283c720",
+    "name": "$AddAbilityResources$942e8e3a-3481-5487-b141-5275f97a1204"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_f949d436bb5f52c2bdd7731baf63faa3",
+    "name": "$AddAbilityResources$1023c0cd-d590-55bc-a9d9-e37267633133"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_838e021c850d532396eb79d55bf50471",
+    "name": "$AddAbilityResources$f7ae635a-b083-553e-a7e6-da354d47e232"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$578e9fdc-1f26-505b-bf30-87a0e2b49493"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "b3e13720-7bd1-5f2e-96a0-48bcbe91ab35",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "031f710b-c9e1-53a4-a8a6-318c5f4fa3cd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "heartrending-song_Feature_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

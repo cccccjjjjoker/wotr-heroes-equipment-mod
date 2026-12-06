@@ -1,0 +1,76 @@
+{
+ "AssetId": "70095ee633e955e4a028e8b7d7080afe",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a"
+  ],
+  "Components": [
+   {
+    "$type": "22c7a9a55d4f5724b89759d342784915, ActivatableAbilityResourceLogic",
+    "m_Flags": 0,
+    "name": "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SpendType": "Never",
+    "m_RequiredResource": "!bp_a6418c6962c15d0790d98b8af03d3434",
+    "m_FreeBlueprint": null,
+    "Categories": [],
+    "m_ResourceCostIncreasingFacts": [],
+    "m_ResourceCostDecreasingFacts": []
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "61675a4e-89d0-5c07-b66b-0aff90f74f5a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "4918079b-a108-5307-9bfd-45cb4fa97af4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "4f9b12a296f30a54b810db86c58e75a3",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_7c0ea139892d5e49a4075dcc893bbb51",
+  "Group": "MetamagicRod",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": true,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": false,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "StaffRod_Persistent_netherworld-staff"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

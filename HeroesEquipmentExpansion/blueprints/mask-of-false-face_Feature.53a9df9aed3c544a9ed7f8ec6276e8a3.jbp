@@ -1,0 +1,122 @@
+{
+ "AssetId": "53a9df9aed3c544a9ed7f8ec6276e8a3",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b95d598e-d263-5af1-88ae-3c6b7e68a95e"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$7ac2387a-3644-527b-8aef-532f16fca1d7"
+   },
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$e8a46736-d66a-503c-b5f4-1be87d3298fc"
+   },
+   {
+    "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
+    "Bonus": 50,
+    "UseContextValue": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddFortification$1db3379a-d9e4-51d0-8d84-f1cc945ec396"
+   },
+   {
+    "$type": "c710f226e81f95242bff17f7ac9783fe, AddConcealment",
+    "CheckDistance": false,
+    "CheckWeaponRangeType": false,
+    "Concealment": "Partial",
+    "Descriptor": "Blur",
+    "DistanceGreater": {
+     "m_Value": 0.0
+    },
+    "OnlyForAttacks": false,
+    "RangeType": "Melee",
+    "m_Flags": 0,
+    "name": "$AddConcealment$20984d0e-ff02-5711-84f1-30229426c20c"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_0adecbf63b614e846bfe15c33f34507e"
+    ],
+    "name": "$AddFacts$f385d2e2-86ac-5768-895e-2a1134175f15"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "a25723ac-33ed-5cee-b0ed-97df79c2bb8a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "4e414a48-e565-5d47-8725-16b3c3b40029",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "mask-of-false-face_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

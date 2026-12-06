@@ -1,0 +1,104 @@
+{
+ "AssetId": "1855a1b7b4315fceac3bd8ce22547a1b",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalCMB",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ec120074-b5ee-5021-9bdc-6ce59f57c346"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalCMD",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$c22e5f45-5dcf-5960-a6b4-37531040a5c3"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$7cf9ede2-7041-5159-8cc0-d976af0f97ba"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$dce8b738-d917-5843-997d-f3d63b106615"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_ea241b3683635326921e053cc8f08eb2"
+    ],
+    "name": "$AddFacts$21cd58f4-56fd-5bee-91d7-e9abdd926133"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_7aca488928d0522da7ca36707276147b",
+    "name": "$AddAbilityResources$96292cca-09a4-5bb3-8508-36f7501ddc03"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "80346fd1-ef2f-584e-b116-8ff6dc3eb2f1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "eac7256f-5c32-516d-8dc0-8f6a24eec37d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "legions-war-banner_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

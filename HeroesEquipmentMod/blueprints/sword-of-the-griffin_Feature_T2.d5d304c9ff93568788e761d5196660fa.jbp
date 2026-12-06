@@ -1,0 +1,72 @@
+{
+ "AssetId": "d5d304c9ff93568788e761d5196660fa",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d373cd9d-616a-561d-914b-4cd3582141ce"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4d63dbca-aa78-5f20-9298-1d74b70c7a15"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_0f8939ae6f220984e8fb568abbdfba95",
+    "m_Feature": "!bp_0f8939ae6f220984e8fb568abbdfba95",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$47495020-12d4-51cb-8a7f-3a95842fb8eb"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "194c68af-a09d-5b6a-8a47-6b07fe0ed70c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "28a37c6b-b415-5538-9d18-de717244c3c0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sword-of-the-griffin_Feature_T2"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

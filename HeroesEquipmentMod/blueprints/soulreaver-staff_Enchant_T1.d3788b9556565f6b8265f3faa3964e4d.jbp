@@ -1,0 +1,65 @@
+{
+ "AssetId": "d3788b9556565f6b8265f3faa3964e4d",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 5,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$e638bc66-3dce-5915-9fa6-0efaf9a4a2dc"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_d22e5c8c7e3e569b8bd2ef0d1c055ab0",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$d782ebff-fd09-5c7e-970b-fe1ae636b00b"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "9c65f45e-13be-5702-8fd8-51a9440405f3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "b11ead0d-ac49-51b7-af07-485188c82800",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 50,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "soulreaver-staff_Enchant_T1",
+  "m_DisplayName": {
+   "m_Key": "9c65f45e-13be-5702-8fd8-51a9440405f3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

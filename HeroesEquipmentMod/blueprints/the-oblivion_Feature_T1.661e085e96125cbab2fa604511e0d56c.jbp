@@ -1,0 +1,65 @@
+{
+ "AssetId": "661e085e96125cbab2fa604511e0d56c",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Abjuration",
+    "BonusLevel": 2,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$64ea4f59-5278-5d7b-bfbc-a3c8a527587d"
+   },
+   {
+    "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
+    "Value": {
+     "Property": "None",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$DispelCasterLevelCheckBonus$3fdfe0b7-ecff-5e05-8573-082c920a59e3"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "513a6817-c086-5990-abb4-c605427a5dea",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "29ad05d7-868f-5852-aa97-860197cbc90b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "the-oblivion_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "AssetId": "d2d2c906e9c25202af513410e862ef38",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Type": "Default",
+    "m_BaseValueType": "BuffRank",
+    "m_Feature": null,
+    "m_FeatureList": [],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_BuffRankMultiplier": 1,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 1,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": [],
+    "m_Flags": 0,
+    "name": "$ContextRankConfig$0453fc2f-2caf-5f9e-88c3-8fb3a16b0441"
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "Descriptor": "UntypedStackable",
+    "HasMinimal": false,
+    "Minimal": 0,
+    "Multiplier": -2,
+    "Stat": "AC",
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$3df51363-072d-540f-87c0-b63de3429adb"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "98003aa7-bedc-572f-ab32-e4dc31010658",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "23acf654-3471-5fbc-8df1-448681d9f83c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d640d7e8c2b9ed94d8df7eacf2c28949",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Stack",
+  "Ranks": 2,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "perfect-silksword_flawless_open_T2"
+ }
+}

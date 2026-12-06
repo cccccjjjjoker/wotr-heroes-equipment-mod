@@ -1,0 +1,82 @@
+{
+ "AssetId": "1c9941ee972e5143bd7e7b8d21975c2c",
+ "Data": {
+  "$type": "adc63a0dcf487a44c9c7e8ccb4b5fb33, BlueprintItemEquipmentHead",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "b5f4ae13-f607-5339-b374-5f8723e455b3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "bf6cd5ac-5f87-5afa-a6be-253dfd538e09",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "1874c2fa-c97a-5251-b984-1371a3d1aad8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "20ee1933ba179f2489b7ecfa1577486e",
+   "fileid": 21300000
+  },
+  "m_Cost": 108000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CommonPut",
+  "m_InventoryTakeSound": "CommonTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 17,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_ea0c9bcf38aa48f08360108b1e3df2d6",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 2,
+  "m_Enchantments": [
+   "!bp_dc6cfd9c2ea257128473c2b3b2d95752"
+  ],
+  "m_InventoryEquipSound": "CommonPut",
+  "name": "crag-hack-helmet"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

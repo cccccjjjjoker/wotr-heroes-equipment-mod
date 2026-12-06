@@ -1,0 +1,221 @@
+{
+ "AssetId": "01fc14f7f5315b2b8e49adaf17c7b09d",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4daf7415-5be4-5e4a-9d0d-c035bff25a8e"
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$a2930127-e969-5bf8-b841-51a95e03ae7f",
+    "WaitForAttackResolve": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "CheckWeaponBlueprint": true,
+    "m_WeaponBlueprint": "!bp_65df8a5df9015c2cbaa122e92f899eab",
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "ReduceHPToZero": true,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "ActionsOnInitiator": true,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$ContextActionApplyBuff$55b7fd05-accc-5635-89f5-fc27517cd69e",
+       "m_Buff": "!bp_8579a22b73e0533aa666e2f575d660ea",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "Rounds",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 3,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "m_IsExtendable": false
+       },
+       "DurationSeconds": 0.0,
+       "IsFromSpell": false,
+       "IsNotDispelable": true,
+       "ToCaster": true,
+       "AsChild": false,
+       "SameDuration": false
+      }
+     ]
+    }
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$65cd6fb7-a7ed-5cf0-9604-03b4760a4979",
+    "WaitForAttackResolve": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "CheckWeaponBlueprint": true,
+    "m_WeaponBlueprint": "!bp_65df8a5df9015c2cbaa122e92f899eab",
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "ReduceHPToZero": false,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "ActionsOnInitiator": false,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+       "name": "$ContextActionDealDamage$62f363b4-0e8f-51c8-9e8f-0dac09a2e58d",
+       "m_Type": "Damage",
+       "DamageType": {
+        "Type": "Force",
+        "Common": {
+         "Reality": 0,
+         "Alignment": 0,
+         "Precision": false
+        },
+        "Physical": {
+         "Material": 0,
+         "Form": "Slashing",
+         "Enhancement": 0,
+         "EnhancementTotal": 0
+        },
+        "Energy": "Fire"
+       },
+       "Drain": false,
+       "AbilityType": "Unknown",
+       "EnergyDrainType": "Temporary",
+       "Duration": {},
+       "ReadPreRolledFromSharedValue": false,
+       "PreRolledSharedValue": "Damage",
+       "Value": {
+        "DiceType": "D6",
+        "DiceCountValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 2,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        }
+       },
+       "Half": false,
+       "DisableSneakDamage": false,
+       "AlreadyHalved": false,
+       "IsAoE": false,
+       "HalfIfSaved": false,
+       "IgnoreCritical": false,
+       "IgnoreUnitModifiers": false
+      }
+     ]
+    }
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "8e34ab34-fcaa-5d99-bd78-9525773a6080",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "cc501838-4ef0-53f2-b9a5-42e39485df46",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "souldrinker_Feature_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

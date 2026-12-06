@@ -1,0 +1,151 @@
+{
+ "AssetId": "4e93a220f7b55647a8c344743aa9ff39",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6ce01125-0cc3-5f5c-8b92-74256fb0cc11"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$816f11d5-80fd-5528-b6da-53cab0f0f450"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b2f3aeed-00c8-5085-86cf-ce1bfadefd87"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$515e7883-75e6-5a67-a16b-df0ccc3b4081"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Necromancy",
+    "BonusLevel": 2,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$7e143c74-c938-5656-9fd4-e044d210e89c"
+   },
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 8,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$7f3d17aa-9521-55c2-9dc2-73ed928930de"
+   },
+   {
+    "$type": "149337b6a93e55a4a81aa2010c8e1c58, ModifyD20",
+    "Rule": "SpellResistance",
+    "Replace": false,
+    "RollsAmount": 1,
+    "TakeBest": true,
+    "AddBonus": false,
+    "WithChance": false,
+    "RerollOnlyIfFailed": false,
+    "RerollOnlyIfSuccess": false,
+    "RollCondition": "None",
+    "m_Flags": 0,
+    "name": "$ModifyD20$8d9fed90-1546-524c-8132-303615ffa5af"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_9d8a9e35511f59fab2891bf8453d97bb",
+     "!bp_312e2e8f3ac35f8295a8049249ec2f03"
+    ],
+    "name": "$AddFacts$1b737071-75b2-5cc8-bd20-9f421d72e1ef"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_4f28a863b8da5e3fb91f2b7ce0125b5c",
+    "name": "$AddAbilityResources$0103c733-ea02-5ab4-ba1d-c862dd06bdcb"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$c4c7f4a8-4670-5876-b57f-40a34e76ee4a"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "45f252b8-03c1-51c5-9a84-97f29080eb5b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "008ae4ff-e935-5a35-8180-5468424b17f8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "netherworld-staff_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

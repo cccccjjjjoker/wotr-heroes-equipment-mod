@@ -1,0 +1,74 @@
+{
+ "AssetId": "88eda48838c95e2ca06aeb3fd13255bb",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": -4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$8a62f1c5-1e07-5ddc-b077-e08bfee4bfeb"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Speed",
+    "Value": -10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a11f8f7a-86d9-54f8-8f39-9986120a754a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Dodge",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": -2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ca261955-911f-5d30-a47e-4c782679b546"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "2594c55c-edf2-52d9-8fbd-86d22117d0c5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "7717b4ec-3c22-52b3-ac03-3daeb053d61b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "b1bd7a084edd8f846b52345044ad9192",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "arachne_arach_silk5"
+ }
+}

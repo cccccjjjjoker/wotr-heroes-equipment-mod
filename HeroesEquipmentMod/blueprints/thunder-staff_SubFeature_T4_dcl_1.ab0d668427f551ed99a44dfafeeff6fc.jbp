@@ -1,0 +1,57 @@
+{
+ "AssetId": "ab0d668427f551ed99a44dfafeeff6fc",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "880972ba5502be24893f9a7d3eaf308e, IncreaseSpellDescriptorCasterLevel",
+    "Descriptor": {
+     "m_IntValue": 1073741824
+    },
+    "BonusCasterLevel": 3,
+    "ModifierDescriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellDescriptorCasterLevel$a419d184-d4b7-5061-8994-e028543175f3"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "thunder-staff_SubFeature_T4_dcl_1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

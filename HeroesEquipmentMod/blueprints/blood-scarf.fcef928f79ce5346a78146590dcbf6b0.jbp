@@ -1,0 +1,81 @@
+{
+ "AssetId": "fcef928f79ce5346a78146590dcbf6b0",
+ "Data": {
+  "$type": "387f2ff02380295429678a87bc6c0159, BlueprintItemEquipmentWrist",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "444cb85e-62d5-5d86-bef8-e45729d394b2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "069797fa-453a-5e39-adf0-328b199c06de",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "3c8289f2-1ff2-5e92-b654-c51eb2154a36",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "39abf156729db5a4bbb972bd7eb27036",
+   "fileid": 21300000
+  },
+  "m_Cost": 58000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "ArmorPlatePut",
+  "m_InventoryTakeSound": "ArmorPlateTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 14,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_496d27db7078553fbb393c4b009d08b0"
+  ],
+  "m_InventoryEquipSound": "ArmorPlateEquip",
+  "name": "blood-scarf"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

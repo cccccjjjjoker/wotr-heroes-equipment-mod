@@ -1,0 +1,132 @@
+{
+ "AssetId": "9bad96bf39405dffb7c836dc1a0de78c",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e0d2e308-fd6c-55da-b5c4-931fd3de3c92"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$2bb667ed-4cac-5ba5-9e4e-bb7183a46361"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$c1a0c042-260b-5108-8cf4-ec41ea272cc3"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Competence",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillMobility",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$818a11b4-2641-5374-ab77-8840fd4672b4"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Competence",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillThievery",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$f84763a5-c3e7-5ce5-bfcd-4f8fb27a21ce"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Competence",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillStealth",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e74cf504-5eb4-5df7-b516-c5304d52bed7"
+   },
+   {
+    "$type": "88936dcd2e649e6418757b6b0595d16a, AddImmunityToEnergyDrain",
+    "m_Flags": 0,
+    "name": "$AddImmunityToEnergyDrain$f9f5d2ae-9794-57b5-8820-1d5908fc4be1"
+   },
+   {
+    "$type": "d756fbdf6d2d4796b9d953fbd4f8047a, AddImmunityToAbilityScoreDamage",
+    "Drain": true,
+    "StatTypes": [],
+    "m_Flags": 0,
+    "name": "$AddImmunityToAbilityScoreDamage$f6838393-f9ef-555f-9364-1c7ac0d16e35"
+   },
+   {
+    "$type": "eaa30da70c855eb4693c6fc8590b0a57, AccomplishedSneakAttacker",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AccomplishedSneakAttacker$33cdb202-6582-5dbe-8d78-111bfa4ebfb6"
+   },
+   {
+    "$type": "c710f226e81f95242bff17f7ac9783fe, AddConcealment",
+    "CheckDistance": false,
+    "CheckWeaponRangeType": false,
+    "Concealment": "Partial",
+    "Descriptor": "Blur",
+    "DistanceGreater": {
+     "m_Value": 0.0
+    },
+    "OnlyForAttacks": false,
+    "RangeType": "Melee",
+    "m_Flags": 0,
+    "name": "$AddConcealment$458a6b22-25c7-5b90-878f-0cc4789531df"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e21b8012-f21c-5478-8794-2d79cb3402f1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "79447de2-cf51-5eed-801e-f5af41a5b8b8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "cloak-of-darkness_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

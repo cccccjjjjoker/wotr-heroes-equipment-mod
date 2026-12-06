@@ -1,0 +1,156 @@
+{
+ "AssetId": "43f51dfab5475f09bc76f4ee09fdfc18",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$997ec507-01c1-5286-b10c-06658d72ab57"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$5e6de6e5-0702-54a2-96b2-ceda4de1df59"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$fc800c9c-d90c-5535-a227-3babfbe06992"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 3,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$dac55862-2b29-58bf-8815-c3b7fb812613"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Necromancy",
+    "BonusLevel": 3,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$db7293a6-a864-5886-9563-88cf1b16f06b"
+   },
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 6,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$4044fd72-41d9-55bb-9b1d-b2a67eb6e222"
+   },
+   {
+    "$type": "0a53ee09075a237408f1347648c1e91a, AddFeatureOnApply",
+    "name": "$AddFeatureOnApply$4ef32afa-fdba-5915-864b-4f235883d7e5",
+    "m_Feature": "!bp_cf6c329e0d265021ab9052ad69a0c762"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_b8b63f8957f55a649b00c3204d12da76",
+     "!bp_6ef0fa094cc255f381cb36163c006a9e"
+    ],
+    "name": "$AddFacts$d08376ef-eea4-5e4c-9ed8-55b341196ec1"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_aac354375026524484a8edbd8fa52e7a",
+     "!bp_312e2e8f3ac35f8295a8049249ec2f03"
+    ],
+    "name": "$AddFacts$07b5a567-585d-5ef6-b4fb-3ba21ac6cfa2"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_7b6636ae7f14514b8a180ab633e4af0b",
+    "name": "$AddAbilityResources$a273ae19-ade2-53f1-a619-37af730080b9"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$935c095b-cea8-55ba-8e93-cfd1dd7d86ef"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "a356a684-b42a-5e15-9e62-a0d84c0308b3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "23ba7390-cb09-5b71-8f5d-34e574e7cebb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sandro-staff_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "_readme": "Use the 0.1.12n baked rotations. Angelic Alliance now uses an estoc donor, whose blade child rotates Y +90 degrees relative to its old greatsword donor.",
+  "LivingArtifact_AngelicAlliance": {
+    "euler": [
+      0,
+      90,
+      0
+    ]
+  },
+  "Sword_of_the_pirate_king": {
+    "euler": [
+      0,
+      180,
+      0
+    ]
+  },
+  "DragonboneStaff": {
+    "length": 2.28
+  }
+}

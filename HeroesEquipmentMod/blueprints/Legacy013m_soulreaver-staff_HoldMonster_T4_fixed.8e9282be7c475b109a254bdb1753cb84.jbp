@@ -1,0 +1,102 @@
+{
+ "AssetId": "8e9282be7c475b109a254bdb1753cb84",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$be0e981b-6832-4557-80ea-b4a54e9f770e",
+   "$SpellListComponent$b95f6dba-072f-4f05-b8e3-d30bb769add6",
+   "$AbilityEffectRunAction$0ac965c6-da14-4b6b-9829-d2f111bd0f03",
+   "$SpellListComponent$06bfacf4-7f41-4e65-af2a-7ac9b14bfc95",
+   "$SpellListComponent$a90db20d-9963-43ab-823f-01fb9fd05210",
+   "$CraftInfoComponent$c7b21d8a-26ab-4b9a-9bf1-40630340e33a"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "79c271badda1ce34a87081c375cb7994",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Medium",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": false,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": true,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "Harmful",
+  "m_Parent": null,
+  "Animation": "Point",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionPoint",
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Quicken, Extend, Heighten, Reach, CompletelyNormal, Persistent, Piercing",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "eb0e36f1de0c05347963262d56d90cf5"
+  ],
+  "name": "Legacy013m_soulreaver-staff_HoldMonster_T4_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

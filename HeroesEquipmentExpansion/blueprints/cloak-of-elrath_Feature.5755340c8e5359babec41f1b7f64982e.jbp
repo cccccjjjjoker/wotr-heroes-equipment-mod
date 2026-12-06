@@ -1,0 +1,152 @@
+{
+ "AssetId": "5755340c8e5359babec41f1b7f64982e",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$135c1a07-e97d-5662-8046-3a5c78b410af"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0a523441-a931-5028-81b9-858e232011be"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4cbe2e77-de7b-59d0-86ec-bae1ed66f345"
+   },
+   {
+    "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
+    "Type": "Fire",
+    "Value": {
+     "Property": "None",
+     "Value": 30,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "UseValueMultiplier": false,
+    "ValueMultiplier": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddDamageResistanceEnergy$a4d4986f-6dd1-5cf9-9849-2c870027ec21"
+   },
+   {
+    "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
+    "Type": "NegativeEnergy",
+    "Value": {
+     "Property": "None",
+     "Value": 30,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "UseValueMultiplier": false,
+    "ValueMultiplier": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddDamageResistanceEnergy$3c6d0d15-3a46-5aac-9d09-8647e6e04c81"
+   },
+   {
+    "$type": "b5af3e51fdb2420f8b749b3ada247333, AddSpellResistance",
+    "AddCR": false,
+    "AllSpellResistancePenaltyDoNotUse": false,
+    "Value": {
+     "Property": "None",
+     "Value": 30,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddSpellResistance$74ab3e87-129e-52e2-a747-1618d376ae12"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "867a2afb-a60a-59d0-a9d0-79d3e35fe3f0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "e1a4d0e6-7fe4-5ea0-a70c-5058466c17c8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "cloak-of-elrath_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

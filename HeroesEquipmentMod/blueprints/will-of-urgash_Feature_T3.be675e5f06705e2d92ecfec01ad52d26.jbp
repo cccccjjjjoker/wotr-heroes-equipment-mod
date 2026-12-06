@@ -1,0 +1,156 @@
+{
+ "AssetId": "be675e5f06705e2d92ecfec01ad52d26",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$7aa03433-96a5-5bde-84c4-19abcb60b467"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e3650872-baa2-5968-9f86-2c00d19e5877"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0ce7458a-a378-5c37-9cd5-57e1e06aa15a"
+   },
+   {
+    "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
+    "BonusDC": 2,
+    "Descriptor": {
+     "m_IntValue": 1
+    },
+    "ModifierDescriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellDescriptorDC$240ad3f6-a72f-5864-9a32-001ed05b2dcf"
+   },
+   {
+    "$type": "880972ba5502be24893f9a7d3eaf308e, IncreaseSpellDescriptorCasterLevel",
+    "Descriptor": {
+     "m_IntValue": 1
+    },
+    "BonusCasterLevel": 3,
+    "ModifierDescriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellDescriptorCasterLevel$83c7f1ca-92b9-5fe4-a15d-a84ac3983b4e"
+   },
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 6,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$fdae5e7d-5d26-5013-8e3a-65d0402b54c1"
+   },
+   {
+    "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
+    "CheckSpellDescriptor": true,
+    "SpellDescriptorsList": {
+     "m_IntValue": 1
+    },
+    "DiceBonuses": [
+     2
+    ],
+    "DiceValues": [],
+    "name": "$AddSpellDiceBonusTrigger$fb97f001-3323-5e85-9ff3-f3d5f687decd"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_84471e22b2445449b3998307b6a3c9d7",
+     "!bp_312e2e8f3ac35f8295a8049249ec2f03"
+    ],
+    "name": "$AddFacts$015db68a-8f66-5285-bc29-2c7ec1fc8216"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_731a18fc5e905a7ea6a6405527406cf3",
+    "name": "$AddAbilityResources$7720ca35-ee62-5d68-bae9-12f22c3a3d68"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$387739d7-6ab2-5174-ac66-7db51b34298c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "bc61ea31-e54d-5828-b354-5393a65af7cc",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "1910958e-429d-539b-9f9b-9cea4cebf3e9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "will-of-urgash_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

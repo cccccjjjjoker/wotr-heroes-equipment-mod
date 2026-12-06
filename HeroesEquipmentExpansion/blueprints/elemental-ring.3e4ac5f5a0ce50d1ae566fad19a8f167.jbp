@@ -1,0 +1,83 @@
+{
+ "AssetId": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+ "Data": {
+  "$type": "54663362c56fb114c9dc709407dcfc82, BlueprintItemEquipmentRing",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "545a8dd4-26b3-520c-b266-d1b31c793f4c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "fd999621-6cde-561f-99c9-fffeaacdc6f4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "7ac17f2b-853e-50fc-9b3d-97817b683626",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "17388f29d3d6b58499a5bb74f6802d5f",
+   "fileid": 21300000
+  },
+  "m_Cost": 172000,
+  "m_Weight": 0.05,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "RingPut",
+  "m_InventoryTakeSound": "RingTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 10,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_3fb28dbe3c4a509e9343535419cbe58c"
+  ],
+  "m_InventoryEquipSound": "RingPut",
+  "name": "elemental-ring"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

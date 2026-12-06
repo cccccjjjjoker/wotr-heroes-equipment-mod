@@ -1,0 +1,54 @@
+{
+ "AssetId": "62d6e48a11a556b187893e3f4c82085e",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "4c36aacebf153574eb39757fc3965edb, AddCondition",
+    "Condition": "Blindness",
+    "Exceptions": null,
+    "m_Flags": 0,
+    "name": "$AddCondition$759f02c1-95fd-594b-b913-cc3faf1bee2a"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "7bfe8964-d427-54de-857c-ee8e8c8f67a3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "298e4021-b97c-5469-a733-1ecabeb2df82",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "2afa0db70d874c944ae6154512f07231",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "sun-cross_sun_blind"
+ }
+}

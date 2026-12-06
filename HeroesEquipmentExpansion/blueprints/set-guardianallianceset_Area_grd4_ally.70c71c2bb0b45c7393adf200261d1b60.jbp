@@ -1,0 +1,53 @@
+{
+ "AssetId": "70c71c2bb0b45c7393adf200261d1b60",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "c5b3b6002404ca249add2943e99f366a, ContextConditionIsAlly",
+       "Not": false,
+       "name": "$ContextConditionIsAlly$f79b8ae8-eef8-55fe-b640-78426c0d1d1b"
+      }
+     ]
+    },
+    "CheckConditionEveryRound": false,
+    "m_Buff": "!bp_8ea86dfbf6665f0dafa2fa85a32093e9",
+    "name": "$AbilityAreaEffectBuff$29080b61-06ff-5638-bcd2-0b557bead86a"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Ally",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": false,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "set-guardianallianceset_Area_grd4_ally"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "AssetId": "a7e5b79f31c7564986cb8118eb8551d7",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$ChangeSpellElementalDamage$27ec1c64-9189-4636-a42d-1de88218e636"
+  ],
+  "Components": [
+   {
+    "$type": "5efc5125f635b5f4f94f04ad41f9ea26, ChangeSpellElementalDamage",
+    "name": "$ChangeSpellElementalDamage$27ec1c64-9189-4636-a42d-1de88218e636",
+    "m_Overrides": [],
+    "Element": "Electricity"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "604ef5f8-a7d6-5465-9fef-6adbaa5cebcb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "839ede96-ea51-590f-b8f2-85739747e896",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebc76c28d5c378c4d81d15cf47b111a2",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi, StayOnDeath",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "thunder-staff_eleswitch5"
+ }
+}

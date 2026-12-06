@@ -1,0 +1,132 @@
+{
+  "AssetId": "b5aa08a04f4ade64eb3cf10ed23daaee",
+  "Data": {
+    "$type": "c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [],
+    "Comment": "",
+    "m_DisplayNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_DescriptionText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_FlavorText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedDescriptionText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "f3f348ca02f20fd47bb4cdf94010928e",
+      "fileid": 21300000
+    },
+    "m_Cost": 8300,
+    "m_Weight": 0.0,
+    "m_IsNotable": false,
+    "m_ForceStackable": false,
+    "m_Destructible": false,
+    "m_ShardItem": null,
+    "m_MiscellaneousType": "None",
+    "m_InventoryPutSound": "",
+    "m_InventoryTakeSound": "",
+    "NeedSkinningForCollect": false,
+    "TrashLootTypes": [
+      "Equipment_Trickster"
+    ],
+    "CR": 7,
+    "m_Ability": null,
+    "m_ActivatableAbility": null,
+    "SpendCharges": true,
+    "Charges": 1,
+    "RestoreChargesOnRest": false,
+    "CasterLevel": 1,
+    "SpellLevel": 1,
+    "DC": 11,
+    "IsNonRemovable": false,
+    "m_EquipmentEntity": null,
+    "m_EquipmentEntityAlternatives": [],
+    "m_ForcedRampColorPresetIndex": 0,
+    "m_VisualParameters": {
+      "m_Projectiles": [],
+      "m_WeaponAnimationStyle": "None",
+      "m_SpecialAnimation": "None",
+      "m_WeaponModel": {
+        "AssetId": "63a0a0966ad9b6042a929a78a50ebab2"
+      },
+      "m_WeaponBeltModelOverride": null,
+      "m_WeaponSheathModelOverride": null,
+      "m_OverrideAttachSlots": false,
+      "m_PossibleAttachSlots": [],
+      "m_ReachFXThresholdBonus": 0.0,
+      "m_SoundSize": "None",
+      "m_SoundType": "None",
+      "m_WhooshSound": "",
+      "m_MissSoundType": "None",
+      "m_EquipSound": "",
+      "m_UnequipSound": "",
+      "m_InventoryEquipSound": "",
+      "m_InventoryPutSound": "",
+      "m_InventoryTakeSound": ""
+    },
+    "m_Type": "!bp_6ff66364e0a2c89469c2e52ebb46365e",
+    "m_Size": "Medium",
+    "m_Enchantments": [
+      "!bp_eb2faccc4c9487d43b3575d7e77ff3f5"
+    ],
+    "m_OverrideDamageDice": false,
+    "m_DamageDice": {
+      "m_Rolls": 0,
+      "m_Dice": "Zero"
+    },
+    "m_OverrideDamageType": false,
+    "m_DamageType": {
+      "Type": "Physical",
+      "Common": {
+        "Reality": 0,
+        "Alignment": 0,
+        "Precision": false
+      },
+      "Physical": {
+        "Material": 0,
+        "Form": "Slashing",
+        "Enhancement": 0,
+        "EnhancementTotal": 0
+      },
+      "Energy": "Fire"
+    },
+    "Double": false,
+    "m_SecondWeapon": null,
+    "KeepInPolymorph": false,
+    "m_OverrideShardItem": false,
+    "m_OverrideDestructible": false,
+    "m_AlwaysPrimary": false
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

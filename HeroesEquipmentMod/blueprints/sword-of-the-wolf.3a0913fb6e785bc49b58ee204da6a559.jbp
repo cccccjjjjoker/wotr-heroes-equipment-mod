@@ -1,0 +1,133 @@
+{
+ "AssetId": "3a0913fb6e785bc49b58ee204da6a559",
+ "Data": {
+  "$type": "c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "34c58583-2e6b-5232-9bc0-fdbf3b88868b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "dc4ac1f0-c405-5ba8-839c-7756b4c679b6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "16284937-697c-54b3-a4f8-a0a7e064483a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "eee715ee3c6b8884eb40ca5cd7ae9a9a",
+   "fileid": 21300000
+  },
+  "m_Cost": 900,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": false,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 16,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_VisualParameters": {
+   "m_Projectiles": [],
+   "m_WeaponAnimationStyle": "None",
+   "m_SpecialAnimation": "None",
+   "m_WeaponModel": {
+    "AssetId": "191f653b58e3c414f9483b2b6eff9e63"
+   },
+   "m_WeaponBeltModelOverride": null,
+   "m_WeaponSheathModelOverride": {
+    "AssetId": "ec09c9d7c4ad72a42bed66621bec9ff7"
+   },
+   "m_OverrideAttachSlots": false,
+   "m_PossibleAttachSlots": [],
+   "m_ReachFXThresholdBonus": 0.0,
+   "m_SoundSize": "None",
+   "m_SoundType": "None",
+   "m_WhooshSound": "",
+   "m_MissSoundType": "None",
+   "m_EquipSound": "",
+   "m_UnequipSound": "",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": ""
+  },
+  "m_Type": "!bp_d56c44bc9eb10204c8b386a02c7eed21",
+  "m_Size": "Medium",
+  "m_Enchantments": [
+   "!bp_571891200d425845b21db4f2c937cc5d"
+  ],
+  "m_OverrideDamageDice": false,
+  "m_DamageDice": {
+   "m_Rolls": 0,
+   "m_Dice": "Zero"
+  },
+  "m_OverrideDamageType": false,
+  "m_DamageType": {
+   "Type": "Physical",
+   "Common": {
+    "Reality": 0,
+    "Alignment": 0,
+    "Precision": false
+   },
+   "Physical": {
+    "Material": 0,
+    "Form": "Slashing",
+    "Enhancement": 0,
+    "EnhancementTotal": 0
+   },
+   "Energy": "Fire"
+  },
+  "Double": false,
+  "m_SecondWeapon": null,
+  "KeepInPolymorph": false,
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "m_AlwaysPrimary": false,
+  "name": "sword-of-the-wolf"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

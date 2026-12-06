@@ -1,0 +1,42 @@
+
+== ours vs StandardQuarterstaff ==
+.CR
+  StandardQuarterstaff=0
+  ours=10
+.TrashLootTypes[0]
+  StandardQuarterstaff="Equipment"
+  ours="<ABSENT>"
+.m_ForceStackable
+  StandardQuarterstaff="<ABSENT>"
+  ours=false
+.m_Icon
+  StandardQuarterstaff=null
+  ours="<ABSENT>"
+.m_Icon.fileid
+  StandardQuarterstaff="<ABSENT>"
+  ours=21300000
+.m_Icon.guid
+  StandardQuarterstaff="<ABSENT>"
+  ours="e46c7df946dc1904582fdce6c1e12078"
+.m_VisualParameters.m_WeaponModel.AssetId
+  StandardQuarterstaff="8420337c98f8d0849b6260681c4ec213"
+  ours="7276f2bb17527bb4cba18e4fafeeedce"
+diffs: 7
+
+== ours vs QuarterstaffPlus2 ==
+.CR
+  QuarterstaffPlus2=7
+  ours=10
+.TrashLootTypes[0]
+  QuarterstaffPlus2="Equipment_Trickster"
+  ours="<ABSENT>"
+.m_Icon.guid
+  QuarterstaffPlus2="d5e20754d3813ef43b6bd441865a5c4f"
+  ours="e46c7df946dc1904582fdce6c1e12078"
+.m_VisualParameters.m_WeaponModel
+  QuarterstaffPlus2=null
+  ours="<ABSENT>"
+.m_VisualParameters.m_WeaponModel.AssetId
+  QuarterstaffPlus2="<ABSENT>"
+  ours="7276f2bb17527bb4cba18e4fafeeedce"
+diffs: 5

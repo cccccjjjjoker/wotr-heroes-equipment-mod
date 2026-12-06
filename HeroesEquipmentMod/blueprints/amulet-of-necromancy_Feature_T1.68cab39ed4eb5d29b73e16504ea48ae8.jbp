@@ -1,0 +1,123 @@
+{
+ "AssetId": "68cab39ed4eb5d29b73e16504ea48ae8",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "NaturalArmorEnhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$732c9c0c-efaf-5d80-8c19-b0e1d9ff937d"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "Insight",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$167b02b2-495b-5ed4-a0c6-529045b10e9e"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "UntypedStackable",
+    "School": "Conjuration",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$8a1a31dd-558b-5bf0-b9c9-3aa05c96aac9"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Necromancy",
+    "BonusLevel": 2,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$f24dfbd0-aa5c-53fc-90d3-527b78984675"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "BypassedByMaterial": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 5,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$ae6c6739-f564-51a9-b6e8-eed49bb8c641"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_c07948c28d12578ca406713190b9196d"
+    ],
+    "name": "$AddFacts$284bc40d-03b6-5656-b9bf-fa073ac170e1"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_42e1de9ade6155caaf1bb9c4fc43c763",
+    "name": "$AddAbilityResources$ab2b9cbe-5bfc-5d23-943f-dacbd9da4bd4"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "4cb2a193-4a49-5456-92cf-e94569400f98",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "aedaf4e5-13e7-58fd-8a82-d7b7d30756fa",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "amulet-of-necromancy_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

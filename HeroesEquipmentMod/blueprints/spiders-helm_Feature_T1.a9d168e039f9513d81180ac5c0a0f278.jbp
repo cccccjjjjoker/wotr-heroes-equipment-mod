@@ -1,0 +1,147 @@
+{
+ "AssetId": "a9d168e039f9513d81180ac5c0a0f278",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$96ead99d-f6a2-5cb8-9c83-d17883bb6edb"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6ee62ba9-15bc-5fb6-a48e-f250a0a76fe6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$99432ba5-232f-580d-971e-66dfd2a300bc"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "UntypedStackable",
+    "School": "Conjuration",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$3a0028fe-3d82-5d1f-99b0-81651ff1af93"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "UntypedStackable",
+    "School": "Evocation",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$9556d4ba-71bf-5de1-b86b-a500e634f9ca"
+   },
+   {
+    "$type": "ebb7391b65152c34a9a35d2bb73abf67, Blindsense",
+    "Range": {
+     "m_Value": 60.0
+    },
+    "Blindsight": true,
+    "Exceptions": null,
+    "HasExceptions": false,
+    "m_ExceptionFacts": [],
+    "m_Flags": 0,
+    "name": "$Blindsense$e463d697-af00-5aba-923b-2b65b6d0d110"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 16
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$a8e40600-1a3f-5f22-895d-7cf2ffa69f7e"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 16
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$d7d933d5-35a0-5ba1-989f-6d7ee88c8013"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 256
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$91d5de21-3d60-537d-8654-38941edaefdb"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 256
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$694f97cd-30d3-50ab-bd73-b20546c3465c"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "Condition": "Paralyzed",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$a6d2e1fb-8540-56c0-bfac-b58d1555eb41"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9369559b-6383-599a-9ded-4543f1ae2683",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "383aac4d-4a1f-5e8b-a539-923cf2f1e1f8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "spiders-helm_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "AssetId": "a82da91a66a75d68a24308c1dc978ee7",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$91646d40-49a4-51e0-a4c0-6aa5bdeb6d8f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$9756ccfa-33e6-5dbc-b7ba-ed4f8863b7c0"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$917dce3a-65f1-5910-862f-2a9c5a6b9f49"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$01a2fe52-3bcf-5d98-af08-c37d01160457"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Dodge",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$aeb73d57-cedb-5eea-8d1b-959cc8ee9efc"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "BypassedByMaterial": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 8,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$cd6a6a36-81ee-591c-a117-13e56871c4aa"
+   },
+   {
+    "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
+    "Bonus": 50,
+    "UseContextValue": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddFortification$fd7a3540-33f6-528d-9496-524b5f7c4bf9"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "860cda91-5811-5857-9232-135a99d5a299",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "0df9b290-8765-588b-afbb-40df60243ceb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "iron-feather_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

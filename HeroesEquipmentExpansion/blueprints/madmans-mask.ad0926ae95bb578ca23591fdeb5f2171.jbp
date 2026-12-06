@@ -1,0 +1,83 @@
+{
+ "AssetId": "ad0926ae95bb578ca23591fdeb5f2171",
+ "Data": {
+  "$type": "58460a001ab14d6c84ac8f83816307e4, BlueprintItemEquipmentGlasses",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "370ff49b-5e0c-5ec3-b857-5d739cb81a2f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "a90b99ef-b55e-535c-b26a-12e45344af35",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "17da3279-03fb-5eba-95ce-257c384f4676",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "04e32e7e826f2a947abb992c3ec4d2f8",
+   "fileid": 21300000
+  },
+  "m_Cost": 98000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": false,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 0,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_3877d3dbf608b8f479ec85c853e3f7a5",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_078f33644d6f51949dc962eb0d3796ba"
+  ],
+  "m_InventoryEquipSound": "",
+  "name": "madmans-mask"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

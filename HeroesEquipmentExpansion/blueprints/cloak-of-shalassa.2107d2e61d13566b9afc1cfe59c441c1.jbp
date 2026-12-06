@@ -1,0 +1,82 @@
+{
+ "AssetId": "2107d2e61d13566b9afc1cfe59c441c1",
+ "Data": {
+  "$type": "d2b20f73f4e701d4e9e34b8b67465048, BlueprintItemEquipmentShoulders",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "bb071571-a30b-5ffd-8074-698d816da689",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "bca91ff6-6fe4-5cc6-991d-305bc0cab039",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "5ddd6ebe-d4b2-570d-8c2f-1bd10dc493a8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "11eb8583c605c8144920450524d638f9",
+   "fileid": 21300000
+  },
+  "m_Cost": 170000,
+  "m_Weight": 3.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_1d1a2ff4200e4dd088c5a37a077c9584",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CloakPut",
+  "m_InventoryTakeSound": "CloakTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 17,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_0b7044e0b3694be19b2308aadeb772d5",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 25,
+  "m_Enchantments": [
+   "!bp_6a69c9b5e6205dc684fe9a964a39ff2a"
+  ],
+  "m_InventoryEquipSound": "CloakPut",
+  "name": "cloak-of-shalassa"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

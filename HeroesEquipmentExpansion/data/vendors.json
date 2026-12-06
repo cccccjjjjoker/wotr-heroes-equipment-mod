@@ -1,0 +1,247 @@
+[
+ {
+  "table": "C2Scroll",
+  "item": "1b88ddc3bec15d7aaba769a0a52e1475",
+  "count": 1,
+  "cost": 48000,
+  "name": "crystal-eyeglass"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "52f4364ec4815c0a9526f47a76b00034",
+  "count": 1,
+  "cost": 45000,
+  "name": "sandals-of-the-prophet"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "7cc134748e885ad7b9bb9b470cd0ce79",
+  "count": 1,
+  "cost": 95000,
+  "name": "archmage-gauntlets"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "baa4177aa555582fb856163f550a53ce",
+  "count": 1,
+  "cost": 115000,
+  "name": "archmages-codex"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "0708278278fc5283928971ee9c14fe00",
+  "count": 1,
+  "cost": 145000,
+  "name": "supreme-crown-magister"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "0d72cd79f1ae564396d24b32210e8479",
+  "count": 1,
+  "cost": 150000,
+  "name": "robe-of-sar-issus"
+ },
+ {
+  "table": "C1Jorum",
+  "item": "f2330b9091d65b3ca3617fb42757016a",
+  "count": 1,
+  "cost": 24000,
+  "name": "crest-of-courage"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+  "count": 1,
+  "cost": 45000,
+  "name": "lions-shield"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "8fccbc83ee6153ad8f8e5457b8519ce9",
+  "count": 1,
+  "cost": 52000,
+  "name": "guardians-helm"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "d77190ce4f365807b32b2d7d47a7586f",
+  "count": 1,
+  "cost": 98000,
+  "name": "cloak-of-elrath"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "ab1608583aee5c0b8bb14e7b3348b0e4",
+  "count": 1,
+  "cost": 115000,
+  "name": "celestial-shield"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "5afdc7efdcb75edea1024b5e28082ec4",
+  "count": 1,
+  "cost": 155000,
+  "name": "guardians-breastplate"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "b655cc280bc25b4a814cc87589c21281",
+  "count": 1,
+  "cost": 155000,
+  "name": "sun-cross"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "8cc6cc5b493651529230a54c9fda6803",
+  "count": 1,
+  "cost": 48000,
+  "name": "amulet-of-the-jaguar"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "0e396b4029775910b7b4ba4a01c1b379",
+  "count": 1,
+  "cost": 105000,
+  "name": "legions-war-banner"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "1c9941ee972e5143bd7e7b8d21975c2c",
+  "count": 1,
+  "cost": 108000,
+  "name": "crag-hack-helmet"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "10a0ccfc65e35f0d8c9da24f83872265",
+  "count": 1,
+  "cost": 140000,
+  "name": "primal-rage-belt"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "5f02ace2b5c856219a1903322dfe6ee1",
+  "count": 1,
+  "cost": 148000,
+  "name": "gauntlets-of-the-cyclops"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "6555c82fe3e0564989a805e3d11931ba",
+  "count": 1,
+  "cost": 152000,
+  "name": "pauldrons-of-the-avenger"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "f78da19c83cb5008a0468e22a98a0591",
+  "count": 1,
+  "cost": 52000,
+  "name": "vial-of-poison"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "35f5c981fd405a7ebdc1e430b61adfef",
+  "count": 1,
+  "cost": 54000,
+  "name": "assassins-gloves"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "2c365df3bf985a1395a6402510f651ee",
+  "count": 1,
+  "cost": 88000,
+  "name": "assassins-boots"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "ded46df357375bae824336e610494300",
+  "count": 1,
+  "cost": 96000,
+  "name": "assassins-mask"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "f03fd2dc44635fec8f2ed533c39394c0",
+  "count": 1,
+  "cost": 105000,
+  "name": "unicorn-horn-bow"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "3e3f4614bcfb567ab9f1cc986c360c27",
+  "count": 1,
+  "cost": 135000,
+  "name": "ring-of-celerity"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "af8934e6efc25aeb9aca610b46ab451b",
+  "count": 1,
+  "cost": 160000,
+  "name": "dragon-eye-pendant"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "f73eaf01105b5e6996d905f12a432a54",
+  "count": 1,
+  "cost": 165000,
+  "name": "dragonscale-armor"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "2107d2e61d13566b9afc1cfe59c441c1",
+  "count": 1,
+  "cost": 170000,
+  "name": "cloak-of-shalassa"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+  "count": 1,
+  "cost": 172000,
+  "name": "elemental-ring"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "13abbafed6da5b5995ba6c244309f1be",
+  "count": 1,
+  "cost": 175000,
+  "name": "cup-of-thunder"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "88f3f0e1cd0f58ab8a806c20ae931381",
+  "count": 1,
+  "cost": 195000,
+  "name": "tear-of-asha"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "13190942d47d5162a73633699446efd5",
+  "count": 1,
+  "cost": 115000,
+  "name": "dragon-skull"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "e611992fe940566ba8121877758e6d4b",
+  "count": 1,
+  "cost": 158000,
+  "name": "tuidhanas-ashes"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "ad0926ae95bb578ca23591fdeb5f2171",
+  "count": 1,
+  "cost": 98000,
+  "name": "madmans-mask"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "fde2c403ef805606a57f23bff522950d",
+  "count": 1,
+  "cost": 96000,
+  "name": "mask-of-false-face"
+ }
+]

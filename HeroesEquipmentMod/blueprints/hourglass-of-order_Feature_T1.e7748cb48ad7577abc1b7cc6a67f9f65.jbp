@@ -1,0 +1,135 @@
+{
+ "AssetId": "e7748cb48ad7577abc1b7cc6a67f9f65",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "NaturalArmorEnhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0b4c8358-bb6c-5e0f-b0bd-5c773fe5824f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$23b44430-e2b1-579e-8693-7fc370228df4"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$5e5868ac-95ff-5267-8f32-5919cc70055f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$752dcefc-807f-5028-b218-e280f8fbd36f"
+   },
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$f13e0c45-fa23-54c3-89c8-6e980e6d4032"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "UntypedStackable",
+    "School": "Illusion",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$f60a725f-b311-50c8-bc56-07901018b448"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "BypassedByMaterial": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 10,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$237b1b31-622a-5a7d-8dd6-1e7bc01cace6"
+   },
+   {
+    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
+    "m_Overrides": [],
+    "m_Buff": "!bp_f189cd8aa26452469b18f824ce02f92b",
+    "name": "$AuraFeatureComponent$6cdd6184-589f-5eca-9b2b-191e8a294417"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "ab72853f-1d80-5182-a939-c234e3649e6f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f78d7b38-5976-5e55-9b9d-6d1109fc45f8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "hourglass-of-order_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

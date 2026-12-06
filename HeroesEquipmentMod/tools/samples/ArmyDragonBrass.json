@@ -1,0 +1,407 @@
+{
+  "AssetId": "cdab29401e6540a69e06591583ecd2b3",
+  "Data": {
+    "$type": "fa4fa7e4548127a47a2846c91b051065, BlueprintUnit",
+    "PrototypeLink": "f59db197439759f4593e633a9e23b5f8",
+    "m_Overrides": [
+      "Alignment",
+      "Prefab",
+      "Body.m_PrimaryHand",
+      "Body.m_PrimaryHandAlternative1",
+      "Strength",
+      "Constitution",
+      "$Experience$b2c26f19-83e2-4278-8a8d-55678f8fef16",
+      "Dexterity",
+      "MaxHP",
+      "m_AddFacts",
+      "$ArmyUnitComponent$2074230a-c9a9-400a-aee7-9704e646586c",
+      "LocalizedName",
+      "m_Brain",
+      "m_Portrait",
+      "Speed",
+      "Comment",
+      "Size",
+      "Intelligence",
+      "Wisdom",
+      "Charisma",
+      "$AddStatBonus$88b7da2a-d8af-4f2d-a899-75094b7afb3f",
+      "$AddStatBonus$575838f1-5157-4a64-954d-bddd5c7ad42d",
+      "$AddStatBonus$74433f56-9ac2-4654-97e5-015aecff6c01",
+      "$AddAbilityToCharacterComponent$6656c81b-b214-4daf-bc9b-19a6fead5b16(Clone)",
+      "$AddAbilityToCharacterComponent$7bd2a9e1-85d2-44fe-8c2a-8f24e6620cf5",
+      "$Experience$848979cc-0262-4fde-8260-9191ff454afc(Clone)",
+      "$ArmyUnitSpellPower$b751f40c-85b6-4a31-813f-54bd48d43fe4"
+    ],
+    "Components": [
+      {
+        "$type": "57d082ff17a04a43afc9821dbc0e8c8e, ArmyUnitComponent",
+        "m_Flags": 0,
+        "name": "$ArmyUnitComponent$2074230a-c9a9-400a-aee7-9704e646586c",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Icon": {
+          "guid": "f740f40cb1caced4f9a8382f34dba7bd",
+          "fileid": 21300000
+        },
+        "Description": {
+          "m_Key": "",
+          "m_OwnerString": "",
+          "m_OwnerPropertyPath": "",
+          "m_JsonPath": "",
+          "Shared": {
+            "assetguid": "ed77a5eb70b347c4cb91e2b3bed94527",
+            "stringkey": "41abcbab-c652-460e-aae6-c813d346f9f3"
+          }
+        },
+        "IsHaveMorale": true,
+        "StartMorale": 0,
+        "MaxExtraActions": 1,
+        "RecruitmentPrice": {
+          "m_Finances": 0,
+          "m_Materials": 0,
+          "m_Favors": 65
+        },
+        "SupportPrice": {
+          "m_Finances": 0,
+          "m_Materials": 0,
+          "m_Favors": 0
+        },
+        "MercenariesBaseGrowths": 2,
+        "Properties": "Large, Flying, GrandTier, SpecialPurpose, Mythic",
+        "Tier": 8
+      },
+      {
+        "$type": "81d1333a815e48c4baf215e1b7adf8d6, AddClassLevels",
+        "m_Flags": 0,
+        "name": "$AddClassLevels$ccf8a9a2-81d3-4d3a-94b2-1848cc4585a4",
+        "PrototypeLink": {
+          "guid": "f59db197439759f4593e633a9e23b5f8",
+          "name": "$AddClassLevels$ccf8a9a2-81d3-4d3a-94b2-1848cc4585a4"
+        },
+        "m_Overrides": [
+          "Skills",
+          "Selections"
+        ],
+        "m_CharacterClass": "!bp_01a754e7c1b7c5946ba895a5ff0faffc",
+        "m_Archetypes": [],
+        "Levels": 14,
+        "RaceStat": "Constitution",
+        "LevelsStat": "Unknown",
+        "Skills": [
+          "SkillPerception",
+          "SkillStealth",
+          "SkillKnowledgeArcana",
+          "SkillAthletics",
+          "SkillPersuasion"
+        ],
+        "m_SelectSpells": [],
+        "m_MemorizeSpells": [],
+        "Selections": [
+          {
+            "IsParametrizedFeature": false,
+            "IsFeatureSelectMythicSpellbook": false,
+            "m_Selection": "!bp_247a4068296e8be42890143f451b4b45",
+            "m_Features": [
+              "!bp_1e1f627d26ad36f43bbd26cc2bf8ac7e",
+              "!bp_9972f33f977fc724c838e59641b2fca5",
+              "!bp_797f25d709f559546b29e7bcb181cc74",
+              "!bp_d09b20029e9abfe4480b356c92095623",
+              "!bp_f4201c85a991369408740c6888362e20",
+              "!bp_4e219f5894ad0ea4daa0699e28c37b1d"
+            ],
+            "m_ParametrizedFeature": null,
+            "m_ParamObject": null,
+            "ParamSpellSchool": "None",
+            "ParamWeaponCategory": "UnarmedStrike",
+            "Stat": "Unknown",
+            "m_FeatureSelectMythicSpellbook": null,
+            "m_Spellbook": null
+          },
+          {
+            "IsParametrizedFeature": true,
+            "IsFeatureSelectMythicSpellbook": false,
+            "m_Selection": "!bp_247a4068296e8be42890143f451b4b45",
+            "m_Features": [
+              "!bp_1e1f627d26ad36f43bbd26cc2bf8ac7e"
+            ],
+            "m_ParametrizedFeature": "!bp_1e1f627d26ad36f43bbd26cc2bf8ac7e",
+            "m_ParamObject": null,
+            "ParamSpellSchool": "None",
+            "ParamWeaponCategory": "Bite",
+            "Stat": "Unknown",
+            "m_FeatureSelectMythicSpellbook": null,
+            "m_Spellbook": null
+          },
+          {
+            "IsParametrizedFeature": true,
+            "IsFeatureSelectMythicSpellbook": false,
+            "m_Selection": "!bp_247a4068296e8be42890143f451b4b45",
+            "m_Features": [
+              "!bp_1e1f627d26ad36f43bbd26cc2bf8ac7e"
+            ],
+            "m_ParametrizedFeature": "!bp_f4201c85a991369408740c6888362e20",
+            "m_ParamObject": null,
+            "ParamSpellSchool": "None",
+            "ParamWeaponCategory": "Bite",
+            "Stat": "Unknown",
+            "m_FeatureSelectMythicSpellbook": null,
+            "m_Spellbook": null
+          }
+        ],
+        "DoNotApplyAutomatically": false
+      },
+      {
+        "$type": "aea59f4a6ffae1e45a67d731f3f7908f, AddLoot",
+        "m_Flags": 0,
+        "name": "$AddLoot$1110e327-ed8f-4c5f-bf49-e16124c294f2",
+        "PrototypeLink": {
+          "guid": "f59db197439759f4593e633a9e23b5f8",
+          "name": "$AddLoot$1110e327-ed8f-4c5f-bf49-e16124c294f2"
+        },
+        "m_Overrides": [],
+        "m_Loot": "!bp_5bdab30ca718db543b06788a719ff859"
+      },
+      {
+        "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+        "m_Flags": 0,
+        "name": "$AddStatBonus$88b7da2a-d8af-4f2d-a899-75094b7afb3f",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Descriptor": "None",
+        "Stat": "AdditionalDamage",
+        "Value": -8,
+        "ScaleByBasicAttackBonus": false
+      },
+      {
+        "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+        "m_Flags": 0,
+        "name": "$AddStatBonus$575838f1-5157-4a64-954d-bddd5c7ad42d",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Descriptor": "None",
+        "Stat": "AC",
+        "Value": -8,
+        "ScaleByBasicAttackBonus": false
+      },
+      {
+        "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+        "m_Flags": 0,
+        "name": "$AddStatBonus$74433f56-9ac2-4654-97e5-015aecff6c01",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Descriptor": "None",
+        "Stat": "HitPoints",
+        "Value": -30,
+        "ScaleByBasicAttackBonus": false
+      },
+      {
+        "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+        "m_Flags": 0,
+        "name": "$AddFacts$6da577cc-623d-4358-88a7-13af56a20876",
+        "PrototypeLink": {
+          "guid": "f59db197439759f4593e633a9e23b5f8",
+          "name": "$AddFacts$6da577cc-623d-4358-88a7-13af56a20876"
+        },
+        "m_Overrides": [],
+        "m_Facts": [
+          "!bp_9c57e9674b4a4a2b9920f9fec47f7e6a"
+        ],
+        "Dummy": null,
+        "CasterLevel": 0,
+        "DoNotRestoreMissingFacts": false,
+        "HasDifficultyRequirements": false,
+        "InvertDifficultyRequirements": false,
+        "MinDifficulty": "Story"
+      },
+      {
+        "$type": "79e61fa5949b42d38ccfe516cf753d70, ArmyUnitSpellPower",
+        "m_Flags": 0,
+        "name": "$ArmyUnitSpellPower$b751f40c-85b6-4a31-813f-54bd48d43fe4",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_SpellPower": 14
+      }
+    ],
+    "Comment": "placeholder",
+    "m_AllowNonContextActions": false,
+    "m_DisplayName": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_DescriptionShort": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": null,
+    "m_Type": "!bp_b012216cc6867354fb088d0c36968ea3",
+    "LocalizedName": {
+      "assetguid": "097e7366d02848c4cbf760985b015718",
+      "stringkey": "aedbe3a8-dcd8-4a50-acfc-f1eeb80cc1cc"
+    },
+    "Gender": "Male",
+    "Size": "Huge",
+    "IsLeftHanded": false,
+    "Color": {
+      "r": 0.15,
+      "g": 0.15,
+      "b": 0.15,
+      "a": 1.0
+    },
+    "m_Race": null,
+    "Alignment": "ChaoticGood",
+    "m_Portrait": "!bp_0e62c5bd6a564e0aabb69d0dccabb0ad",
+    "Prefab": {
+      "AssetId": "165e98892fab7454197a5b664c92ec87"
+    },
+    "m_CustomizationPreset": null,
+    "Visual": {
+      "BloodType": "Common",
+      "FootprintType": "Humanoid",
+      "FootprintScale": 1.0,
+      "ArmorFx": null,
+      "BloodPuddleFx": null,
+      "DismemberFx": null,
+      "RipLimbsApartFx": null,
+      "IsNotUseDismember": false,
+      "m_Barks": "!bp_3c0924a80e504f04c94de6ec2a28f9aa",
+      "ReachFXThresholdBonus": 0.0,
+      "DefaultArmorSoundType": "Flesh",
+      "FootstepSoundSizeType": "BootMedium",
+      "FootSoundType": "HardPaw",
+      "FootSoundSize": "Huge",
+      "BodySoundType": "Flesh",
+      "BodySoundSize": "Huge",
+      "FoleySoundPrefix": "",
+      "NoFinishingBlow": false,
+      "ImportanceOverride": 0,
+      "SilentCaster": true
+    },
+    "m_Faction": "!bp_0f539babafb47fe4586b719d02aff7c4",
+    "FactionOverrides": {
+      "m_AttackFactionsToAdd": [],
+      "m_AttackFactionsToRemove": []
+    },
+    "m_StartingInventory": [],
+    "m_Brain": "!bp_0dae6cc84c6fe264482d9425cab8f0a5",
+    "AlternativeBrains": [],
+    "Body": {
+      "DisableHands": true,
+      "m_EmptyHandWeapon": null,
+      "m_PrimaryHand": null,
+      "m_SecondaryHand": null,
+      "m_PrimaryHandAlternative1": null,
+      "m_SecondaryHandAlternative1": null,
+      "m_PrimaryHandAlternative2": null,
+      "m_SecondaryHandAlternative2": null,
+      "m_PrimaryHandAlternative3": null,
+      "m_SecondaryHandAlternative3": null,
+      "ActiveHandSet": 0,
+      "m_AdditionalLimbs": [
+        "!bp_9c20ebc9f7b701743944b1c76d4bf598",
+        "!bp_96cb163919afd3445a4b863c677f95a1",
+        "!bp_96cb163919afd3445a4b863c677f95a1"
+      ],
+      "m_AdditionalSecondaryLimbs": [
+        "!bp_06c210c77c30a36478cb8dbf225fb364",
+        "!bp_06c210c77c30a36478cb8dbf225fb364",
+        "!bp_ae822725634c6f0418b8c48bd29df255"
+      ],
+      "m_Armor": null,
+      "m_Shirt": null,
+      "m_Belt": null,
+      "m_Head": null,
+      "m_Glasses": null,
+      "m_Feet": null,
+      "m_Gloves": null,
+      "m_Neck": null,
+      "m_Ring1": null,
+      "m_Ring2": null,
+      "m_Wrist": null,
+      "m_Shoulders": null,
+      "m_QuickSlots": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "Strength": 23,
+    "Dexterity": 20,
+    "Constitution": 25,
+    "Intelligence": 20,
+    "Wisdom": 17,
+    "Charisma": 18,
+    "Speed": {
+      "m_Value": 50.0
+    },
+    "BaseAttackBonus": 0,
+    "Skills": {
+      "Acrobatics": 0,
+      "Physique": 0,
+      "Diplomacy": 0,
+      "Thievery": 0,
+      "LoreNature": 0,
+      "Perception": 0,
+      "Stealth": 0,
+      "UseMagicDevice": 0,
+      "LoreReligion": 0,
+      "KnowledgeWorld": 0,
+      "KnowledgeArcana": 0
+    },
+    "MaxHP": 0,
+    "m_AdditionalTemplates": [],
+    "m_AddFacts": [
+      "!bp_b097d4285f7d44d469dcac0f2fc4b350",
+      "!bp_62972c22d74bfcb49b7cd2ba20378e74",
+      "!bp_c263f44f72df009489409af122b5eefc",
+      "!bp_4b152a7bc5bab5042b437b955fea46cd",
+      "!bp_11ac3433adfa74642a93111624376070",
+      "!bp_b8bbe8f713da9ad44a899aa551ca6b5b",
+      "!bp_d1bcfe5506df4afa8596ba2db2d3dc35",
+      "!bp_caca49854ab84bae995e73c849294ff6",
+      "!bp_98604e25732c4e74b925990bf5ff0b3d",
+      "!bp_65c289f08343f5349b6dafbc0240d6ef",
+      "!bp_9987b45e0333438cb674406392b58a12",
+      "!bp_455ac88e22f55804ab87c2467deff1d6",
+      "!bp_f3656249faba4a989bb4d868a8c0baa8",
+      "!bp_1a6ab865efd24643a5dab7aadb59ec81",
+      "!bp_9f79b4c36e8644619f5c551166cbb246"
+    ],
+    "IsCheater": false,
+    "IsFake": false,
+    "m_PS4ChunkId": "Chapter6",
+    "m_HasAssignedChunkId": true
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

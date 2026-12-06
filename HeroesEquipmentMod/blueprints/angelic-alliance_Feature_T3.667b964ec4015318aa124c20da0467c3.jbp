@@ -1,0 +1,198 @@
+{
+ "AssetId": "667b964ec4015318aa124c20da0467c3",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$69b9ee91-5ea0-541c-b31b-de9241fde5bb"
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$10668ce4-ae88-5e99-b7bd-c5cb3e023d7a",
+    "WaitForAttackResolve": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "CheckWeaponBlueprint": true,
+    "m_WeaponBlueprint": "!bp_39f6414c886c57c48c249f3746da0055",
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "ReduceHPToZero": false,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "ActionsOnInitiator": false,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "2dcc60a5b076f0047b982e9d4c04b226, ContextActionOnRandomTargetsAround",
+       "name": "$ContextActionOnRandomTargetsAround$93c7c23a-7299-5270-80bc-eeca64ebb558",
+       "OnEnemies": true,
+       "NumberOfTargets": 2,
+       "Radius": {
+        "m_Value": 10.0
+       },
+       "Actions": {
+        "Actions": [
+         {
+          "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+          "name": "$ContextActionDealDamage$d4c3ae0f-5716-53ad-969a-06b9a48c3088",
+          "m_Type": "Damage",
+          "DamageType": {
+           "Type": "Energy",
+           "Common": {
+            "Reality": 0,
+            "Alignment": 0,
+            "Precision": false
+           },
+           "Physical": {
+            "Material": 0,
+            "Form": "Slashing",
+            "Enhancement": 0,
+            "EnhancementTotal": 0
+           },
+           "Energy": "Holy"
+          },
+          "Drain": false,
+          "AbilityType": "Unknown",
+          "EnergyDrainType": "Temporary",
+          "Duration": {},
+          "ReadPreRolledFromSharedValue": false,
+          "PreRolledSharedValue": "Damage",
+          "Value": {
+           "DiceType": "D6",
+           "DiceCountValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 2,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           },
+           "BonusValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           }
+          },
+          "Half": false,
+          "DisableSneakDamage": false,
+          "AlreadyHalved": false,
+          "IsAoE": false,
+          "HalfIfSaved": false,
+          "IgnoreCritical": true,
+          "IgnoreUnitModifiers": false
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
+    "m_Overrides": [],
+    "m_Buff": "!bp_2da8c35865f55574af5a12592703a9c7",
+    "name": "$AuraFeatureComponent$0a9dc540-f7ef-50dc-abfe-88894eb8092a"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_2e51e95100125b74a76dafac127bf456",
+     "!bp_b73d64beed645e0b8a3ae7371bd5058d"
+    ],
+    "name": "$AddFacts$c877bf5d-7fec-5ee5-9fb6-02b8e134ac70"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_cfe567739f5e5ef898b54d540e0765e6",
+    "name": "$AddAbilityResources$d35a64bb-3e33-5d3a-b836-5f6084b6dff4"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_4506a8cb45fe539cadfe01e8dd14f5e8",
+    "name": "$AddAbilityResources$b940ad83-cb8d-56c9-81b0-2d0604826702"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "2fbbe12e-ec55-5c0c-8616-b7cb10de2cd0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "912d6b0f-046a-590f-ae86-64ca64d63659",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "angelic-alliance_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

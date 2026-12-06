@@ -1,0 +1,163 @@
+{
+ "AssetId": "b457fea7529255e7b2e5e0aa555ae657",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$AbilityEffectRunAction$0d9390a6-a13e-42e5-9f9e-876d0f6538cf",
+   "$AbilityResourceLogic$573d0274-ce73-42b6-bfaa-69ec01ecd972"
+  ],
+  "Components": [
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AbilityResourceLogic$69298c65-72d8-5236-a548-d295751dec8e"
+   },
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "SavingThrowType": "Unknown",
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$ContextActionApplyBuff$1f7ac12d-e2a6-5afd-813c-739d06ca6bd7",
+       "m_Buff": "!bp_329e12d52d58561a8c51dc81e7c65407",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "Minutes",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 5,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "m_IsExtendable": false
+       },
+       "DurationSeconds": 0.0,
+       "IsFromSpell": false,
+       "IsNotDispelable": true,
+       "ToCaster": true,
+       "AsChild": false,
+       "SameDuration": false
+      }
+     ]
+    },
+    "name": "$AbilityEffectRunAction$aba5a725-fc23-5ea4-8d03-c831f9dcef2c"
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "name": "$HideDCFromTooltip$9df7229c-4721-590d-a4a9-1df08c1c116b"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "bd80d6e3-e6ea-59a9-97b1-ec78cd1d57a2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "af0e17dc-3fa5-5862-9288-c6cbfa9db925",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "5895704fc09cae446b64117e3c52e06b",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "Type": "Supernatural",
+  "Range": "Personal",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": false,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Omni",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionOmni",
+  "m_TargetMapObjects": false,
+  "ActionType": "Swift",
+  "AvailableMetamagic": "Heighten",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "352469f228a3b1f4cb269c7ab0409b8e"
+  ],
+  "name": "dynasty-staff_OverchargeAbil_T4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

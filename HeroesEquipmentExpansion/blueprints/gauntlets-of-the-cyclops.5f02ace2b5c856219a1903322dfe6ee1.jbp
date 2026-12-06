@@ -1,0 +1,82 @@
+{
+ "AssetId": "5f02ace2b5c856219a1903322dfe6ee1",
+ "Data": {
+  "$type": "ef955c4834e9e224b98936726b7348a8, BlueprintItemEquipmentGloves",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "fe565b60-7d18-5b36-bd81-bb421218d2c1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "ad04aa59-94be-5736-85a6-8f6e0c3324db",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "c658e095-0de2-593a-82cc-3b43453a0aff",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d53dc15b6dc73e1469b66991b68ee4f4",
+   "fileid": 21300000
+  },
+  "m_Cost": 148000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_8aa99f8c38c34c4d9d93ed8c05a91c1e",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CommonPut",
+  "m_InventoryTakeSound": "CommonTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 13,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_6c64d8a3503948cf83c0c050e825b87a",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_d335966541ad574284130f23769dd16c"
+  ],
+  "m_InventoryEquipSound": "CommonPut",
+  "name": "gauntlets-of-the-cyclops"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

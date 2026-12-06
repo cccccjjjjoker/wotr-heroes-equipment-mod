@@ -1,0 +1,209 @@
+
+== StaffOfFireballItem -> StaffOfFireballItem ==Weapons/Items/UniquePF2/StaffOfFireballItem.jbp
+name=None type=BlueprintItemWeapon
+  $type = c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon
+  CR = 0
+  CasterLevel = 8
+  Charges = 3
+  Comment = 
+  DC = 16
+  Double = False
+  IsNonRemovable = False
+  KeepInPolymorph = False
+  NeedSkinningForCollect = False
+  PrototypeLink = 
+  RestoreChargesOnRest = True
+  SpellLevel = 3
+  SpendCharges = True
+  m_Ability = !bp_2d81362af43aeac4387a3d4fced489c3
+  m_AlwaysPrimary = False
+  m_Cost = 18500
+  m_Destructible = False
+  m_Enchantments = ['!bp_d42fc23b92c640846ac137dc26e000d4', '!bp_30f90becaaac51f41bf56641966c4121']
+  m_ForceStackable = False
+  m_ForcedRampColorPresetIndex = 0
+  m_InventoryPutSound = 
+  m_InventoryTakeSound = 
+  m_IsNotable = False
+  m_MiscellaneousType = None
+  m_OverrideDamageDice = False
+  m_OverrideDamageType = False
+  m_OverrideDestructible = False
+  m_OverrideShardItem = False
+  m_Size = Medium
+  m_Type = !bp_629736dabac7f9f4a819dc854eaed2d6
+  m_Weight = 0.0
+
+  == StaffOfFireballItem → enchant -> d42fc23b92c640846ac137dc26e000d4 ==Weapons/Enchantments/Enhancement1.jbp
+  name=None type=BlueprintWeaponEnchantment
+    $type = ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment
+    Comment = 
+    m_AllowNonContextActions = False
+    m_EnchantmentCost = 1
+    m_IdentifyDC = 2
+    m_Overrides = ['$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42']
+    comp WeaponEnhancementBonus:
+      EnhancementBonus = 1
+      Stack = false
+
+  == StaffOfFireballItem → enchant -> 30f90becaaac51f41bf56641966c4121 ==Weapons/Enchantments/Flaming.jbp
+  name=None type=BlueprintWeaponEnchantment
+    $type = ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment
+    Comment = 
+    m_AllowNonContextActions = False
+    m_EnchantmentCost = 1
+    m_IdentifyDC = 5
+    m_Overrides = ['$WeaponEnergyDamageDice$077d2129-bb6a-4092-ae10-554f046d1f4f']
+    comp WeaponEnergyDamageDice:
+      Element = "Fire"
+      EnergyDamageDice = {"m_Rolls": 1, "m_Dice": "D6"}
+      m_Flags = 0
+
+  == StaffOfFireballItem → m_Ability -> 2d81362af43aeac4387a3d4fced489c3 ==Spells/Level3/Fireball.jbp
+  name=None type=BlueprintAbility
+    $type = da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility
+    ActionBarAutoFillIgnored = False
+    ActionType = Standard
+    Animation = Directional
+    AnimationStyle = CastActionDirectional
+    CanTargetEnemies = True
+    CanTargetFriends = True
+    CanTargetPoint = True
+    CanTargetSelf = True
+    Comment = 
+    DisableLog = False
+    EffectOnAlly = None
+    EffectOnEnemy = Harmful
+    HasFastAnimation = False
+    Hidden = False
+    IgnoreMinimalRangeLimit = False
+    IgnoreSpellResistanceForAlly = False
+    MinimalTransitionOut = 0.0
+    NeedEquipWeapons = False
+    NotOffensive = False
+    OnlyForAllyCaster = False
+    PrototypeLink = 
+    Range = Long
+    ResourceAssetIds = ['bc3759a5cecc41a4ca47ed87b676c847', '2c17c9fd2d8a2314cb1efe869dba4b4a', '85c681ca38c69834a96c3255c99a152c', '85c681ca38c69834a96c3255c99a152c']
+    ShouldTurnToTarget = True
+    ShowNameForVariant = False
+    SpellResistance = True
+    Type = Spell
+    UseCurrentWeaponAsReasonItem = False
+    m_AllowNonContextActions = False
+    m_AutoUseIsForbidden = False
+    m_IsFullRoundAction = False
+    m_Overrides = ['$SpellComponent$fc5e40aa-bd42-4d50-8d40-aabdb71b361a', '$SpellListComponent$7795b947-ad90-4997-9c86-99086c1e3126', '$AbilityDeliverProjectile$049a7080-601d-4c6c-9cbd-3d19458b1cb6', '$AbilityEffectRunAction$3493f694-44e6-43e4-b22d-0805f4d922b7']
+    m_TargetMapObjects = False
+    comp SpellComponent:
+      School = "Evocation"
+      m_Flags = 0
+    comp SpellListComponent:
+      SpellLevel = 3
+      m_Flags = 0
+      m_SpellList = "!bp_ba0401fdeb4062f40a7aa95b6f07fe89"
+    comp AbilityDeliverProjectile:
+      AttackRollBonusStat = "Unknown"
+      DelayBetweenProjectiles = 0.0
+      IsHandOfTheApprentice = false
+      MaxProjectilesCountRank = "Default"
+      NeedAttackRoll = false
+      ReplaceAttackRollBonusStat = false
+      Type = "Simple"
+      UseCastPositionInsteadCasterPosition = false
+      UseMaxProjectilesCount = false
+      m_ControlledProjectileHolderBuff = null
+      m_Flags = 0
+      m_Length = {"m_Value": 0.0}
+      m_LineWidth = {"m_Value": 5.0}
+      m_Projectiles = ["!bp_8927afa172e0fc54484a29fa0c4c40c4"]
+      m_Weapon = null
+    comp AbilityEffectRunAction:
+      Actions = {"Actions": [{"$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage", "name": "$ContextActionDealDamage$69a81185-5482-4c7b-85c5-8a25d6e00cb0", "m_
+      SavingThrowType = "Reflex"
+      m_Flags = 0
+    comp AbilityTargetsAround:
+      m_Condition = {"Operation": "And", "Conditions": []}
+      m_Flags = 0
+      m_IncludeDead = false
+      m_Radius = {"m_Value": 20.0}
+      m_SpreadSpeed = {"m_Value": 25.0}
+      m_TargetType = "Any"
+    comp ContextRankConfig:
+      Archetype = null
+      m_AdditionalArchetypes = []
+      m_AffectedByIntensifiedMetamagic = true
+      m_BaseValueType = "CasterLevel"
+      m_Buff = null
+      m_BuffRankMultiplier = 1
+      m_Class = []
+      m_CustomProgression = []
+      m_CustomProperty = null
+      m_CustomPropertyList = []
+      m_DisableRankBonus = false
+      m_ExceptClasses = false
+      m_Feature = null
+      m_FeatureList = []
+      m_Flags = 0
+      m_ItemsTypes = []
+      m_Max = 10
+      m_Min = 0
+      m_OnlyForItemTypes = false
+      m_OnlyFromItems = false
+      m_Progression = "AsIs"
+      m_SpecificModifier = "None"
+      m_StartLevel = 0
+      m_Stat = "Unknown"
+      m_StepLevel = 0
+      m_Type = "Default"
+      m_UseMax = true
+      m_UseMin = false
+      useArmorBaseAc = false
+      useArmorBonusAc = false
+      useArmorFocusAc = false
+      useShieldBonusAc = false
+      useShieldFocusAc = false
+      userShieldBaseAc = false
+    comp SpellDescriptorComponent:
+      Descriptor = {"m_IntValue": 1}
+      m_Flags = 0
+    comp SpellListComponent:
+      SpellLevel = 3
+      m_Flags = 0
+      m_SpellList = "!bp_d8f30625d1b1f9d41a24446cbf7ac52e"
+    comp SpellListComponent:
+      SpellLevel = 3
+      m_Flags = 0
+      m_SpellList = "!bp_4d72e1e7bd6bc4f4caaea7aa43a14639"
+    comp SpellListComponent:
+      SpellLevel = 3
+      m_Flags = 0
+      m_SpellList = "!bp_98c05aeff6e3d384f8aec6d584973642"
+    comp SpellListComponent:
+      SpellLevel = 3
+      m_Flags = 0
+      m_SpellList = "!bp_659fbc54fc519b44dacacc78e7d46dec"
+    comp RecommendationNoFeatFromGroup:
+      GoodIfNoFeature = false
+      m_Features = ["!bp_9aef64b53406f114cb43f898a3aec01e"]
+      m_FeaturesExlude = []
+      m_Flags = 0
+    comp RecommendationNoFeatFromGroup:
+      GoodIfNoFeature = false
+      m_Features = ["!bp_67e85f52b1f020847aaa738d8999d4cd"]
+      m_FeaturesExlude = []
+      m_Flags = 0
+    comp SpellListComponent:
+      SpellLevel = 3
+      m_Flags = 0
+      m_SpellList = "!bp_78721d556676f264da947bfe263b1da0"
+    comp CraftInfoComponent:
+      AOEType = "AOE"
+      SavingThrow = "Reflex"
+      SpellType = "Damage"
+      m_Flags = 0
+    comp RecommendationNoFeatFromGroup:
+      GoodIfNoFeature = false
+      m_Features = ["!bp_3b68909df737cd4458509d7f3a9c3706"]
+      m_FeaturesExlude = []
+      m_Flags = 0

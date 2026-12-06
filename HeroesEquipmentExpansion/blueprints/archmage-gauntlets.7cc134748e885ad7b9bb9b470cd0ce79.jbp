@@ -1,0 +1,78 @@
+{
+ "AssetId": "7cc134748e885ad7b9bb9b470cd0ce79",
+ "Data": {
+  "$type": "ef955c4834e9e224b98936726b7348a8, BlueprintItemEquipmentGloves",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "bc8f7dc0-7cc1-57e2-9045-df11ab033c14",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "1ddef268-c010-5f23-a516-2975bfeb8831",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "b8b7f543-8c2e-5242-87db-a1967274b8e8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "5879b1417bee02846ab291437315be7e",
+   "fileid": 21300000
+  },
+  "m_Cost": 95000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_8aa99f8c38c34c4d9d93ed8c05a91c1e",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CommonPut",
+  "m_InventoryTakeSound": "CommonTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 13,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_2f4ae7e310f104b46bc55a50126eced6",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_08cac2f370895feab217c3392cf66c7a"
+  ],
+  "m_InventoryEquipSound": "CommonPut",
+  "name": "archmage-gauntlets"
+ }
+}

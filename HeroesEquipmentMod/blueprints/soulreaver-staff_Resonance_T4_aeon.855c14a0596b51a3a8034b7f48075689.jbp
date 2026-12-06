@@ -1,0 +1,198 @@
+{
+ "AssetId": "855c14a0596b51a3a8034b7f48075689",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$SpellComponent$0540dac2-bd93-4a28-bf73-689e4275359b",
+   "$AbilityEffectRunAction$7454da6d-2aaa-4e27-9060-d46a341b9b3f",
+   "$ContextRankConfig$0f42d5aa-c8f8-4acb-8eba-0b131be2730c",
+   "$AbilityAoERadius$87c5051b-3986-4af3-a56b-4019c8974127"
+  ],
+  "Components": [
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "name": "$SpellComponent$0540dac2-bd93-4a28-bf73-689e4275359b",
+    "m_Overrides": [],
+    "School": "Abjuration"
+   },
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "name": "$AbilityEffectRunAction$7454da6d-2aaa-4e27-9060-d46a341b9b3f",
+    "m_Overrides": [],
+    "SavingThrowType": "Unknown",
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "4e5ac5e97bccb29429a528734d2051b2, ContextActionSpawnAreaEffect",
+       "name": "$ContextActionSpawnAreaEffect$09dc6f70-fc29-4c39-8981-fe4bb686d92e",
+       "m_AreaEffect": "!bp_1ff4dfed4f7eb504fa0447e93d1bcf64",
+       "DurationValue": {
+        "Rate": "Rounds",
+        "DiceType": "One",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 1,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "ValueType": "Rank",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null
+        },
+        "m_IsExtendable": true
+       },
+       "OnUnit": false
+      }
+     ]
+    }
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "name": "$ContextRankConfig$0f42d5aa-c8f8-4acb-8eba-0b131be2730c",
+    "m_Overrides": [],
+    "m_Type": "Default",
+    "m_BaseValueType": "CasterLevel",
+    "m_Feature": null,
+    "m_FeatureList": [],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_Progression": "DivStep",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 10,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "Archetype": null,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": []
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "name": "$SpellListComponent$ab80af8a-e69d-44d9-adbf-ae31067086ad",
+    "m_Overrides": [],
+    "m_SpellList": "!bp_ca8c6024bd2519f4b97162a3ad286920",
+    "SpellLevel": 6
+   },
+   {
+    "$type": "fa574c23be7d14340a5689037b088534, AbilityAoERadius",
+    "name": "$AbilityAoERadius$87c5051b-3986-4af3-a56b-4019c8974127",
+    "m_Overrides": [],
+    "m_Radius": {
+     "m_Value": 20.0
+    },
+    "m_TargetType": "Any",
+    "m_CanBeUsedInTacticalCombat": false,
+    "m_DiameterInCells": 0
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_ab0f9d398d8f52a1a1b6e70cd68de49d",
+    "name": "$AbilityResourceLogic$73eb38a6-1808-59f8-9e55-03e864472f9b"
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "name": "$HideDCFromTooltip$fa35d0a5-1409-5082-aeda-7e40a4ff236c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9e5c3913-2339-59c6-a6e8-0b2650714e5e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ea5bd1bf-6595-5775-a696-ff2d7a3f3ed7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "9831770492e404f45995f17ff5b7f717",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "Type": "Spell",
+  "Range": "Personal",
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": false,
+  "CanTargetSelf": true,
+  "SpellResistance": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Omni",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionOmni",
+  "m_TargetMapObjects": false,
+  "ActionType": "Free",
+  "AvailableMetamagic": "Quicken, Extend, Heighten, CompletelyNormal, Selective",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [],
+  "name": "soulreaver-staff_Resonance_T4_aeon"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "AssetId": "6c962856a07754a49ba925a580d6a80d",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 4,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$1d531be4-520d-5e7c-8123-2c2846302e2f"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_4c5b8d1fc9a45b4e8eb40d7719c25dec",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$7b978b92-074d-5067-a845-9b83d8f33ff7"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "f1509fa2-bd1d-57ef-9b65-4ed6fb38fd13",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "8b48c0e5-f7c1-5f9f-baa6-bb7bcbf3fc9b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 80,
+  "m_IdentifyDC": 8,
+  "WeaponFxPrefab": null,
+  "name": "sword-of-the-pirate-king_Enchant_T3",
+  "m_DisplayName": {
+   "m_Key": "f1509fa2-bd1d-57ef-9b65-4ed6fb38fd13",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

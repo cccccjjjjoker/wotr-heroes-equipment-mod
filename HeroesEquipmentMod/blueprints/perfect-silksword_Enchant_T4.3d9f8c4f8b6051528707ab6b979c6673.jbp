@@ -1,0 +1,92 @@
+{
+ "AssetId": "3d9f8c4f8b6051528707ab6b979c6673",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 5,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$63eb413b-88ad-58b5-928e-482e4897554a"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "m_Flags": 0,
+    "name": "$WeaponMaterial$182da583-94a5-4c12-9837-d81e2d2859a0",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Material": "Adamantite"
+   },
+   {
+    "$type": "afc2c445e2bcf4646b1002728c5f1cd7, WeaponCriticalEdgeIncrease",
+    "m_Flags": 0,
+    "name": "$WeaponCriticalEdgeIncrease$7b9ff2fb-26d6-438e-bb56-ce32ba91c212",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": []
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_603ff56d7c8157b68b1e1c4022f7dc40",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$aa0e4d6c-a1a4-502e-b3d0-124c0570d89c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "864ea48e-37a7-573f-81f3-1c113f746861",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "7ef0121f-97de-504d-8fb4-27d4d48974cf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 90,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "perfect-silksword_Enchant_T4",
+  "m_DisplayName": {
+   "m_Key": "864ea48e-37a7-573f-81f3-1c113f746861",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

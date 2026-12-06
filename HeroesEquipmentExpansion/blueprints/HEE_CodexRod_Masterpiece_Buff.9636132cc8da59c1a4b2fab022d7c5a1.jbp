@@ -1,0 +1,61 @@
+{
+ "AssetId": "9636132cc8da59c1a4b2fab022d7c5a1",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a0867cbb551bf6d48a90b28a30193a2e, MetamagicRodMechanics",
+    "Metamagic": "Empower, Maximize",
+    "DontSpendResource": false,
+    "ForceIgnoreSpellResist": true,
+    "MaxSpellLevel": 10,
+    "m_RodAbility": "!bp_7bc944c4b58959aabfc5f234e2b38d66",
+    "m_AbilitiesWhiteList": [],
+    "name": "$MetamagicRodMechanics$592f590e-677d-5150-b899-e9c5824539ee"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "4beb09bd-1034-5490-b82e-4aa9ce9f754c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "9ea63ad5-2e14-54f7-8ae4-300760f70462",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "55fe7baceabf04c4ca1e392b9090c291",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "EmulateAbilityContext": false,
+  "name": "HEE_CodexRod_Masterpiece_Buff"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

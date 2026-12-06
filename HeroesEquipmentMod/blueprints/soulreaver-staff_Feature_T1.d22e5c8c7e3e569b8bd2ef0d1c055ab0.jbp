@@ -1,0 +1,77 @@
+{
+ "AssetId": "d22e5c8c7e3e569b8bd2ef0d1c055ab0",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$7245687f-b240-5be8-b86b-de718500280e"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Illusion",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$5bac080d-ae8e-5042-8091-dba0051063f9"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Enchantment",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$ffbdd990-dd1a-5ae8-863a-18f2f45dc7b1"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Necromancy",
+    "BonusLevel": 1,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$71e49e1e-8e92-58c4-a679-ac5dc7a77a23"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "47506395-cc9a-5e8d-b2a2-686c36df3ddf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "5a506ee7-dc7d-5e1f-bba9-a5a290b951e0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "soulreaver-staff_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

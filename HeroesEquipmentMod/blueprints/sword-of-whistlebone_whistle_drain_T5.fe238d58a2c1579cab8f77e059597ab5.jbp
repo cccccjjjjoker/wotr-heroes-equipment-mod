@@ -1,0 +1,109 @@
+{
+ "AssetId": "fe238d58a2c1579cab8f77e059597ab5",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Type": "Default",
+    "m_BaseValueType": "BuffRank",
+    "m_Feature": null,
+    "m_FeatureList": [],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_BuffRankMultiplier": 1,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 1,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": [],
+    "m_Flags": 0,
+    "name": "$ContextRankConfig$813f2255-6c06-5ca9-a0b7-5c77728cfd51"
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "Descriptor": "UntypedStackable",
+    "HasMinimal": false,
+    "Minimal": 0,
+    "Multiplier": -1,
+    "Stat": "SaveFortitude",
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$b1bfdb8c-70d2-583e-b95c-13d7a9576b8c"
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "Descriptor": "UntypedStackable",
+    "HasMinimal": false,
+    "Minimal": 0,
+    "Multiplier": -2,
+    "Stat": "AC",
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$c0fd7545-c044-51fc-a2cc-12554220489c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "ff8d27fb-a66c-53a9-bfd8-c5b9c21f9b56",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "d69c2704-7973-54ae-ad8f-884ce586bdfd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "244b5685402b2ee4cb91afcac69b5ca5",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Stack",
+  "Ranks": 2,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "sword-of-whistlebone_whistle_drain_T5"
+ }
+}

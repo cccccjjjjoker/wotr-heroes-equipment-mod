@@ -1,0 +1,53 @@
+{
+ "AssetId": "265b8068a2fe5eb0b6bb9dd56f35ee5b",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "name": "$AbilityAreaEffectBuff$99263199-cdb7-5b80-b881-4afcf4b72013",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "b0c4370c781db0142b035f14ca13a6a5, ContextConditionIsEnemy",
+       "name": "$ContextConditionIsEnemy$53b3967e-fdab-5712-b8da-8a21a9cf0dcd",
+       "Not": false
+      }
+     ]
+    },
+    "CheckConditionEveryRound": true,
+    "m_Buff": "!bp_9404ef075f025d908e06335961ba8fb1"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Enemy",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": true,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "hourglass-of-order_AuraArea_Hourglass"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

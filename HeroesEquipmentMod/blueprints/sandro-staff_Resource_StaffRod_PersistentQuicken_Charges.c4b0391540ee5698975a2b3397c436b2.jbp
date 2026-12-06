@@ -1,0 +1,53 @@
+{
+ "AssetId": "c4b0391540ee5698975a2b3397c436b2",
+ "Data": {
+  "$type": "973c613b8443cf14495c283e293d35f9, BlueprintAbilityResource",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "LocalizedName": {
+   "m_Key": "2e022c8f-4818-57c1-bec9-7e3ecf145c32",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedDescription": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "16b4ac7177b94ca419741531adc0baf8",
+   "fileid": 21300000
+  },
+  "m_MaxAmount": {
+   "BaseValue": 3,
+   "IncreasedByLevel": false,
+   "m_Class": [],
+   "m_Archetypes": [],
+   "LevelIncrease": 0,
+   "IncreasedByLevelStartPlusDivStep": false,
+   "StartingLevel": 16,
+   "StartingIncrease": 1,
+   "LevelStep": 4,
+   "PerStepIncrease": 1,
+   "MinClassLevelIncrease": 0,
+   "m_ClassDiv": [],
+   "m_ArchetypesDiv": [],
+   "OtherClassesModifier": 0.0,
+   "IncreasedByStat": false,
+   "ResourceBonusStat": "Unknown"
+  },
+  "m_UseMax": false,
+  "m_Max": 3,
+  "m_Min": 0,
+  "name": "sandro-staff_Resource_StaffRod_PersistentQuicken_Charges"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

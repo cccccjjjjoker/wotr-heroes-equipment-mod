@@ -1,0 +1,131 @@
+{
+ "AssetId": "913de4119a935f96b52d816a6d6e916b",
+ "Data": {
+  "$type": "c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "c625be89-119e-5a5a-b0a3-637da9a161a1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "f54e8805-cbdb-5e6f-a1d2-bb444f4f69e2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "f374f4cb-a309-5372-b632-b11294509711",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "e46c7df946dc1904582fdce6c1e12078",
+   "fileid": 21300000
+  },
+  "m_Cost": 43000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": false,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 10,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_VisualParameters": {
+   "m_Projectiles": [],
+   "m_WeaponAnimationStyle": "None",
+   "m_SpecialAnimation": "None",
+   "m_WeaponModel": {
+    "AssetId": "7276f2bb17527bb4cba18e4fafeeedce"
+   },
+   "m_WeaponBeltModelOverride": null,
+   "m_WeaponSheathModelOverride": null,
+   "m_OverrideAttachSlots": false,
+   "m_PossibleAttachSlots": [],
+   "m_ReachFXThresholdBonus": 0.0,
+   "m_SoundSize": "None",
+   "m_SoundType": "None",
+   "m_WhooshSound": "",
+   "m_MissSoundType": "None",
+   "m_EquipSound": "",
+   "m_UnequipSound": "",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": ""
+  },
+  "m_Type": "!bp_629736dabac7f9f4a819dc854eaed2d6",
+  "m_Size": "Medium",
+  "m_Enchantments": [
+   "!bp_21606ec1be3a5799839a3de14ffb63e1"
+  ],
+  "m_OverrideDamageDice": false,
+  "m_DamageDice": {
+   "m_Rolls": 0,
+   "m_Dice": "Zero"
+  },
+  "m_OverrideDamageType": false,
+  "m_DamageType": {
+   "Type": "Physical",
+   "Common": {
+    "Reality": 0,
+    "Alignment": 0,
+    "Precision": false
+   },
+   "Physical": {
+    "Material": 0,
+    "Form": "Slashing",
+    "Enhancement": 0,
+    "EnhancementTotal": 0
+   },
+   "Energy": "Fire"
+  },
+  "Double": false,
+  "m_SecondWeapon": null,
+  "KeepInPolymorph": false,
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "m_AlwaysPrimary": false,
+  "name": "staff-of-sar-aggreth"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

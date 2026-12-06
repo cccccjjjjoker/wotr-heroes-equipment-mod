@@ -1,0 +1,166 @@
+{
+ "AssetId": "360bc79d95bc5dc895f8c198781929eb",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$94444f4c-65d8-5bf2-a482-44f7105d865f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ef2458a6-bc0c-52ae-9dbf-68aa9c21761b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$cd7db241-2973-59be-b8dd-2ec0580c2c2b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e94d3857-63b0-588c-b0ff-cdc8d129ac1a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ad926215-9b09-5ec1-83e9-96968066eb6b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$737ffde5-e0b0-574d-95ce-9c74ddd83e6e"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "NaturalArmorEnhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$c8032c56-b7ff-564d-9368-5b5a2ff60688"
+   },
+   {
+    "$type": "ebb7391b65152c34a9a35d2bb73abf67, Blindsense",
+    "Range": {
+     "m_Value": 60.0
+    },
+    "Blindsight": true,
+    "Exceptions": null,
+    "HasExceptions": false,
+    "m_ExceptionFacts": [],
+    "m_Flags": 0,
+    "name": "$Blindsense$6882c72c-66b1-5e0d-ade4-bd8fcab0d117"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 4294967296
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$8461f9a4-f5c6-5d16-aa5b-4223bdb443b3"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 4294967296
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$69209571-9012-52eb-86e7-923261c9064c"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "Condition": "Paralyzed",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$5b54a08d-397e-528b-9c01-ba48ba227f18"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "Condition": "Sleeping",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$34d7cf09-8951-52a9-8eae-71f89f2dbe3b"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_09b4b69169304474296484c74aa12027"
+    ],
+    "name": "$AddFacts$affe6e99-f032-5a71-9fde-040ac4194cbb"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "b100f992-95ec-5bc7-a134-2ac62bdd9b28",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "64bf7358-5345-5228-a754-b9ec600fef3d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "dragon-eye-pendant_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

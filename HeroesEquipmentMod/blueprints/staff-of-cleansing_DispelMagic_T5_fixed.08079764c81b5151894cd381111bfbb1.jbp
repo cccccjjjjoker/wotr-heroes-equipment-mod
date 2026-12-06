@@ -1,0 +1,371 @@
+{
+ "AssetId": "08079764c81b5151894cd381111bfbb1",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$SpellComponent$b382cabe-c94f-4496-b167-c3db24617c72",
+   "$SpellListComponent$9f2be7d9-e3ca-45e0-9a80-d71822d267c8",
+   "$SpellListComponent$55859bf5-9cd3-47b0-8fc9-91bcde6cfc14",
+   "$AbilityVariants$592ca506-4540-4827-9eba-364208b4b578",
+   "$SpellListComponent$552b01ac-5e96-4f45-94d2-284ec49a4cfe",
+   "$SpellListComponent$1d2efac3-5819-4645-bc69-829bb17f97a2"
+  ],
+  "Components": [
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "m_Flags": 0,
+    "name": "$SpellComponent$b382cabe-c94f-4496-b167-c3db24617c72",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "School": "Abjuration"
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$9f2be7d9-e3ca-45e0-9a80-d71822d267c8",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_bad8638d40639d04fa2f80a1cac67d6b",
+    "SpellLevel": 4
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$8e3c9469-1b31-472a-b9bb-086b1d5d1049",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_57c894665b7895c499b3dce058c284b3",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$28577221-d357-4e29-b201-10fa0cf4fe92",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_ba0401fdeb4062f40a7aa95b6f07fe89",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$0efa80e3-09e7-49ee-9a8c-0378c9a1fced",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_4d72e1e7bd6bc4f4caaea7aa43a14639",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$be1cfcc8-1bf6-4357-aa54-1ba9f0e0ecf4",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_8443ce803d2d31347897a3d85cc32f53",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$9f24025f-8c17-4f6f-b851-426f818447f5",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_9f5be2f7ea64fe04eb40878347b147bc",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$670b142e-9973-4b7d-b455-4c5b26699514",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_25a5013493bdcf74bb2424532214d0c8",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$1a1eab0f-f528-422d-baeb-e7bf7e0b8c66",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_2ff9831eb262758449287f820108428d",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$55859bf5-9cd3-47b0-8fc9-91bcde6cfc14",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_f997258a28a9e5f4192d973433edec5f",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "1bf4aff684fadda4c85160390570fdf2, AbilityVariants",
+    "m_Flags": 0,
+    "name": "$AbilityVariants$592ca506-4540-4827-9eba-364208b4b578",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_Variants": [
+     "!bp_143775c49ae6b7446b805d3b2e702298",
+     "!bp_9f6daa93291737c40b8a432c374226a7"
+    ]
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$aef75740-8a95-4eb8-9273-86c9c9afade9",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_2c09ae283ea3e41408665c46fcf0303f",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "4b6c2ac95f357d845ae3a30d6fc6641a, RecommendationNoFeatFromGroup",
+    "m_Flags": 0,
+    "name": "$RecommendationNoFeatFromGroup$2954cebb-222e-41fb-985b-1e889bdab271",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Features": [
+     "!bp_7bd143ead2d6c3a409aad6ee22effe34",
+     "!bp_8a7f100c02d0b254d8f5f3affc8ef386",
+     "!bp_5f9ecbee67db8364985e9d0500eb25f1",
+     "!bp_7e0f57d8d00464441974e303b84238ac",
+     "!bp_b522759a265897b4f8f7a1a180a692e4",
+     "!bp_6c67ef823db8d7d45bb0ef82f959743d",
+     "!bp_7181be57d1cc3bc40bc4b552e4e4ce24",
+     "!bp_8c6e5b3cf12f71e43949f52c41ae70a8",
+     "!bp_c7d2f393e6574874bb3fc728a69cc73a",
+     "!bp_b0f79497a0d1f4f4b8293e82c8f8fa0c",
+     "!bp_4d491cf9631f7e9429444f4aed629791"
+    ],
+    "m_FeaturesExlude": [
+     "!bp_30493b3bd627435aa6b1cf3011dc762c"
+    ],
+    "GoodIfNoFeature": false
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$f623e80d-ca72-4492-bba9-89040be8ee8f",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_e17df9977b879b64e8a8cbb4b3569f19",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$552b01ac-5e96-4f45-94d2-284ec49a4cfe",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_c0c40e42f07ff104fa85492da464ac69",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$32a3dd47-6daf-45d5-81ed-e8a9ec3b9306",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_d090b791bfe381740b98ed4ff909b1cf",
+    "SpellLevel": 4
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$1d2efac3-5819-4645-bc69-829bb17f97a2",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_24b0c796f723a144e9891b6c4794c595",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_5875f7c5a6e259869eed0c23cd887f5e",
+    "name": "$AbilityResourceLogic$c5d56ccf-31d7-5485-a7a6-a3101de6be49"
+   },
+   {
+    "$type": "c5e4f1f8df4efb84dac8de636b9e8c7b, ContextSetAbilityParams",
+    "Add10ToDC": false,
+    "CasterLevel": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Concentration": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "SpellLevel": {
+     "Property": "None",
+     "Value": 3,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$ContextSetAbilityParams$a3987138-a464-5ab1-a050-a449e36e8082"
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "name": "$HideDCFromTooltip$ba465e2d-bce2-5f2d-a544-b40d9f64a54c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "825e6d72-f456-57ec-a64e-c40cabef75fe",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "b6f552a0-f10e-5336-95bd-1c33ef78f6ad",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "c9f183e1d73013c4e871045c7e6b48a9",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Medium",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": false,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Directional",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionOmni",
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Quicken, Heighten, Reach, CompletelyNormal",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [],
+  "name": "staff-of-cleansing_DispelMagic_T5_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

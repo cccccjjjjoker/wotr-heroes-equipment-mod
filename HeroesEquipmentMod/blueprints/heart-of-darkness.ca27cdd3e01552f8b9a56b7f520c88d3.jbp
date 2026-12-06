@@ -1,0 +1,81 @@
+{
+ "AssetId": "ca27cdd3e01552f8b9a56b7f520c88d3",
+ "Data": {
+  "$type": "f25adc03c53e4a9a8d5b5e250b27b776, BlueprintItemEquipmentShirt",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "5c56557a-582f-5f4d-87eb-ed13393f980e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "ca3c975b-6f78-5ed6-8732-1279e008a7e2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "ed50fc7f-85e1-5223-aab2-808d658f68d4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "e2bd2bf68f334df4baf9a4f46e4de466",
+   "fileid": 21300000
+  },
+  "m_Cost": 102000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 18,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 17,
+  "SpellLevel": 9,
+  "DC": 29,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 2,
+  "m_Enchantments": [
+   "!bp_4da298b3e39d52cca86d56aa80c7c06b"
+  ],
+  "m_InventoryEquipSound": "",
+  "name": "heart-of-darkness"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "AssetId": "af8934e6efc25aeb9aca610b46ab451b",
+ "Data": {
+  "$type": "c5833a3cc6524c84ea8a97b09dff8b8f, BlueprintItemEquipmentNeck",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "0d1e1222-5d5d-51d6-a152-74bd88b75fce",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "a557fe34-136e-59c0-bc08-9cb60b116434",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "b7c210e2-69c4-5c59-8122-7adf1fbfbc33",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "b55c1ab3bcf388b42b22dbe2a1097209",
+   "fileid": 21300000
+  },
+  "m_Cost": 160000,
+  "m_Weight": 0.1,
+  "m_IsNotable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "AmuletPut",
+  "m_InventoryTakeSound": "AmuletTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 15,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_4ba176ef9d7b5a5ab9c81c6474675629"
+  ],
+  "m_InventoryEquipSound": "AmuletPut",
+  "name": "dragon-eye-pendant"
+ }
+}

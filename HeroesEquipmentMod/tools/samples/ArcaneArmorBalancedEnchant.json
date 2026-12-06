@@ -1,0 +1,56 @@
+{
+  "AssetId": "53fba8eec3abd214b98a57b12d7ad0a7",
+  "Data": {
+    "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+    "PrototypeLink": null,
+    "m_Overrides": [
+      "$AddFactEquipment$f68e9844-d2e9-45b8-a1ce-46e0ee16369a"
+    ],
+    "Components": [
+      {
+        "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+        "name": "$AddFactEquipment$f68e9844-d2e9-45b8-a1ce-46e0ee16369a",
+        "m_Overrides": [],
+        "m_Feature": "!bp_4960465cad3d29a4486c1695cdcbf3db"
+      }
+    ],
+    "Comment": "",
+    "m_AllowNonContextActions": false,
+    "m_EnchantName": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": {
+        "assetguid": "3a95be410a389c54985898b66d452f29",
+        "stringkey": "8ae9dfbe-0d79-433e-8934-afa4f7fd0de5"
+      }
+    },
+    "m_Description": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": {
+        "assetguid": "2a2a4ecbf3035d346963172beff94891",
+        "stringkey": "af963b8a-d3f2-4016-ba76-2e5b30112b2a"
+      }
+    },
+    "m_Prefix": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Suffix": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_EnchantmentCost": 0,
+    "m_IdentifyDC": 5
+  }
+}

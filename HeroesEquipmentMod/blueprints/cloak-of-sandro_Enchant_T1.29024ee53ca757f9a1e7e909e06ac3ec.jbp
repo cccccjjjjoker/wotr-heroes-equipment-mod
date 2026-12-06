@@ -1,0 +1,49 @@
+{
+ "AssetId": "29024ee53ca757f9a1e7e909e06ac3ec",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_b5ad987e4050541191bfef8199c47af5",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$1949e376-f4d3-590e-8b46-02e5e6230a4e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "1b4157ec-7bfc-517c-bd1b-b51add477073",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "458f0b5c-c58f-5f9e-9a96-ef819ab0f088",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 100,
+  "m_IdentifyDC": 10,
+  "name": "cloak-of-sandro_Enchant_T1"
+ }
+}

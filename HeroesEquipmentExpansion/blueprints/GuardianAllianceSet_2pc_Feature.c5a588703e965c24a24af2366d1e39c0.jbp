@@ -1,0 +1,102 @@
+{
+ "AssetId": "c5a588703e965c24a24af2366d1e39c0",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$9769c158-6644-5fe0-a767-4f09b7e79b40"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "Alignment": 0,
+    "BypassedByAlignment": false,
+    "BypassedByEpic": false,
+    "BypassedByForm": false,
+    "BypassedByMagic": false,
+    "BypassedByMaterial": false,
+    "BypassedByMeleeWeapon": false,
+    "BypassedByReality": false,
+    "BypassedByWeaponType": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 15,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$b457937b-e7f3-53a8-853d-64238575fa89"
+   },
+   {
+    "$type": "88936dcd2e649e6418757b6b0595d16a, AddImmunityToEnergyDrain",
+    "m_Flags": 0,
+    "name": "$AddImmunityToEnergyDrain$7fccd1c9-fa6a-54da-8fdd-245e7a1c36c2"
+   },
+   {
+    "$type": "d756fbdf6d2d4796b9d953fbd4f8047a, AddImmunityToAbilityScoreDamage",
+    "Drain": true,
+    "StatTypes": [],
+    "m_Flags": 0,
+    "name": "$AddImmunityToAbilityScoreDamage$cd3334ce-b7c1-59f0-a015-c3b5cd799086"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "57162d6d-a1a2-56ab-9119-0e8d08b4d007",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "26f88669-9ddd-5cd0-afdf-2d31662d3aaa",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "11e18dc33de41764e879365344869f8f",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "GuardianAllianceSet_2pc_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

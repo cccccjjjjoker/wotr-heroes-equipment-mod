@@ -1,0 +1,54 @@
+{
+ "AssetId": "7d4291db41105b66ade9c68ba7bbb882",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "604ef5f8-a7d6-5465-9fef-6adbaa5cebcb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "5d13a830-bd93-59d3-ab8c-89efc466096b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebc76c28d5c378c4d81d15cf47b111a2",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_a7e5b79f31c7564986cb8118eb8551d7",
+  "Group": "None",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": false,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": false,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "thunder-staff_ElementSwitch_T5"
+ }
+}

@@ -1,0 +1,359 @@
+[
+ {
+  "table": "C1Barkeep",
+  "item": "9963b70ce3a057a7b8d147e3f2c2ca50",
+  "count": 1,
+  "cost": 26000,
+  "name": "netherworld-staff"
+ },
+ {
+  "table": "C1Barkeep",
+  "item": "d96dc5f42ebe5d2b9e76c07ed544fc13",
+  "count": 1,
+  "cost": 30000,
+  "name": "sandro-staff"
+ },
+ {
+  "table": "C1Barkeep",
+  "item": "08413993c4bf5dd7952bce7761e1f160",
+  "count": 1,
+  "cost": 24000,
+  "name": "thunder-staff"
+ },
+ {
+  "table": "PrologueVendor",
+  "item": "c6e1f260f4a15ee881632c4e32ee788c",
+  "count": 1,
+  "cost": 900,
+  "name": "heartrending-song"
+ },
+ {
+  "table": "PrologueVendor",
+  "item": "db4e4651df0e56508b3c7670d3abbcbf",
+  "count": 1,
+  "cost": 1100,
+  "name": "staff-of-crystal-roses"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "0f218e5482e65ade96fdf8b53aa4ea30",
+  "count": 1,
+  "cost": 42000,
+  "name": "will-of-urgash"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "498aa40e17195aa2bdf2877df9589ff4",
+  "count": 1,
+  "cost": 46000,
+  "name": "soulreaver-staff"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "0bcefa933f20511bb4173284cc28aa2a",
+  "count": 1,
+  "cost": 44000,
+  "name": "dragonbone-staff"
+ },
+ {
+  "table": "C1Barkeep",
+  "item": "09c667e0838b52b8bbf9244add52d837",
+  "count": 1,
+  "cost": 20000,
+  "name": "batu-totem"
+ },
+ {
+  "table": "C1Barkeep",
+  "item": "b2cfbc25d7e656db9501372edb350ce8",
+  "count": 1,
+  "cost": 22000,
+  "name": "staff-of-the-tides"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "f474705c381b5c149cc6cf193204c171",
+  "count": 1,
+  "cost": 40000,
+  "name": "nameless-staff"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "f94f8254e7b850748d6a0258f3ae41be",
+  "count": 1,
+  "cost": 120000,
+  "name": "the-oblivion"
+ },
+ {
+  "table": "PrologueVendor",
+  "item": "85639cfb746756c2ae1ea3dc12a37a97",
+  "count": 1,
+  "cost": 950,
+  "name": "sword-of-the-griffin"
+ },
+ {
+  "table": "PrologueVendor",
+  "item": "3a0913fb6e785bc49b58ee204da6a559",
+  "count": 1,
+  "cost": 900,
+  "name": "sword-of-the-wolf"
+ },
+ {
+  "table": "C1Jorum",
+  "item": "97823967b2df5e8caacade5e594f4937",
+  "count": 1,
+  "cost": 18000,
+  "name": "iron-feather"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "39f6414c886c57c48c249f3746da0055",
+  "count": 1,
+  "cost": 110000,
+  "name": "angelic-alliance"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "65df8a5df9015c2cbaa122e92f899eab",
+  "count": 1,
+  "cost": 52000,
+  "name": "souldrinker"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "8409366de9325d89ab494f7de5ded4c0",
+  "count": 1,
+  "cost": 48000,
+  "name": "blade-of-binding"
+ },
+ {
+  "table": "C1Jorum",
+  "item": "8bf121dad7435190ab0142f54fb1b418",
+  "count": 1,
+  "cost": 20000,
+  "name": "edge-of-chaos"
+ },
+ {
+  "table": "C1Jorum",
+  "item": "33e0182edbb058a2849af7bb3cd06aef",
+  "count": 1,
+  "cost": 19000,
+  "name": "arachne"
+ },
+ {
+  "table": "C1Jorum",
+  "item": "9e88be5801ce579798fcf99c15d9a598",
+  "count": 1,
+  "cost": 17000,
+  "name": "sword-of-whistlebone"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "5ec26e0f4fe153dc8814c065defb1ab5",
+  "count": 1,
+  "cost": 50000,
+  "name": "malathua-cleaver"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "6fb9c16c5614537eb7c697fd7a46312e",
+  "count": 1,
+  "cost": 46000,
+  "name": "sword-of-the-pirate-king"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "5ffcee527b595371adcc42df09b5981b",
+  "count": 1,
+  "cost": 95000,
+  "name": "silksword-of-the-kirin"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "ed5257c5600150888e57c55fc98c9a02",
+  "count": 1,
+  "cost": 98000,
+  "name": "perfect-silksword"
+ },
+ {
+  "table": "PrologueVendor",
+  "item": "de8b4c90bc205ee7b603e23da1ac6bba",
+  "count": 1,
+  "cost": 1000,
+  "name": "assassins-blade"
+ },
+ {
+  "table": "C1Jorum",
+  "item": "24107428f9d85593b43746ef377a50d2",
+  "count": 1,
+  "cost": 21000,
+  "name": "edge-of-balance"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "3712f5d43a885ccb81e415a1dc21d157",
+  "count": 1,
+  "cost": 54000,
+  "name": "sword-of-nemesis"
+ },
+ {
+  "table": "C1Jorum",
+  "item": "2fab2f3bb089590582f4056fecc8676b",
+  "count": 1,
+  "cost": 22000,
+  "name": "dragon-flame-tongue"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "0031acc2eb4e5ad29e1f7bb64098a180",
+  "count": 1,
+  "cost": 38000,
+  "name": "titan-trident"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "1493644d77cb52bd9e31e8d12b5444ea",
+  "count": 1,
+  "cost": 90000,
+  "name": "dwarven-crossbow"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "8db148b598e6590dad7bf695a386956c",
+  "count": 1,
+  "cost": 92000,
+  "name": "shadow-axe"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "913de4119a935f96b52d816a6d6e916b",
+  "count": 1,
+  "cost": 43000,
+  "name": "staff-of-sar-aggreth"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "e3599597ee705ca5b2acbbfd69646572",
+  "count": 1,
+  "cost": 108000,
+  "name": "staff-of-ashas-eightfold"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "70627866e1d553618b046fa42b49dea9",
+  "count": 1,
+  "cost": 41000,
+  "name": "staff-of-cleansing"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "860038fabb3c5be6baa88e92c2fc94a6",
+  "count": 1,
+  "cost": 105000,
+  "name": "staff-of-heaven"
+ },
+ {
+  "table": "C1Barkeep",
+  "item": "8a8c8694ba605b51931099a16db665a8",
+  "count": 1,
+  "cost": 32000,
+  "name": "cloak-of-sandro"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "855720d1b83156918e3f560ed940e69e",
+  "count": 1,
+  "cost": 98000,
+  "name": "cloak-of-the-lich"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "6d07a81f1aad57b9baddff682dcd28d7",
+  "count": 1,
+  "cost": 108000,
+  "name": "libram-of-last-rites"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "3f64cfa872265d9a806793ed9bd15c74",
+  "count": 1,
+  "cost": 56000,
+  "name": "boots-of-the-walking-dead"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "9b7ba629a7f65b4b82198d2c0cd4d3fa",
+  "count": 1,
+  "cost": 105000,
+  "name": "hourglass-of-order"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "49c4d02f305955b28de3cfe59a648074",
+  "count": 1,
+  "cost": 128000,
+  "name": "necromancers-chasuble"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "ebef14596fff50999ff9fcc6213dedd4",
+  "count": 1,
+  "cost": 115000,
+  "name": "ring-of-the-unrepentant"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "9abd495d54575d2da423ec39613f0770",
+  "count": 1,
+  "cost": 52000,
+  "name": "amulet-of-necromancy"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "ca27cdd3e01552f8b9a56b7f520c88d3",
+  "count": 1,
+  "cost": 102000,
+  "name": "heart-of-darkness"
+ },
+ {
+  "table": "C2Scroll",
+  "item": "fcef928f79ce5346a78146590dcbf6b0",
+  "count": 1,
+  "cost": 58000,
+  "name": "blood-scarf"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "683e61db85a658369cad795c2029727a",
+  "count": 1,
+  "cost": 96000,
+  "name": "skull-ring"
+ },
+ {
+  "table": "C2Wilcer",
+  "item": "1c783155b67a531f845a165b1b19c41d",
+  "count": 1,
+  "cost": 62000,
+  "name": "bone-spaulders"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "d9c2788a8fc4594b80571a63934fb3e4",
+  "count": 1,
+  "cost": 112000,
+  "name": "spiders-helm"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "ec15818295fe5149b8826824e39d30b3",
+  "count": 1,
+  "cost": 135000,
+  "name": "shadowsteel-armor"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "2b9ab85e5dbe536b922befde72cffbde",
+  "count": 1,
+  "cost": 110000,
+  "name": "cloak-of-darkness"
+ }
+]

@@ -1,0 +1,53 @@
+{
+ "AssetId": "9254292624f45844b17fb71cd0d4d2ec",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "name": "$AbilityAreaEffectBuff$6e4b00e2-50be-586a-b572-756b71d007c0",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "c5b3b6002404ca249add2943e99f366a, ContextConditionIsAlly",
+       "name": "$ContextConditionIsAlly$76da81bd-6b98-5eb1-90b5-ff2279aadeb9",
+       "Not": false
+      }
+     ]
+    },
+    "CheckConditionEveryRound": false,
+    "m_Buff": "!bp_9d8045fbd60c5309a2aff3d92d2f5f06"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Ally",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": false,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 15.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "staff-of-the-tides_AuraArea_Cold20"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

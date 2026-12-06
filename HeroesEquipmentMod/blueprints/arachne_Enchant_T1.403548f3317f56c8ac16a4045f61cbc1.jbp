@@ -1,0 +1,65 @@
+{
+ "AssetId": "403548f3317f56c8ac16a4045f61cbc1",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 2,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$e9697ff7-b986-5a3b-a4c8-57bfc2b24b1f"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_f1fd0f10d0c654ca9911f62e030627bb",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$1c0f5d49-e573-5bfc-b740-eaafde759791"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "e980e5a1-2877-5726-8135-0bc3b787c6bb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "b47f3935-b5fe-5244-944a-0294a0409cef",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 50,
+  "m_IdentifyDC": 4,
+  "WeaponFxPrefab": null,
+  "name": "arachne_Enchant_T1",
+  "m_DisplayName": {
+   "m_Key": "e980e5a1-2877-5726-8135-0bc3b787c6bb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

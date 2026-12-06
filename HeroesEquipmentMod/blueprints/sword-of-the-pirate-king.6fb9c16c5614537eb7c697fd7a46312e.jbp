@@ -1,0 +1,133 @@
+{
+ "AssetId": "6fb9c16c5614537eb7c697fd7a46312e",
+ "Data": {
+  "$type": "c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "0ca502fa-3ec2-589a-8162-b525e67d4a67",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "407466f0-9254-513e-a11a-aa3e18f3c77e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "8202c901-5a05-562e-8212-e3757c6eaa17",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d3e41390b397f154abf602ad2dd02ff9",
+   "fileid": 21300000
+  },
+  "m_Cost": 46000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": false,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 16,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_VisualParameters": {
+   "m_Projectiles": [],
+   "m_WeaponAnimationStyle": "None",
+   "m_SpecialAnimation": "None",
+   "m_WeaponModel": {
+    "AssetId": "7a676e2d8f8a41f4db710f10d9f8f610"
+   },
+   "m_WeaponBeltModelOverride": null,
+   "m_WeaponSheathModelOverride": {
+    "AssetId": "9118a3bf292220d4aa504873265520af"
+   },
+   "m_OverrideAttachSlots": false,
+   "m_PossibleAttachSlots": [],
+   "m_ReachFXThresholdBonus": 0.0,
+   "m_SoundSize": "None",
+   "m_SoundType": "None",
+   "m_WhooshSound": "",
+   "m_MissSoundType": "None",
+   "m_EquipSound": "",
+   "m_UnequipSound": "",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": ""
+  },
+  "m_Type": "!bp_d9fbec4637d71bd4ebc977628de3daf3",
+  "m_Size": "Medium",
+  "m_Enchantments": [
+   "!bp_0f7a467cb0365d6f995aa55cf48700c8"
+  ],
+  "m_OverrideDamageDice": false,
+  "m_DamageDice": {
+   "m_Rolls": 0,
+   "m_Dice": "Zero"
+  },
+  "m_OverrideDamageType": false,
+  "m_DamageType": {
+   "Type": "Physical",
+   "Common": {
+    "Reality": 0,
+    "Alignment": 0,
+    "Precision": false
+   },
+   "Physical": {
+    "Material": 0,
+    "Form": "Slashing",
+    "Enhancement": 0,
+    "EnhancementTotal": 0
+   },
+   "Energy": "Fire"
+  },
+  "Double": false,
+  "m_SecondWeapon": null,
+  "KeepInPolymorph": false,
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "m_AlwaysPrimary": false,
+  "name": "sword-of-the-pirate-king"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

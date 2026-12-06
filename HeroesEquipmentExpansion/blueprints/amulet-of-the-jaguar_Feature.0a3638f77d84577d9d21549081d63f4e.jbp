@@ -1,0 +1,64 @@
+{
+ "AssetId": "0a3638f77d84577d9d21549081d63f4e",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Speed",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$026c7208-97ae-5e38-b3cb-23d5799c46b9"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "NaturalArmorEnhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$38f2202b-407b-5db8-b783-ead47eff29e7"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "b843c5f8-a10b-5dab-964c-734056f219a1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "077dd973-3ab4-5e4c-90fd-ab304d618d52",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "amulet-of-the-jaguar_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

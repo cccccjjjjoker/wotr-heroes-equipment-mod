@@ -1,0 +1,52 @@
+{
+  "AssetId": "bdba267e951851449af552aa9f9e3992",
+  "Data": {
+    "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+    "PrototypeLink": null,
+    "m_Overrides": [
+      "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+    ],
+    "Components": [
+      {
+        "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+        "name": "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42",
+        "m_Overrides": [],
+        "EnhancementBonus": 5,
+        "Stack": false
+      }
+    ],
+    "Comment": "",
+    "m_AllowNonContextActions": false,
+    "m_EnchantName": {
+      "m_Key": "607e5b27-c95c-4cb0-94c1-d220b62b4ada",
+      "m_OwnerString": "bdba267e951851449af552aa9f9e3992",
+      "m_OwnerPropertyPath": "m_EnchantName",
+      "m_JsonPath": "Strings/Mechanics/Blueprints/Weapons/Enchantments/Enhancement5_m_EnchantName.json",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "384f1861-7543-43ba-9ab9-9b801a6fe668",
+      "m_OwnerString": "bdba267e951851449af552aa9f9e3992",
+      "m_OwnerPropertyPath": "m_Description",
+      "m_JsonPath": "Strings/Mechanics/Blueprints/Weapons/Enchantments/Enhancement5_m_Description.json",
+      "Shared": null
+    },
+    "m_Prefix": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Suffix": {
+      "m_Key": "1a6912a4-5edd-4fa7-83a1-00e193d6d338",
+      "m_OwnerString": "bdba267e951851449af552aa9f9e3992",
+      "m_OwnerPropertyPath": "m_Suffix",
+      "m_JsonPath": "Strings/Mechanics/Blueprints/Weapons/Enchantments/Enhancement5_m_Suffix.json",
+      "Shared": null
+    },
+    "m_EnchantmentCost": 5,
+    "m_IdentifyDC": 10,
+    "WeaponFxPrefab": null
+  }
+}

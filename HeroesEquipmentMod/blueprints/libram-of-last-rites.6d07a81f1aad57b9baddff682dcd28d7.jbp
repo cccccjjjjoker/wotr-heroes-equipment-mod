@@ -1,0 +1,82 @@
+{
+ "AssetId": "6d07a81f1aad57b9baddff682dcd28d7",
+ "Data": {
+  "$type": "87033c9b4dda76a4a937ec969cc16112, BlueprintItemEquipmentBelt",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "d8820448-7dde-5b80-b7d6-889af3c4dec9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "2e3c027d-d737-51d4-aa3a-d0cb6a1bc894",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "759c24db-2f57-5268-ba81-d44ec7aaddca",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "e89414fc73fa261498c8e5babf313cd5",
+   "fileid": 21300000
+  },
+  "m_Cost": 108000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_8aa99f8c38c34c4d9d93ed8c05a91c1e",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "BeltPut",
+  "m_InventoryTakeSound": "BeltTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 18,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_7c705a1fb2a4551294e38cb48abc4214"
+  ],
+  "m_InventoryEquipSound": "BeltPut",
+  "name": "libram-of-last-rites"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

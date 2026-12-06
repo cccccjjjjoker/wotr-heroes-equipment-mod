@@ -1,0 +1,766 @@
+{
+  "_readme": "武器常驻光效表。只给武器（近战/法杖）挂光，其它槽位装备一律不挂。\nitems: 蓝图 guid -> {fx, name, scale, offset, euler}；_mapping: slug -> 说明（仅供人看）。\n改完在游戏内按 F10 热重载，日志出现 [fx] N weapon fx entries loaded。",
+  "_fx_catalogue": "原版 2195 个特效的 guid/名字/粒子层数在 work/vanilla-fx-scan/fx_catalogue.json",
+  "_presets": {
+    "unholy00_weaponbuff": {
+      "fx": "e098bc50ec458af4cb7c2d828db0ce18",
+      "note": "武器·邪恶（紫黑烟 + 暗光），六层，标准武器附魔光效"
+    },
+    "commonnecromancybuff00": {
+      "fx": "cbfe312cb8e63e240a859efaad8e467c",
+      "note": "通用死灵 buff（绿紫雾），八层"
+    },
+    "creature_unholynimbus00": {
+      "fx": "f9d4ff4eb91afbc47b341dc0ed211901",
+      "note": "生物·邪恶光环，七层，贴身盘旋"
+    },
+    "boneshaker00": {
+      "fx": "b18f28e70b2b46f49acae7eeedd01c9d",
+      "note": "碎骨术，七层，骨屑上浮"
+    },
+    "mythic7lvllich_embraceofdeath00": {
+      "fx": "50dff0d695a4b9f4c9256ab567b47b16",
+      "note": "巫妖·死亡拥抱，二十二层，最重的一档"
+    },
+    "mythicself5lich_soulstrail00": {
+      "fx": "faa2dea5473f9e5429e8006220c543b0",
+      "note": "巫妖·灵魂拖尾，三层，轻量尾迹"
+    },
+    "corrosive00_weaponbuff": {
+      "fx": "bfafef74d59950242915a8e294e6fac0",
+      "note": "武器·腐蚀（绿光，色阶 rgb≈(0.50,0.78,0.56)），七层；原版腐蚀附魔用的就是它 —— 当前使用"
+    },
+    "acidmaw00": {
+      "fx": "b2b0f28a5be7ee349b819925143d1e70",
+      "note": "酸液颌咬，六层，亮绿 rgb≈(0.50,0.82,0.49)，更爆发"
+    },
+    "acidfog00_aoe_cycle": {
+      "fx": "9b925e994ccece64c94087c4050866a9",
+      "note": "酸雾循环，十七层，绿雾腾腾，覆盖体积大"
+    }
+  },
+  "items": {
+    "39f6414c886c57c48c249f3746da0055": {
+      "fx": "d739a9e236ba6164ab854b356bfb6ed5",
+      "name": "holy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "33e0182edbb058a2849af7bb3cd06aef": {
+      "fx": "bfafef74d59950242915a8e294e6fac0",
+      "name": "corrosive00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "de8b4c90bc205ee7b603e23da1ac6bba": {
+      "fx": "e098bc50ec458af4cb7c2d828db0ce18",
+      "name": "unholy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "09c667e0838b52b8bbf9244add52d837": {
+      "fx": "d31b9df8d99674742a161eb3faa07f3f",
+      "name": "sonic00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "8409366de9325d89ab494f7de5ded4c0": {
+      "fx": "9c950f7e0624df24ca74d9b01a3a2cfa",
+      "name": "axiomatic00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "2fab2f3bb089590582f4056fecc8676b": {
+      "fx": "91e5a56dd421a2941984a36a2af164b6",
+      "name": "flaming00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "0bcefa933f20511bb4173284cc28aa2a": {
+      "fx": "bfafef74d59950242915a8e294e6fac0",
+      "name": "corrosive00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "1493644d77cb52bd9e31e8d12b5444ea": {
+      "fx": "eee18332ea407bb4ea9bf2aa5f9ddf90",
+      "name": "speed00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "24107428f9d85593b43746ef377a50d2": {
+      "fx": "a4eba3360cc5b5d4ba2fe1036ce0cc8c",
+      "name": "agile00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "8bf121dad7435190ab0142f54fb1b418": {
+      "fx": "f2cfd2f4a517d8b4dba01809e6a4a360",
+      "name": "anarchic00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "c6e1f260f4a15ee881632c4e32ee788c": {
+      "fx": "d31b9df8d99674742a161eb3faa07f3f",
+      "name": "sonic00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "97823967b2df5e8caacade5e594f4937": {
+      "fx": "d739a9e236ba6164ab854b356bfb6ed5",
+      "name": "holy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "5ec26e0f4fe153dc8814c065defb1ab5": {
+      "fx": "d01d77862c68852449895718902c8599",
+      "name": "vicious00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "f474705c381b5c149cc6cf193204c171": {
+      "fx": "8b4cdfa9278c16341b1e9e04c26bc8a3",
+      "name": "kinetic_plasmabladewhip00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "9963b70ce3a057a7b8d147e3f2c2ca50": {
+      "fx": "e098bc50ec458af4cb7c2d828db0ce18",
+      "name": "unholy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "ed5257c5600150888e57c55fc98c9a02": {
+      "fx": "fdc7f8f37d3f8da42be2a1d35a617001",
+      "name": "brilliantenergy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "d96dc5f42ebe5d2b9e76c07ed544fc13": {
+      "fx": "d7b9bfb16264e4d4aad2abef2c80f835",
+      "name": "ghost00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "8db148b598e6590dad7bf695a386956c": {
+      "fx": "e098bc50ec458af4cb7c2d828db0ce18",
+      "name": "unholy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "5ffcee527b595371adcc42df09b5981b": {
+      "fx": "1d1465ffa2699644ba8dfac48cb33195",
+      "name": "shock00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "65df8a5df9015c2cbaa122e92f899eab": {
+      "fx": "2808f1941c04c3847988986c77ad6365",
+      "name": "kinetic_bloodblastbladewhip00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "498aa40e17195aa2bdf2877df9589ff4": {
+      "fx": "6abb9f012f5eb8845855eeaf0cd651a9",
+      "name": "kinetic_blizzardbladewhip00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "e3599597ee705ca5b2acbbfd69646572": {
+      "fx": "e9930f40a35b67c418e78a98c601c93b",
+      "name": "frost_00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "70627866e1d553618b046fa42b49dea9": {
+      "fx": "fdc7f8f37d3f8da42be2a1d35a617001",
+      "name": "brilliantenergy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "db4e4651df0e56508b3c7670d3abbcbf": {
+      "fx": "98080b9ed84b7d845bc9549e99652048",
+      "name": "kinetic_fireblastbladewhip00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "860038fabb3c5be6baa88e92c2fc94a6": {
+      "fx": "d739a9e236ba6164ab854b356bfb6ed5",
+      "name": "holy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "913de4119a935f96b52d816a6d6e916b": {
+      "fx": "3a286c171e5751741a85a7103fbb2e2a",
+      "name": "kinetic_icebladewhip00weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "b2cfbc25d7e656db9501372edb350ce8": {
+      "fx": "e9930f40a35b67c418e78a98c601c93b",
+      "name": "frost_00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "3712f5d43a885ccb81e415a1dc21d157": {
+      "fx": "9c950f7e0624df24ca74d9b01a3a2cfa",
+      "name": "axiomatic00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "85639cfb746756c2ae1ea3dc12a37a97": {
+      "fx": "d739a9e236ba6164ab854b356bfb6ed5",
+      "name": "holy00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "6fb9c16c5614537eb7c697fd7a46312e": {
+      "fx": "a4eba3360cc5b5d4ba2fe1036ce0cc8c",
+      "name": "agile00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "3a0913fb6e785bc49b58ee204da6a559": {
+      "fx": "907d3c215c9522d4e8a3b763f1b32935",
+      "name": "blood00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "9e88be5801ce579798fcf99c15d9a598": {
+      "fx": "d01d77862c68852449895718902c8599",
+      "name": "vicious00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "f94f8254e7b850748d6a0258f3ae41be": {
+      "fx": "8b4cdfa9278c16341b1e9e04c26bc8a3",
+      "name": "kinetic_plasmabladewhip00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "08413993c4bf5dd7952bce7761e1f160": {
+      "fx": "11e117b5eb3817e43a8f941e6b8ee9eb",
+      "name": "kinetic_thunderstormbladewhip00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "0031acc2eb4e5ad29e1f7bb64098a180": {
+      "fx": "1d1465ffa2699644ba8dfac48cb33195",
+      "name": "shock00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "0f218e5482e65ade96fdf8b53aa4ea30": {
+      "fx": "907d3c215c9522d4e8a3b763f1b32935",
+      "name": "blood00_weaponbuff",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    }
+  },
+  "_mapping": {
+    "angelic-alliance": {
+      "name": "holy00_weaponbuff",
+      "why": "天使联盟：金白圣光，与图标护手同色",
+      "blueprint": "39f6414c886c57c48c249f3746da0055"
+    },
+    "arachne": {
+      "name": "corrosive00_weaponbuff",
+      "why": "蛛网绿，原版腐蚀附魔同款",
+      "blueprint": "33e0182edbb058a2849af7bb3cd06aef"
+    },
+    "assassins-blade": {
+      "name": "unholy00_weaponbuff",
+      "why": "暗影突袭：暗紫负能量",
+      "blueprint": "de8b4c90bc205ee7b603e23da1ac6bba"
+    },
+    "batu-totem": {
+      "name": "sonic00_weaponbuff",
+      "why": "魔法之风：无色气浪，声波最接近",
+      "blueprint": "09c667e0838b52b8bbf9244add52d837"
+    },
+    "blade-of-binding": {
+      "name": "axiomatic00_weaponbuff",
+      "why": "束缚：律法金白，与图标红金呼应",
+      "blueprint": "8409366de9325d89ab494f7de5ded4c0"
+    },
+    "dragon-flame-tongue": {
+      "name": "flaming00_weaponbuff",
+      "why": "炎龙火舌：橙红火",
+      "blueprint": "2fab2f3bb089590582f4056fecc8676b"
+    },
+    "dragonbone-staff": {
+      "name": "corrosive00_weaponbuff",
+      "why": "龙骨：尸绿（沿用你上一版点名要的绿）",
+      "blueprint": "0bcefa933f20511bb4173284cc28aa2a"
+    },
+    "dwarven-crossbow": {
+      "name": "speed00_weaponbuff",
+      "why": "矮人弩：青白疾风，轻量不抢眼",
+      "blueprint": "1493644d77cb52bd9e31e8d12b5444ea"
+    },
+    "edge-of-balance": {
+      "name": "agile00_weaponbuff",
+      "why": "平衡利刃：淡金，与图标金色一致",
+      "blueprint": "24107428f9d85593b43746ef377a50d2"
+    },
+    "edge-of-chaos": {
+      "name": "anarchic00_weaponbuff",
+      "why": "混沌利刃：紫红混沌",
+      "blueprint": "8bf121dad7435190ab0142f54fb1b418"
+    },
+    "heartrending-song": {
+      "name": "sonic00_weaponbuff",
+      "why": "悲歌：声波，青蓝与图标同色",
+      "blueprint": "c6e1f260f4a15ee881632c4e32ee788c"
+    },
+    "iron-feather": {
+      "name": "holy00_weaponbuff",
+      "why": "燃烧之光：金白圣光",
+      "blueprint": "97823967b2df5e8caacade5e594f4937"
+    },
+    "malathua-cleaver": {
+      "name": "vicious00_weaponbuff",
+      "why": "兽人之怒：暗红血雾",
+      "blueprint": "5ec26e0f4fe153dc8814c065defb1ab5"
+    },
+    "nameless-staff": {
+      "name": "kinetic_plasmabladewhip00_weaponbuff",
+      "why": "无名法杖：紫白等离子，与图标紫色一致",
+      "blueprint": "f474705c381b5c149cc6cf193204c171"
+    },
+    "netherworld-staff": {
+      "name": "unholy00_weaponbuff",
+      "why": "冥界手杖：负能量紫黑",
+      "blueprint": "9963b70ce3a057a7b8d147e3f2c2ca50"
+    },
+    "perfect-silksword": {
+      "name": "brilliantenergy00_weaponbuff",
+      "why": "完美之刃：纯白锐光",
+      "blueprint": "ed5257c5600150888e57c55fc98c9a02"
+    },
+    "sandro-staff": {
+      "name": "ghost00_weaponbuff",
+      "why": "桑德罗法杖：亡灵幽绿白",
+      "blueprint": "d96dc5f42ebe5d2b9e76c07ed544fc13"
+    },
+    "shadow-axe": {
+      "name": "unholy00_weaponbuff",
+      "why": "暗影斧头：暗紫",
+      "blueprint": "8db148b598e6590dad7bf695a386956c"
+    },
+    "silksword-of-the-kirin": {
+      "name": "shock00_weaponbuff",
+      "why": "麒麟软剑：雷电，青蓝",
+      "blueprint": "5ffcee527b595371adcc42df09b5981b"
+    },
+    "souldrinker": {
+      "name": "kinetic_bloodblastbladewhip00_weaponbuff",
+      "why": "摄魂者：暗红血流",
+      "blueprint": "65df8a5df9015c2cbaa122e92f899eab"
+    },
+    "soulreaver-staff": {
+      "name": "kinetic_blizzardbladewhip00_weaponbuff",
+      "why": "灵魂掠夺：青白冰流，与图标青绿一致",
+      "blueprint": "498aa40e17195aa2bdf2877df9589ff4"
+    },
+    "staff-of-ashas-eightfold": {
+      "name": "frost_00_weaponbuff",
+      "why": "亚莎八蛇杖：蓝白（水与秩序）",
+      "blueprint": "e3599597ee705ca5b2acbbfd69646572"
+    },
+    "staff-of-cleansing": {
+      "name": "brilliantenergy00_weaponbuff",
+      "why": "净化法杖：纯白净化光",
+      "blueprint": "70627866e1d553618b046fa42b49dea9"
+    },
+    "staff-of-crystal-roses": {
+      "name": "kinetic_fireblastbladewhip00_weaponbuff",
+      "why": "水晶玫瑰：橙金，与图标橙红一致",
+      "blueprint": "db4e4651df0e56508b3c7670d3abbcbf"
+    },
+    "staff-of-heaven": {
+      "name": "holy00_weaponbuff",
+      "why": "天界法杖：金白圣光",
+      "blueprint": "860038fabb3c5be6baa88e92c2fc94a6"
+    },
+    "staff-of-sar-aggreth": {
+      "name": "kinetic_icebladewhip00weaponbuff",
+      "why": "萨－艾格里忒：青白寒气",
+      "blueprint": "913de4119a935f96b52d816a6d6e916b"
+    },
+    "staff-of-the-tides": {
+      "name": "frost_00_weaponbuff",
+      "why": "潮汐法杖：蓝白水色",
+      "blueprint": "b2cfbc25d7e656db9501372edb350ce8"
+    },
+    "sword-of-nemesis": {
+      "name": "axiomatic00_weaponbuff",
+      "why": "复仇之刃：金白报应",
+      "blueprint": "3712f5d43a885ccb81e415a1dc21d157"
+    },
+    "sword-of-the-griffin": {
+      "name": "holy00_weaponbuff",
+      "why": "狮鹫之剑：金白",
+      "blueprint": "85639cfb746756c2ae1ea3dc12a37a97"
+    },
+    "sword-of-the-pirate-king": {
+      "name": "agile00_weaponbuff",
+      "why": "海盗王宝剑：黄铜淡金",
+      "blueprint": "6fb9c16c5614537eb7c697fd7a46312e"
+    },
+    "sword-of-the-wolf": {
+      "name": "blood00_weaponbuff",
+      "why": "恶狼之剑：暗红",
+      "blueprint": "3a0913fb6e785bc49b58ee204da6a559"
+    },
+    "sword-of-whistlebone": {
+      "name": "vicious00_weaponbuff",
+      "why": "惠索朋之剑：骨白偏褐的暗红",
+      "blueprint": "9e88be5801ce579798fcf99c15d9a598"
+    },
+    "the-oblivion": {
+      "name": "kinetic_plasmabladewhip00_weaponbuff",
+      "why": "湮灭法杖：紫黑虚空",
+      "blueprint": "f94f8254e7b850748d6a0258f3ae41be"
+    },
+    "thunder-staff": {
+      "name": "kinetic_thunderstormbladewhip00_weaponbuff",
+      "why": "雷鸣法杖：雷电",
+      "blueprint": "08413993c4bf5dd7952bce7761e1f160"
+    },
+    "titan-trident": {
+      "name": "shock00_weaponbuff",
+      "why": "泰坦三叉戟：雷电",
+      "blueprint": "0031acc2eb4e5ad29e1f7bb64098a180"
+    },
+    "will-of-urgash": {
+      "name": "blood00_weaponbuff",
+      "why": "鄂加斯的意愿：暗红",
+      "blueprint": "0f218e5482e65ade96fdf8b53aa4ea30"
+    }
+  }
+}

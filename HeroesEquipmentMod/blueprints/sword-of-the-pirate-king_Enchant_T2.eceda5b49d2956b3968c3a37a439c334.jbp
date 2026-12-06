@@ -1,0 +1,65 @@
+{
+ "AssetId": "eceda5b49d2956b3968c3a37a439c334",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 3,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$d970463c-287a-554a-9e4c-f79bac12c8c7"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_066c233744fd5e0fae1f0c64b48920db",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$2b4d1685-335a-5a34-85c7-cc0c186b9619"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "879f804f-ad56-531c-be14-32f8fa5aea02",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "126ca90f-0926-5bfd-af57-38043895065d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 60,
+  "m_IdentifyDC": 6,
+  "WeaponFxPrefab": null,
+  "name": "sword-of-the-pirate-king_Enchant_T2",
+  "m_DisplayName": {
+   "m_Key": "879f804f-ad56-531c-be14-32f8fa5aea02",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

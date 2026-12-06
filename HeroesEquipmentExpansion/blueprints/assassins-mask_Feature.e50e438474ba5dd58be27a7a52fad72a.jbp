@@ -1,0 +1,98 @@
+{
+ "AssetId": "e50e438474ba5dd58be27a7a52fad72a",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillPerception",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ed141898-634c-50eb-bd06-04110e2b7f40"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillStealth",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$668abe69-4209-591e-aa51-cf6ce1c233d6"
+   },
+   {
+    "$type": "ebb7391b65152c34a9a35d2bb73abf67, Blindsense",
+    "Range": {
+     "m_Value": 30.0
+    },
+    "Blindsight": true,
+    "Exceptions": null,
+    "HasExceptions": false,
+    "m_ExceptionFacts": [],
+    "m_Flags": 0,
+    "name": "$Blindsense$f900ff4b-fbf4-5fa7-832c-9e19ef458421"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SneakAttack",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$289c28ee-1a17-5641-8676-e94bc2f0b67e"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_0adecbf63b614e846bfe15c33f34507e"
+    ],
+    "name": "$AddFacts$16d1c05d-6237-5501-80c7-38ecfa26acb2"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "5b603e23-c4cd-55db-8d21-1de663f44f55",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f5c141e5-93f9-5d20-b6cf-fa16c8e1082e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "assassins-mask_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

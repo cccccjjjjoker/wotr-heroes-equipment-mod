@@ -1,0 +1,50 @@
+{
+ "AssetId": "d159c727fa295efc8a17360c24e88a12",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "name": "$AbilityAreaEffectBuff$db0e8a36-bb65-54c8-9706-c17a81ee60fa",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "c5b3b6002404ca249add2943e99f366a, ContextConditionIsAlly",
+       "name": "$ContextConditionIsAlly$483037a7-e52e-5453-a570-c164586d6d9f",
+       "Not": false
+      }
+     ]
+    },
+    "CheckConditionEveryRound": false,
+    "m_Buff": "!bp_a3667911ed7c549e9865511d24a0779c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Any",
+  "SpellResistance": false,
+  "AffectEnemies": false,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": {
+   "AssetId": "3eaac4c26129c2848ab8482706a420b2"
+  },
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "name": "angelic-alliance_HearthArea_T5"
+ }
+}

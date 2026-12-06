@@ -1,0 +1,85 @@
+{
+ "AssetId": "addad8eb321451e2be554b1d637b6819",
+ "Data": {
+  "$type": "579ddce9e6b6d8e44b05e0715cc66741, BlueprintItemArmor",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "eff1aa60-89e9-5916-b288-96d71ecb93cd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "f40fe49a-7929-5d9b-81f9-419732f0eb18",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "m_Cost": 25170,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 0,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": true,
+  "Charges": 1,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Type": "!bp_d1b05b901bab9524388ebfa0435902a6",
+  "m_Size": "Medium",
+  "m_VisualParameters": {
+   "m_SoundType": "None",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": "",
+   "m_AnimationFoleySound": "",
+   "m_OverrideMissEffect": null
+  },
+  "m_Enchantments": [
+   "!bp_36d8e7bb640556ed8ea8954ecfbd47a7"
+  ],
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "name": "lions-shield_ArmorComponent"
+ }
+}

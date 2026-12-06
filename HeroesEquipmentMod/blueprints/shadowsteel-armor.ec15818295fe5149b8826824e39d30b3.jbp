@@ -1,0 +1,100 @@
+{
+ "AssetId": "ec15818295fe5149b8826824e39d30b3",
+ "Data": {
+  "$type": "579ddce9e6b6d8e44b05e0715cc66741, BlueprintItemArmor",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "43f625560fee8c841b17e6c48691119e, EquipmentRestrictionClass",
+    "m_Class": "!bp_01a754e7c1b7c5946ba895a5ff0faffc",
+    "Not": true,
+    "m_Flags": 0,
+    "name": "$EquipmentRestrictionClass$71436028-3c2b-595d-8510-ea76750e91d7"
+   }
+  ],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "e55daf96-b96f-50a1-b8d7-0788ca46a954",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "d3545394-b423-535a-b371-b81a54ae9684",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "59ff0a4d-4cab-5ae6-ab7b-f9483e4ae046",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "afaea482519ed244ab5d59ca8e5a9292",
+   "fileid": 21300000
+  },
+  "m_Cost": 135000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 19,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 7,
+  "SpellLevel": 4,
+  "DC": 0,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_e54efb5dc25a48b4494bbe4cf3a9f741",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 4,
+  "m_Type": "!bp_afd9065539b3ac5499eddca923654c4b",
+  "m_Size": "Medium",
+  "m_VisualParameters": {
+   "m_SoundType": "None",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": "",
+   "m_AnimationFoleySound": "",
+   "m_OverrideMissEffect": null
+  },
+  "m_Enchantments": [
+   "!bp_981cd2f0d6565957bfbd7bcddc8e147c"
+  ],
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "name": "shadowsteel-armor"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

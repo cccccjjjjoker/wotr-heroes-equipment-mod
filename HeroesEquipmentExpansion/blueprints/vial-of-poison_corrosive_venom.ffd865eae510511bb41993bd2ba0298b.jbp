@@ -1,0 +1,127 @@
+{
+ "AssetId": "ffd865eae510511bb41993bd2ba0298b",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Type": "Default",
+    "m_BaseValueType": "TargetBuffRank",
+    "m_Feature": null,
+    "m_FeatureList": [],
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": "!bp_ffd865eae510511bb41993bd2ba0298b",
+    "m_BuffRankMultiplier": 1,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 1,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "m_AdditionalArchetypes": [],
+    "m_Class": [],
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": [],
+    "m_Flags": 0,
+    "name": "$ContextRankConfig$1b9294cb-8f3e-5367-9dac-886f63048077"
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "Descriptor": "UntypedStackable",
+    "HasMinimal": false,
+    "Minimal": 0,
+    "Multiplier": -2,
+    "Stat": "AC",
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$ca7d7bda-1ea3-591a-890e-f8e6359a8588"
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "Descriptor": "UntypedStackable",
+    "HasMinimal": false,
+    "Minimal": 0,
+    "Multiplier": -1,
+    "Stat": "SaveFortitude",
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$02b59c66-3c71-5f71-8a90-26027b770415"
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "Descriptor": "UntypedStackable",
+    "HasMinimal": false,
+    "Minimal": 0,
+    "Multiplier": -1,
+    "Stat": "SaveReflex",
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$5cb567a5-2963-5425-851b-6f4ee9f3833d"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "a9e25c88-c771-5cac-aa77-03385c241f73",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "7f08bd16-fdf9-5123-9074-5ec6dcfa78b5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "e5f0cc2f2f201c44dac8710d4d6ef340",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Stack",
+  "Ranks": 5,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "vial-of-poison_corrosive_venom"
+ }
+}

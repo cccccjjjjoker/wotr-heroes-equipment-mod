@@ -1,0 +1,554 @@
+{
+ "AssetId": "b8ce7f23d958507590e00a6dd8659956",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$SpellComponent$963fb46b-1056-41ec-9a0f-e38e805722f1",
+   "$AbilityEffectRunAction$6d3b3e83-c430-423e-a52d-7e20be5a6a70",
+   "$AbilitySpawnFx$a428c83f-60e9-40fb-bac6-a2e2b610e38a",
+   "$SpellListComponent$c9a869f6-8ae5-41c8-bde3-b7b7ae9beaef",
+   "$CraftInfoComponent$f75e0367-f13e-4089-bb29-d2c1ae1f48a8"
+  ],
+  "Components": [
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "m_Flags": 0,
+    "name": "$SpellComponent$963fb46b-1056-41ec-9a0f-e38e805722f1",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "School": "Evocation"
+   },
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "m_Flags": 0,
+    "name": "$AbilityEffectRunAction$6d3b3e83-c430-423e-a52d-7e20be5a6a70",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SavingThrowType": "Reflex",
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+       "name": "$Conditional$34ade334-fada-4d32-a6da-5ae48599b6c7",
+       "Comment": "",
+       "ConditionsChecker": {
+        "Operation": "And",
+        "Conditions": [
+         {
+          "$type": "43f75bd73450e1f4aa1f6163f51956e3, ContextConditionCasterHasFact",
+          "name": "$ContextConditionCasterHasFact$08c731de-f794-4da7-b1b1-e9deca78b974",
+          "Not": false,
+          "m_Fact": "!bp_32e90ae6f8c7656448d9e80173222012"
+         }
+        ]
+       },
+       "IfTrue": {
+        "Actions": [
+         {
+          "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+          "name": "$ContextActionDealDamage$ba7af6d2-848f-4c72-b4d1-7a063f7593c1",
+          "m_Type": "Damage",
+          "DamageType": {
+           "Type": "Energy",
+           "Common": {
+            "Reality": 0,
+            "Alignment": 0,
+            "Precision": false
+           },
+           "Physical": {
+            "Material": 0,
+            "Form": "Slashing",
+            "Enhancement": 0,
+            "EnhancementTotal": 0
+           },
+           "Energy": "Electricity"
+          },
+          "Drain": false,
+          "AbilityType": "Unknown",
+          "EnergyDrainType": "Temporary",
+          "Duration": {
+           "Rate": "Rounds",
+           "DiceType": "Zero",
+           "DiceCountValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "BonusValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "m_IsExtendable": true
+          },
+          "ReadPreRolledFromSharedValue": false,
+          "PreRolledSharedValue": "Damage",
+          "Value": {
+           "DiceType": "D10",
+           "DiceCountValue": {
+            "ValueType": "Simple",
+            "Value": 3,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "BonusValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           }
+          },
+          "Half": false,
+          "DisableSneakDamage": false,
+          "AlreadyHalved": false,
+          "IsAoE": false,
+          "HalfIfSaved": true,
+          "IgnoreCritical": false,
+          "IgnoreUnitModifiers": false,
+          "AddAdditionalDamage": false,
+          "AddFavoredEnemyDamage": false,
+          "UseWeaponDamageModifiers": false,
+          "UseMinHPAfterDamage": false,
+          "MinHPAfterDamage": 0,
+          "WriteResultToSharedValue": false,
+          "WriteRawResultToSharedValue": false,
+          "ResultSharedValue": "Damage",
+          "WriteCriticalToSharedValue": false,
+          "CriticalSharedValue": "Damage",
+          "SetFactAsReason": false
+         }
+        ]
+       },
+       "IfFalse": {
+        "Actions": [
+         {
+          "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+          "name": "$ContextActionDealDamage$2a3438c2-ecea-478f-906a-72fbe6f8b963",
+          "m_Type": "Damage",
+          "DamageType": {
+           "Type": "Energy",
+           "Common": {
+            "Reality": 0,
+            "Alignment": 0,
+            "Precision": false
+           },
+           "Physical": {
+            "Material": 0,
+            "Form": "Slashing",
+            "Enhancement": 0,
+            "EnhancementTotal": 0
+           },
+           "Energy": "Electricity"
+          },
+          "Drain": false,
+          "AbilityType": "Unknown",
+          "EnergyDrainType": "Temporary",
+          "Duration": {
+           "Rate": "Rounds",
+           "DiceType": "Zero",
+           "DiceCountValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "BonusValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "m_IsExtendable": true
+          },
+          "ReadPreRolledFromSharedValue": false,
+          "PreRolledSharedValue": "Damage",
+          "Value": {
+           "DiceType": "D6",
+           "DiceCountValue": {
+            "ValueType": "Simple",
+            "Value": 3,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           },
+           "BonusValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level",
+            "PropertyName": "Value1"
+           }
+          },
+          "Half": false,
+          "DisableSneakDamage": false,
+          "AlreadyHalved": false,
+          "IsAoE": false,
+          "HalfIfSaved": true,
+          "IgnoreCritical": false,
+          "IgnoreUnitModifiers": false,
+          "AddAdditionalDamage": false,
+          "AddFavoredEnemyDamage": false,
+          "UseWeaponDamageModifiers": false,
+          "UseMinHPAfterDamage": false,
+          "MinHPAfterDamage": 0,
+          "WriteResultToSharedValue": false,
+          "WriteRawResultToSharedValue": false,
+          "ResultSharedValue": "Damage",
+          "WriteCriticalToSharedValue": false,
+          "CriticalSharedValue": "Damage",
+          "SetFactAsReason": false
+         }
+        ]
+       }
+      },
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$ContextActionApplyBuff$e88271d3-7a86-4c1d-8cd9-500df2019879",
+       "m_Buff": "!bp_dd91a3c3df275984592edcadb8e90749",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "Minutes",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level",
+         "PropertyName": "Value1"
+        },
+        "BonusValue": {
+         "ValueType": "Rank",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level",
+         "PropertyName": "Value1"
+        },
+        "m_IsExtendable": true
+       },
+       "DurationSeconds": 0.0,
+       "IsFromSpell": true,
+       "IsNotDispelable": false,
+       "ToCaster": true,
+       "AsChild": true,
+       "SameDuration": false,
+       "NotLinkToAreaEffect": false,
+       "IgnoreParentContext": false
+      }
+     ]
+    }
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$a15f0ff1-f830-483f-9ef5-f79309e518db",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_bad8638d40639d04fa2f80a1cac67d6b",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "c788cf748ec86bc45b986ac4de28cf45, AbilitySpawnFx",
+    "m_Flags": 0,
+    "name": "$AbilitySpawnFx$a428c83f-60e9-40fb-bac6-a2e2b610e38a",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "PrefabLink": {
+     "AssetId": "503b78b507366cc4da0f462cb40131f6"
+    },
+    "Time": "OnApplyEffect",
+    "Anchor": "SelectedTarget",
+    "WeaponTarget": "None",
+    "DestroyOnCast": false,
+    "Delay": 0.0,
+    "PositionAnchor": "None",
+    "OrientationAnchor": "None",
+    "OrientationMode": "Copy"
+   },
+   {
+    "$type": "91216784d99a12e428bf782c8a8c7f5c, SpellDescriptorComponent",
+    "m_Flags": 0,
+    "name": "$SpellDescriptorComponent$57310539-8929-4f92-ba9c-67992f7eabf6",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 8
+    }
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$4f2a7e9c-fc16-4335-868d-d48884d029a5",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_eba577470b8ee8443bb4552433451990",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$c9a869f6-8ae5-41c8-bde3-b7b7ae9beaef",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_c0c40e42f07ff104fa85492da464ac69",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$95e30437-d475-443a-8b8d-4335f3a4ed13",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_d090b791bfe381740b98ed4ff909b1cf",
+    "SpellLevel": 3
+   },
+   {
+    "$type": "faae7c00f379e66488a537d47a2919ad, CraftInfoComponent",
+    "m_Flags": 0,
+    "name": "$CraftInfoComponent$f75e0367-f13e-4089-bb29-d2c1ae1f48a8",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "SpellType": "Other",
+    "SavingThrow": "Reflex",
+    "AOEType": "None"
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Flags": 0,
+    "name": "$ContextRankConfig$3102ee21-7417-46dc-88af-0b658f5ae6dd",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_Type": "Default",
+    "m_BaseValueType": "CasterLevel",
+    "useArmorBaseAc": false,
+    "useArmorBonusAc": false,
+    "useArmorFocusAc": false,
+    "userShieldBaseAc": false,
+    "useShieldBonusAc": false,
+    "useShieldFocusAc": false,
+    "m_Feature": null,
+    "m_FeatureList": null,
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_Buff": null,
+    "m_BuffRankMultiplier": 1,
+    "m_Progression": "AsIs",
+    "m_CustomProgression": [],
+    "m_StartLevel": 0,
+    "m_StepLevel": 0,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_ExceptClasses": false,
+    "Archetype": null,
+    "m_AdditionalArchetypes": null,
+    "m_Class": null,
+    "m_CustomProperty": null,
+    "m_CustomPropertyList": null,
+    "m_DisableRankBonus": false
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_4c43f24260575bc3b060c78556924e50",
+    "name": "$AbilityResourceLogic$1f6c77a6-c504-5885-9c9e-8df6dc85db49"
+   },
+   {
+    "$type": "c5e4f1f8df4efb84dac8de636b9e8c7b, ContextSetAbilityParams",
+    "Add10ToDC": false,
+    "CasterLevel": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Concentration": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "SpellLevel": {
+     "Property": "None",
+     "Value": 3,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$ContextSetAbilityParams$98d2d226-33e8-5b01-b902-6cc8b76e75a5"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "c2c71a23-4946-50dc-bd48-69defaa0ca41",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "fff62816-a80e-50b7-815d-b2c710da53b1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "8faaf69095842074789e73f6322be1cf",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Medium",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": false,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "Harmful",
+  "EffectOnEnemy": "Harmful",
+  "m_Parent": null,
+  "Animation": "Point",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionSelf",
+  "m_TargetMapObjects": false,
+  "ActionType": "Swift",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Empower, Maximize, Quicken, Extend, Heighten, Reach, CompletelyNormal, Persistent, Bolstered",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": {
+    "assetguid": "ba20dba183e9a4848b046cf1e766f2c5",
+    "stringkey": "00b2e4c2-aafe-487b-b890-d57473373da7"
+   }
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": {
+    "assetguid": "0ea4bf256fa2da34eba11ee4d14ade6a",
+    "stringkey": "dccd7029-0a51-4e5b-9cb2-7a2969b61516"
+   }
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "503b78b507366cc4da0f462cb40131f6"
+  ],
+  "name": "thunder-staff_CallLightning_T5_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

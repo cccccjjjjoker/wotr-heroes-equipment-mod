@@ -1,0 +1,55 @@
+{
+ "AssetId": "2ac1d7a8c2e45068aa0da3555fadc66e",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "name": "$AbilityAreaEffectBuff$7b6df70f-8c75-5bc1-bb1d-e9020e0f8eac",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "c5b3b6002404ca249add2943e99f366a, ContextConditionIsAlly",
+       "name": "$ContextConditionIsAlly$6c8239c8-c7b3-5f6f-bbfb-e6c3abc0a46b",
+       "Not": false
+      }
+     ]
+    },
+    "CheckConditionEveryRound": false,
+    "m_Buff": "!bp_29d079729dea52d0b22dc6c34e9dfdc8"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Ally",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": false,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": {
+   "AssetId": "3eaac4c26129c2848ab8482706a420b2"
+  },
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "dynasty-staff_OverchargeArea_T4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

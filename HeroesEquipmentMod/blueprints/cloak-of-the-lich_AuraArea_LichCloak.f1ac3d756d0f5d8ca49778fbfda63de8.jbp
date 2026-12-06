@@ -1,0 +1,53 @@
+{
+ "AssetId": "f1ac3d756d0f5d8ca49778fbfda63de8",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "name": "$AbilityAreaEffectBuff$068bbb2e-5d81-5aea-8cb5-2c5d3508296a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "b0c4370c781db0142b035f14ca13a6a5, ContextConditionIsEnemy",
+       "name": "$ContextConditionIsEnemy$6a10813e-9607-5249-bd79-95ca9f4ac406",
+       "Not": false
+      }
+     ]
+    },
+    "CheckConditionEveryRound": true,
+    "m_Buff": "!bp_db988b4e2955512d8355c1b0530f522e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Enemy",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": true,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "cloak-of-the-lich_AuraArea_LichCloak"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

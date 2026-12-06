@@ -1,0 +1,76 @@
+{
+ "AssetId": "3d8a8698eaef5d2f91b29935f153ffd4",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a"
+  ],
+  "Components": [
+   {
+    "$type": "22c7a9a55d4f5724b89759d342784915, ActivatableAbilityResourceLogic",
+    "m_Flags": 0,
+    "name": "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SpendType": "Never",
+    "m_RequiredResource": "!bp_da59638e6e2f53a29bac0ffcfa03bd80",
+    "m_FreeBlueprint": null,
+    "Categories": [],
+    "m_ResourceCostIncreasingFacts": [],
+    "m_ResourceCostDecreasingFacts": []
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "44302de4-5196-53f5-9388-61a21a26fe04",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f0bc4635-e6b2-5194-8423-d5785e3280fb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ee077ba5f8174f148a74c4543e58fac9",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_0144f40666b35bd08bf8b07a5736f64d",
+  "Group": "MetamagicRod",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": true,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": false,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "StaffRod_MaximizeQuicken_sandro-staff"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

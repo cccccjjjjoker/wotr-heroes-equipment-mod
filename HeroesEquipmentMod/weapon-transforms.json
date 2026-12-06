@@ -1,0 +1,564 @@
+{
+  "_readme": "euler = degrees (X,Y,Z) applied to the model inside the hand attach point; offset = metres in hand space; scale = uniform multiplier. Keys are prefab names or their 32-char guid. 'default' applies to weapons with no entry. Edit a number, save, restart the game -- no rebuild needed.",
+  "_presets": {
+    "blade forward +Z": {
+      "euler": [
+        90,
+        0,
+        0
+      ],
+      "scale": 1.0,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    "blade up +Y": {
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    "blade down": {
+      "euler": [
+        180,
+        0,
+        0
+      ],
+      "scale": 1.0,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mirror / spin 180": {
+      "euler": [
+        0,
+        180,
+        0
+      ],
+      "scale": 1.0,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    "bigger 1.4x": {
+      "euler": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.4,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "default": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0
+  },
+  "DragonboneStaff": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0
+  },
+  "Edgeofbalance": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_AngelicAlliance": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_Arachna": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_AssasinsBlade": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_BladeOfBinding": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_DragonFlameTongue": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_EdgeOfChaos": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_HavenStaff": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_IronFeather": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_MichaelsSword": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_NagaSilkSword": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_NecromancersStaff": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_OrcCleaver": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SilkswordOfTheKirin": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SoulDrinker": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SoulreaverStaff": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_StaffOfAsha": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_StaffOfCleansing": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_StaffOfMagicPower": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_StaffOfSarAggreth": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_StaffOfTheTides": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_StrongholdStaff": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SwordOfGriffin": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SwordOfMight": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SwordOfMight_Ghost": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SwordOfWhistlebone": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_SwordOfWolf": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_TheOblivion": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_ThunderStaff": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "LivingArtifact_WillOfUrgash": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "NamelessStaffs": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0
+  },
+  "Staff_Ashas_Eightfold": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "StaffofCrystalRose": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "StaffoftheNetherworld": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "Sword_of_the_pirate_king": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0
+  },
+  "SwordofNemesis": {
+    "euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1.0,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+ "AssetId": "0f275ef61b7f5a329266e8ada1e802bb",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a"
+  ],
+  "Components": [
+   {
+    "$type": "22c7a9a55d4f5724b89759d342784915, ActivatableAbilityResourceLogic",
+    "m_Flags": 0,
+    "name": "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SpendType": "Never",
+    "m_RequiredResource": "!bp_2446a2bd3de452d5a5181d5ff1332e55",
+    "m_FreeBlueprint": null,
+    "Categories": [],
+    "m_ResourceCostIncreasingFacts": [],
+    "m_ResourceCostDecreasingFacts": []
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "473d6d9c-88af-5579-a248-237edda28a7a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "22ed49d1-68c6-5bbe-b9da-faf9f5c998b2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ed900c6a7b1c40341b9aa325c6068e37",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_23147c0b4252571f949dbbad09ebed05",
+  "Group": "MetamagicRod",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": true,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": false,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "HEE_CodexRod_Quicken_Toggle"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

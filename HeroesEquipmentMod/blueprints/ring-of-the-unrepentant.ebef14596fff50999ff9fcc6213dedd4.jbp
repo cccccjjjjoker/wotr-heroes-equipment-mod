@@ -1,0 +1,83 @@
+{
+ "AssetId": "ebef14596fff50999ff9fcc6213dedd4",
+ "Data": {
+  "$type": "54663362c56fb114c9dc709407dcfc82, BlueprintItemEquipmentRing",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "74c76ae1-d99d-5f85-99a7-065cd65a2fda",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "be4be476-3e28-5bc1-8df4-8a26ec5ec8b5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "d3e65b0f-75fc-5445-b5f6-07d3337d259f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "17388f29d3d6b58499a5bb74f6802d5f",
+   "fileid": 21300000
+  },
+  "m_Cost": 115000,
+  "m_Weight": 0.05,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "RingPut",
+  "m_InventoryTakeSound": "RingTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 18,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_d24d0896713b543ba22312809c24c14b"
+  ],
+  "m_InventoryEquipSound": "RingPut",
+  "name": "ring-of-the-unrepentant"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

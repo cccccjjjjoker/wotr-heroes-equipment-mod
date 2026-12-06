@@ -1,0 +1,53 @@
+{
+ "AssetId": "0f3b9ac42cf159b98032e5c0229f601d",
+ "Data": {
+  "$type": "973c613b8443cf14495c283e293d35f9, BlueprintAbilityResource",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "LocalizedName": {
+   "m_Key": "4feaa2bb-07fa-5d8e-aa93-808aeb4742ad",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedDescription": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "16b4ac7177b94ca419741531adc0baf8",
+   "fileid": 21300000
+  },
+  "m_MaxAmount": {
+   "BaseValue": 2,
+   "IncreasedByLevel": false,
+   "m_Class": [],
+   "m_Archetypes": [],
+   "LevelIncrease": 0,
+   "IncreasedByLevelStartPlusDivStep": false,
+   "StartingLevel": 16,
+   "StartingIncrease": 1,
+   "LevelStep": 4,
+   "PerStepIncrease": 1,
+   "MinClassLevelIncrease": 0,
+   "m_ClassDiv": [],
+   "m_ArchetypesDiv": [],
+   "OtherClassesModifier": 0.0,
+   "IncreasedByStat": false,
+   "ResourceBonusStat": "Unknown"
+  },
+  "m_UseMax": false,
+  "m_Max": 2,
+  "m_Min": 0,
+  "name": "will-of-urgash_Resource_StaffRod_UrgashFire_Charges"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

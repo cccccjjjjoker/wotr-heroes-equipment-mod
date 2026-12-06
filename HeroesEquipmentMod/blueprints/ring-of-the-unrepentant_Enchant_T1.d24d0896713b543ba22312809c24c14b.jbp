@@ -1,0 +1,49 @@
+{
+ "AssetId": "d24d0896713b543ba22312809c24c14b",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_c5619093e539516bae5ea19fe45fa23e",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$ff41baa4-a694-58c1-a0f3-9bedd985a10e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "dfc5ecd3-1d45-5c5f-99d3-dc7a5aeb3ac7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "aea649f3-2724-5a97-a548-3e585cb8ea1c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 115,
+  "m_IdentifyDC": 10,
+  "name": "ring-of-the-unrepentant_Enchant_T1"
+ }
+}

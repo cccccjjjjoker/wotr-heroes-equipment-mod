@@ -1,0 +1,81 @@
+{
+ "AssetId": "88f3f0e1cd0f58ab8a806c20ae931381",
+ "Data": {
+  "$type": "fcf558235c4e3b747933f93af7617f7c, BlueprintItemEquipmentUsable",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "6b3cab49-79e7-5cb7-b11c-41f5f7842cdf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "b5e29de2-eeea-58fd-b3b1-0f54a5d76e7a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "0ed1f397-6e84-5cfc-afaf-4b444dc678a6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "00358f7d13996034380c7a93fab325b0",
+   "fileid": 21300000
+  },
+  "m_Cost": 195000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "WandPut",
+  "m_InventoryTakeSound": "WandTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 0,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 0,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "Type": "Other",
+  "m_IdentifyDC": 0,
+  "m_InventoryEquipSound": "WandPut",
+  "m_BeltItemPrefab": null,
+  "m_Enchantments": [
+   "!bp_324673fffbe55130b29899f2fedaef58"
+  ],
+  "name": "tear-of-asha"
+ }
+}

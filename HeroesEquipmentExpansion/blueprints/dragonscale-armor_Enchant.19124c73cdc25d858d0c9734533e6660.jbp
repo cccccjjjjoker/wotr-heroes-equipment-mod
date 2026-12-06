@@ -1,0 +1,63 @@
+{
+ "AssetId": "19124c73cdc25d858d0c9734533e6660",
+ "Data": {
+  "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "6326cffe61d6bd14981eb6a0736f0aee, ArmorEnhancementBonus",
+    "EnhancementValue": 5,
+    "m_Flags": 0,
+    "name": "$ArmorEnhancementBonus$8a128020-ce95-58dc-9235-3b6b1fe6e0a2"
+   },
+   {
+    "$type": "306292a5a570d7d4bb9a3858bcd26869, AdvanceArmorStats",
+    "ArcaneSpellFailureShift": -10,
+    "ArmorCheckPenaltyShift": 0,
+    "MaxDexBonusShift": 4,
+    "m_Flags": 0,
+    "name": "$AdvanceArmorStats$5caede3c-a10d-552f-bd5d-61d82b0cac5e"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_ea92eb82275550559121498efdc52739",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$c5e328ce-da8d-53ed-8e2f-6dbf9fe1f9af"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "c6efd9ad-ac27-5267-a588-56d7f2f11b5a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ff5db102-1c73-56a4-a2be-bf243f30f55e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 5,
+  "name": "dragonscale-armor_Enchant"
+ }
+}

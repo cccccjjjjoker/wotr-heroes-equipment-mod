@@ -1,0 +1,66 @@
+PASS Info.json entry point (HeroesEquipmentMod.Main.Load)
+PASS Info.json assembly name (HeroesEquipmentMod.dll)
+PASS dll present (161280 bytes)
+PASS README present
+PASS no custom weapon FX hooks or shipped map
+PASS baked melee orientations with only the estoc donor correction
+PASS carries the 0.1.13i dragonbone staff length adjustment ({'DragonboneStaff': {'length': 2.28}})
+PASS data/blueprints.lst shipped
+PASS blueprints.lst matches shipped .jbp set (missing=[] extra=[])
+PASS items are 51 (51)
+PASS distinct item guids
+PASS localization entries shipped (1718)
+PASS vendor entries are 51 (51)
+PASS all manifest blueprints shipped ([])
+PASS blueprints parse as BlueprintJsonWrapper ([])
+PASS native references exist in game data ([])
+PASS shop distribution per table ([('C1Barkeep', 6), ('C1Jorum', 6), ('C2Scroll', 9), ('C2Wilcer', 7), ('C3Arsinoe', 9), ('C3Exotic', 9), ('PrologueVendor', 5)])
+PASS shop distribution 5/12/16/18 ({'序章': 5, '第一章': 12, '第二章': 16, '第三章': 18})
+PASS vendor rows point at shipped items (cost/stock/name) ([])
+PASS chinese names match manifest ([])
+PASS every blueprint text key has a localisation entry ([])
+PASS all 51 items carry non-empty flavour text ([])
+PASS netherworld-staff keeps earlier spells
+PASS StaffRod_Persistent_netherworld-staff uses native cast-time metamagic
+PASS StaffRod_Grandmaster_netherworld-staff uses native cast-time metamagic
+PASS netherworld-staff separate per-rest pools ({'Persistent': 3, 'Empower, Maximize': 3})
+PASS sandro-staff keeps earlier spells
+PASS StaffRod_MaximizeQuicken_sandro-staff uses native cast-time metamagic
+PASS StaffRod_PersistentQuicken_sandro-staff uses native cast-time metamagic
+PASS StaffRod_Grandmaster_sandro-staff uses native cast-time metamagic
+PASS sandro-staff separate per-rest pools ({'Maximize, Quicken': 3, 'Persistent, Quicken': 3, 'Empower, Maximize': 3})
+PASS thunder-staff keeps earlier spells
+PASS heartrending-song keeps earlier spells
+PASS StaffRod_SupportHymn_heartrending-song uses native cast-time metamagic
+PASS heartrending-song separate per-rest pools ({'Extend, Maximize': 4})
+PASS staff-of-crystal-roses keeps earlier spells
+PASS will-of-urgash keeps earlier spells
+PASS soulreaver-staff keeps earlier spells
+PASS dragonbone-staff tier 3 uses the native undead dragon on its own summon pool
+PASS dragonbone-staff tier 4 uses the native undead dragon on its own summon pool
+PASS dragonbone-staff tier 5 uses the native undead dragon on its own summon pool
+PASS dragonbone-staff III to V share the same independent summon pool
+PASS dragonbone-staff keeps earlier spells
+PASS batu-totem keeps earlier spells
+PASS staff-of-the-tides keeps earlier spells
+PASS nameless-staff keeps earlier spells
+PASS the-oblivion keeps earlier spells
+PASS staff-of-sar-aggreth keeps earlier spells
+PASS StaffRod_Extend_staff-of-sar-aggreth uses native cast-time metamagic
+PASS staff-of-sar-aggreth separate per-rest pools ({'Extend': 5})
+PASS staff-of-ashas-eightfold keeps earlier spells
+PASS StaffRod_Asha_staff-of-ashas-eightfold uses native cast-time metamagic
+PASS staff-of-ashas-eightfold separate per-rest pools ({'Empower, Maximize, Bolstered': 4})
+PASS staff-of-cleansing keeps earlier spells
+PASS rendered item icons shipped in zip (46) (46)
+PASS icon manifest shipped
+PASS equipment enchantments do not ship weapon FX prefabs
+PASS asset bundle shipped (0.1.13i dragonbone baseline) (17781166)
+PASS no python scripts shipped in zip
+PASS zero forbidden word inside zip payload ([])
+PASS all 10 necromancer set features shipped in zip (10)
+PASS shadowsteel armor ships with Scheme-3 defaults in zip
+
+blueprints in zip: 1042
+items: 51  vendors: 51  loc: 1718
+RESULT: OK

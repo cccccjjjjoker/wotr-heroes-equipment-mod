@@ -1,0 +1,79 @@
+{
+ "AssetId": "a89f4afb3e9a56de860f61be4106e176",
+ "Data": {
+  "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "6326cffe61d6bd14981eb6a0736f0aee, ArmorEnhancementBonus",
+    "EnhancementValue": 5,
+    "m_Flags": 0,
+    "name": "$ArmorEnhancementBonus$5274b3cb-b16d-5b68-a470-580f8871ae14"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "name": "$AddFactEquipment$f68e9844-d2e9-45b8-a1ce-46e0ee16369a",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_Feature": "!bp_dbbf704bfcc78854ab149597ef9aae7c"
+   },
+   {
+    "$type": "306292a5a570d7d4bb9a3858bcd26869, AdvanceArmorStats",
+    "m_Flags": 0,
+    "name": "$AdvanceArmorStats$f7609921-9ca8-4eeb-b32e-b7e45ebb9e9a",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "MaxDexBonusShift": 0,
+    "ArmorCheckPenaltyShift": 1,
+    "ArcaneSpellFailureShift": 0
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_dcc103b926595e44a5238375e876fc77",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$8e1f164b-0408-5fa6-8275-8ec2b0c69e13"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "ab3db0a7-c695-584d-a15e-9f06d87c95de",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "de803d85-bfed-5fa6-b99c-a6a3a4790cdc",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 5,
+  "name": "celestial-shield_Enchant"
+ }
+}

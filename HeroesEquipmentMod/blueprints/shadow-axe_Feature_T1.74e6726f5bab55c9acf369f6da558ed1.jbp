@@ -1,0 +1,161 @@
+{
+ "AssetId": "74e6726f5bab55c9acf369f6da558ed1",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b7a79f60-2e50-59d9-93da-06714fcab1e2"
+   },
+   {
+    "$type": "c710f226e81f95242bff17f7ac9783fe, AddConcealment",
+    "CheckDistance": false,
+    "CheckWeaponRangeType": false,
+    "Concealment": "Partial",
+    "Descriptor": "Blur",
+    "DistanceGreater": {
+     "m_Value": 0.0
+    },
+    "OnlyForAttacks": false,
+    "RangeType": "Melee",
+    "m_Flags": 0,
+    "name": "$AddConcealment$846e516f-db46-5f5b-a0db-a5039d93d5b3"
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$9e83ca29-66ed-5c15-9e3b-1c99700bd9cf",
+    "WaitForAttackResolve": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "CheckWeaponBlueprint": true,
+    "m_WeaponBlueprint": "!bp_8db148b598e6590dad7bf695a386956c",
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "ReduceHPToZero": false,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "ActionsOnInitiator": false,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+       "name": "$ContextActionDealDamage$c840518e-5f0a-5fbb-af3b-6c2e1002282a",
+       "m_Type": "Damage",
+       "DamageType": {
+        "Type": "Force",
+        "Common": {
+         "Reality": 0,
+         "Alignment": 0,
+         "Precision": false
+        },
+        "Physical": {
+         "Material": 0,
+         "Form": "Slashing",
+         "Enhancement": 0,
+         "EnhancementTotal": 0
+        },
+        "Energy": "Fire"
+       },
+       "Drain": false,
+       "AbilityType": "Unknown",
+       "EnergyDrainType": "Temporary",
+       "Duration": {},
+       "ReadPreRolledFromSharedValue": false,
+       "PreRolledSharedValue": "Damage",
+       "Value": {
+        "DiceType": "D6",
+        "DiceCountValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 4,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        }
+       },
+       "Half": false,
+       "DisableSneakDamage": false,
+       "AlreadyHalved": false,
+       "IsAoE": false,
+       "HalfIfSaved": false,
+       "IgnoreCritical": false,
+       "IgnoreUnitModifiers": false
+      }
+     ]
+    }
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "173fcd21-08e5-57a3-a8b9-4288dd8a955b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "b9f452ab-005d-5ab3-8922-4e0a638a8967",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "shadow-axe_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

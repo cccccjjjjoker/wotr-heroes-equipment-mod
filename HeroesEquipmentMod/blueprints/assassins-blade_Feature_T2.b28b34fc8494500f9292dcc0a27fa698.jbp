@@ -1,0 +1,81 @@
+{
+ "AssetId": "b28b34fc8494500f9292dcc0a27fa698",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a8ca3464-a404-57d3-974f-938ad2bb2d47"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillStealth",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$cde222f7-9537-5110-9f4b-2781ca05ebe6"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_90e54424d682d104ab36436bd527af09",
+    "m_Feature": "!bp_90e54424d682d104ab36436bd527af09",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$debd92d7-1b9f-5047-be15-e11554cf2f4f"
+   },
+   {
+    "$type": "61c3c6437aa50674b9fdac581a5900c9, WeaponTypeDamageStatReplacement",
+    "Category": "Scimitar",
+    "Stat": "Dexterity",
+    "OnlyOneHanded": false,
+    "TwoHandedBonus": true,
+    "m_Flags": 0,
+    "name": "$WeaponTypeDamageStatReplacement$9d53e996-7500-5991-8693-cf892fe0d287"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9bfdc61a-18c3-530f-adfd-b1e0f08bf1ba",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "7223f9f3-0102-5536-bba2-99ee22bbb5ba",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "assassins-blade_Feature_T2"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

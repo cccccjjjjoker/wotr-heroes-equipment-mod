@@ -1,0 +1,100 @@
+{
+ "AssetId": "7481182d395a517bb8dcc1ec2a94172c",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$9c97822e-fb14-5057-8884-83b34416bb95"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$359465c4-1806-5113-8c26-6ff69b2f3d1c"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6460cdca-d512-5406-82cd-fa891c2a58bf"
+   },
+   {
+    "$type": "88936dcd2e649e6418757b6b0595d16a, AddImmunityToEnergyDrain",
+    "m_Flags": 0,
+    "name": "$AddImmunityToEnergyDrain$cba55d00-53c4-596d-ab6c-c97150a90782"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$a2998efc-350d-5897-8b47-704e313ed888"
+   },
+   {
+    "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
+    "BonusDC": 3,
+    "Descriptor": {
+     "m_IntValue": 16
+    },
+    "ModifierDescriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellDescriptorDC$c59591af-deaa-51b2-ae64-d61e69fbea6c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "442fc9a0-2605-5abc-906f-33d1fd047856",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "683dad05-07c8-5db6-8e50-2f7068f5fc4c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "440cf8182b39845449d50e450b3ab4e8",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "UndeadKing_2pc_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "AssetId": "7570b888b2145cba90d0b60c6669c39a",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 2,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$9d960b5d-b85a-5bed-914e-0ebf24318519"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_a9610f26d858538487799d33959417a8",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$3f663c45-dc9d-52ad-9380-cc2f826687a4"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "2b93a135-74fd-50fe-88b1-eb0e1c7a0049",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "5b432de5-d8fd-5bc8-80cb-329b63d0caea",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 50,
+  "m_IdentifyDC": 4,
+  "WeaponFxPrefab": null,
+  "name": "assassins-blade_Enchant_T1",
+  "m_DisplayName": {
+   "m_Key": "2b93a135-74fd-50fe-88b1-eb0e1c7a0049",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

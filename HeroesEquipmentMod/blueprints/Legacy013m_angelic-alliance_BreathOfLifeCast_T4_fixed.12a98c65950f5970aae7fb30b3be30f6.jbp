@@ -1,0 +1,104 @@
+{
+ "AssetId": "12a98c65950f5970aae7fb30b3be30f6",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$4a106222-d22d-4fac-a2e1-50036ab334e9",
+   "$AbilityEffectStickyTouch$f666d981-6269-43d9-b87d-ce5064951850",
+   "$SpellDescriptorComponent$2bb8ab37-6085-4930-be59-c5bd591f0c62",
+   "$SpellListComponent$d38772b7-3378-4a8a-9ae1-2409868f005d",
+   "$SpellListComponent$77847c32-3933-477b-b1e1-6c3f8b24f037",
+   "$SpellListComponent$33200a4a-2df0-44ce-9b09-965c52c86c0b",
+   "$SpellListComponent$44b584d7-7f5a-447f-ba19-aea920ca9cc2",
+   "$CraftInfoComponent$e3eb3ed3-ae62-4f67-87dd-8f7b81aacc47"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "de12a23036a3a954793c106c9062b9f9",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Touch",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": true,
+  "IgnoreSpellResistanceForAlly": true,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "Harmful",
+  "m_Parent": null,
+  "Animation": "Self",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionSelf",
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Quicken, Heighten, Reach, CompletelyNormal, Piercing",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "ee0c5b9397ffec54d86acf56c94f4b06"
+  ],
+  "name": "Legacy013m_angelic-alliance_BreathOfLifeCast_T4_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

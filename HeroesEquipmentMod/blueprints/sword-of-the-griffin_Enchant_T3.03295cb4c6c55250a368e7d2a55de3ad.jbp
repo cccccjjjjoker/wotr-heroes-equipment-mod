@@ -1,0 +1,109 @@
+{
+ "AssetId": "03295cb4c6c55250a368e7d2a55de3ad",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 4,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$1c23fdb1-c01b-5e46-801b-de8c135bd72d"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
+    "name": "$WeaponAlignment$eba7092b-1bde-43b5-8cf4-6d0359ceb46d",
+    "m_Overrides": [],
+    "Alignment": "Good"
+   },
+   {
+    "$type": "48f7d20ff3876894b849cb234c542556, WeaponDamageAgainstAlignment",
+    "m_Flags": 0,
+    "name": "$WeaponDamageAgainstAlignment$3ac2acd7-5e33-4bca-a82e-e0f9805d79ce",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "EnemyAlignment": "Evil",
+    "WeaponAlignment": "Good",
+    "Value": {
+     "DiceType": "D6",
+     "DiceCountValue": {
+      "ValueType": "Simple",
+      "Value": 2,
+      "ValueRank": "Default",
+      "ValueShared": "Damage",
+      "Property": "None",
+      "m_CustomProperty": null
+     },
+     "BonusValue": {
+      "ValueType": "Simple",
+      "Value": 0,
+      "ValueRank": "Default",
+      "ValueShared": "Damage",
+      "Property": "None",
+      "m_CustomProperty": null
+     }
+    },
+    "DamageType": "Holy"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_ec0b8bf9d4d85bd0a0d0916d9c09ec92",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$b3aa0be6-1e8e-50e5-8a2c-6acae50bda69"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "f6aa14d8-5f6a-5fe0-b692-077e8bc0d4b7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "6eb4152a-2cc8-576c-8b0a-78ce96a39e27",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 70,
+  "m_IdentifyDC": 8,
+  "WeaponFxPrefab": null,
+  "name": "sword-of-the-griffin_Enchant_T3",
+  "m_DisplayName": {
+   "m_Key": "f6aa14d8-5f6a-5fe0-b692-077e8bc0d4b7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

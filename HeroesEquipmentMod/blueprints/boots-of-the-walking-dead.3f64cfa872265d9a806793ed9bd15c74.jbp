@@ -1,0 +1,77 @@
+{
+ "AssetId": "3f64cfa872265d9a806793ed9bd15c74",
+ "Data": {
+  "$type": "ed54f6f482fd846419c0d7be48c8db92, BlueprintItemEquipmentFeet",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "827b05b1-c39f-5ffb-9f49-4fcd5cc30d9c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "2f01c832-edb7-5200-9973-f3f159ef9b59",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "d7f8ae32-9fd1-53c9-abcb-158fd006a216",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "c5058e2d5d16812408c98b6b9780c4e8",
+   "fileid": 21300000
+  },
+  "m_Cost": 56000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_8aa99f8c38c34c4d9d93ed8c05a91c1e",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "BootPut",
+  "m_InventoryTakeSound": "BootTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 14,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 7,
+  "SpellLevel": 4,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_c86976decf4e439d8f8fae4bb9bbd594",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_e093a12ece605db698fa6ba4c209d560"
+  ],
+  "m_InventoryEquipSound": "BootPut",
+  "name": "boots-of-the-walking-dead"
+ }
+}

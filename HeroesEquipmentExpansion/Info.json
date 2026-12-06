@@ -1,0 +1,9 @@
+{
+  "Id": "HeroesEquipmentExpansion",
+  "DisplayName": "英雄无敌装备扩展 Mod",
+  "Author": "YG",
+  "Version": "0.2.0",
+  "ManagerVersion": "0.23.0",
+  "AssemblyName": "HeroesEquipmentExpansion.dll",
+  "EntryMethod": "HeroesEquipmentExpansion.Main.Load"
+}

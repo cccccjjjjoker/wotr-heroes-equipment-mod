@@ -1,0 +1,76 @@
+{
+ "AssetId": "906a4bb1fdb350d99d525cb8d9f1862b",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a"
+  ],
+  "Components": [
+   {
+    "$type": "22c7a9a55d4f5724b89759d342784915, ActivatableAbilityResourceLogic",
+    "m_Flags": 0,
+    "name": "$ActivatableAbilityResourceLogic$694707dc-b212-4cf5-bf39-80ff1896047a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SpendType": "Never",
+    "m_RequiredResource": "!bp_fd22430b0415545787aeadce4ba97a78",
+    "m_FreeBlueprint": null,
+    "Categories": [],
+    "m_ResourceCostIncreasingFacts": [],
+    "m_ResourceCostDecreasingFacts": []
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "6aa9cf08-69cf-5a6c-a918-24b3d61db151",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f284f9fe-1c59-5ff6-ba51-d32499789cf9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "55fe7baceabf04c4ca1e392b9090c291",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_5a06372102f1523ca8f8dadadba798d9",
+  "Group": "MetamagicRod",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": true,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": false,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "StaffRod_Grandmaster_soulreaver-staff"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

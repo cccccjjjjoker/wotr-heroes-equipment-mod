@@ -1,0 +1,107 @@
+{
+ "AssetId": "5628c955c1e559b084e0c89e6231f923",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$978c5897-5921-47b4-aad5-96d8531cf7d9",
+   "$AbilityEffectRunAction$58dfa58c-f9a2-4197-8fb2-88752c003030",
+   "$ContextRankConfig$bae8a9fd-f3ae-4ef1-b9cb-adeda2171951",
+   "$SpellListComponent$32395d35-c61c-41b3-9e2a-06a9d04f869b",
+   "$SpellListComponent$f9fbbe9e-ca5a-45e3-bf9a-35bc732b0f26",
+   "$SpellListComponent$14b6fabe-ba5f-43ec-a34f-0afd43228b13",
+   "$SpellDescriptorComponent$f2a34a9c-03f9-4784-8513-c8541e3c4e83",
+   "$AbilityTargetsAround$37c26c30-fe73-461e-bd66-0ee56a0d7c29",
+   "$AbilityEffectRunActionOnClickedPoint$1101fb30-e584-4f65-8d39-336062e82ca0",
+   "$SpellListComponent$6e3d4e62-cec7-4184-b8e0-72a4b323c82c",
+   "$SpellListComponent$3264db64-5044-4c5d-b07f-48ae344312e2",
+   "$SpellListComponent$953fc721-11bd-4353-ad5e-433cfc3dc293",
+   "$CraftInfoComponent$aeab7431-d822-429f-a53f-a4a0d0ce4a9f"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "34bd0faee19b5334da1b1113e158d774",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Long",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": true,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": true,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "Harmful",
+  "EffectOnEnemy": "Harmful",
+  "m_Parent": null,
+  "Animation": "Point",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionOmni",
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Empower, Maximize, Quicken, Extend, Heighten, CompletelyNormal, Selective, Bolstered, Piercing",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [],
+  "name": "Legacy013m_staff-of-the-tides_IceStorm_T4_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

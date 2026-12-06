@@ -1,0 +1,49 @@
+{
+ "AssetId": "9f3092c76c235c309eddb2f00d11821a",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_27c2bc740da550cc9bf6647122b0ce56",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$6e0cca50-afb0-580d-a7e3-fa7199bf1931"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "4e092350-15fc-5503-b446-2db47f5152b8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ac672906-145c-5c1b-9e11-fbc44e18d30f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 100,
+  "m_IdentifyDC": 10,
+  "name": "bone-spaulders_Enchant_T1"
+ }
+}

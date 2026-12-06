@@ -1,0 +1,53 @@
+{
+ "AssetId": "be5c7371d5d75333936b271610623a7c",
+ "Data": {
+  "$type": "973c613b8443cf14495c283e293d35f9, BlueprintAbilityResource",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "LocalizedName": {
+   "m_Key": "8458f6c9-0f07-5601-adfc-db749e56e57f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedDescription": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "16b4ac7177b94ca419741531adc0baf8",
+   "fileid": 21300000
+  },
+  "m_MaxAmount": {
+   "BaseValue": 3,
+   "IncreasedByLevel": false,
+   "m_Class": [],
+   "m_Archetypes": [],
+   "LevelIncrease": 0,
+   "IncreasedByLevelStartPlusDivStep": false,
+   "StartingLevel": 16,
+   "StartingIncrease": 1,
+   "LevelStep": 4,
+   "PerStepIncrease": 1,
+   "MinClassLevelIncrease": 0,
+   "m_ClassDiv": [],
+   "m_ArchetypesDiv": [],
+   "OtherClassesModifier": 0.0,
+   "IncreasedByStat": false,
+   "ResourceBonusStat": "Unknown"
+  },
+  "m_UseMax": false,
+  "m_Max": 3,
+  "m_Min": 0,
+  "name": "assassins-blade_Resource_res_T5_a1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

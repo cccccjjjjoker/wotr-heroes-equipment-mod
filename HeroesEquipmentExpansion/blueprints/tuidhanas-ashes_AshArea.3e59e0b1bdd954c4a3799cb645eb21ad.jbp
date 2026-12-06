@@ -1,0 +1,53 @@
+{
+ "AssetId": "3e59e0b1bdd954c4a3799cb645eb21ad",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "b0c4370c781db0142b035f14ca13a6a5, ContextConditionIsEnemy",
+       "Not": false,
+       "name": "$ContextConditionIsEnemy$3875927d-1b04-5698-b10c-9e4ce9ee1ebc"
+      }
+     ]
+    },
+    "CheckConditionEveryRound": true,
+    "m_Buff": "!bp_edec2ff945ef56759973910bceb41a82",
+    "name": "$AbilityAreaEffectBuff$caf4acfe-54b5-558e-a18c-b89e692b2a93"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Enemy",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": true,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "tuidhanas-ashes_AshArea"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

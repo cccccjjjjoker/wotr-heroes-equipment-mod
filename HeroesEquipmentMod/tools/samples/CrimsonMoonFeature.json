@@ -1,0 +1,138 @@
+{
+  "AssetId": "550e3c2310f44e1bba5254385a0a2775",
+  "Data": {
+    "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "149337b6a93e55a4a81aa2010c8e1c58, ModifyD20",
+        "m_Flags": 0,
+        "name": "$ModifyD20$66279151-35bc-48d5-a625-022da8083b40",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Rule": "AttackRoll",
+        "DispellMagicCheckType": "None",
+        "Replace": false,
+        "RollsAmount": 1,
+        "TakeBest": true,
+        "RollResult": {
+          "ValueType": "Simple",
+          "Value": 1,
+          "ValueRank": "Default",
+          "ValueShared": "Damage",
+          "Property": "None",
+          "m_CustomProperty": null,
+          "m_AbilityParameter": "Level",
+          "PropertyName": "Value1"
+        },
+        "AddBonus": false,
+        "Bonus": {
+          "ValueType": "Simple",
+          "Value": 0,
+          "ValueRank": "Default",
+          "ValueShared": "Damage",
+          "Property": "None",
+          "m_CustomProperty": null,
+          "m_AbilityParameter": "Level",
+          "PropertyName": "Value1"
+        },
+        "BonusDescriptor": "None",
+        "WithChance": true,
+        "Chance": {
+          "ValueType": "Simple",
+          "Value": 15,
+          "ValueRank": "Default",
+          "ValueShared": "Damage",
+          "Property": "None",
+          "m_CustomProperty": null,
+          "m_AbilityParameter": "Level",
+          "PropertyName": "Value1"
+        },
+        "RerollOnlyIfFailed": false,
+        "RerollOnlyIfSuccess": false,
+        "RollCondition": "None",
+        "ValueToCompareRoll": {
+          "ValueType": "Simple",
+          "Value": 0,
+          "ValueRank": "Default",
+          "ValueShared": "Damage",
+          "Property": "None",
+          "m_CustomProperty": null,
+          "m_AbilityParameter": "Level",
+          "PropertyName": "Value1"
+        },
+        "DispellOnRerollFinished": false,
+        "DispellOn20": false,
+        "AgainstAlignment": false,
+        "Alignment": "None",
+        "TargetAlignment": false,
+        "SpecificSkill": false,
+        "Skill": [],
+        "m_SavingThrowType": "All",
+        "SpecificDescriptor": false,
+        "SpellDescriptor": {
+          "m_IntValue": 0
+        },
+        "AddSavingThrowBonus": false,
+        "ModifierDescriptor": "None",
+        "Value": {
+          "ValueType": "Simple",
+          "Value": 0,
+          "ValueRank": "Default",
+          "ValueShared": "Damage",
+          "Property": "None",
+          "m_CustomProperty": null,
+          "m_AbilityParameter": "Level",
+          "PropertyName": "Value1"
+        },
+        "TandemTrip": false,
+        "m_TandemTripFeature": null,
+        "ActionsToTriggerBeforeRoll": {
+          "Actions": []
+        },
+        "ActionsToTrigger": {
+          "Actions": []
+        }
+      }
+    ],
+    "Comment": "",
+    "m_AllowNonContextActions": false,
+    "m_DisplayName": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_DescriptionShort": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": null,
+    "HideInUI": true,
+    "HideInCharacterSheetAndLevelUp": true,
+    "HideNotAvailibleInUI": false,
+    "Groups": [],
+    "Ranks": 1,
+    "ReapplyOnLevelUp": false,
+    "IsClassFeature": false,
+    "IsPrerequisiteFor": []
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

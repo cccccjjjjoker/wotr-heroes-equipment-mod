@@ -1,0 +1,78 @@
+{
+ "AssetId": "6555c82fe3e0564989a805e3d11931ba",
+ "Data": {
+  "$type": "387f2ff02380295429678a87bc6c0159, BlueprintItemEquipmentWrist",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "12c07770-2b25-518a-b51a-218b75e5633b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "94fc4b32-4f77-5fe9-b09e-b335f7cc3706",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "a0c192eb-40cd-5077-bdfe-89ecdb9f0011",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "39abf156729db5a4bbb972bd7eb27036",
+   "fileid": 21300000
+  },
+  "m_Cost": 152000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "ArmorPlatePut",
+  "m_InventoryTakeSound": "ArmorPlateTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 24,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_01860af42e947ce4a8afbf02fb7d3a1c",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_6b30ae7176c351b297c852fbd7fa80dc"
+  ],
+  "m_InventoryEquipSound": "ArmorPlateEquip",
+  "name": "pauldrons-of-the-avenger"
+ }
+}

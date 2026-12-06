@@ -1,0 +1,135 @@
+guid 表（含 Cast 变体）：
+  Prayer                 faabd2cc67efa4646ac58c7bb3e40fcc
+  DeathWard              0413915f355a38146bc6ad40cdf27b3f, e9cc9378fd6841f48ad59384e79e9953
+  FreedomOfMovement      4c349361d720e844e846ad8c19959b1e, 0087fc2d64b6095478bc7b8d7d512caf
+  HeroismGreater         e15e5e7045fda2244b98c8f010adfe31
+  Barkskin               5b77d7cc65b8ab74688e74a37fc2f553
+  ProtectionFromArrows   c28de1f98a3f432448e52e5d47c73208
+  Blur                   14ec7a4e52e90fa47a4c8d63c69fd5c1
+  Displacement           903092f6488f9ce45a80943923576ab3
+  Stoneskin              c66e86905f7606c4eaa5c774f0357b2b
+  ThornBody              2daf9c5112f16d54ab3cd6904c705c59
+
+=== Prayer
+  level=0  Mythic/GoldenDragon/DragonSpells/GoldDragonSpellList.jbp
+  level=3  Classes/Cleric/ClericSpellList.jbp
+  level=3  Classes/Cleric/Domains/Community/CommunityDomainSpellList.jbp
+  level=3  Classes/Cleric/Domains/Good/GoodDomainSpellList.jbp
+  level=3  Classes/Cleric/Domains/Law/LawDomainSpellList.jbp
+  level=3  Classes/Inquisitor/InquisitorSpellList.jbp
+  level=3  Classes/Paladin/PaladinSpellList.jbp
+
+=== DeathWard
+  level=4  Classes/Alchemist/AlchemistSpellList.jbp
+  level=4  Classes/Cleric/ClericSpellList.jbp
+  level=4  Classes/Cleric/Domains/Death/Undead/UndeadSubdomainSpellList.jbp
+  level=4  Classes/Cleric/Domains/Knowledge/KnowledgeDomainSpellList.jbp
+  level=4  Classes/Cleric/Domains/Repose/ReposeDomainSpellList.jbp
+  level=4  Classes/Inquisitor/InquisitorSpellList.jbp
+  level=4  Classes/Paladin/PaladinSpellList.jbp
+  level=4  Classes/Shaman/Archetypes/SpiritWarden/SpiritWardenSpellList.jbp
+  level=4  Classes/Witch/WitchSpellList.jbp
+  level=4  Mythic/Aeon/AeonSpellList.jbp
+  level=5  Classes/Druid/DruidSpellList.jbp
+
+=== FreedomOfMovement
+  level=4  Classes/Alchemist/AlchemistSpellList.jbp
+  level=4  Classes/Bard/BardSpellList.jbp
+  level=4  Classes/Cleric/ClericSpellList.jbp
+  level=4  Classes/Cleric/Domains/Chaos/ChaosDomainSpellList.jbp
+  level=4  Classes/Cleric/Domains/Liberation/LiberationDomainSpellList.jbp
+  level=4  Classes/Cleric/Domains/Water/Ice/IceSubdomainSpellList.jbp
+  level=4  Classes/Cleric/Domains/Water/WaterDomainSpellList.jbp
+  level=4  Classes/Druid/DruidSpellList.jbp
+  level=4  Classes/Inquisitor/InquisitorSpellList.jbp
+  level=4  Classes/Ranger/RangerSpellList.jbp
+  level=4  Classes/Shaman/ShamanSpirits/ShamanWavesSpirit/WavesSpiritSpellList.jbp
+  level=4  Classes/Shaman/ShamanSpirits/ShamanWindSpirit/WindSpiritSpellList.jbp
+  level=4  Mythic/Aeon/AeonSpellList.jbp
+
+=== HeroismGreater
+  level=0  Mythic/GoldenDragon/DragonSpells/GoldDragonSpellList.jbp
+  level=5  Classes/Bard/BardSpellList.jbp
+  level=6  Classes/Witch/WitchSpellList.jbp
+  level=6  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianAbjurationSpellList.jbp
+  level=6  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianConjurationSpellList.jbp
+  level=6  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEnchantmentSpellList.jbp
+  level=6  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEvocationSpellList.jbp
+  level=6  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianIllusionSpellList.jbp
+  level=6  Classes/Wizard/Enchantment/WizardEnchantmentSpellList.jbp
+  level=6  Classes/Wizard/WizardSpellList.jbp
+  level=7  Classes/Cleric/Domains/Nobility/NobilityDomainSpellList.jbp
+
+=== Barkskin
+  level=2  Classes/Alchemist/AlchemistSpellList.jbp
+  level=2  Classes/Cleric/Domains/Plant/PlantDomainSpellList.jbp
+  level=2  Classes/Cleric/Domains/Protection/ProtectionDomainSpellList.jbp
+  level=2  Classes/Druid/DruidSpellList.jbp
+  level=2  Classes/Ranger/RangerSpellList.jbp
+  level=2  Classes/Shaman/ShamanSpirits/ShamanNatureSpirit/NatureSpiritSpellList.jbp
+
+=== ProtectionFromArrows
+  level=2  Classes/Alchemist/AlchemistSpellList.jbp
+  level=2  Classes/Bloodrager/BloodragerSpellList.jbp
+  level=2  Classes/Cleric/Domains/Air/AirDomainSpellList.jbp
+  level=2  Classes/Cleric/Domains/Rune/RuneDomainSpellList.jbp
+  level=2  Classes/Wizard/Abjuration/WizardAbjurationSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianAbjurationSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianConjurationSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEnchantmentSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianIllusionSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianTransmutationSpellList.jbp
+  level=2  Classes/Wizard/WizardSpellList.jbp
+  level=2  Mythic/Aeon/AeonSpellList.jbp
+
+=== Blur
+  level=0  Mythic/GoldenDragon/DragonSpells/GoldDragonSpellList.jbp
+  level=2  Classes/Alchemist/AlchemistSpellList.jbp
+  level=2  Classes/Bard/BardSpellList.jbp
+  level=2  Classes/Magus/MagusSpellList.jbp
+  level=2  Classes/Shaman/ShamanSpirits/ShamanWindSpirit/WindSpiritSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianAbjurationSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEnchantmentSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEvocationSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianIllusionSpellList.jbp
+  level=2  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianNecromancySpellList.jbp
+  level=2  Classes/Wizard/Illusion/WizardIllusionSpellList.jbp
+  level=2  Classes/Wizard/WizardSpellList.jbp
+
+=== Displacement
+  level=3  Classes/Alchemist/AlchemistSpellList.jbp
+  level=3  Classes/Bard/BardSpellList.jbp
+  level=3  Classes/Magus/MagusSpellList.jbp
+  level=3  Classes/Shaman/ShamanSpirits/ShamanWindSpirit/WindSpiritSpellList.jbp
+  level=3  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianAbjurationSpellList.jbp
+  level=3  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEnchantmentSpellList.jbp
+  level=3  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEvocationSpellList.jbp
+  level=3  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianIllusionSpellList.jbp
+  level=3  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianNecromancySpellList.jbp
+  level=3  Classes/Wizard/Illusion/WizardIllusionSpellList.jbp
+  level=3  Classes/Wizard/WizardSpellList.jbp
+
+=== Stoneskin
+  level=4  Classes/Alchemist/AlchemistSpellList.jbp
+  level=4  Classes/Bloodrager/BloodragerSpellList.jbp
+  level=4  Classes/Inquisitor/InquisitorSpellList.jbp
+  level=4  Classes/Magus/MagusSpellList.jbp
+  level=4  Classes/Wizard/Abjuration/WizardAbjurationSpellList.jbp
+  level=4  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianAbjurationSpellList.jbp
+  level=4  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianConjurationSpellList.jbp
+  level=4  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianEnchantmentSpellList.jbp
+  level=4  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianIllusionSpellList.jbp
+  level=4  Classes/Wizard/Archetypes/ThassilonianWizard/ThassilonianTransmutationSpellList.jbp
+  level=4  Classes/Wizard/WizardSpellList.jbp
+  level=4  Weapons/Artifacts/ArmagsBlade/ArmagsBladeSpellList.jbp
+  level=5  Classes/Druid/DruidSpellList.jbp
+  level=5  Classes/Shaman/ShamanSpirits/ShamanStonesSpirit/StoneSpiritSpellList.jbp
+  level=6  Classes/Cleric/Domains/Earth/EarthDomainSpellList.jbp
+  level=6  Classes/Cleric/Domains/Strength/StrengthDomainSpellList.jbp
+
+=== ThornBody
+  level=3  Classes/Alchemist/AlchemistSpellList.jbp
+  level=4  Classes/Cleric/Domains/Plant/PlantDomainSpellList.jbp
+  level=4  Classes/Druid/DruidSpellList.jbp
+  level=4  Classes/Shaman/ShamanSpirits/ShamanBattleSpirit/BattleSpiritSpellList.jbp
+

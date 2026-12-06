@@ -1,0 +1,60 @@
+{
+ "AssetId": "431f25ecad4255498323dff428f21418",
+ "Data": {
+  "$type": "4e19ee98b71c98b40ba235cfa715b760, BlueprintAbilityAreaEffect",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": {
+     "Operation": "And",
+     "Conditions": [
+      {
+       "$type": "b0c4370c781db0142b035f14ca13a6a5, ContextConditionIsEnemy",
+       "Not": false,
+       "name": "$ContextConditionIsEnemy$fc2e30ea-c9fa-5366-a470-e9df91c45386"
+      },
+      {
+       "$type": "959d4571aa1c8c248871555b33fecb46, ContextConditionAlignment",
+       "Alignment": "Evil",
+       "CheckCaster": false,
+       "Not": false,
+       "name": "$ContextConditionAlignment$f7731689-a0bf-50d8-90be-b8cc6042374b"
+      }
+     ]
+    },
+    "CheckConditionEveryRound": true,
+    "m_Buff": "!bp_8109237f66a15db5a3491fc68939a332",
+    "name": "$AbilityAreaEffectBuff$8cc09d9e-9097-5c52-982a-4f88281206fd"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_TargetType": "Enemy",
+  "m_Tags": "None",
+  "SpellResistance": false,
+  "AffectEnemies": true,
+  "AggroEnemies": false,
+  "AffectDead": false,
+  "IgnoreSleepingUnits": false,
+  "Shape": "Cylinder",
+  "Size": {
+   "m_Value": 30.0
+  },
+  "Fx": null,
+  "CanBeUsedInTacticalCombat": false,
+  "m_SizeInCells": 0,
+  "m_TickRoundAfterSpawn": false,
+  "name": "set-guardianallianceset_Area_grd4_evil"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

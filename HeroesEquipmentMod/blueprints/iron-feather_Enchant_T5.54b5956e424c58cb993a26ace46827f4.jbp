@@ -1,0 +1,88 @@
+{
+ "AssetId": "54b5956e424c58cb993a26ace46827f4",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 6,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$2100c5b6-8b3d-5eeb-8f22-892e762e8527"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "m_Flags": 0,
+    "name": "$WeaponMaterial$182da583-94a5-4c12-9837-d81e2d2859a0",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Material": "Adamantite"
+   },
+   {
+    "$type": "55a6dad31a2ba79488f7695531b5662b, WeaponCriticalMultiplierIncrease",
+    "AdditionalMultiplier": 1,
+    "m_Flags": 0,
+    "name": "$WeaponCriticalMultiplierIncrease$292e5f4c-6818-58fb-bb3b-105a6d5b7ef7"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_4b965956896553bfa9cedc5df2067a54",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$d361ad87-6d88-5b52-a8ef-d42c875f1fef"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "33f4aca3-f5ac-52cd-9fbd-408f1d57d8de",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "448c5505-b1a4-5af2-a830-c219ec126cfd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 100,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "iron-feather_Enchant_T5",
+  "m_DisplayName": {
+   "m_Key": "33f4aca3-f5ac-52cd-9fbd-408f1d57d8de",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

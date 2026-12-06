@@ -1,0 +1,81 @@
+{
+ "AssetId": "0d72cd79f1ae564396d24b32210e8479",
+ "Data": {
+  "$type": "f25adc03c53e4a9a8d5b5e250b27b776, BlueprintItemEquipmentShirt",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "9d67991a-1f65-568a-b70c-fb975511dba5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "e2facc18-c392-58ad-b5ef-9da4eb1e5903",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "39786be3-0dc0-5023-bdb9-e0340eb025e5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "e2bd2bf68f334df4baf9a4f46e4de466",
+   "fileid": 21300000
+  },
+  "m_Cost": 150000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 17,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 17,
+  "SpellLevel": 9,
+  "DC": 29,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_b1d9b7147de39264dbd5ce54f2257532",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 2,
+  "m_Enchantments": [
+   "!bp_4d257846676551c294e9bc2fe2a19f49"
+  ],
+  "m_InventoryEquipSound": "",
+  "name": "robe-of-sar-issus"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

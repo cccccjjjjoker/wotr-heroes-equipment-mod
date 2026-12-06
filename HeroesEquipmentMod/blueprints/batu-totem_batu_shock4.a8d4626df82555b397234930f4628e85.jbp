@@ -1,0 +1,73 @@
+{
+ "AssetId": "a8d4626df82555b397234930f4628e85",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": -2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$3c1bd1f0-0d9d-53de-8739-6373d2b8ff1c"
+   },
+   {
+    "$type": "f4eba19e9bc376b4aad27b2007fd217a, ConcentrationBonus",
+    "CheckFact": false,
+    "Value": {
+     "Property": "None",
+     "PropertyName": "Value1",
+     "Value": -6,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_AbilityParameter": "Level",
+     "m_CustomProperty": null
+    },
+    "m_RequiredFact": null,
+    "m_Flags": 0,
+    "name": "$ConcentrationBonus$91c9ba5c-4cd8-5c86-891d-5500d3521e93"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "38d09ad7-3c87-5f02-8c15-3c0c93b601e0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "96f5d11b-07c7-5434-8d92-d56b459f38d2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "358561b7897708a48be6658ac34498d4",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "batu-totem_batu_shock4"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "AssetId": "a5a00c0d436a50909609e3eebf95e253",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 5,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$93bb46af-8446-5705-a9e9-5b5657f2e7e0"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "m_Flags": 0,
+    "name": "$WeaponMaterial$182da583-94a5-4c12-9837-d81e2d2859a0",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Material": "Adamantite"
+   },
+   {
+    "$type": "48f7d20ff3876894b849cb234c542556, WeaponDamageAgainstAlignment",
+    "m_Flags": 0,
+    "name": "$WeaponDamageAgainstAlignment$3ac2acd7-5e33-4bca-a82e-e0f9805d79ce",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "EnemyAlignment": "Evil",
+    "WeaponAlignment": "Good",
+    "Value": {
+     "DiceType": "D6",
+     "DiceCountValue": {
+      "ValueType": "Simple",
+      "Value": 2,
+      "ValueRank": "Default",
+      "ValueShared": "Damage",
+      "Property": "None",
+      "m_CustomProperty": null
+     },
+     "BonusValue": {
+      "ValueType": "Simple",
+      "Value": 0,
+      "ValueRank": "Default",
+      "ValueShared": "Damage",
+      "Property": "None",
+      "m_CustomProperty": null
+     }
+    },
+    "DamageType": "Holy"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_94c37612c0d959c4b7423ed03f4fc3cd",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$b364862b-13a8-5825-8817-6756821bf06d"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "44ec11a0-4c0f-5d70-8d25-1d84e8e897d8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "1ed5992b-d9f3-546d-b57a-61a78d2ef2cd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 90,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "angelic-alliance_Enchant_T4",
+  "m_DisplayName": {
+   "m_Key": "44ec11a0-4c0f-5d70-8d25-1d84e8e897d8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

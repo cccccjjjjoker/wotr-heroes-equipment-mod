@@ -1,0 +1,23 @@
+# Build outputs & IDE caches
+**/bin/
+**/obj/
+*.user
+*.suo
+*.pdb
+.vs/
+.vscode/
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Intermediate work & generated zip artifacts
+outputs/
+*.zip
+tools/icon_work/
+tools/index/
+tools/decomp/
+*.log
+.DS_Store
+Thumbs.db

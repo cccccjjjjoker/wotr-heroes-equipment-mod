@@ -1,0 +1,10 @@
+QuarterstaffOfWarMageItem      Double=False CountAsDouble=None SecondWeapon=null anim=None
+QuarterstaffPlus5              Double=False CountAsDouble=None SecondWeapon=null anim=None
+QuarterstaffPlus2              Double=False CountAsDouble=None SecondWeapon=null anim=None
+StandardQuarterstaff           Double=False CountAsDouble=None SecondWeapon=null anim=None
+MasterworkQuarterstaff         Double=False CountAsDouble=None SecondWeapon=null anim=None
+OURS heartrending-song         Double=False CountAsDouble=None SecondWeapon=null anim=None
+
+== second-head blueprints of some native staves ==
+QuarterstaffPlus5 SecondWeapon=null
+QuarterstaffOfWarMageItem SecondWeapon=null

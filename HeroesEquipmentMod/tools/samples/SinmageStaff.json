@@ -1,0 +1,136 @@
+{
+  "AssetId": "19f9506b61ed4190bffc66eb0cad39de",
+  "Data": {
+    "$type": "c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [],
+    "Comment": "",
+    "m_DisplayNameText": {
+      "m_Key": "03b3c333-98f1-4e28-9409-5d66d831939f",
+      "m_OwnerString": "19f9506b61ed4190bffc66eb0cad39de",
+      "m_OwnerPropertyPath": "m_DisplayNameText",
+      "m_JsonPath": "Strings/Mechanics/Blueprints\\Equipment\\DLC6BonusItems\\DLC6NewItems\\SinmageStaff_m_DisplayNameText.json",
+      "Shared": null
+    },
+    "m_DescriptionText": {
+      "m_Key": "a3883b68-d1bb-4a72-8a5b-9c6cb63dfe16",
+      "m_OwnerString": "19f9506b61ed4190bffc66eb0cad39de",
+      "m_OwnerPropertyPath": "m_DescriptionText",
+      "m_JsonPath": "Strings/Mechanics/Blueprints\\Equipment\\DLC6BonusItems\\DLC6NewItems\\SinmageStaff_m_DescriptionText.json",
+      "Shared": null
+    },
+    "m_FlavorText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedNameText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_NonIdentifiedDescriptionText": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "b66fbd640d334a04e8331c87d0d7d84d",
+      "fileid": 21300000
+    },
+    "m_Cost": 75000,
+    "m_Weight": 0.0,
+    "m_IsNotable": false,
+    "m_IsJunk": false,
+    "m_ForceStackable": false,
+    "m_Destructible": false,
+    "m_ShardItem": null,
+    "m_MiscellaneousType": "None",
+    "m_InventoryPutSound": "",
+    "m_InventoryTakeSound": "",
+    "NeedSkinningForCollect": false,
+    "TrashLootTypes": [],
+    "CR": 16,
+    "m_Ability": null,
+    "m_ActivatableAbility": null,
+    "SpendCharges": true,
+    "Charges": 1,
+    "RestoreChargesOnRest": false,
+    "CasterLevel": 1,
+    "SpellLevel": 1,
+    "DC": 11,
+    "HideAbilityInfo": false,
+    "IsNonRemovable": false,
+    "m_EquipmentEntity": null,
+    "m_EquipmentEntityAlternatives": [],
+    "m_ForcedRampColorPresetIndex": 0,
+    "m_VisualParameters": {
+      "m_Projectiles": [],
+      "m_WeaponAnimationStyle": "None",
+      "m_SpecialAnimation": "None",
+      "m_WeaponModel": {
+        "AssetId": "373848f48b8b72e44b7895f01e77b4a8"
+      },
+      "m_WeaponBeltModelOverride": null,
+      "m_WeaponSheathModelOverride": null,
+      "m_OverrideAttachSlots": false,
+      "m_PossibleAttachSlots": [],
+      "m_ReachFXThresholdBonus": 0.0,
+      "m_SoundSize": "None",
+      "m_SoundType": "None",
+      "m_WhooshSound": "",
+      "m_MissSoundType": "None",
+      "m_EquipSound": "",
+      "m_UnequipSound": "",
+      "m_InventoryEquipSound": "",
+      "m_InventoryPutSound": "",
+      "m_InventoryTakeSound": ""
+    },
+    "m_Type": "!bp_629736dabac7f9f4a819dc854eaed2d6",
+    "m_Size": "Medium",
+    "m_Enchantments": [
+      "!bp_bdba267e951851449af552aa9f9e3992",
+      "!bp_d83601ef01c64feea609fa8fc23b201f"
+    ],
+    "m_OverrideDamageDice": false,
+    "m_DamageDice": {
+      "m_Rolls": 0,
+      "m_Dice": "Zero"
+    },
+    "m_OverrideDamageType": false,
+    "m_DamageType": {
+      "Type": "Physical",
+      "Common": {
+        "Reality": 0,
+        "Alignment": 0,
+        "Precision": false
+      },
+      "Physical": {
+        "Material": 0,
+        "Form": "Slashing",
+        "Enhancement": 0,
+        "EnhancementTotal": 0
+      },
+      "Energy": "Fire"
+    },
+    "CountAsDouble": false,
+    "Double": false,
+    "m_SecondWeapon": null,
+    "KeepInPolymorph": false,
+    "m_OverrideShardItem": false,
+    "m_OverrideDestructible": false,
+    "m_AlwaysPrimary": false,
+    "m_IsCanChangeVisualOverriden": false,
+    "m_CanChangeVisual": false
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

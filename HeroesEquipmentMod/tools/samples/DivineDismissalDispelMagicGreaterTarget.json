@@ -1,0 +1,279 @@
+{
+  "AssetId": "c5d99e723da44bd591d643a681519f5a",
+  "Data": {
+    "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+    "PrototypeLink": "",
+    "m_Overrides": [
+      "$SpellComponent$b382cabe-c94f-4496-b167-c3db24617c72",
+      "$AbilityEffectRunAction$4380c705-37fd-42fc-a83e-5feceb5ef5c8",
+      "$CraftInfoComponent$03170f65-53cd-4692-b871-a0a1286c09b0"
+    ],
+    "Components": [
+      {
+        "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+        "m_Flags": 0,
+        "name": "$SpellComponent$b382cabe-c94f-4496-b167-c3db24617c72",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "School": "Abjuration"
+      },
+      {
+        "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+        "m_Flags": 0,
+        "name": "$AbilityEffectRunAction$4380c705-37fd-42fc-a83e-5feceb5ef5c8",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "SavingThrowType": "Unknown",
+        "Actions": {
+          "Actions": [
+            {
+              "$type": "920d409ea2c340eea999f494c1d51cb7, ContextActionDispelMagic",
+              "name": "$ContextActionDispelBuffs$d28f23b2-7e8b-4063-8a20-7bcfd6fd71b7",
+              "m_StopAfterCountRemoved": true,
+              "m_CountToRemove": {
+                "ValueType": "Rank",
+                "Value": 1,
+                "ValueRank": "ProjectilesCount",
+                "ValueShared": "Damage",
+                "Property": "None",
+                "m_CustomProperty": null,
+                "m_AbilityParameter": "Level"
+              },
+              "m_BuffType": "FromSpells",
+              "m_MaxSpellLevel": {
+                "ValueType": "Simple",
+                "Value": 0,
+                "ValueRank": "Default",
+                "ValueShared": "Damage",
+                "Property": "None",
+                "m_CustomProperty": null,
+                "m_AbilityParameter": "Level"
+              },
+              "m_UseMaxCasterLevel": false,
+              "m_MaxCasterLevel": {
+                "ValueType": "Simple",
+                "Value": 0,
+                "ValueRank": "Default",
+                "ValueShared": "Damage",
+                "Property": "None",
+                "m_CustomProperty": null,
+                "m_AbilityParameter": "Level"
+              },
+              "m_CheckType": "CasterLevel",
+              "m_Skill": "Unknown",
+              "CheckBonus": 0,
+              "ContextBonus": {
+                "ValueType": "Shared",
+                "Value": 0,
+                "ValueRank": "Default",
+                "ValueShared": "Damage",
+                "Property": "Level",
+                "m_CustomProperty": null,
+                "m_AbilityParameter": "Level"
+              },
+              "Schools": [],
+              "Descriptor": {
+                "m_IntValue": 0
+              },
+              "OnSuccess": {
+                "Actions": []
+              },
+              "OnFail": {
+                "Actions": []
+              },
+              "OnlyTargetEnemyBuffs": false,
+              "OnlyEnemyAreaEffects": false,
+              "CheckSchoolOrDescriptor": false,
+              "OneRollForAll": true
+            }
+          ]
+        }
+      },
+      {
+        "$type": "c788cf748ec86bc45b986ac4de28cf45, AbilitySpawnFx",
+        "m_Flags": 0,
+        "name": "$AbilitySpawnFx$124822a3-d662-408d-b1ee-d9858d037e68",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "PrefabLink": {
+          "AssetId": "3eda0e7f710821045a35ebe432af667c"
+        },
+        "Time": "OnApplyEffect",
+        "Anchor": "SelectedTarget",
+        "WeaponTarget": "None",
+        "DestroyOnCast": false,
+        "Delay": 0.0,
+        "PositionAnchor": "None",
+        "OrientationAnchor": "None",
+        "OrientationMode": "Copy"
+      },
+      {
+        "$type": "faae7c00f379e66488a537d47a2919ad, CraftInfoComponent",
+        "m_Flags": 0,
+        "name": "$CraftInfoComponent$03170f65-53cd-4692-b871-a0a1286c09b0",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "SpellType": "Other",
+        "SavingThrow": "None",
+        "AOEType": "None"
+      },
+      {
+        "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+        "m_Flags": 0,
+        "name": "$ContextRankConfig$b3342be6-feb2-40e4-abce-791c6da3cb2d",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "m_Type": "ProjectilesCount",
+        "m_BaseValueType": "CharacterLevel",
+        "m_Feature": null,
+        "m_FeatureList": [],
+        "m_Stat": "Unknown",
+        "m_SpecificModifier": "None",
+        "m_Buff": null,
+        "m_BuffRankMultiplier": 1,
+        "m_Progression": "DivStep",
+        "m_CustomProgression": [],
+        "m_StartLevel": 0,
+        "m_StepLevel": 4,
+        "m_UseMin": false,
+        "m_Min": 0,
+        "m_UseMax": false,
+        "m_Max": 20,
+        "m_ExceptClasses": false,
+        "Archetype": null,
+        "m_AdditionalArchetypes": [],
+        "m_Class": [],
+        "m_CustomProperty": null,
+        "m_CustomPropertyList": []
+      },
+      {
+        "$type": "a6777ad03deb60a4e8ef6b7067ac836b, ContextCalculateSharedValue",
+        "m_Flags": 0,
+        "name": "$ContextCalculateSharedValue$0be6a075-7137-42b7-be58-223e4fdfdab8",
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "ValueType": "Damage",
+        "Value": {
+          "DiceType": "One",
+          "DiceCountValue": {
+            "ValueType": "CasterProperty",
+            "Value": 20,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "Level",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level"
+          },
+          "BonusValue": {
+            "ValueType": "Simple",
+            "Value": -1,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "Level",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level"
+          }
+        },
+        "Modifier": 1.0
+      }
+    ],
+    "Comment": "",
+    "m_AllowNonContextActions": false,
+    "m_DisplayName": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_DescriptionShort": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "d940d18e107dfc841afedaf24836c6c4",
+      "fileid": 21300000
+    },
+    "m_DefaultAiAction": null,
+    "Type": "Spell",
+    "Range": "Medium",
+    "CustomRange": {
+      "m_Value": 0.0
+    },
+    "ShowNameForVariant": false,
+    "OnlyForAllyCaster": false,
+    "CanTargetPoint": false,
+    "CanTargetEnemies": true,
+    "CanTargetFriends": true,
+    "CanTargetSelf": true,
+    "ShouldTurnToTarget": true,
+    "SpellResistance": false,
+    "ActionBarAutoFillIgnored": false,
+    "Hidden": false,
+    "NeedEquipWeapons": false,
+    "NotOffensive": false,
+    "EffectOnAlly": "Helpful",
+    "EffectOnEnemy": "Helpful",
+    "m_Parent": "!bp_70b440e40d0343ad8bbca0be0edc784a",
+    "Animation": "Directional",
+    "HasFastAnimation": false,
+    "AnimationStyle": "CastActionOmni",
+    "m_TargetMapObjects": false,
+    "ActionType": "Standard",
+    "AvailableMetamagic": "Quicken, Heighten, Reach, CompletelyNormal",
+    "m_IsFullRoundAction": false,
+    "LocalizedDuration": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "LocalizedSavingThrow": {
+      "m_Key": "",
+      "m_OwnerString": "",
+      "m_OwnerPropertyPath": "",
+      "m_JsonPath": "",
+      "Shared": null
+    },
+    "MaterialComponent": {
+      "m_Item": null,
+      "Count": 1
+    },
+    "DisableLog": false,
+    "ResourceAssetIds": [
+      "3eda0e7f710821045a35ebe432af667c"
+    ]
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

@@ -1,0 +1,201 @@
+{
+ "AssetId": "4571a0b617185b6a95445c9ce3e39005",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a0bf32a7-5ddf-5398-9ad0-d7e173ec002f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$3d3743eb-9ad0-5cd2-9a25-3556d2f6c821"
+   },
+   {
+    "$type": "ce3d90b3cfa65eb418d4fd6388c1cd3c, WeaponCriticalEdgeIncreaseStackable",
+    "Value": 1,
+    "ExcludeAttackTypes": [],
+    "ExcludeCategories": [],
+    "IncludeAttackTypes": [],
+    "IncludeCategories": [],
+    "m_Flags": 0,
+    "name": "$WeaponCriticalEdgeIncreaseStackable$4106681b-1072-5455-98c4-9008b610f672"
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$76846fc9-314f-5ecf-a522-a10f919efd81",
+    "WaitForAttackResolve": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "CheckWeaponBlueprint": true,
+    "m_WeaponBlueprint": "!bp_5ec26e0f4fe153dc8814c065defb1ab5",
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "ReduceHPToZero": false,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "ActionsOnInitiator": false,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "2dcc60a5b076f0047b982e9d4c04b226, ContextActionOnRandomTargetsAround",
+       "name": "$ContextActionOnRandomTargetsAround$8439cff1-d71a-5665-b0de-faf3d63d37df",
+       "OnEnemies": true,
+       "NumberOfTargets": 2,
+       "Radius": {
+        "m_Value": 10.0
+       },
+       "Actions": {
+        "Actions": [
+         {
+          "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+          "name": "$ContextActionDealDamage$dd894192-ec07-5c13-acd4-13c1dc98c304",
+          "m_Type": "Damage",
+          "DamageType": {
+           "Type": "Physical",
+           "Common": {
+            "Reality": 0,
+            "Alignment": 0,
+            "Precision": false
+           },
+           "Physical": {
+            "Material": 0,
+            "Form": "Slashing",
+            "Enhancement": 0,
+            "EnhancementTotal": 0
+           },
+           "Energy": "Fire"
+          },
+          "Drain": false,
+          "AbilityType": "Unknown",
+          "EnergyDrainType": "Temporary",
+          "Duration": {},
+          "ReadPreRolledFromSharedValue": false,
+          "PreRolledSharedValue": "Damage",
+          "Value": {
+           "DiceType": "D6",
+           "DiceCountValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 1,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           },
+           "BonusValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           }
+          },
+          "Half": false,
+          "DisableSneakDamage": false,
+          "AlreadyHalved": false,
+          "IsAoE": false,
+          "HalfIfSaved": false,
+          "IgnoreCritical": true,
+          "IgnoreUnitModifiers": false
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_c99b08e2376158d5b0b037becbeab3b3"
+    ],
+    "name": "$AddFacts$3467d8dc-55d7-597c-bd52-70a275f06a10"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_fdb76164438a5c1ea5a5a61dd74b7635",
+    "name": "$AddAbilityResources$bac1ef0f-ecd5-5fb1-b93f-7a08e4d8913e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "8ebb92d7-435c-52ce-bde0-3c9c5bdc18a0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "4b0a3bc4-0cda-58e9-a2a5-0d837a6ceb6b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "malathua-cleaver_Feature_T4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

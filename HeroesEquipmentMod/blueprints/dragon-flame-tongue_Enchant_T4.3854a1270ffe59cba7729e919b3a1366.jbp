@@ -1,0 +1,98 @@
+{
+ "AssetId": "3854a1270ffe59cba7729e919b3a1366",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 5,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$227829c2-7e45-5d98-aded-1c87e3e11919"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "fca28ef5cbf25d5418908b1cc453ae04, WeaponEnergyBurst",
+    "m_Flags": 0,
+    "name": "$WeaponEnergyBurst$bbb58f7b-2854-4daf-aeff-16f5e81ca683",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Element": "Fire",
+    "Dice": "D10"
+   },
+   {
+    "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
+    "m_Flags": 0,
+    "name": "$WeaponEnergyDamageDice$66fe6017-4e1b-4823-880f-0f30ec768a5f",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "EnergyDamageDice": {
+     "m_Rolls": 1,
+     "m_Dice": "D6"
+    },
+    "Element": "Fire"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_fe36df3f3a71530abe8b4fa6fad65f1b",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$f3ceed0a-f291-5832-8ffa-824cb9ac7389"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "a8babba6-46df-5e7b-a3d2-4ff7205954a3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "832da6f2-a93c-5699-9993-f8f0112cf2bf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 90,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "dragon-flame-tongue_Enchant_T4",
+  "m_DisplayName": {
+   "m_Key": "a8babba6-46df-5e7b-a3d2-4ff7205954a3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "AssetId": "564987f731635eb4aab214edbe5c6271",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Armor",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0d6ca16b-bc04-572e-8aa0-b814faedddc1"
+   },
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$cb610d1b-d91d-5d47-b811-09e66bd3b600"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "BonusCasterLevel",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$29add779-e202-5bc4-8b7a-5a14460b0c07"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 3,
+    "Descriptor": "Profane",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$eb8f9bbb-ef6d-5aa3-9b89-d59fe0562004"
+   },
+   {
+    "$type": "b5af3e51fdb2420f8b749b3ada247333, AddSpellResistance",
+    "AddCR": false,
+    "AllSpellResistancePenaltyDoNotUse": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$AddSpellResistance$e2319f2c-ffb5-5b47-89cb-9ba4c144180d"
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Type": "Default",
+    "m_BaseValueType": "CharacterLevel",
+    "m_Progression": "BonusValue",
+    "m_StepLevel": 22,
+    "m_StartLevel": 0,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_BuffRankMultiplier": 1,
+    "m_ExceptClasses": false,
+    "m_Class": [],
+    "m_FeatureList": [],
+    "m_CustomPropertyList": [],
+    "m_CustomProgression": [],
+    "m_AdditionalArchetypes": [],
+    "m_Flags": 0,
+    "name": "$ContextRankConfig$c9b641cf-fa02-53e0-ae79-dd3767895c94"
+   },
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "Amount": 1,
+    "Levels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "m_Flags": 0,
+    "name": "$AddSpellsPerDay$82055e07-3680-571a-b417-1564d879a6f7"
+   },
+   {
+    "$type": "0a53ee09075a237408f1347648c1e91a, AddFeatureOnApply",
+    "name": "$AddFeatureOnApply$1a9d32e6-8b7a-5acf-9abb-384d27ceb159",
+    "m_Feature": "!bp_c8eb7d1521ae513fb900340e8b163d5a"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_e1a867a486d25d8fbdefee36458c41bd",
+     "!bp_b9c349fe4dbd5be3aaf21be5590c1ced"
+    ],
+    "name": "$AddFacts$575accb0-b003-57ad-bb37-a1323d3e6667"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "71c0340c-d7d7-54cb-997c-02c2c32b0ff1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "a3b3af69-c3bd-54c9-a626-27eb0ae24e7f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "necromancers-chasuble_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

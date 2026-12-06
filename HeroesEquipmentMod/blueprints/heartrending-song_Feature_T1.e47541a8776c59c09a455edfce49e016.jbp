@@ -1,0 +1,78 @@
+{
+ "AssetId": "e47541a8776c59c09a455edfce49e016",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 1,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_faabd2cc67efa4646ac58c7bb3e40fcc",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$282caa87-d3f6-50db-a9eb-11aeb37110a2"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 1,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_0413915f355a38146bc6ad40cdf27b3f",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$2cf93fec-f1f7-5cb5-aa12-74cb6a991990"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 1,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_4c349361d720e844e846ad8c19959b1e",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$730388b5-1e34-53f3-9ec0-21076e301c3f"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 1,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_e15e5e7045fda2244b98c8f010adfe31",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$a40b6f67-c2ca-55c2-8039-9cbba13dcbf4"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "51054ca0-8b46-5797-8fad-eed38a9bff04",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "b3dbec10-19b4-56ad-8732-94975ae1b9c1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "heartrending-song_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "AssetId": "b0ccce012a02564fab28905d57cdce88",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$fc5e40aa-bd42-4d50-8d40-aabdb71b361a",
+   "$SpellListComponent$7795b947-ad90-4997-9c86-99086c1e3126",
+   "$AbilityDeliverProjectile$049a7080-601d-4c6c-9cbd-3d19458b1cb6",
+   "$AbilityEffectRunAction$3493f694-44e6-43e4-b22d-0805f4d922b7",
+   "$AbilityTargetsAround$2b6b8f68-609f-4173-ab29-3053fef431bf",
+   "$AbilityRankConfig$b1d0c610-d9bf-4112-8c4e-546a6b8318b5",
+   "$SpellDescriptorComponent$78e31c31-ac68-4fb3-8fa6-ae1879197e79",
+   "$SpellListComponent$f0263f3b-5b8e-40a8-988a-3a477080a6a0",
+   "$SpellListComponent$ebd9b31d-f526-4a47-83e8-ba4a6c775a22",
+   "$RecommendationNoFeatFromGroup$baa88382-3d50-4d40-ab50-54fa6dcb610d",
+   "$SpellListComponent$1b368a59-7300-406d-b5bc-02cf89d83ef4",
+   "$CraftInfoComponent$a0ff2fed-002d-477d-afd3-0759ca507faf"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "60ad5a999ecf64f459ef3bdf2098bf70",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Long",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": true,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": true,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "Harmful",
+  "m_Parent": null,
+  "Animation": "Directional",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionDirectional",
+  "m_TargetMapObjects": false,
+  "ActionType": "Standard",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Empower, Maximize, Quicken, Heighten, CompletelyNormal, Persistent, Selective, Bolstered, Piercing, Intensified",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "bc3759a5cecc41a4ca47ed87b676c847",
+   "2c17c9fd2d8a2314cb1efe869dba4b4a",
+   "85c681ca38c69834a96c3255c99a152c",
+   "85c681ca38c69834a96c3255c99a152c"
+  ],
+  "name": "Legacy013m_dragon-flame-tongue_Fireball_T5_fixed"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

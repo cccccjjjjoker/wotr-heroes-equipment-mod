@@ -1,0 +1,342 @@
+{
+ "AssetId": "7a4d83b55409517c8a77c94741897991",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$4a106222-d22d-4fac-a2e1-50036ab334e9",
+   "$AbilityEffectRunAction$e22277f5-7022-422f-97a0-fc061eb83ece",
+   "$AbilityRankConfig$f0e26304-366b-49c1-865f-02f269e8d043",
+   "$AbilityDeliverProjectile$3c6712f7-d81c-44de-b255-029414263f18",
+   "$SpellListComponent$ebb3055d-4719-4f8c-9d15-be3283bf5ee2",
+   "$SpellDescriptorComponent$73e396c7-aa59-49ec-913c-bd9267982fe4",
+   "$SpellListComponent$94048411-4c3b-4e61-9ffd-dc89bb6674fa",
+   "$SpellListComponent$d6e2ce4d-a6bd-4cb2-a07b-ebb419a225ce",
+   "$CraftInfoComponent$bfc2a797-90c1-4cbc-9c20-e9287970e936"
+  ],
+  "Components": [
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$SpellComponent$226f4fce-c5ee-5d9e-a363-b144e89b2994"
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_3d72245bdfe5507397c7e922a704720c",
+    "name": "$AbilityResourceLogic$5b27741a-ec37-5da2-aa21-3806df24c600"
+   },
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "SavingThrowType": "Fortitude",
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+       "m_Type": "Damage",
+       "DamageType": {
+        "Type": "Energy",
+        "Common": {
+         "Reality": 0,
+         "Alignment": 0,
+         "Precision": false
+        },
+        "Physical": {
+         "Material": 0,
+         "Form": "Slashing",
+         "Enhancement": 0,
+         "EnhancementTotal": 0
+        },
+        "Energy": "NegativeEnergy"
+       },
+       "Drain": false,
+       "AbilityType": "Unknown",
+       "EnergyDrainType": "Temporary",
+       "Duration": {},
+       "ReadPreRolledFromSharedValue": false,
+       "PreRolledSharedValue": "Damage",
+       "Value": {
+        "DiceType": "D6",
+        "DiceCountValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 20,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        },
+        "BonusValue": {
+         "Property": "None",
+         "PropertyName": "Value1",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "ValueType": "Simple",
+         "m_AbilityParameter": "Level",
+         "m_CustomProperty": null
+        }
+       },
+       "Half": false,
+       "DisableSneakDamage": false,
+       "AlreadyHalved": false,
+       "IsAoE": true,
+       "HalfIfSaved": true,
+       "IgnoreCritical": true,
+       "IgnoreUnitModifiers": false,
+       "name": "$ContextActionDealDamage$91c4d659-de89-5f06-af8e-f7bc128934f6"
+      },
+      {
+       "$type": "d61949c589ee885458c9439b2aa202b6, ContextActionConditionalSaved",
+       "Succeed": {
+        "Actions": []
+       },
+       "Failed": {
+        "Actions": [
+         {
+          "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+          "m_Type": "EnergyDrain",
+          "DamageType": {
+           "Type": "Physical",
+           "Common": {
+            "Reality": 0,
+            "Alignment": 0,
+            "Precision": false
+           },
+           "Physical": {
+            "Material": 0,
+            "Form": "Slashing",
+            "Enhancement": 0,
+            "EnhancementTotal": 0
+           },
+           "Energy": "Fire"
+          },
+          "Drain": false,
+          "AbilityType": "Unknown",
+          "EnergyDrainType": "Temporary",
+          "Duration": {
+           "Rate": "Hours",
+           "DiceType": "Zero",
+           "DiceCountValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           },
+           "BonusValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 1,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           },
+           "m_IsExtendable": false
+          },
+          "ReadPreRolledFromSharedValue": false,
+          "PreRolledSharedValue": "Damage",
+          "Value": {
+           "DiceType": "Zero",
+           "DiceCountValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           },
+           "BonusValue": {
+            "Property": "None",
+            "PropertyName": "Value1",
+            "Value": 2,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "ValueType": "Simple",
+            "m_AbilityParameter": "Level",
+            "m_CustomProperty": null
+           }
+          },
+          "Half": false,
+          "DisableSneakDamage": false,
+          "AlreadyHalved": false,
+          "IsAoE": true,
+          "HalfIfSaved": false,
+          "IgnoreCritical": true,
+          "IgnoreUnitModifiers": false,
+          "name": "$ContextActionDealDamage$d133cab3-5185-5d17-9138-9ed6bc47c9f2"
+         }
+        ]
+       },
+       "name": "$ContextActionConditionalSaved$0f4f2cce-1669-57ce-a0f8-6ac60e718488"
+      }
+     ]
+    },
+    "name": "$AbilityEffectRunAction$9d9a6533-e029-524f-bb79-31a33ff43a0e"
+   },
+   {
+    "$type": "c5e4f1f8df4efb84dac8de636b9e8c7b, ContextSetAbilityParams",
+    "Add10ToDC": false,
+    "CasterLevel": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Concentration": {
+     "Property": "None",
+     "Value": -1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "SpellLevel": {
+     "Property": "None",
+     "Value": 8,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "name": "$ContextSetAbilityParams$d6e89610-c457-55ba-800e-66157646c84c"
+   },
+   {
+    "$type": "a7ec15576fb827040bfe609a904482cd, AbilityDeliverProjectile",
+    "m_Flags": 0,
+    "name": "$AbilityDeliverProjectile$3c6712f7-d81c-44de-b255-029414263f18",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Projectiles": [
+     "!bp_79a66a3766ae87146beb6000a73e8213"
+    ],
+    "Type": "Cone",
+    "UseCastPositionInsteadCasterPosition": false,
+    "IsHandOfTheApprentice": false,
+    "m_Length": {
+     "m_Value": 40.0
+    },
+    "m_LineWidth": {
+     "m_Value": 5.0
+    },
+    "NeedAttackRoll": false,
+    "m_Weapon": null,
+    "ReplaceAttackRollBonusStat": false,
+    "AttackRollBonusStat": "Unknown",
+    "UseMaxProjectilesCount": false,
+    "MaxProjectilesCountRank": "Default",
+    "DelayBetweenProjectiles": 0.0,
+    "m_ControlledProjectileHolderBuff": null
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "56d08d8e-69f7-537d-914f-e2dcfef41939",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "a0dfe729-506d-5231-802e-1759712f5e9b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "79db0f28df6d3fb4ebac5bb1aec0187e",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "m_AutoUseIsForbidden": false,
+  "Type": "Spell",
+  "Range": "Projectile",
+  "IgnoreMinimalRangeLimit": false,
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": true,
+  "CanTargetEnemies": true,
+  "CanTargetFriends": false,
+  "CanTargetSelf": false,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": false,
+  "IgnoreSpellResistanceForAlly": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "UseCurrentWeaponAsReasonItem": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "Harmful",
+  "m_Parent": null,
+  "Animation": "Directional",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionDirectional",
+  "m_TargetMapObjects": false,
+  "ActionType": "Swift",
+  "MinimalTransitionOut": 0.0,
+  "AvailableMetamagic": "Empower, Maximize, Quicken, Heighten, CompletelyNormal, Persistent, Selective, Bolstered, Piercing, Intensified",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": {
+    "assetguid": "0ea4bf256fa2da34eba11ee4d14ade6a",
+    "stringkey": "dccd7029-0a51-4e5b-9cb2-7a2969b61516"
+   }
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [
+   "4314fd2865e64bc40b4990456c9cd658",
+   "37b11b5db5c96e84f93597d4d20953ba"
+  ],
+  "name": "dragon-skull_nether_breath"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

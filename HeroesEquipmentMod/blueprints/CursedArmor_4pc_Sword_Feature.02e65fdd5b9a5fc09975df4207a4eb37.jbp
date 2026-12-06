@@ -1,0 +1,76 @@
+{
+ "AssetId": "02e65fdd5b9a5fc09975df4207a4eb37",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 2,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$fd4df294-66c3-5116-b4d0-6c5e7e48be84"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$28bcb514-f37c-502f-b71d-a47ea32793ce"
+   },
+   {
+    "$type": "ce3d90b3cfa65eb418d4fd6388c1cd3c, WeaponCriticalEdgeIncreaseStackable",
+    "Value": 1,
+    "ExcludeAttackTypes": [],
+    "ExcludeCategories": [],
+    "IncludeAttackTypes": [],
+    "IncludeCategories": [],
+    "m_Flags": 0,
+    "name": "$WeaponCriticalEdgeIncreaseStackable$2e6abc8c-9d4a-5a62-a40d-a1ee2be03473"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e993f11e-2791-51dc-aa4c-d93bd051a7bf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "1eb4b0a7-2456-539b-ae28-d3fb624fa345",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "244b5685402b2ee4cb91afcac69b5ca5",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "CursedArmor_4pc_Sword_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

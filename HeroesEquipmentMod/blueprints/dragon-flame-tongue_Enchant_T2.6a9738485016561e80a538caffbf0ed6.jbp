@@ -1,0 +1,80 @@
+{
+ "AssetId": "6a9738485016561e80a538caffbf0ed6",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 3,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$0eef896a-6e0c-5f78-9f49-96a4c0d22429"
+   },
+   {
+    "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
+    "m_Flags": 0,
+    "name": "$WeaponEnergyDamageDice$077d2129-bb6a-4092-ae10-554f046d1f4f",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "EnergyDamageDice": {
+     "m_Rolls": 1,
+     "m_Dice": "D6"
+    },
+    "Element": "Fire"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_04b60788bd045941b6c13b50a375f60a",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$832f2157-b3e0-5ebe-8b8d-30a0d62c66c2"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "d4ec32f6-5566-540d-a4c1-70e93adf15cb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "fa9bbb75-4872-54a8-b1ba-ad67a681f8d1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 60,
+  "m_IdentifyDC": 6,
+  "WeaponFxPrefab": null,
+  "name": "dragon-flame-tongue_Enchant_T2",
+  "m_DisplayName": {
+   "m_Key": "d4ec32f6-5566-540d-a4c1-70e93adf15cb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

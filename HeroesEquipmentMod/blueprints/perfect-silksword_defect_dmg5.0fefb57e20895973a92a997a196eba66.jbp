@@ -1,0 +1,136 @@
+{
+ "AssetId": "0fefb57e20895973a92a997a196eba66",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "eb2b79eff9f84158b2556e9b67996bc1, AdditionalDiceOnAttack",
+    "m_Flags": 0,
+    "name": "$AdditionalDiceOnAttack$e184ab3c-a32d-40aa-845e-a20b0cf1676b",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "AttackType": "AllAttacks",
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnHit": true,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "m_WeaponType": null,
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "ReduceHPToZero": false,
+    "CheckDistance": false,
+    "DistanceLessEqual": {
+     "m_Value": 0.0
+    },
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "ApplyCriticalModifier": false,
+    "InitiatorConditions": {
+     "Operation": "And",
+     "Conditions": []
+    },
+    "TargetConditions": {
+     "Operation": "And",
+     "Conditions": []
+    },
+    "m_RandomizeDamage": false,
+    "m_UseWeaponDice": false,
+    "Value": {
+     "DiceType": "D6",
+     "DiceCountValue": {
+      "Property": "None",
+      "PropertyName": "Value1",
+      "Value": 6,
+      "ValueRank": "Default",
+      "ValueShared": "Damage",
+      "ValueType": "Simple",
+      "m_AbilityParameter": "Level",
+      "m_CustomProperty": null
+     },
+     "BonusValue": {
+      "Property": "None",
+      "PropertyName": "Value1",
+      "Value": 0,
+      "ValueRank": "Default",
+      "ValueShared": "Damage",
+      "ValueType": "Simple",
+      "m_AbilityParameter": "Level",
+      "m_CustomProperty": null
+     }
+    },
+    "DamageType": {
+     "Type": "Energy",
+     "Common": {
+      "Reality": 0,
+      "Alignment": 0,
+      "Precision": false
+     },
+     "Physical": {
+      "Material": 0,
+      "Form": "Slashing",
+      "Enhancement": 0,
+      "EnhancementTotal": 0
+     },
+     "Energy": "Divine"
+    },
+    "m_DamageEntries": []
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "9497f2457a07d1c4c89aa47550d661c1",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Prolong",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "perfect-silksword_defect_dmg5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

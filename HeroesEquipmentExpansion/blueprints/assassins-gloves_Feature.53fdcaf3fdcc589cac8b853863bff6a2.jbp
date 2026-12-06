@@ -1,0 +1,70 @@
+{
+ "AssetId": "53fdcaf3fdcc589cac8b853863bff6a2",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$092e2adc-1ed4-5e12-b82b-e3c611b4a6ac"
+   },
+   {
+    "$type": "deac1229ca943c34482834b2e439f05e, TwoWeaponFightingAttackPenalty",
+    "m_MythicBlueprint": "!bp_c6afbb8c1a36a704a8041f35498f41a4",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$TwoWeaponFightingAttackPenalty$1db50919-3d19-5285-abae-d06f10c907f4"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_46f970a6b9b5d2346b10892673fe6e74",
+    "m_Feature": "!bp_46f970a6b9b5d2346b10892673fe6e74",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$1cf20015-251b-53e6-8a14-4df6e12b22c4"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "021ffb32-1018-5980-b1e6-47b82ce6ef70",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "6a9df8f4-83ed-54cc-8c3d-06b19e202295",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "assassins-gloves_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

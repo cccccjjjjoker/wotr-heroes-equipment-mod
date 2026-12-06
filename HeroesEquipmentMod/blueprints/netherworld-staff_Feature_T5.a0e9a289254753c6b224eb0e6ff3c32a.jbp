@@ -1,0 +1,205 @@
+{
+ "AssetId": "a0e9a289254753c6b224eb0e6ff3c32a",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$9200e668-5998-5eab-b950-37eb005e6abe"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$f8be4133-d8b0-575b-b226-41dad4ffacc9"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$c8bcaaab-b89a-59a4-a4f6-a3941a3ea388"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 4,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$856d217d-6b2d-55d7-8ebd-04aac12a5711"
+   },
+   {
+    "$type": "370895b5659d23a449ca0a6b6b5b5ed1, IncreaseSpellSchoolCasterLevel",
+    "School": "Necromancy",
+    "BonusLevel": 5,
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolCasterLevel$72657308-143d-55b7-a119-58ebad5a2878"
+   },
+   {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "CheckFact": false,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 10,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "m_RequiredFact": null,
+    "name": "$SpellPenetrationBonus$4f078955-382d-542f-93e1-647e5f90f60c"
+   },
+   {
+    "$type": "0a53ee09075a237408f1347648c1e91a, AddFeatureOnApply",
+    "name": "$AddFeatureOnApply$14de498e-4572-5d04-8ec2-078085a9ab20",
+    "m_Feature": "!bp_fa48b15a26e55739aa0add965d486dd0"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_70095ee633e955e4a028e8b7d7080afe",
+     "!bp_d16c52dc1ef75a4f8e7036c9922a789f"
+    ],
+    "name": "$AddFacts$1c386af1-281f-5011-8179-cb233cd030ea"
+   },
+   {
+    "$type": "b51a712035f3d98459e516a34fda37bf, AutoMetamagic",
+    "name": "$AutoMetamagic$ddc41e34-096d-5244-959c-e07c8aba474e",
+    "m_AllowedAbilities": "SpellOnly",
+    "Metamagic": "Persistent",
+    "Abilities": [
+     "!bp_cc51242ff01192b49a2e25adf096e2d0",
+     "!bp_24067ba8e0e69a14e83ff397826f6c6d",
+     "!bp_291524731e8b8f440b44915be833ae07",
+     "!bp_cc74245ba989480488925214dd925100",
+     "!bp_d2aeac47450c76347aebbc02e4f463e0",
+     "!bp_6f1dcf6cfa92d1948a740195707c0dbe",
+     "!bp_b24583190f36a8442b212e45226c54fc"
+    ],
+    "Once": false,
+    "MaxSpellLevel": 10,
+    "School": "None",
+    "Descriptor": {
+     "m_IntValue": 0
+    },
+    "CheckSpellbook": false,
+    "m_Spellbook": null,
+    "m_IncludeClasses": [],
+    "m_ExcludeClasses": []
+   },
+   {
+    "$type": "149337b6a93e55a4a81aa2010c8e1c58, ModifyD20",
+    "Rule": "SpellResistance",
+    "Replace": false,
+    "RollsAmount": 1,
+    "TakeBest": true,
+    "AddBonus": false,
+    "WithChance": false,
+    "RerollOnlyIfFailed": false,
+    "RerollOnlyIfSuccess": false,
+    "RollCondition": "None",
+    "m_Flags": 0,
+    "name": "$ModifyD20$d1b7764a-c7ed-51c3-b628-a8ef71272618"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_2ccfd443196c5067bc7009605d38cdf6",
+     "!bp_9897c095315b52ab8f2670c16850e5c2",
+     "!bp_ece0a2b71a6b5a469876da53b2dbe379"
+    ],
+    "name": "$AddFacts$f1d5edc6-f5a1-5878-a0bf-b9e8c47fbf17"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_91c72124e2545b1b9687d50c10f0ef97",
+    "name": "$AddAbilityResources$3fedb0aa-da30-52dd-b84e-824f08553b4c"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_c07ac29e4eb7514f9d52fd974b4f1826",
+    "name": "$AddAbilityResources$696d69fc-6de6-536f-9325-a13dc1c6a1f5"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$e6bfb606-a6f7-518e-9869-3f4dd50511a6"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "26c3c120-5171-5632-8445-d109a94b3c7b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "623c6d36-d747-567d-9e6f-fb97bbb7a218",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "netherworld-staff_Feature_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

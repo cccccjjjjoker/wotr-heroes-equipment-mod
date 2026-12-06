@@ -1,0 +1,53 @@
+{
+ "AssetId": "40aca45625d05af28a562289f0eb0be1",
+ "Data": {
+  "$type": "973c613b8443cf14495c283e293d35f9, BlueprintAbilityResource",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "LocalizedName": {
+   "m_Key": "549b66ec-f38f-5727-8b45-dc0afbf714f3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedDescription": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "16b4ac7177b94ca419741531adc0baf8",
+   "fileid": 21300000
+  },
+  "m_MaxAmount": {
+   "BaseValue": 1,
+   "IncreasedByLevel": false,
+   "m_Class": [],
+   "m_Archetypes": [],
+   "LevelIncrease": 0,
+   "IncreasedByLevelStartPlusDivStep": false,
+   "StartingLevel": 16,
+   "StartingIncrease": 1,
+   "LevelStep": 4,
+   "PerStepIncrease": 1,
+   "MinClassLevelIncrease": 0,
+   "m_ClassDiv": [],
+   "m_ArchetypesDiv": [],
+   "OtherClassesModifier": 0.0,
+   "IncreasedByStat": false,
+   "ResourceBonusStat": "Unknown"
+  },
+  "m_UseMax": false,
+  "m_Max": 1,
+  "m_Min": 0,
+  "name": "staff-of-sar-aggreth_Resource_res_T5_a1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

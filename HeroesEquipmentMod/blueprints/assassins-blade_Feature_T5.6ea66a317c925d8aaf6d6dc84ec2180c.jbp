@@ -1,0 +1,103 @@
+{
+ "AssetId": "6ea66a317c925d8aaf6d6dc84ec2180c",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$3f44f592-a5f3-586b-bfe9-e7faac97c510"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillStealth",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ceb660df-5a96-52ac-9f32-31a239a5e082"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_90e54424d682d104ab36436bd527af09",
+    "m_Feature": "!bp_90e54424d682d104ab36436bd527af09",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$e5d11606-b889-5550-9f1a-98d23330059b"
+   },
+   {
+    "$type": "61c3c6437aa50674b9fdac581a5900c9, WeaponTypeDamageStatReplacement",
+    "Category": "Scimitar",
+    "Stat": "Dexterity",
+    "OnlyOneHanded": false,
+    "TwoHandedBonus": true,
+    "m_Flags": 0,
+    "name": "$WeaponTypeDamageStatReplacement$5f229770-ed61-5b9d-93aa-3ec85f8bfa66"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_df1f54d09b305c4f8b5d7904939eb6c4"
+    ],
+    "name": "$AddFacts$c82ae21a-8a10-5c8b-839a-fcfeef21cbc7"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_be5c7371d5d75333936b271610623a7c",
+    "name": "$AddAbilityResources$404cb04e-084d-5a66-b912-20dd61e9b722"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "0b423f9b-dadb-5c07-bf9d-84afa4680ef7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "0e1b2206-7f71-5ce3-a3d2-622fac0aa7c3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "assassins-blade_Feature_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

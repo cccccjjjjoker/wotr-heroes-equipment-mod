@@ -1,0 +1,83 @@
+{
+ "AssetId": "1b88ddc3bec15d7aaba769a0a52e1475",
+ "Data": {
+  "$type": "58460a001ab14d6c84ac8f83816307e4, BlueprintItemEquipmentGlasses",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "ce2ef773-dc50-58b8-aa87-168fc5ff4519",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "424776b1-9b91-540c-90ea-026471623e74",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "d0efa38f-ef33-5aba-84a2-dc089c7727e2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "04e32e7e826f2a947abb992c3ec4d2f8",
+   "fileid": 21300000
+  },
+  "m_Cost": 48000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": false,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 0,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_3877d3dbf608b8f479ec85c853e3f7a5",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_a1113c8289bf57cbbe1f994f609b14c3"
+  ],
+  "m_InventoryEquipSound": "",
+  "name": "crystal-eyeglass"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

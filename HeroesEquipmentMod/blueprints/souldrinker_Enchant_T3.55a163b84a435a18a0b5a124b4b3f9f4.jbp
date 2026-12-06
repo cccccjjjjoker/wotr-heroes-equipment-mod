@@ -1,0 +1,87 @@
+{
+ "AssetId": "55a163b84a435a18a0b5a124b4b3f9f4",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 4,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$ea81c545-bf90-51f7-8265-1029a03aa554"
+   },
+   {
+    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
+    "name": "$WeaponAlignment$eba7092b-1bde-43b5-8cf4-6d0359ceb46d",
+    "m_Overrides": [],
+    "Alignment": "Evil"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
+    "Element": "NegativeEnergy",
+    "EnergyDamageDice": {
+     "m_Dice": "D6",
+     "m_Rolls": 1
+    },
+    "m_Flags": 0,
+    "name": "$WeaponEnergyDamageDice$48ce4bf3-4877-570c-aa3e-65040d35dcb5"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_b21c5e4607ab55a68eac8102dd275ef8",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$a7c243b9-d7b2-5f16-8ca6-e99aef10266c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "55370bd3-4dd0-5b67-9809-5fdfe2a15ac7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "80d8a65d-3e75-542e-b2d7-542778cbcb26",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 70,
+  "m_IdentifyDC": 8,
+  "WeaponFxPrefab": null,
+  "name": "souldrinker_Enchant_T3",
+  "m_DisplayName": {
+   "m_Key": "55370bd3-4dd0-5b67-9809-5fdfe2a15ac7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "AssetId": "8ea86dfbf6665f0dafa2fa85a32093e9",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$19cef8cf-9220-5597-8661-6cbec8b09135"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b6c81443-9cb3-5b6f-91f0-713e652ee764"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$8994ea31-9b2d-55bb-aa21-c2fa43dba3bd"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d8b8e310-eddf-54d5-83fb-e4a5d8628fb3"
+   },
+   {
+    "$type": "a1d2cd2c99d5ea2428dfe069d71945b0, AddOutgoingPhysicalDamageProperty",
+    "AddAlignment": true,
+    "Alignment": "Good",
+    "AddForm": false,
+    "Form": 0,
+    "AddMagic": false,
+    "AddMaterial": true,
+    "Material": "ColdIron",
+    "AddReality": false,
+    "Reality": "Ghost",
+    "AffectAnyPhysicalDamage": true,
+    "AgainstFactOwner": false,
+    "CheckRange": false,
+    "CheckWeaponType": false,
+    "IsRanged": false,
+    "MyAlignment": false,
+    "NaturalAttacks": true,
+    "NotUnarmed": false,
+    "m_UnitFact": null,
+    "m_WeaponType": null,
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddOutgoingPhysicalDamageProperty$ab40e250-6f70-5900-848a-e2c11f2b02d9"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3bb6c4b9-37f5-5f4b-bfdf-ccdd7d0b6548",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "721d8dd8-a953-59c0-abf6-b9ff4665e25a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d2d07f0dfe9fade448b004e36c4306a5",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "set-guardianallianceset_Effect_grd4_ally"
+ }
+}

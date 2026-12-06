@@ -1,0 +1,323 @@
+{
+ "AssetId": "82131da1d1915f3da4c67e7568eab243",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$SpellComponent$0540dac2-bd93-4a28-bf73-689e4275359b",
+   "$AbilityEffectRunAction$7454da6d-2aaa-4e27-9060-d46a341b9b3f"
+  ],
+  "Components": [
+   {
+    "$type": "bbf7e743804d40a47bde0b27174f33a9, SpellComponent",
+    "m_Flags": 0,
+    "name": "$SpellComponent$0540dac2-bd93-4a28-bf73-689e4275359b",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "School": "Transmutation"
+   },
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "m_Flags": 0,
+    "name": "$AbilityEffectRunAction$7454da6d-2aaa-4e27-9060-d46a341b9b3f",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "SavingThrowType": "Unknown",
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+       "name": "$Conditional$8ac8811a-2838-4865-8bb1-9a41e16eebbe",
+       "Comment": "",
+       "ConditionsChecker": {
+        "Operation": "And",
+        "Conditions": [
+         {
+          "$type": "434d0c6f10abbd84b86cf64a99dc8833, ContextConditionHasBuffWithDescriptor",
+          "name": "$ContextConditionHasBuffWithDescriptor$6a196ea8-fabd-4c7a-a200-9a9a77d0e885",
+          "Not": false,
+          "SpellDescriptor": {
+           "m_IntValue": 35184372088832
+          }
+         }
+        ]
+       },
+       "IfTrue": {
+        "Actions": [
+         {
+          "$type": "920d409ea2c340eea999f494c1d51cb7, ContextActionDispelMagic",
+          "name": "$ContextActionDispelMagic$4935af1b-d46a-46b3-93b2-c6e468d44b1f",
+          "m_StopAfterCountRemoved": false,
+          "m_CountToRemove": {
+           "ValueType": "Simple",
+           "Value": 1,
+           "ValueRank": "Default",
+           "ValueShared": "Damage",
+           "Property": "None",
+           "m_CustomProperty": null,
+           "m_AbilityParameter": "Level"
+          },
+          "m_BuffType": "All",
+          "m_MaxSpellLevel": {
+           "ValueType": "Simple",
+           "Value": 0,
+           "ValueRank": "Default",
+           "ValueShared": "Damage",
+           "Property": "None",
+           "m_CustomProperty": null,
+           "m_AbilityParameter": "Level"
+          },
+          "m_UseMaxCasterLevel": false,
+          "m_MaxCasterLevel": {
+           "ValueType": "Simple",
+           "Value": 0,
+           "ValueRank": "Default",
+           "ValueShared": "Damage",
+           "Property": "None",
+           "m_CustomProperty": null,
+           "m_AbilityParameter": "Level"
+          },
+          "m_CheckType": "None",
+          "m_Skill": "Unknown",
+          "CheckBonus": 0,
+          "ContextBonus": {
+           "ValueType": "Simple",
+           "Value": 0,
+           "ValueRank": "Default",
+           "ValueShared": "Damage",
+           "Property": "None",
+           "m_CustomProperty": null,
+           "m_AbilityParameter": "Level"
+          },
+          "Schools": [],
+          "Descriptor": {
+           "m_IntValue": 35184372088832
+          },
+          "OnSuccess": {
+           "Actions": []
+          },
+          "OnFail": {
+           "Actions": []
+          },
+          "OnlyTargetEnemyBuffs": false,
+          "OnlyEnemyAreaEffects": false,
+          "CheckSchoolOrDescriptor": false,
+          "OneRollForAll": false
+         },
+         {
+          "$type": "9b265905a4c4bf7419492ef8dd825e1d, ContextActionResurrect",
+          "name": "$ContextActionResurrect$0256989d-897a-48c8-82ba-db12ac0113e2",
+          "FullRestore": false,
+          "ResultHealth": 0.0,
+          "m_CustomResurrectionBuff": null
+         }
+        ]
+       },
+       "IfFalse": {
+        "Actions": []
+       }
+      },
+      {
+       "$type": "920d409ea2c340eea999f494c1d51cb7, ContextActionDispelMagic",
+       "name": "$ContextActionDispelMagic$ba60827c-74d5-4d92-8a64-659a16157022",
+       "m_StopAfterCountRemoved": false,
+       "m_CountToRemove": {
+        "ValueType": "Simple",
+        "Value": 1,
+        "ValueRank": "Default",
+        "ValueShared": "Damage",
+        "Property": "None",
+        "m_CustomProperty": null,
+        "m_AbilityParameter": "Level"
+       },
+       "m_BuffType": "All",
+       "m_MaxSpellLevel": {
+        "ValueType": "Simple",
+        "Value": 0,
+        "ValueRank": "Default",
+        "ValueShared": "Damage",
+        "Property": "None",
+        "m_CustomProperty": null,
+        "m_AbilityParameter": "Level"
+       },
+       "m_UseMaxCasterLevel": false,
+       "m_MaxCasterLevel": {
+        "ValueType": "Simple",
+        "Value": 0,
+        "ValueRank": "Default",
+        "ValueShared": "Damage",
+        "Property": "None",
+        "m_CustomProperty": null,
+        "m_AbilityParameter": "Level"
+       },
+       "m_CheckType": "None",
+       "m_Skill": "Unknown",
+       "CheckBonus": 0,
+       "ContextBonus": {
+        "ValueType": "Simple",
+        "Value": 0,
+        "ValueRank": "Default",
+        "ValueShared": "Damage",
+        "Property": "None",
+        "m_CustomProperty": null,
+        "m_AbilityParameter": "Level"
+       },
+       "Schools": [
+        "Transmutation"
+       ],
+       "Descriptor": {
+        "m_IntValue": 8589934592
+       },
+       "OnSuccess": {
+        "Actions": []
+       },
+       "OnFail": {
+        "Actions": []
+       },
+       "OnlyTargetEnemyBuffs": true,
+       "OnlyEnemyAreaEffects": false,
+       "CheckSchoolOrDescriptor": false,
+       "OneRollForAll": false
+      },
+      {
+       "$type": "120df4726e71c854e95f84b87a99a3c5, ContextActionSpawnFx",
+       "name": "$ContextActionSpawnFx$95db23fc-7ad7-45d9-aaed-77eb8db4abd7",
+       "PrefabLink": {
+        "AssetId": "4d48e7ee3db59444d9b1dca869989b94"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$type": "317417736594fa843918ddbcfeb74a76, SpellListComponent",
+    "m_Flags": 0,
+    "name": "$SpellListComponent$b4315bdb-45eb-4a1a-b321-23a4ce861e15",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_SpellList": "!bp_ca8c6024bd2519f4b97162a3ad286920",
+    "SpellLevel": 4
+   },
+   {
+    "$type": "66e167aa96675e24ab2090f72c9583d8, AbilityTargetStoneToFlesh",
+    "m_Flags": 0,
+    "name": "$AbilityTargetStoneToFlesh$df73ed0d-dddd-4c90-bcf9-de87c8a7f1e1",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "CanBeNotPetrified": true
+   },
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": [],
+    "m_Flags": 0,
+    "m_IsSpendResource": true,
+    "m_RequiredResource": "!bp_09faabb12722582cb43de022bf34bf1e",
+    "name": "$AbilityResourceLogic$5f772ba1-ae3a-55b8-aa5b-6cdf10fb73bf"
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "name": "$HideDCFromTooltip$8db6f703-bed9-5d59-b8bf-79db0185539f"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "0ae45bfa-5848-5a4a-8ae5-133a664237e0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "df828a55-ca99-5250-a68d-83bdc7b4a7de",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "66de73239483b7a47826aefca95f1a9d",
+   "fileid": 21300000
+  },
+  "m_DefaultAiAction": null,
+  "Type": "Spell",
+  "Range": "Close",
+  "CustomRange": {
+   "m_Value": 0.0
+  },
+  "ShowNameForVariant": false,
+  "OnlyForAllyCaster": false,
+  "CanTargetPoint": false,
+  "CanTargetEnemies": false,
+  "CanTargetFriends": true,
+  "CanTargetSelf": true,
+  "ShouldTurnToTarget": true,
+  "SpellResistance": false,
+  "ActionBarAutoFillIgnored": false,
+  "Hidden": false,
+  "NeedEquipWeapons": false,
+  "NotOffensive": false,
+  "EffectOnAlly": "None",
+  "EffectOnEnemy": "None",
+  "m_Parent": null,
+  "Animation": "Omni",
+  "HasFastAnimation": false,
+  "AnimationStyle": "CastActionOmni",
+  "m_TargetMapObjects": false,
+  "ActionType": "Free",
+  "AvailableMetamagic": "Quicken, Heighten, Reach, CompletelyNormal",
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "MaterialComponent": {
+   "m_Item": null,
+   "Count": 1
+  },
+  "DisableLog": false,
+  "ResourceAssetIds": [],
+  "name": "staff-of-ashas-eightfold_Resonance_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "AssetId": "4dcf15d349625aa59d8cdf05327cdfd3",
+ "Data": {
+  "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_564987f731635eb4aab214edbe5c6271",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$6ecb170f-c65e-5808-9955-0dee720a5df6"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "096ec8b5-0f27-5695-8c32-9b8f67014e0d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "31199b83-1608-5296-8734-759070d58f48",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 120,
+  "m_IdentifyDC": 5,
+  "name": "necromancers-chasuble_Enchant_T1"
+ }
+}

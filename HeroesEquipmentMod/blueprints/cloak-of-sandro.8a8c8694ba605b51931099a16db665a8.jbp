@@ -1,0 +1,83 @@
+{
+ "AssetId": "8a8c8694ba605b51931099a16db665a8",
+ "Data": {
+  "$type": "d2b20f73f4e701d4e9e34b8b67465048, BlueprintItemEquipmentShoulders",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "3b5f82ff-0232-5fc7-a476-de208291a1ba",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "8b08a470-de47-5615-9859-53b35e78db3f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "f69a5ef8-0d9f-5c18-97bd-2c7f717fd335",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "2ab541e509ee50140bb01df60c5a9bfc",
+   "fileid": 21300000
+  },
+  "m_Cost": 32000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": false,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CloakPut",
+  "m_InventoryTakeSound": "CloakTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 5,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_b1a58056f1fd4ffb8249a61cac9dbb71",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_29024ee53ca757f9a1e7e909e06ac3ec"
+  ],
+  "m_InventoryEquipSound": "CloakPut",
+  "name": "cloak-of-sandro"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

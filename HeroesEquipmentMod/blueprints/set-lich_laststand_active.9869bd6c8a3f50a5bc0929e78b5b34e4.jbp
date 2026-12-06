@@ -1,0 +1,53 @@
+{
+ "AssetId": "9869bd6c8a3f50a5bc0929e78b5b34e4",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "0dc054950e8a441f85a27a27e021d947, UnitHealthGuard",
+    "HealthPercent": 1,
+    "m_Flags": 0,
+    "name": "$UnitHealthGuard$93cbd4ad-d659-5427-a7d0-d5f7c9452c66"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "910d7e39-39c4-5743-9a88-cf82d7ea78fd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "55fe9e35-e7dc-5502-97c9-3c85ffec37fa",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d5e85a162b38be047a4fcc78f9e98446",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "StayOnDeath",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "set-lich_laststand_active"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "AssetId": "9bff1bbdd62a5b9c80343415056e0078",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Initiative",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$64d7a0c6-4c9a-566f-b64d-f802826e3d79"
+   },
+   {
+    "$type": "44ba0e6455e585d4fa7147c171b808d8, BuffExtraAttackWeaponSpecific",
+    "RangeType": "Ranged",
+    "name": "$BuffExtraAttackWeaponSpecific$6eeb1af7-0bd8-5fff-9ddf-d0c4ea6a7405"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_497e80ccef2453499e8ec8fc01236c5e"
+    ],
+    "name": "$AddFacts$c6985633-e72e-574f-bc5b-f13b25b18b68"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_5260b00b53b155fe90133010e8211aca",
+    "name": "$AddAbilityResources$ef9266d6-96c8-5e2f-8ce2-68c3f133c18a"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "909b7d85-b6ed-50b6-b76d-4892abb66198",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "be23f663-b05a-56aa-bd15-5ab590bcfc38",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "dwarven-crossbow_Feature_T1"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

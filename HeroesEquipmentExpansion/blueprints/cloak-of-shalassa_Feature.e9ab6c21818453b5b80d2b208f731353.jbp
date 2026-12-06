@@ -1,0 +1,103 @@
+{
+ "AssetId": "e9ab6c21818453b5b80d2b208f731353",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$5e267263-8bd0-58fc-aebc-13045a191201"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$bb023924-6460-59f0-8981-9e0e27518dc6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Resistance",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$9c47dc45-9bc9-5f06-9573-7ed97fe9f1fa"
+   },
+   {
+    "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
+    "Bonus": 50,
+    "UseContextValue": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddFortification$25a8adf1-1e22-5200-ac4d-3adcf123653c"
+   },
+   {
+    "$type": "b5af3e51fdb2420f8b749b3ada247333, AddSpellResistance",
+    "AddCR": false,
+    "AllSpellResistancePenaltyDoNotUse": false,
+    "Value": {
+     "Property": "None",
+     "Value": 36,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddSpellResistance$ed2c3462-6491-5df1-9776-a6d8fde840f1"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "27f7d9b3-3543-5a9c-9df5-87b800fdb2ee",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "a6577cdb-ccb0-5c29-a16d-514ad49801bd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "cloak-of-shalassa_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

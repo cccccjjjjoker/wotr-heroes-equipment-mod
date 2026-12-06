@@ -1,0 +1,94 @@
+{
+ "AssetId": "49c4d02f305955b28de3cfe59a648074",
+ "Data": {
+  "$type": "579ddce9e6b6d8e44b05e0715cc66741, BlueprintItemArmor",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "f048ebfc-88b5-552a-a107-cdf3a5294d3d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "0a05716d-0e3d-5d70-b192-a65a9150e4ed",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "a0076ccf-e130-59a0-8dcf-ac4c8cacb6c9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "c5c83be3be701084a86bbed91ab6304f",
+   "fileid": 21300000
+  },
+  "m_Cost": 128000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 19,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 17,
+  "SpellLevel": 9,
+  "DC": 29,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_eca6f66680d52d543bb6607e6e25729a",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Type": "!bp_56d86616f18533e4d87f9a56a85f015d",
+  "m_Size": "Medium",
+  "m_VisualParameters": {
+   "m_SoundType": "None",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": "",
+   "m_AnimationFoleySound": "",
+   "m_OverrideMissEffect": null
+  },
+  "m_Enchantments": [
+   "!bp_4dcf15d349625aa59d8cdf05327cdfd3"
+  ],
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "name": "necromancers-chasuble"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

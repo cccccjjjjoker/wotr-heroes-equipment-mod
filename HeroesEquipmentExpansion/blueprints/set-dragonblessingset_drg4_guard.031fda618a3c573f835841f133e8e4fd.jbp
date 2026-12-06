@@ -1,0 +1,53 @@
+{
+ "AssetId": "031fda618a3c573f835841f133e8e4fd",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "0dc054950e8a441f85a27a27e021d947, UnitHealthGuard",
+    "HealthPercent": 1,
+    "m_Flags": 0,
+    "name": "$UnitHealthGuard$fbd4f7c8-7a4c-5aa8-a6f4-70eb6102f062"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "2c0e312f-bf0f-5783-9a87-6ef23166e4f6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "a186f56a-2803-56de-b18a-38e7561c14be",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "907f3ced5b254124ba6bebfeb1e6db09",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "StayOnDeath",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "set-dragonblessingset_drg4_guard"
+ }
+}

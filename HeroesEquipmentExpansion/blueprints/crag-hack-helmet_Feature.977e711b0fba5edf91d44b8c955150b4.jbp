@@ -1,0 +1,79 @@
+{
+ "AssetId": "977e711b0fba5edf91d44b8c955150b4",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$c9a1a89e-9eb6-53aa-8b2f-0b24072fe1b6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Competence",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Initiative",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$59deb623-dcf6-5064-9b3a-e80514a8121c"
+   },
+   {
+    "$type": "665cc60ff8589f14f8be49851472d736, CriticalConfirmationBonus",
+    "Bonus": 6,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Descriptor": "UntypedStackable",
+    "m_Flags": 0,
+    "name": "$CriticalConfirmationBonus$75e003ca-baad-58dd-b058-030369d2a1c2"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "be933071-f978-5b5d-b50b-adc6ebd78cc5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "1532275b-f80e-505a-ade7-5df81986d5fa",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "crag-hack-helmet_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

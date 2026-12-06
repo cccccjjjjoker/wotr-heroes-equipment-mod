@@ -1,0 +1,49 @@
+{
+ "AssetId": "0daa945a79355bb6b352009798dfc0e1",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_68cab39ed4eb5d29b73e16504ea48ae8",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$1c1e48f9-18bc-58f0-8520-092b15704d8b"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "04399e85-20a2-5e3d-a4e5-ad11a23a6c3d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "83b7afc3-e304-5063-8c9a-37a5c4979521",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 95,
+  "m_IdentifyDC": 10,
+  "name": "amulet-of-necromancy_Enchant_T1"
+ }
+}

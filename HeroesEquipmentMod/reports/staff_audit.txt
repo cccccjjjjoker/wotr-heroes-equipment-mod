@@ -1,0 +1,60 @@
+== netherworld-staff 冥界手杖
+  T1 enh+1 pen=2
+  T2 enh+2 pen=5
+  T3 enh+3 sdc={'Necromancy': 1} pen=5 abil:RayOfEnfeeblement
+  T4 enh+4 scl={'Necromancy': 2} sdc={'Necromancy': 2} pen=5 abil:RayOfEnfeeblement,WavesOfExhaustion
+  T5 enh+5 scl={'Necromancy': 4} sdc={'Necromancy': 3} pen=5 abil:RayOfEnfeeblement,WavesOfExhaustion
+== sandro-staff 桑德罗法杖
+  T1 enh+1 scl={'Necromancy': 1}
+  T2 enh+2 scl={'Necromancy': 1} sdc={'Necromancy': 1}
+  T3 enh+3 scl={'Necromancy': 1} sdc={'Necromancy': 1} abil:VampiricTouch
+  T4 enh+4 scl={'Necromancy': 2} sdc={'Necromancy': 2}
+  T5 enh+5 scl={'Necromancy': 4} sdc={'Necromancy': 3}
+== thunder-staff 雷鸣法杖
+  T1 enh+1 scl={'Evocation': 1}
+  T2 enh+2 scl={'Evocation': 1} ddc={8: 1}
+  T3 enh+3 scl={'Evocation': 1} ddc={8: 1} die={8: 1} abil:CallLightning
+  T4 enh+4 scl={'Evocation': 2} ddc={8: 2} die={8: 2} abil:CallLightning,CallLightningStorm
+  T5 enh+5 scl={'Evocation': 3} ddc={8: 3} die={8: 3} abil:CallLightning,CallLightningStorm,Stormbolts
+== heartrending-song 悲歌法杖
+  T1 enh+1 listcl={'Prayer': 1, 'DeathWard': 1, 'FreedomOfMovement': 1, 'HeroismGreater': 1}
+  T2 enh+2 listcl={'Prayer': 2, 'DeathWard': 2, 'FreedomOfMovement': 2, 'HeroismGreater': 2} abil:Prayer
+  T3 enh+3 listcl={'Prayer': 2, 'DeathWard': 2, 'FreedomOfMovement': 2, 'HeroismGreater': 2} abil:Prayer
+  T4 enh+4 listcl={'Prayer': 2, 'DeathWard': 2, 'FreedomOfMovement': 2, 'HeroismGreater': 2} abil:Prayer,HeroismGreater
+  T5 enh+5 listcl={'Prayer': 3, 'DeathWard': 3, 'FreedomOfMovement': 3, 'HeroismGreater': 3} abil:Prayer,HeroismGreater
+== staff-of-crystal-roses 水晶玫瑰法杖
+  T1 enh+1 listcl={'Barkskin': 1, 'ProtectionFromArrows': 1, 'Stoneskin': 1, 'ThornBody': 1, 'Blur': 1, 'Displacement': 1}
+  T2 enh+2 listcl={'Barkskin': 2, 'ProtectionFromArrows': 2, 'Stoneskin': 2, 'ThornBody': 2, 'Blur': 2, 'Displacement': 2}
+  T3 enh+3 listcl={'Barkskin': 3, 'ProtectionFromArrows': 3, 'Stoneskin': 3, 'ThornBody': 3, 'Blur': 3, 'Displacement': 3} abil:ThornBody
+  T4 enh+4 listcl={'Barkskin': 3, 'ProtectionFromArrows': 3, 'Stoneskin': 3, 'ThornBody': 3, 'Blur': 3, 'Displacement': 3}
+  T5 enh+5 listcl={'Barkskin': 3, 'ProtectionFromArrows': 3, 'Stoneskin': 3, 'ThornBody': 3, 'Blur': 3, 'Displacement': 3}
+== will-of-urgash 鄂加斯的意愿
+  T1 enh+1 dcl={1: 1}
+  T2 enh+2 dcl={1: 2}
+  T3 enh+3 ddc={1: 1} dcl={1: 3} abil:Fireball
+  T4 enh+4 ddc={1: 2} dcl={1: 3} die={1: 1} abil:Fireball,FireStorm
+  T5 enh+5 ddc={1: 2} dcl={1: 4} die={1: 2} abil:Fireball,FireStorm
+== dragonbone-staff 龙骨法杖
+  T1 enh+1 scl={'Conjuration': 1}
+  T2 enh+2 scl={'Conjuration': 1}
+  T3 enh+3 scl={'Conjuration': 2} abil:SummonDragonI
+  T4 enh+4 scl={'Conjuration': 2}
+  T5 enh+5 scl={'Conjuration': 3}
+== batu-totem 拔都的图腾
+  T1 enh+1 scl={'Evocation': 1}
+  T2 enh+2 scl={'Evocation': 1} ddc={1073741824: 1}
+  T3 enh+3 scl={'Evocation': 1} ddc={1073741824: 2} abil:Shout
+  T4 enh+4 scl={'Evocation': 1} ddc={1073741824: 2} abil:Shout,ShoutGreater
+  T5 enh+5 scl={'Evocation': 2} ddc={1073741824: 3} die={1073741824: 2} abil:Shout,ShoutGreater
+== nameless-staff 无名法杖
+  T1 enh+1 sdc={'Illusion': 1}
+  T2 enh+2 sdc={'Illusion': 2}
+  T3 enh+3 sdc={'Illusion': 3} abil:DispelMagic
+  T4 enh+4 scl={'Illusion': 2} sdc={'Illusion': 3} abil:DispelMagic,DispelMagicGreater
+  T5 enh+5 scl={'Illusion': 3} sdc={'Illusion': 4} dispel=4 abil:DispelMagic,DispelMagicGreater
+== the-oblivion 湮灭法杖
+  T1 enh+1 scl={'Abjuration': 1}
+  T2 enh+2 scl={'Abjuration': 1} dispel=1
+  T3 enh+3 scl={'Abjuration': 1} dispel=2
+  T4 enh+4 scl={'Abjuration': 2} allcl=1 alldc=1 dispel=4
+  T5 enh+5 scl={'Abjuration': 3} allcl=2 alldc=2 dispel=6

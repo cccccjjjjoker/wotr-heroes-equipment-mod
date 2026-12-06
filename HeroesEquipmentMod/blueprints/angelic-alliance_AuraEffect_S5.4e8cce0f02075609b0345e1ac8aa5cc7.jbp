@@ -1,0 +1,165 @@
+{
+ "AssetId": "4e8cce0f02075609b0345e1ac8aa5cc7",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a5c9afa0-502e-56b8-828b-7eb03ab88f59"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e6656b4f-cd06-5fda-871d-b1876be095bb"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0af63302-e3fd-5d69-91cc-81dac45936ec"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$82f0c733-fbfb-5daf-8013-6f6ba1b4eeff"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$fc522317-2cd7-5378-8353-667fd7804dc9"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Initiative",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4c37d5e0-9af7-5c5c-bef0-d4ff6a7b348b"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$beb0cd7d-ce7d-5342-ab36-965e6f299d8d"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$9f68665f-9f70-5cb4-b721-3c59a4299565"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 536870992
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$ec0208d3-555c-59dc-92bb-5f036eb406f7"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 536870992
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$a80f019c-771a-5427-82f9-2685b17c0506"
+   },
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "Slot": "PrimaryHand",
+    "m_EnchantmentBlueprint": "!bp_326da486cd9077242a0e25df7eb7cd78",
+    "name": "$BuffEnchantAnyWeapon$5369df87-d0d8-5c2d-afaf-4974003ff82f"
+   },
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "Slot": "PrimaryHand",
+    "m_EnchantmentBlueprint": "!bp_28a9964d81fedae44bae3ca45710c140",
+    "name": "$BuffEnchantAnyWeapon$c7b78d50-6123-53a4-989c-d958365a125b"
+   },
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "Slot": "SecondaryHand",
+    "m_EnchantmentBlueprint": "!bp_326da486cd9077242a0e25df7eb7cd78",
+    "name": "$BuffEnchantAnyWeapon$b5652a8f-6691-5358-910e-e7347cbf921b"
+   },
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "Slot": "SecondaryHand",
+    "m_EnchantmentBlueprint": "!bp_28a9964d81fedae44bae3ca45710c140",
+    "name": "$BuffEnchantAnyWeapon$5520bcce-f1d5-5842-9c54-cc9f6afc0ec0"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3e2c18e7-2589-521e-a1cd-c3d027e9298d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "bdfc35d1-03f0-5022-a630-467aa4d5eefb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "109e63c1855cf67419097c0cbca68adc",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "angelic-alliance_AuraEffect_S5"
+ }
+}

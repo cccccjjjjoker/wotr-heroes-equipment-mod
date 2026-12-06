@@ -1,0 +1,79 @@
+{
+ "AssetId": "36d8e7bb640556ed8ea8954ecfbd47a7",
+ "Data": {
+  "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "6326cffe61d6bd14981eb6a0736f0aee, ArmorEnhancementBonus",
+    "EnhancementValue": 4,
+    "m_Flags": 0,
+    "name": "$ArmorEnhancementBonus$d4a56b64-55a1-5dec-8bf8-007164b7012d"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "name": "$AddFactEquipment$f68e9844-d2e9-45b8-a1ce-46e0ee16369a",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_Feature": "!bp_dbbf704bfcc78854ab149597ef9aae7c"
+   },
+   {
+    "$type": "306292a5a570d7d4bb9a3858bcd26869, AdvanceArmorStats",
+    "m_Flags": 0,
+    "name": "$AdvanceArmorStats$f7609921-9ca8-4eeb-b32e-b7e45ebb9e9a",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "MaxDexBonusShift": 0,
+    "ArmorCheckPenaltyShift": 1,
+    "ArcaneSpellFailureShift": 0
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_bfc8a6f413aa58aa9ee6485ce7a4bca6",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$852a5fe5-3833-5023-b4f1-4a933934fd4c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "c0a722b4-326a-568b-a9d2-0167d3a3c646",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "a5f488d9-fb07-52b8-942c-e8016203d829",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 5,
+  "name": "lions-shield_Enchant"
+ }
+}

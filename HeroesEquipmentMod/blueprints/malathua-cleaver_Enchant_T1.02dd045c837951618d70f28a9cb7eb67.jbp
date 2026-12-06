@@ -1,0 +1,71 @@
+{
+ "AssetId": "02dd045c837951618d70f28a9cb7eb67",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 2,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$f68094d7-d3da-5fff-afa4-896823f4c40a"
+   },
+   {
+    "$type": "55a6dad31a2ba79488f7695531b5662b, WeaponCriticalMultiplierIncrease",
+    "AdditionalMultiplier": 1,
+    "m_Flags": 0,
+    "name": "$WeaponCriticalMultiplierIncrease$e0fcc694-3032-5230-978f-4787acab9eee"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_8c7650b74b7e56abb094756eef0d19fd",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$df4ae5b6-d1d0-5d7e-9785-cd05990523db"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "cb0fbd8c-dd9e-56ff-b316-6f6380d2b360",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "991ddac4-ece6-5015-9edd-07ed15783823",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 50,
+  "m_IdentifyDC": 4,
+  "WeaponFxPrefab": null,
+  "name": "malathua-cleaver_Enchant_T1",
+  "m_DisplayName": {
+   "m_Key": "cb0fbd8c-dd9e-56ff-b316-6f6380d2b360",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

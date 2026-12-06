@@ -1,0 +1,80 @@
+{
+ "AssetId": "27a60543faaf59f2b3b07fb32661e175",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AttackOfOpportunityCount",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$fda544a9-88eb-5910-bc41-9501d8bbc9e6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Armor",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6833db29-4bf7-5eae-b106-8e3b265f3467"
+   },
+   {
+    "$type": "54dcc8678a9e1ea409ffd1d24a957b31, AttackTypeAttackBonus",
+    "Type": "Melee",
+    "AttackBonus": 3,
+    "Value": {
+     "Property": "None",
+     "Value": 1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Descriptor": "Insight",
+    "m_Flags": 0,
+    "name": "$AttackTypeAttackBonus$34552d80-6bc5-5557-bcf1-c99f98540d96"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "33c1828b-3e9d-5621-84f0-aba1e3d2f069",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "945ec5e8-5434-5553-8d12-6fd37a5dae81",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "pauldrons-of-the-avenger_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

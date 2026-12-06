@@ -1,0 +1,295 @@
+{
+ "AssetId": "f1041de163455f89972cd92d344a51fa",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 6,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$1fa699df-a854-5ea2-baa1-82767d4a4d98"
+   },
+   {
+    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
+    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
+    "m_Overrides": [],
+    "Material": "ColdIron"
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "m_Flags": 0,
+    "name": "$AddInitiatorAttackWithWeaponTrigger$f798bc3d-4a60-47fd-ac63-ccf55e5ba994",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "TriggerBeforeAttack": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "m_WeaponType": null,
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "CheckPhysicalDamageForm": false,
+    "DamageForm": 0,
+    "ReduceHPToZero": false,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "DistanceLessEqual": {
+     "m_Value": 0.0
+    },
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "IgnoreAutoHit": false,
+    "ActionsOnInitiator": false,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+       "name": "$Conditional$2b5bd9e1-9089-4d7e-be3e-beb9aa3bd4b7",
+       "Comment": "",
+       "ConditionsChecker": {
+        "Operation": "Or",
+        "Conditions": [
+         {
+          "$type": "9706de75454abeb48bd4cfa7f526a1c2, ContextConditionHasFact",
+          "name": "$ContextConditionHasFact$07392075-3aea-489e-9ccf-3df353c45f40",
+          "Not": false,
+          "m_Fact": "!bp_f08a7239aa961f34c8301518e71d4cdf"
+         },
+         {
+          "$type": "9706de75454abeb48bd4cfa7f526a1c2, ContextConditionHasFact",
+          "name": "$ContextConditionHasFact$4414e6ee-8d23-4f04-9c6c-f179cccdeaf6",
+          "Not": false,
+          "m_Fact": "!bp_25ec6cb6ab1845c48a95f9c20b034220"
+         }
+        ]
+       },
+       "IfTrue": {
+        "Actions": [
+         {
+          "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+          "name": "$ContextActionApplyBuff$c3537902-cbf6-4e95-885f-261f2208b68e",
+          "m_Buff": "!bp_4e42460798665fd4cb9173ffa7ada323",
+          "Permanent": false,
+          "UseDurationSeconds": false,
+          "DurationValue": {
+           "Rate": "Rounds",
+           "DiceType": "One",
+           "DiceCountValue": {
+            "ValueType": "Simple",
+            "Value": 1,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level"
+           },
+           "BonusValue": {
+            "ValueType": "Simple",
+            "Value": 0,
+            "ValueRank": "Default",
+            "ValueShared": "Damage",
+            "Property": "None",
+            "m_CustomProperty": null,
+            "m_AbilityParameter": "Level"
+           },
+           "m_IsExtendable": true
+          },
+          "DurationSeconds": 0.0,
+          "IsFromSpell": false,
+          "IsNotDispelable": false,
+          "ToCaster": false,
+          "AsChild": true,
+          "SameDuration": false,
+          "NotLinkToAreaEffect": false,
+          "IgnoreParentContext": false
+         }
+        ]
+       },
+       "IfFalse": {
+        "Actions": []
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
+    "m_Flags": 0,
+    "name": "$AddInitiatorAttackWithWeaponTrigger$db5a4e45-dc87-45d4-b98f-fc6452a4ef7b",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "TriggerBeforeAttack": false,
+    "OnlyHit": true,
+    "OnMiss": false,
+    "OnlyOnFullAttack": false,
+    "OnlyOnFirstAttack": false,
+    "OnlyOnFirstHit": false,
+    "CriticalHit": false,
+    "OnlyNatural20": false,
+    "OnAttackOfOpportunity": false,
+    "NotCriticalHit": false,
+    "OnlySneakAttack": false,
+    "NotSneakAttack": false,
+    "m_WeaponType": null,
+    "CheckWeaponCategory": false,
+    "Category": "UnarmedStrike",
+    "CheckWeaponGroup": false,
+    "Group": "None",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "CheckPhysicalDamageForm": false,
+    "DamageForm": 0,
+    "ReduceHPToZero": true,
+    "DamageMoreTargetMaxHP": false,
+    "CheckDistance": false,
+    "DistanceLessEqual": {
+     "m_Value": 0.0
+    },
+    "AllNaturalAndUnarmed": false,
+    "DuelistWeapon": false,
+    "NotExtraAttack": false,
+    "OnCharge": false,
+    "IgnoreAutoHit": false,
+    "ActionsOnInitiator": true,
+    "Action": {
+     "Actions": [
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$ContextActionApplyBuff$230aab4d-9a6c-4bd6-a0e7-8ff9f8827ea6",
+       "m_Buff": "!bp_54a479eb68ee06f439a7c769e7db398d",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "TenMinutes",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 0,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level"
+        },
+        "BonusValue": {
+         "ValueType": "Simple",
+         "Value": 1,
+         "ValueRank": "Default",
+         "ValueShared": "Damage",
+         "Property": "None",
+         "m_CustomProperty": null,
+         "m_AbilityParameter": "Level"
+        },
+        "m_IsExtendable": true
+       },
+       "DurationSeconds": 0.0,
+       "IsFromSpell": false,
+       "IsNotDispelable": false,
+       "ToCaster": false,
+       "AsChild": true,
+       "SameDuration": false,
+       "NotLinkToAreaEffect": false,
+       "IgnoreParentContext": false
+      }
+     ]
+    }
+   },
+   {
+    "$type": "3c00fa0a4c0930a4697519dac45b2256, IgnoreConcealmentAgainstFactOwner",
+    "m_Flags": 0,
+    "name": "$IgnoreConcealmentAgainstFactOwner$5152b558-f134-45d7-99c7-e3580d890557",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": [],
+    "m_Facts": [
+     "!bp_198fd8924dabcb5478d0f78bd453c586",
+     "!bp_692a51e61be994e4499e36b88637b45f"
+    ],
+    "Not": true
+   },
+   {
+    "$type": "d83b393692834e3bacb64eee733dc6ef, IgnoreTargetDREnchantment",
+    "m_Flags": 0,
+    "name": "$IgnoreTargetDREnchantment$dae4ebd7-548e-42d7-9cb4-0cbaed7423cb",
+    "PrototypeLink": {
+     "guid": null,
+     "name": null
+    },
+    "m_Overrides": []
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_0891ccb7fdeb54a785a56218511cb4ef",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$550c2bf3-8910-54c8-bd10-9230c07a0521"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "09ca6e53-7568-55d6-9ec3-706347ab8337",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f03bec4b-ce1b-545a-b357-e4ca371d9ef8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 90,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "arachne_Enchant_T5",
+  "m_DisplayName": {
+   "m_Key": "09ca6e53-7568-55d6-9ec3-706347ab8337",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

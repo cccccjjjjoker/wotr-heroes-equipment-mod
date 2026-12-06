@@ -1,0 +1,97 @@
+{
+ "AssetId": "f73eaf01105b5e6996d905f12a432a54",
+ "Data": {
+  "$type": "579ddce9e6b6d8e44b05e0715cc66741, BlueprintItemArmor",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "39f8da9e950724e4eb7ce8ee54e82934, IgnoreArmorGroupComponent",
+    "name": "$IgnoreArmorGroupComponent$50d36907-9412-5456-abd0-6f6c2b3a4478"
+   }
+  ],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "9f9547ed-bbca-561a-ac28-37d2e0b9475e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "745b5273-dddd-59d5-8cd6-307d21153c2e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "34b0aa0e-7a10-5556-b5fa-a7ea75e272a0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "2c4fd1ef406c5a140a46dfdb878c92bf",
+   "fileid": 21300000
+  },
+  "m_Cost": 165000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 16,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_f478d201fa2925742bfa8b48c52715fa",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 3,
+  "m_Type": "!bp_c850ba40ed3a61b489b438a5ffa71de9",
+  "m_Size": "Medium",
+  "m_VisualParameters": {
+   "m_SoundType": "None",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": "",
+   "m_AnimationFoleySound": "",
+   "m_OverrideMissEffect": null
+  },
+  "m_Enchantments": [
+   "!bp_19124c73cdc25d858d0c9734533e6660"
+  ],
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "name": "dragonscale-armor"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

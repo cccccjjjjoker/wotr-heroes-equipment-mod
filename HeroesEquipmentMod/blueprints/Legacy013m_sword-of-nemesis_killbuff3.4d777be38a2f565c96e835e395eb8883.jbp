@@ -1,0 +1,57 @@
+{
+ "AssetId": "4d777be38a2f565c96e835e395eb8883",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$AddFactContextActions$fab2040c-5448-4a97-9a41-c8546902a5a8",
+   "$AddHealTrigger$00be7027-1e6b-4e8e-b912-54b1b4ace323",
+   "$SpellDescriptorComponent$87c8c9cb-5770-41ef-9588-0361c46aa44c"
+  ],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "68ca49bae78394641915d576972ac0d4",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Prolong",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": {
+   "AssetId": ""
+  },
+  "FxOnRemove": {
+   "AssetId": ""
+  },
+  "ResourceAssetIds": [],
+  "name": "Legacy013m_sword-of-nemesis_killbuff3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

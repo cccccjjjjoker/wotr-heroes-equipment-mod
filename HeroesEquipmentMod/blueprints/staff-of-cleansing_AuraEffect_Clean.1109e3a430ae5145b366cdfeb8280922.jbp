@@ -1,0 +1,111 @@
+{
+ "AssetId": "1109e3a430ae5145b366cdfeb8280922",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "b5af3e51fdb2420f8b749b3ada247333, AddSpellResistance",
+    "AddCR": false,
+    "AllSpellResistancePenaltyDoNotUse": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Rank",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$AddSpellResistance$18663ca9-12a9-5257-8012-375528e27f6d"
+   },
+   {
+    "$type": "a15673bd9e3879442825226335fd8fe2, ContextRankConfig",
+    "m_Type": "Default",
+    "m_BaseValueType": "CharacterLevel",
+    "m_Progression": "Div2PlusStep",
+    "m_StepLevel": 15,
+    "m_StartLevel": 0,
+    "m_UseMin": false,
+    "m_Min": 0,
+    "m_UseMax": false,
+    "m_Max": 20,
+    "m_Stat": "Unknown",
+    "m_SpecificModifier": "None",
+    "m_BuffRankMultiplier": 1,
+    "m_ExceptClasses": false,
+    "m_Class": [],
+    "m_FeatureList": [],
+    "m_CustomPropertyList": [],
+    "m_CustomProgression": [],
+    "m_AdditionalArchetypes": [],
+    "m_Flags": 0,
+    "name": "$ContextRankConfig$963a07c4-4575-598a-b8a4-cf1562f6e9b3"
+   },
+   {
+    "$type": "88936dcd2e649e6418757b6b0595d16a, AddImmunityToEnergyDrain",
+    "m_Flags": 0,
+    "name": "$AddImmunityToEnergyDrain$b4588052-73b1-57c8-b6bb-aafe9af41543"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 16640
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$4be2357d-cd0a-51b2-8795-020256fc01f0"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 16640
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$81ff8a2d-dbe2-54c5-9e09-ef22341f5f56"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "93f523ca-5d71-52d9-8440-252a14019b3b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "19daed45-7b31-5951-8240-0ff8bcdb4212",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d5e85a162b38be047a4fcc78f9e98446",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "staff-of-cleansing_AuraEffect_Clean"
+ }
+}

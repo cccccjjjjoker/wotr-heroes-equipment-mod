@@ -1,0 +1,107 @@
+{
+ "AssetId": "cd2359196f6a5a5fa08a52fc82421e4a",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalAttackBonus",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$914fb0be-ebad-5cf2-8e42-6397466b24bc"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$1d52c9aa-e7ed-58b5-b554-2ce6e547ee0f"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$83c1b595-3997-5ead-80d2-86bd08c6edd0"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$71f60102-6910-5608-aa33-631f27531310"
+   },
+   {
+    "$type": "6955f9c2e0424e7aa8c028b732d7809a, AttackOfOpportunityAttackBonus",
+    "Bonus": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Descriptor": "Competence",
+    "NotAttackOfOpportunity": false,
+    "m_Flags": 0,
+    "name": "$AttackOfOpportunityAttackBonus$ed73db5c-12d1-5e3e-8335-1cee446719ab"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_0f8939ae6f220984e8fb568abbdfba95",
+    "m_Feature": "!bp_0f8939ae6f220984e8fb568abbdfba95",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$b8774271-cbfe-5ea4-8a4f-ac4a8a0ba243"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "d1f8c2be-fc38-5781-9b98-0c922b396b58",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "310369bd-bb9d-5afb-b15e-dd60a52305b7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sword-of-the-griffin_Feature_T5"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

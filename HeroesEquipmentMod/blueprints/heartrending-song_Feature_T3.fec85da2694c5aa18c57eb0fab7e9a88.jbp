@@ -1,0 +1,148 @@
+{
+ "AssetId": "fec85da2694c5aa18c57eb0fab7e9a88",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$2a7683b9-6ac1-50ba-b72e-a9d353dd3873"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$375f4773-f400-50ec-abf0-1178404e21b3"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 2,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_faabd2cc67efa4646ac58c7bb3e40fcc",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$b44d90b1-47f7-5ad5-bd1a-78460e81217a"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 2,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_0413915f355a38146bc6ad40cdf27b3f",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$2f87cd15-a4d7-587a-be7a-f517db988f1e"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 2,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_4c349361d720e844e846ad8c19959b1e",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$e9e9894a-bb0c-57d5-afb6-b1a0c5269cc2"
+   },
+   {
+    "$type": "14aa3ab6864e6fa408c14b5a78b715d2, AddCasterLevelForAbility",
+    "Bonus": 2,
+    "Descriptor": "UntypedStackable",
+    "m_Spell": "!bp_e15e5e7045fda2244b98c8f010adfe31",
+    "m_Flags": 0,
+    "name": "$AddCasterLevelForAbility$732e40bc-ed45-57f3-b3fe-ea9498cdfeb1"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_2e0f07be6cc35755a2499c38572c053f",
+     "!bp_f6a738fad3cb5d2daa60ec6689b170fe",
+     "!bp_b26fe3a1547d527fad39ba2eba05f3e0",
+     "!bp_312e2e8f3ac35f8295a8049249ec2f03"
+    ],
+    "name": "$AddFacts$897c24bc-bc37-5b4b-bb04-2d9de59f1c32"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_b9b140a40d595d47b80ba774b2da9860",
+    "name": "$AddAbilityResources$341fc406-03f4-5260-98e1-3d4e0e1bab6e"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_99816a32aaa552afa2fde9b7733c91d0",
+    "name": "$AddAbilityResources$bda9327b-069b-5c33-9a13-5545e8c9d5b5"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_14b77699d90d5650bb5a10b8345ef1d9",
+    "name": "$AddAbilityResources$a9728d6f-8d19-5dcb-ae7e-ed0ef37e019c"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$8139bd66-27f7-5397-9961-df1528328e46"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "815290ac-2f11-56cf-8541-c8ce31bfce89",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f2381ff7-a98c-59e2-a2bd-94fb7b3e1cf0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "heartrending-song_Feature_T3"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

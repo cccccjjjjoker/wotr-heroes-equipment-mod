@@ -1,0 +1,30 @@
+package: E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-expansion\outputs\HeroesEquipmentExpansion-0.2.0.zip
+PASS 发布包文件存在 (E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-expansion\outputs\HeroesEquipmentExpansion-0.2.0.zip)
+PASS 原生游戏 GUID 索引存在 (E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-mod-0.1.14\tools\index\all_guids.json)
+PASS ZIP 归档 CRC 完整无损坏 (ok)
+PASS 顶层平铺结构（Info.json / DLL / data/ / blueprints/ 直接位于根目录，无嵌套外层文件夹） (top=['HeroesEquipmentExpansion.dll', 'Info.json', 'README.txt', 'blueprints', 'data'])
+PASS 包内不含开发脚本或源码 (.py/.cs) ([])
+PASS Info.json 独立扩展 Mod 元数据正确 ({"Id": "HeroesEquipmentExpansion", "DisplayName": "英雄无敌装备扩展 Mod", "Author": "YG", "Version": "0.2.0", "ManagerVersion": "0.23.0", "AssemblyName": "HeroesEquipmentExpansion.dll", "EntryMethod": "HeroesEquipmentExpansion.Main.Load"})
+PASS HeroesEquipmentExpansion.dll 存在且非空 (133120 bytes)
+PASS 包内 DLL 含宗师施法和装备资源保留补丁
+PASS README.txt 存在
+PASS data/ 核心文件齐全 ([])
+PASS data/blueprints.lst 与包内 blueprints/*.jbp 100% 匹配 (missing=[] extra=[])
+PASS 包内全部 .jbp 解析为合法 BlueprintJsonWrapper 且 GUID 唯一 (count=183 parse_bad=[] dup=[])
+PASS 包内全部 !bp_ 引用可解析（内部或原生 all_guids.json） ([])
+PASS 跨 Mod 零碰撞（包内 GUID 与一期 1191 蓝图 0 冲突） ([])
+PASS 跨 Mod 零碰撞（包内本地化 Key 与一期 0 冲突） ([])
+PASS 包内恰好 35 件装备且 slug/GUID 唯一、全部随包发货 (items=35)
+PASS 包内第 1–4 章安全商店 35 条完整（库存 1 / 价格对齐 / 0 第 5 章 / 0 血肉市场） (unsafe=[] bad=[])
+PASS 包内物品类型 × 附魔蓝图类型硬核验通过（含盾牌护甲组件） ([])
+PASS 包内《大法师法典》宗师和瞬发蓝图契约 ([])
+PASS 包内 12 项装备资源与扩展蓝图及初始化配置匹配 ([])
+PASS 包内 35 张图标完整且全部为 128×128 8-bit RGBA PNG ([])
+PASS 包内全部蓝图本地化 Key 可解析 ([])
+PASS 包内主动能力无装备名前缀且无豁免主动均挂 HideDCFromTooltip (([], []))
+PASS 包内所有可见 Buff 有独立图标与干净描述 ([])
+PASS 包内载荷 0 禁词 ([])
+
+summary: 25/25 checks passed
+blueprints=183 loc=345 vendors=35 items=35
+RESULT: OK

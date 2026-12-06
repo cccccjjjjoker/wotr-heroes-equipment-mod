@@ -1,0 +1,83 @@
+{
+ "AssetId": "3e3f4614bcfb567ab9f1cc986c360c27",
+ "Data": {
+  "$type": "54663362c56fb114c9dc709407dcfc82, BlueprintItemEquipmentRing",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "3edfe664-f3ab-5d6d-8633-b2b7599a4218",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "7e4a715c-1324-5b2d-b1aa-1a89967823d0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "3d930e51-8c2e-5e56-8972-2a1b8dac899a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "17388f29d3d6b58499a5bb74f6802d5f",
+   "fileid": 21300000
+  },
+  "m_Cost": 135000,
+  "m_Weight": 0.05,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "RingPut",
+  "m_InventoryTakeSound": "RingTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 10,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "HideAbilityInfo": false,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_99e8f7b4337959dbbde795cb04b09acf"
+  ],
+  "m_InventoryEquipSound": "RingPut",
+  "name": "ring-of-celerity"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

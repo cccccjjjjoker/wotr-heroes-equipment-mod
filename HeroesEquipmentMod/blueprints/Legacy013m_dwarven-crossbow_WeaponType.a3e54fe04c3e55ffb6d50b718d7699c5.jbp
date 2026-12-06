@@ -1,0 +1,122 @@
+{
+ "AssetId": "a3e54fe04c3e55ffb6d50b718d7699c5",
+ "Data": {
+  "$type": "51210e03e441ea249be955610f84c748, BlueprintWeaponType",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "0.1.13m save-compatibility stub (auto-cleaned on load)",
+  "Category": "HeavyCrossbow",
+  "m_TypeNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DefaultNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_MasterworkDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_MagicDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1240a77c4cfa2cd43bcd05b1d3dee02c",
+   "fileid": 21300000
+  },
+  "m_VisualParameters": {
+   "m_Projectiles": [
+    "!bp_0f083f2598b3e6441992ebadbc0325aa"
+   ],
+   "m_WeaponAnimationStyle": "Crossbow",
+   "m_SpecialAnimation": "None",
+   "m_WeaponModel": {
+    "AssetId": "f4ef679dee9518b40806cea527b62958"
+   },
+   "m_WeaponBeltModelOverride": null,
+   "m_WeaponSheathModelOverride": null,
+   "m_OverrideAttachSlots": false,
+   "m_PossibleAttachSlots": [],
+   "m_ReachFXThresholdBonus": 0.0,
+   "m_SoundSize": "Medium",
+   "m_SoundType": "Arrow",
+   "m_WhooshSound": "CrossbowShot",
+   "m_MissSoundType": "MediumBlunt",
+   "m_EquipSound": "Weapons_Bow_Equip",
+   "m_UnequipSound": "Weapons_Bow_Remove",
+   "m_InventoryEquipSound": "BowEquip",
+   "m_InventoryPutSound": "CrossbowPut",
+   "m_InventoryTakeSound": "CrossbowTake"
+  },
+  "m_AttackType": "Ranged",
+  "m_AttackRange": {
+   "m_Value": 70.0
+  },
+  "m_BaseDamage": {
+   "m_Rolls": 2,
+   "m_Dice": "D10"
+  },
+  "m_DamageType": {
+   "Type": "Physical",
+   "Common": {
+    "Reality": 0,
+    "Alignment": 0,
+    "Precision": false
+   },
+   "Physical": {
+    "Material": 0,
+    "Form": "Piercing",
+    "Enhancement": 0,
+    "EnhancementTotal": 0
+   },
+   "Energy": "Fire"
+  },
+  "m_CriticalRollEdge": 19,
+  "m_CriticalModifier": "X2",
+  "m_FighterGroupFlags": "Crossbows",
+  "m_Weight": 8.0,
+  "m_IsTwoHanded": true,
+  "m_IsLight": false,
+  "m_IsMonk": false,
+  "m_IsNatural": false,
+  "m_IsUnarmed": false,
+  "m_OverrideAttackBonusStat": false,
+  "m_AttackBonusStatOverride": "Unknown",
+  "m_Enchantments": [],
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_f7f98d9112764209b46dd83c08a40889",
+  "name": "Legacy013m_dwarven-crossbow_WeaponType",
+  "m_DisplayName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

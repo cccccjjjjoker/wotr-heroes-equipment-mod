@@ -1,0 +1,75 @@
+{
+ "AssetId": "52f2282ed0f757d8ac345bea386f4d79",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [
+   {
+    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
+    "EnhancementBonus": 3,
+    "Stack": false,
+    "name": "$WeaponEnhancementBonus$afbb5784-e7c5-5821-ad50-99de7191aed7"
+   },
+   {
+    "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
+    "Element": "NegativeEnergy",
+    "EnergyDamageDice": {
+     "m_Dice": "D6",
+     "m_Rolls": 1
+    },
+    "m_Flags": 0,
+    "name": "$WeaponEnergyDamageDice$60a0cd97-8a0f-5e2c-94cc-393699571560"
+   },
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Feature": "!bp_b0d1a3855f485770ba043efd0fb3eb7f",
+    "m_Flags": 0,
+    "name": "$AddUnitFeatureEquipment$31c9c9b2-654c-5598-97a1-7307ed8905af"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "1ededfcf-228d-523b-8365-8f290e80692d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "40af06bc-e6d7-5165-9e50-968a48fcb3a9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 60,
+  "m_IdentifyDC": 6,
+  "WeaponFxPrefab": null,
+  "name": "souldrinker_Enchant_T2",
+  "m_DisplayName": {
+   "m_Key": "1ededfcf-228d-523b-8365-8f290e80692d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

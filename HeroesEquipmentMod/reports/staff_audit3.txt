@@ -1,0 +1,15 @@
+sandro-staff T3 st={'Intelligence': 2} st_desc=None
+sandro-staff T4 st={'Intelligence': 4} st_desc=None
+sandro-staff T5 st={'Intelligence': 6} st_desc=None
+heartrending-song T3 st=None st_desc={'Wisdom': ('Insight', 2)}
+heartrending-song T4 st=None st_desc={'Wisdom': ('Insight', 4)}
+heartrending-song T5 st=None st_desc={'Wisdom': ('Insight', 6)}
+staff-of-crystal-roses T4 st=None st_desc={'Constitution': ('Insight', 4)}
+staff-of-crystal-roses T5 st=None st_desc={'Constitution': ('Insight', 6)}
+dragonbone-staff T2 st=None st_desc={'Charisma': ('Insight', 2), 'SaveWill': ('Insight', 2)}
+dragonbone-staff T3 st=None st_desc={'Charisma': ('Insight', 2), 'SaveWill': ('Insight', 2)}
+dragonbone-staff T4 st=None st_desc={'Charisma': ('Insight', 4), 'SaveWill': ('Insight', 4)}
+dragonbone-staff T5 st=None st_desc={'Charisma': ('Insight', 6), 'SaveWill': ('Insight', 4)}
+nameless-staff T5 st=None st_desc={'Intelligence': ('Insight', 6)}
+the-oblivion T4 st={'Intelligence': 2, 'Wisdom': 2, 'Charisma': 2} st_desc=None
+the-oblivion T5 st={'Intelligence': 4, 'Wisdom': 4, 'Charisma': 4} st_desc=None

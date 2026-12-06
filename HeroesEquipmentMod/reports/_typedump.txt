@@ -1,0 +1,20 @@
+Quarterstaff: AssetId=629736dabac7f9f4a819dc854eaed2d6 type=BlueprintWeaponType
+  m_Type=None base={"m_Rolls": 1, "m_Dice": "D6"} crit=20/X2 twoh=True
+QuarterstaffOfWarMageItem: AssetId=1e24ac2407294c849bedce83ee129d4c type=BlueprintItemWeapon
+  m_Type=!bp_629736dabac7f9f4a819dc854eaed2d6 base=null crit=None/None twoh=None
+QuarterstaffPlus2: AssetId=a2aad194f9a067f408752bce24965dd6 type=BlueprintItemWeapon
+  m_Type=!bp_629736dabac7f9f4a819dc854eaed2d6 base=null crit=None/None twoh=None
+
+== weapon types with crit X4 or base 1d8 ==
+
+== our item damage/crit keys ==
+$type = "c00f723cccf2d314198c42a572c631fd, BlueprintItemWeapon"
+PrototypeLink = ""
+TrashLootTypes = []
+m_DamageDice = {"m_Rolls": 0, "m_Dice": "Zero"}
+m_DamageType = {"Type": "Physical", "Common": {"Reality": 0, "Alignment": 0, "Precision": false}, "Physical": {"Material": 0, "Form": "Slashing", "Enhancement": 0, "EnhancementTotal": 0}, "Energy": "Fire"}
+m_MiscellaneousType = "None"
+m_OverrideDamageDice = false
+m_OverrideDamageType = false
+m_Size = "Medium"
+m_Type = "!bp_629736dabac7f9f4a819dc854eaed2d6"

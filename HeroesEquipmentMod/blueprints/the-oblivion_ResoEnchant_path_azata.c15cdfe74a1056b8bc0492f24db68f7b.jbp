@@ -1,0 +1,52 @@
+{
+ "AssetId": "c15cdfe74a1056b8bc0492f24db68f7b",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$WeaponEnhancementBonus$f1459788-04d5-4128-ad25-dace4b8dee42"
+  ],
+  "Components": [],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "ae6e287c-2f1d-5ff9-ab24-c6d073de7a6a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "308c0796-0928-53be-8a6d-2fef153be8f1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 0,
+  "m_IdentifyDC": 0,
+  "WeaponFxPrefab": null,
+  "name": "the-oblivion_ResoEnchant_path_azata",
+  "m_DisplayName": {
+   "m_Key": "ae6e287c-2f1d-5ff9-ab24-c6d073de7a6a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  }
+ }
+}

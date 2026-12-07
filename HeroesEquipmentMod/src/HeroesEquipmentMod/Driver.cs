@@ -85,6 +85,8 @@ namespace HeroesEquipmentMod
         private readonly HashSet<EntityFact> _validModAbilitySet = new HashSet<EntityFact>();
         private readonly HashSet<BlueprintGuid> _seenDesiredDirectGuids = new HashSet<BlueprintGuid>();
         private readonly List<EntityFact> _orphanAbilitiesToRemove = new List<EntityFact>();
+        private readonly HashSet<BlueprintGuid> _desiredResoEnchants = new HashSet<BlueprintGuid>();
+        private readonly HashSet<BlueprintGuid> _keptResoEnchants = new HashSet<BlueprintGuid>();
 
         internal void Init(ModData data, UnityModManagerNet.UnityModManager.ModEntry entry)
         {
@@ -118,6 +120,8 @@ namespace HeroesEquipmentMod
 
         public void HandleEquipmentSlotUpdated(ItemSlot slot, ItemEntity previousItem)
         {
+            if (previousItem != null)
+                StripResonanceEnchantments(previousItem);
             var unit = slot?.Owner?.Unit;
             if (unit == null || unit.IsPlayerFaction)
             {
@@ -650,6 +654,22 @@ namespace HeroesEquipmentMod
             ReconcileSlotEnchantment(unit, body.Ring2);
             ReconcileSlotEnchantment(unit, body.Wrist);
             ReconcileSlotEnchantment(unit, body.Shoulders);
+            var sets = body.HandsEquipmentSets;
+            if (sets != null)
+            {
+                for (var i = 0; i < sets.Count; i++)
+                {
+                    var hs = sets[i];
+                    if (hs == null)
+                        continue;
+                    var p = hs.PrimaryHand?.MaybeItem;
+                    if (p != null && !_visitedItemsBuffer.Contains(p))
+                        StripResonanceEnchantments(p);
+                    var s = hs.SecondaryHand?.MaybeItem;
+                    if (s != null && !_visitedItemsBuffer.Contains(s))
+                        StripResonanceEnchantments(s);
+                }
+            }
         }
 
         private void ReconcileSlotEnchantment(UnitEntityData unit, ItemSlot slot)
@@ -696,10 +716,135 @@ namespace HeroesEquipmentMod
                     else
                         Warn("ench", "tier enchantment not found: " + desired);
                 }
+                if (def.ResonanceEnchantGuids.Count > 0)
+                    ReconcileResonanceEnchantments(unit, item, def);
             }
             catch (Exception e)
             {
                 Warn("ench", item.Blueprint.name + ": " + e.Message);
+            }
+        }
+
+        private void StripResonanceEnchantments(ItemEntity item)
+        {
+            if (item == null || item.Blueprint == null || _data == null)
+                return;
+            if (!_data.ItemsByGuid.TryGetValue(item.Blueprint.AssetGuid, out var def))
+                return;
+            if (def.ResonanceEnchantGuids.Count == 0)
+                return;
+            try
+            {
+                _staleEnchantments.Clear();
+                foreach (var ench in item.Enchantments)
+                {
+                    var bp = ench?.Blueprint;
+                    if (bp != null && def.ResonanceEnchantGuids.Contains(bp.AssetGuid))
+                        _staleEnchantments.Add(ench);
+                }
+                for (var i = 0; i < _staleEnchantments.Count; i++)
+                    item.RemoveEnchantment(_staleEnchantments[i]);
+            }
+            catch (Exception e)
+            {
+                Warn("reso-ench-strip", item.Blueprint.name + ": " + e.Message);
+            }
+        }
+
+        private void ReconcileResonanceEnchantments(UnitEntityData unit, ItemEntity item, ItemDef def)
+        {
+            _desiredResoEnchants.Clear();
+            _keptResoEnchants.Clear();
+            CollectDesiredResonanceEnchants(unit, def, _desiredResoEnchants);
+
+            _staleEnchantments.Clear();
+            foreach (var ench in item.Enchantments)
+            {
+                var bp = ench?.Blueprint;
+                if (bp == null)
+                    continue;
+                var guid = bp.AssetGuid;
+                if (!def.ResonanceEnchantGuids.Contains(guid))
+                    continue;
+                if (_desiredResoEnchants.Contains(guid) && _keptResoEnchants.Add(guid))
+                    continue;
+                _staleEnchantments.Add(ench);
+            }
+            for (var i = 0; i < _staleEnchantments.Count; i++)
+                item.RemoveEnchantment(_staleEnchantments[i]);
+
+            foreach (var guid in _desiredResoEnchants)
+            {
+                if (_keptResoEnchants.Contains(guid))
+                    continue;
+                if (!_enchantments.TryGetValue(guid, out var blueprint) || blueprint == null)
+                {
+                    blueprint = ResourcesLibrary.TryGetBlueprint<BlueprintItemEnchantment>(guid);
+                    if (blueprint != null)
+                        _enchantments[guid] = blueprint;
+                }
+                if (blueprint != null)
+                    item.AddEnchantment(blueprint, null);
+                else
+                    Warn("reso-ench", "resonance enchantment not found: " + guid);
+            }
+        }
+
+        private void CollectDesiredResonanceEnchants(UnitEntityData unit, ItemDef def, HashSet<BlueprintGuid> output)
+        {
+            if (unit?.Descriptor?.Progression == null || def == null || def.IsStatic)
+                return;
+            var level = unit.Descriptor.Progression.CharacterLevel;
+            var mythic = unit.Descriptor.Progression.MythicLevel;
+            if (level < ResonantLevel || mythic < ResonantMythic)
+                return;
+
+            var list = def.Resonances;
+            if (list == null || list.Count == 0)
+                return;
+            for (var i = 0; i < list.Count; i++)
+            {
+                var r = list[i];
+                if (r == null || r.Kind == "skipped")
+                    continue;
+                if (r.Kind != "path_resource" && !PathMatches(unit, r.Path))
+                    continue;
+                switch (r.Kind)
+                {
+                    case "active":
+                        BucketDef bestActive = null;
+                        for (var j = 0; j < r.Buckets.Count; j++)
+                        {
+                            var b = r.Buckets[j];
+                            if (mythic >= b.Rank && (bestActive == null || b.Rank > bestActive.Rank))
+                                bestActive = b;
+                        }
+                        if (bestActive != null && bestActive.EnchantGuid != BlueprintGuid.Empty)
+                            output.Add(bestActive.EnchantGuid);
+                        break;
+                    case "passive":
+                    case "rage_plus":
+                        if (r.EnchantGuid != BlueprintGuid.Empty)
+                            output.Add(r.EnchantGuid);
+                        break;
+                    case "path_resource":
+                        var currentPath = unit.Descriptor.Progression.LastMythicClass?.name;
+                        BucketDef bestPath = null;
+                        for (var j = 0; j < r.Buckets.Count; j++)
+                        {
+                            var b = r.Buckets[j];
+                            if (mythic >= b.Rank && b.Path != null &&
+                                MythicClassMarkers.TryGetValue(b.Path, out var marker) &&
+                                string.Equals(currentPath, marker, StringComparison.OrdinalIgnoreCase) &&
+                                (bestPath == null || b.Rank > bestPath.Rank))
+                            {
+                                bestPath = b;
+                            }
+                        }
+                        if (bestPath != null && bestPath.EnchantGuid != BlueprintGuid.Empty)
+                            output.Add(bestPath.EnchantGuid);
+                        break;
+                }
             }
         }
 

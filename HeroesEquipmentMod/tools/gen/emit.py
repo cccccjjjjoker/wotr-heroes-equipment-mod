@@ -420,14 +420,15 @@ def build_enchant(it, stage, tier, feature_guid):
                                           it["slug"], "Description")
     bp["Data"]["m_Prefix"] = dsl.empty_loc()
     bp["Data"]["m_Suffix"] = dsl.empty_loc()
-    add_loc(it["slug"], "enchantT%d.name" % stage,
-            "%s 附魔（%s 阶）" % (it["cn"], spec.TIER_ROMAN[stage - 1]),
-            "%s enchantment (%s)" % (it["en"], spec.TIER_ROMAN[stage - 1]))
+    if it.get("static"):
+        add_loc(it["slug"], "enchantT%d.name" % stage, it["cn"], it["en"])
+    else:
+        add_loc(it["slug"], "enchantT%d.name" % stage,
+                "%s（%s 阶）" % (it["cn"], spec.TIER_ROMAN[stage - 1]),
+                "%s (%s)" % (it["en"], spec.TIER_ROMAN[stage - 1]))
     # the card must carry the FULL current-tier picture: enhancement + resident stats + actives
-    prev_tier = it["tiers"][stage - 2] if stage > 1 else None
-    clauses = txt.tier_clauses(it, tier, prev_tier, stage)
     add_loc(it["slug"], "enchantT%d.desc" % stage,
-            ("，".join(clauses) + "。") if clauses else "增强加值 +%d。" % enh,
+            txt.enchant_full_desc(it, tier, stage),
             "Full effects of this tier: enhancement, resident bonuses and actives.")
     return bp
 
@@ -617,10 +618,9 @@ def build_feature(it, stage, tier, weapon_guid, res_guid, extra_resources=None, 
         add_loc(it["slug"], "tier%d.name" % stage,
                 "%s（%s 阶）" % (it["cn"], spec.TIER_ROMAN[stage - 1]),
                 "%s (%s)" % (it["en"], spec.TIER_ROMAN[stage - 1]))
-    prev_tier = it["tiers"][stage - 2] if stage > 1 else None
     polished = txt.static_polished_body(it) if it.get("static") else None
     add_loc(it["slug"], "tier%d.desc" % stage,
-            polished if polished else txt.tier_sentence(it, tier, prev_tier, stage),
+            polished if polished else txt.enchant_full_desc(it, tier, stage),
             tier_desc_en(it, tier, stage))
     return bp
 
@@ -812,6 +812,26 @@ def build_resonance_feature(it, rank_max, ability_guid, res_guid, tag_suffix="")
     return bp
 
 
+def build_resonance_enchant(it, tag, desc_zh, desc_en):
+    """Display-only weapon enchantment attached dynamically only when resonance is active."""
+    tpl_bp = load_native("Enhancement1")
+    bp = json.loads(json.dumps(tpl_bp))
+    bp["AssetId"] = guid_for(it["slug"], "reso_ench_" + tag)
+    bp["Data"]["name"] = "%s_ResoEnchant_%s" % (it["slug"], tag)
+    bp["Data"]["Components"] = []
+    bp["Data"]["m_EnchantmentCost"] = 0
+    bp["Data"]["m_IdentifyDC"] = 0
+    bp["Data"]["m_Prefix"] = dsl.empty_loc()
+    bp["Data"]["m_Suffix"] = dsl.empty_loc()
+    key = "reso_ench_" + tag
+    bp["Data"]["m_EnchantName"] = loc_ref(loc_key(it["slug"], key + ".name"), it["slug"], "m_EnchantName")
+    bp["Data"]["m_DisplayName"] = loc_ref(loc_key(it["slug"], key + ".name"), it["slug"], "DisplayName")
+    bp["Data"]["m_Description"] = loc_ref(loc_key(it["slug"], key + ".desc"), it["slug"], "Description")
+    add_loc(it["slug"], key + ".name", "共鸣", "Resonance")
+    add_loc(it["slug"], key + ".desc", desc_zh, desc_en)
+    return bp
+
+
 def build_resonance_one(it, r, problems, idx=0):
     tag_suffix = "" if idx == 0 else ("_" + (r.get("path") or str(idx)).lower())
     entry = dict(path=r.get("path"), tier=r.get("tier", 5), buckets=[], passive=False)
@@ -839,14 +859,17 @@ def build_resonance_one(it, r, problems, idx=0):
                     m_DescriptionShort=dsl.empty_loc(), m_Icon=None, HideInUI=True,
                     HideInCharacterSheetAndLevelUp=True, Ranks=1, ReapplyOnLevelUp=False, IsClassFeature=True)
                 write_bp(feat)
+                desc_zh = "%s道途的%s资源上限 +%d。" % (PATH_CN[path], PATH_ABILITY_CN[path], plus)
+                desc_en = "%s path %s resource cap +%d." % (path, res_name, plus)
                 add_loc(it["slug"], key + ".name",
                         "%s：道途共鸣（%s）" % (it["cn"], PATH_CN[path]),
                         "%s: path resonance (%s)" % (it["en"], path))
-                add_loc(it["slug"], key + ".desc",
-                        "%s道途的%s资源上限提高 %d。" % (PATH_CN[path], PATH_ABILITY_CN[path], plus),
-                        "The %s path's %s resource cap is +%d." % (path, res_name, plus))
+                add_loc(it["slug"], key + ".desc", desc_zh, desc_en)
+                ench_bp = build_resonance_enchant(it, "path_%s%s" % (path.lower(), suffix), desc_zh, desc_en)
+                write_bp(ench_bp)
                 entry["buckets"].append(dict(rank=rank, max=0, ability=None, resource=res_guid,
-                                             feature=feat["AssetId"], path=path, plus=plus))
+                                             feature=feat["AssetId"], enchant=ench_bp["AssetId"],
+                                             path=path, plus=plus))
         return entry
     if r.get("rage_plus"):
         entry["kind"] = "rage_plus"
@@ -869,10 +892,13 @@ def build_resonance_one(it, r, problems, idx=0):
             bp["Data"]["IsClassFeature"] = True
             write_bp(bp)
             entry["feature"] = bp["AssetId"]
+            desc_zh = "恶魔狂怒每日次数 +%d。" % r["rage_plus"]
+            desc_en = "Demon rage uses per day +%d." % r["rage_plus"]
             add_loc(it["slug"], "rage.name", "%s：恶魔狂怒上限" % it["cn"], "%s: demon rage cap" % it["en"])
-            add_loc(it["slug"], "rage.desc",
-                    "恶魔道途：恶魔狂怒次数上限 +%d（仅在本武器共鸣解锁后生效）。" % r["rage_plus"],
-                    "Demon path: demon rage uses per day +%d." % r["rage_plus"])
+            add_loc(it["slug"], "rage.desc", desc_zh, desc_en)
+            ench_bp = build_resonance_enchant(it, "rage" + tag_suffix, desc_zh, desc_en)
+            write_bp(ench_bp)
+            entry["enchant"] = ench_bp["AssetId"]
         except dsl.MissingDonor as exc:
             problems.append("%s resonance rage_plus: %s" % (it["slug"], exc))
             entry["kind"] = "skipped"
@@ -883,6 +909,12 @@ def build_resonance_one(it, r, problems, idx=0):
         entry["passive"] = True
         try:
             entry["native_guid"] = dsl.ref(r["ability"])
+            eff = txt.PASSIVE_RESO_DESC.get(r["ability"]) or ("常驻「%s」" % txt.name_cn(r["ability"]))
+            desc_zh = eff + "。"
+            desc_en = "Permanent %s." % r["ability"]
+            ench_bp = build_resonance_enchant(it, "passive" + tag_suffix, desc_zh, desc_en)
+            write_bp(ench_bp)
+            entry["enchant"] = ench_bp["AssetId"]
         except dsl.MissingDonor as exc:
             problems.append("%s resonance passive %s: %s" % (it["slug"], r["ability"], exc))
             entry["kind"] = "skipped"
@@ -901,8 +933,13 @@ def build_resonance_one(it, r, problems, idx=0):
             write_bp(ab)
             feat = build_resonance_feature(it, rank_max, ab["AssetId"], res["AssetId"], tag_suffix=tag_suffix)
             write_bp(feat)
+            desc_zh = "%s「%s」（每天 %d 次）。" % (txt.FREE, native_ability_cn(r["ability"]), rank_max)
+            desc_en = "Free action %s (%d/day)." % (r["ability"], rank_max)
+            ench_bp = build_resonance_enchant(it, "r%d%s" % (rank_max, tag_suffix), desc_zh, desc_en)
+            write_bp(ench_bp)
             entry["buckets"].append(dict(rank=level_gate, max=rank_max, ability=ab["AssetId"],
-                                         resource=res["AssetId"], feature=feat["AssetId"]))
+                                         resource=res["AssetId"], feature=feat["AssetId"],
+                                         enchant=ench_bp["AssetId"]))
         except dsl.MissingDonor as exc:
             problems.append("%s resonance %s r%d: %s" % (it["slug"], r["ability"], rank_max, exc))
             entry["kind"] = "skipped"

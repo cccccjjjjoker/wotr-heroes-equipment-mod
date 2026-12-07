@@ -154,21 +154,24 @@
       "max": 3,
       "ability": "1341df237e40546db9e34e51c483765f",
       "resource": "b8fa82f70e8d5569870c4ad195ba3738",
-      "feature": "9ad6c95c2d4257fc96d9f079206f2d97"
+      "feature": "9ad6c95c2d4257fc96d9f079206f2d97",
+      "enchant": "3f4b1692792d579694c04c76d51c41e4"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "3fee66770a7757d5ad57a247742341d4",
       "resource": "97756f4e6ea35a7fa74090e9c64ffd74",
-      "feature": "cc197fac325a52e9928329afdabfb8ad"
+      "feature": "cc197fac325a52e9928329afdabfb8ad",
+      "enchant": "9a4f9491f4cd559aadec1bbeeb0eb93b"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "6884d207317b5f738bcd33631a43a8cc",
       "resource": "a3ab9b5cab375752b27bd3946a66948d",
-      "feature": "33ceb69bf82e54ceb348ebe85ccde8e9"
+      "feature": "33ceb69bf82e54ceb348ebe85ccde8e9",
+      "enchant": "9a68ca78a4ff5a3faa27b0f562028ba1"
      }
     ],
     "passive": false,
@@ -184,21 +187,24 @@
        "max": 3,
        "ability": "1341df237e40546db9e34e51c483765f",
        "resource": "b8fa82f70e8d5569870c4ad195ba3738",
-       "feature": "9ad6c95c2d4257fc96d9f079206f2d97"
+       "feature": "9ad6c95c2d4257fc96d9f079206f2d97",
+       "enchant": "3f4b1692792d579694c04c76d51c41e4"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "3fee66770a7757d5ad57a247742341d4",
        "resource": "97756f4e6ea35a7fa74090e9c64ffd74",
-       "feature": "cc197fac325a52e9928329afdabfb8ad"
+       "feature": "cc197fac325a52e9928329afdabfb8ad",
+       "enchant": "9a4f9491f4cd559aadec1bbeeb0eb93b"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "6884d207317b5f738bcd33631a43a8cc",
        "resource": "a3ab9b5cab375752b27bd3946a66948d",
-       "feature": "33ceb69bf82e54ceb348ebe85ccde8e9"
+       "feature": "33ceb69bf82e54ceb348ebe85ccde8e9",
+       "enchant": "9a68ca78a4ff5a3faa27b0f562028ba1"
       }
      ],
      "passive": false,
@@ -351,21 +357,24 @@
       "max": 3,
       "ability": "c3e86354f3365a8986a0dd265de4ff5c",
       "resource": "2a508bff93cb559b955fc13ace651954",
-      "feature": "7d35ea01fab850568350712fa27c2053"
+      "feature": "7d35ea01fab850568350712fa27c2053",
+      "enchant": "1f2cf0c8b31e582fb5ee8450234ee847"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "d769049ca67057bd84fb78e72e180596",
       "resource": "7501105ca67f504a900c198c17e1ff9d",
-      "feature": "41a2d7ab3dac521eaa15facf3013089a"
+      "feature": "41a2d7ab3dac521eaa15facf3013089a",
+      "enchant": "be2bdcab2b0d52a2aaa20c38f3e51ab3"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "0a3fd75f477c54eca57c83fe6a79f01b",
       "resource": "73e329a7044b5c68947c3894b17d852f",
-      "feature": "16725e265a875ba4b921e6b08f1c038b"
+      "feature": "16725e265a875ba4b921e6b08f1c038b",
+      "enchant": "c18d590eb15f58e3b8afeabf07b2387e"
      }
     ],
     "passive": false,
@@ -381,21 +390,24 @@
        "max": 3,
        "ability": "c3e86354f3365a8986a0dd265de4ff5c",
        "resource": "2a508bff93cb559b955fc13ace651954",
-       "feature": "7d35ea01fab850568350712fa27c2053"
+       "feature": "7d35ea01fab850568350712fa27c2053",
+       "enchant": "1f2cf0c8b31e582fb5ee8450234ee847"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "d769049ca67057bd84fb78e72e180596",
        "resource": "7501105ca67f504a900c198c17e1ff9d",
-       "feature": "41a2d7ab3dac521eaa15facf3013089a"
+       "feature": "41a2d7ab3dac521eaa15facf3013089a",
+       "enchant": "be2bdcab2b0d52a2aaa20c38f3e51ab3"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "0a3fd75f477c54eca57c83fe6a79f01b",
        "resource": "73e329a7044b5c68947c3894b17d852f",
-       "feature": "16725e265a875ba4b921e6b08f1c038b"
+       "feature": "16725e265a875ba4b921e6b08f1c038b",
+       "enchant": "c18d590eb15f58e3b8afeabf07b2387e"
       }
      ],
      "passive": false,
@@ -574,21 +586,24 @@
       "max": 3,
       "ability": "290823b8fe4f5ffa9519b1e1411aeccc",
       "resource": "b649c73301395f05acddf80d59d52e95",
-      "feature": "a630ba9c33ff55e29cadb14f0de325cd"
+      "feature": "a630ba9c33ff55e29cadb14f0de325cd",
+      "enchant": "adaee11e96995497ad363c3c8574d606"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "c5637e686b995f76bbd6fa1a32240344",
       "resource": "78b4d1c4f5f7550dabf58489e69ce622",
-      "feature": "f263dd36b4285de097e67a1a40ec465a"
+      "feature": "f263dd36b4285de097e67a1a40ec465a",
+      "enchant": "db1bf9e29c1b58a48008426212c37b1c"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "3d83ca44cd7b556a97bc0613f1e2ccb5",
       "resource": "10b8411a60c55f60aea009f8bc6c29b5",
-      "feature": "817c56d47d84571888c7281f8cd84746"
+      "feature": "817c56d47d84571888c7281f8cd84746",
+      "enchant": "8518cc54b92c53e7b70de70d271fffe8"
      }
     ],
     "passive": false,
@@ -604,21 +619,24 @@
        "max": 3,
        "ability": "290823b8fe4f5ffa9519b1e1411aeccc",
        "resource": "b649c73301395f05acddf80d59d52e95",
-       "feature": "a630ba9c33ff55e29cadb14f0de325cd"
+       "feature": "a630ba9c33ff55e29cadb14f0de325cd",
+       "enchant": "adaee11e96995497ad363c3c8574d606"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "c5637e686b995f76bbd6fa1a32240344",
        "resource": "78b4d1c4f5f7550dabf58489e69ce622",
-       "feature": "f263dd36b4285de097e67a1a40ec465a"
+       "feature": "f263dd36b4285de097e67a1a40ec465a",
+       "enchant": "db1bf9e29c1b58a48008426212c37b1c"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "3d83ca44cd7b556a97bc0613f1e2ccb5",
        "resource": "10b8411a60c55f60aea009f8bc6c29b5",
-       "feature": "817c56d47d84571888c7281f8cd84746"
+       "feature": "817c56d47d84571888c7281f8cd84746",
+       "enchant": "8518cc54b92c53e7b70de70d271fffe8"
       }
      ],
      "passive": false,
@@ -795,21 +813,24 @@
       "max": 3,
       "ability": "27ad0c93809f5f7ba20053f986fccd2e",
       "resource": "3abce33f0a355a409fef0755e766da2d",
-      "feature": "8c09efc4b6b950f88f261f1f266fdaf4"
+      "feature": "8c09efc4b6b950f88f261f1f266fdaf4",
+      "enchant": "dcccc6b1dea85a209a24cd67eaf016fa"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "c6d9b4239fd95463bdba2cca55aba35d",
       "resource": "28d96c56f46c5a60aa490c5ba0fb07e0",
-      "feature": "62cc3b079e6f5755850a50a0e50e7428"
+      "feature": "62cc3b079e6f5755850a50a0e50e7428",
+      "enchant": "f1b9691dc70850af822583419960b06c"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "133ad23ed45f50dba476d5b82e7f6d2a",
       "resource": "41f514559de35b5fbdc6d590cb375233",
-      "feature": "b21e904cbb7d5c2d87d350af51a69359"
+      "feature": "b21e904cbb7d5c2d87d350af51a69359",
+      "enchant": "57658479357c5019ba56709b97b62e78"
      }
     ],
     "passive": false,
@@ -825,21 +846,24 @@
        "max": 3,
        "ability": "27ad0c93809f5f7ba20053f986fccd2e",
        "resource": "3abce33f0a355a409fef0755e766da2d",
-       "feature": "8c09efc4b6b950f88f261f1f266fdaf4"
+       "feature": "8c09efc4b6b950f88f261f1f266fdaf4",
+       "enchant": "dcccc6b1dea85a209a24cd67eaf016fa"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "c6d9b4239fd95463bdba2cca55aba35d",
        "resource": "28d96c56f46c5a60aa490c5ba0fb07e0",
-       "feature": "62cc3b079e6f5755850a50a0e50e7428"
+       "feature": "62cc3b079e6f5755850a50a0e50e7428",
+       "enchant": "f1b9691dc70850af822583419960b06c"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "133ad23ed45f50dba476d5b82e7f6d2a",
        "resource": "41f514559de35b5fbdc6d590cb375233",
-       "feature": "b21e904cbb7d5c2d87d350af51a69359"
+       "feature": "b21e904cbb7d5c2d87d350af51a69359",
+       "enchant": "57658479357c5019ba56709b97b62e78"
       }
      ],
      "passive": false,
@@ -965,21 +989,24 @@
       "max": 3,
       "ability": "3c6b5fdc5f6c57759bdf1c874b862c9f",
       "resource": "67b9a376832a56d682c902907076f1f7",
-      "feature": "bf83550e7960596ca96e8b1c079f48fa"
+      "feature": "bf83550e7960596ca96e8b1c079f48fa",
+      "enchant": "89d5bd8a93ab50bfaf8a6ac8287a286d"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "10b7fb162c0e5e05bfa48f7c5d38218b",
       "resource": "fc906cf3265958cfb440ba7eb94b4198",
-      "feature": "de88358da87d5e7891b2e4f94f241c40"
+      "feature": "de88358da87d5e7891b2e4f94f241c40",
+      "enchant": "26ffbd2988b65a55af63be03738c656f"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "2570a9e39c5656f48e7d700c1069ad12",
       "resource": "36dd379ec7d05f3b9f2fa475005f552e",
-      "feature": "1d87eb7a58c356b0bf8b847a1c0022e1"
+      "feature": "1d87eb7a58c356b0bf8b847a1c0022e1",
+      "enchant": "d882a6d7b7e15e87b23a587450618de1"
      }
     ],
     "passive": false,
@@ -995,21 +1022,24 @@
        "max": 3,
        "ability": "3c6b5fdc5f6c57759bdf1c874b862c9f",
        "resource": "67b9a376832a56d682c902907076f1f7",
-       "feature": "bf83550e7960596ca96e8b1c079f48fa"
+       "feature": "bf83550e7960596ca96e8b1c079f48fa",
+       "enchant": "89d5bd8a93ab50bfaf8a6ac8287a286d"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "10b7fb162c0e5e05bfa48f7c5d38218b",
        "resource": "fc906cf3265958cfb440ba7eb94b4198",
-       "feature": "de88358da87d5e7891b2e4f94f241c40"
+       "feature": "de88358da87d5e7891b2e4f94f241c40",
+       "enchant": "26ffbd2988b65a55af63be03738c656f"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "2570a9e39c5656f48e7d700c1069ad12",
        "resource": "36dd379ec7d05f3b9f2fa475005f552e",
-       "feature": "1d87eb7a58c356b0bf8b847a1c0022e1"
+       "feature": "1d87eb7a58c356b0bf8b847a1c0022e1",
+       "enchant": "d882a6d7b7e15e87b23a587450618de1"
       }
      ],
      "passive": false,
@@ -1171,21 +1201,24 @@
       "max": 3,
       "ability": "d20b0f5a12455c3499e0ea19ccee5539",
       "resource": "59d3e2b0718c5ebcac6a44a902204136",
-      "feature": "a57cf83dc7065559805c7c81fc67ee19"
+      "feature": "a57cf83dc7065559805c7c81fc67ee19",
+      "enchant": "5db63851b78057efb909bcc22cb61634"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "503ace511aba5a9b91aa5a776845692d",
       "resource": "d1a7a4a47bc7537e931b6a4096c0edcb",
-      "feature": "bae5ce71c68a503883d5caf144193ab0"
+      "feature": "bae5ce71c68a503883d5caf144193ab0",
+      "enchant": "f2f38fd4d3dd58378cd281e14e923115"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "d96b5a36650856b89d49a94d69a31f2e",
       "resource": "83f2e24c71a4557994aed2ead86ded95",
-      "feature": "f394dc1a368c502b8915a4895793cd89"
+      "feature": "f394dc1a368c502b8915a4895793cd89",
+      "enchant": "0a9a065c8fdd5700a5d77585c62e3bab"
      }
     ],
     "passive": false,
@@ -1201,21 +1234,24 @@
        "max": 3,
        "ability": "d20b0f5a12455c3499e0ea19ccee5539",
        "resource": "59d3e2b0718c5ebcac6a44a902204136",
-       "feature": "a57cf83dc7065559805c7c81fc67ee19"
+       "feature": "a57cf83dc7065559805c7c81fc67ee19",
+       "enchant": "5db63851b78057efb909bcc22cb61634"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "503ace511aba5a9b91aa5a776845692d",
        "resource": "d1a7a4a47bc7537e931b6a4096c0edcb",
-       "feature": "bae5ce71c68a503883d5caf144193ab0"
+       "feature": "bae5ce71c68a503883d5caf144193ab0",
+       "enchant": "f2f38fd4d3dd58378cd281e14e923115"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "d96b5a36650856b89d49a94d69a31f2e",
        "resource": "83f2e24c71a4557994aed2ead86ded95",
-       "feature": "f394dc1a368c502b8915a4895793cd89"
+       "feature": "f394dc1a368c502b8915a4895793cd89",
+       "enchant": "0a9a065c8fdd5700a5d77585c62e3bab"
       }
      ],
      "passive": false,
@@ -1344,21 +1380,24 @@
       "max": 3,
       "ability": "c462706b0b73584d81a92ed7eee2e833",
       "resource": "b52f53938e6b5a62902ca6af47e1912e",
-      "feature": "0889e9d28de65590bcbbc6cb5c9e2ebd"
+      "feature": "0889e9d28de65590bcbbc6cb5c9e2ebd",
+      "enchant": "956f20ed02e55dbe85cd42c61512d32d"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "adf0302c620c5374b6cd364d4a1c730c",
       "resource": "ce9d080e705f5881ba8bf500b1b64f4d",
-      "feature": "7a5664ff86085ae5b741cfca14784e51"
+      "feature": "7a5664ff86085ae5b741cfca14784e51",
+      "enchant": "6cf25e5775b2527ab6b3f3d0574212ec"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "99efacbdd7af531d836fa4f8b40463f3",
       "resource": "e8e7a695fdf65cf68e152fe90b2f89f2",
-      "feature": "dc9785367f4d504999d68758b19429e1"
+      "feature": "dc9785367f4d504999d68758b19429e1",
+      "enchant": "24ca23696c515afabdf36faab81209c6"
      }
     ],
     "passive": false,
@@ -1374,21 +1413,24 @@
        "max": 3,
        "ability": "c462706b0b73584d81a92ed7eee2e833",
        "resource": "b52f53938e6b5a62902ca6af47e1912e",
-       "feature": "0889e9d28de65590bcbbc6cb5c9e2ebd"
+       "feature": "0889e9d28de65590bcbbc6cb5c9e2ebd",
+       "enchant": "956f20ed02e55dbe85cd42c61512d32d"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "adf0302c620c5374b6cd364d4a1c730c",
        "resource": "ce9d080e705f5881ba8bf500b1b64f4d",
-       "feature": "7a5664ff86085ae5b741cfca14784e51"
+       "feature": "7a5664ff86085ae5b741cfca14784e51",
+       "enchant": "6cf25e5775b2527ab6b3f3d0574212ec"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "99efacbdd7af531d836fa4f8b40463f3",
        "resource": "e8e7a695fdf65cf68e152fe90b2f89f2",
-       "feature": "dc9785367f4d504999d68758b19429e1"
+       "feature": "dc9785367f4d504999d68758b19429e1",
+       "enchant": "24ca23696c515afabdf36faab81209c6"
       }
      ],
      "passive": false,
@@ -1403,21 +1445,24 @@
        "max": 3,
        "ability": "45cf452f3f745220b69aa647d9621a35",
        "resource": "f5a06977ab815ddb930749b7e4ad5171",
-       "feature": "e73b11987e9f52988a0a415ca476b665"
+       "feature": "e73b11987e9f52988a0a415ca476b665",
+       "enchant": "1a50376bf22a594cbadba4e1731c9607"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "855c14a0596b51a3a8034b7f48075689",
        "resource": "ab0f9d398d8f52a1a1b6e70cd68de49d",
-       "feature": "25322ff8a8a65105831f0b78ba625f8f"
+       "feature": "25322ff8a8a65105831f0b78ba625f8f",
+       "enchant": "6f7c9c484ca753dcb3893ff115df5cee"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "f03eabe1f79559778a266d7824c0561f",
        "resource": "caa04740ffe150e48174a00eca14c690",
-       "feature": "3fd34adc027550698b0d9a294c20cd94"
+       "feature": "3fd34adc027550698b0d9a294c20cd94",
+       "enchant": "0a7a4528ed30520d96455c5a0619147a"
       }
      ],
      "passive": false,
@@ -1576,21 +1621,24 @@
       "max": 3,
       "ability": "f2ccef2bf4ff540dbc868bc479ebbcd3",
       "resource": "d3f538bb28185b9a90d706a72d93c2a4",
-      "feature": "094f8c066b0f5224a50fbc7124be38f3"
+      "feature": "094f8c066b0f5224a50fbc7124be38f3",
+      "enchant": "fdb82f8947d455a78e460a87b349d168"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "74c3c35761035c6babddddf9b3cd813e",
       "resource": "abc3f87d64125e168e5a3aabc1227efa",
-      "feature": "81f31e4ef212592ebd226cdf26190272"
+      "feature": "81f31e4ef212592ebd226cdf26190272",
+      "enchant": "8a0abe2c88bc591ea5bce3ad71a2b19a"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "0e09d684fec15549a9ab64c97ea201b7",
       "resource": "b815f8943f7654fca6f0f65f80c92353",
-      "feature": "25273e7798505ac38c611cce0f904082"
+      "feature": "25273e7798505ac38c611cce0f904082",
+      "enchant": "75e69fbd0a5a5150ac2c934de7bfaa71"
      }
     ],
     "passive": false,
@@ -1606,21 +1654,24 @@
        "max": 3,
        "ability": "f2ccef2bf4ff540dbc868bc479ebbcd3",
        "resource": "d3f538bb28185b9a90d706a72d93c2a4",
-       "feature": "094f8c066b0f5224a50fbc7124be38f3"
+       "feature": "094f8c066b0f5224a50fbc7124be38f3",
+       "enchant": "fdb82f8947d455a78e460a87b349d168"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "74c3c35761035c6babddddf9b3cd813e",
        "resource": "abc3f87d64125e168e5a3aabc1227efa",
-       "feature": "81f31e4ef212592ebd226cdf26190272"
+       "feature": "81f31e4ef212592ebd226cdf26190272",
+       "enchant": "8a0abe2c88bc591ea5bce3ad71a2b19a"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "0e09d684fec15549a9ab64c97ea201b7",
        "resource": "b815f8943f7654fca6f0f65f80c92353",
-       "feature": "25273e7798505ac38c611cce0f904082"
+       "feature": "25273e7798505ac38c611cce0f904082",
+       "enchant": "75e69fbd0a5a5150ac2c934de7bfaa71"
       }
      ],
      "passive": false,
@@ -1635,21 +1686,24 @@
        "max": 3,
        "ability": "c8bdf0e7c73753008263c512814e26fd",
        "resource": "cf07c7d3add458f3922a61920e50b27e",
-       "feature": "211bd12047b95fda9a1a44954f4c5a9a"
+       "feature": "211bd12047b95fda9a1a44954f4c5a9a",
+       "enchant": "55a71d7ecdba5775b2076e92285692e4"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "a1367c9902ee504592edfdedb442a6d7",
        "resource": "8de632bca06850ef82aea0d1a82836d1",
-       "feature": "f1e5aadab0bc506991132b07918e7774"
+       "feature": "f1e5aadab0bc506991132b07918e7774",
+       "enchant": "a717c67c9dab5adfb3146f87fb225fb6"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "97858474caad5850b4ba026e57a629d9",
        "resource": "92fe666b2ca65986aae227397cec26a2",
-       "feature": "ad1f36c0d8aa5d598a22f652d4886d05"
+       "feature": "ad1f36c0d8aa5d598a22f652d4886d05",
+       "enchant": "3741f31b4ecf5b8faa6200e5d0ffd328"
       }
      ],
      "passive": false,
@@ -1806,21 +1860,24 @@
       "max": 3,
       "ability": "8e08e8bf6c5e5ca5978f799ed2e42c91",
       "resource": "e91b3880eeec510aaf92d2cae3b193a6",
-      "feature": "220b230fecdd5ecd8ef24321ed3ad978"
+      "feature": "220b230fecdd5ecd8ef24321ed3ad978",
+      "enchant": "5a4c0a6d233454d196b13ad0a3353bf1"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "8132492adb22502aa3632ec4e9a37d58",
       "resource": "dc8a9a432c4850a2a0578d2a47a4a4fc",
-      "feature": "06340a04854655ba947d50d82b938b36"
+      "feature": "06340a04854655ba947d50d82b938b36",
+      "enchant": "f6552680a224514cbcb688b7da1957c8"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "ddaee812a23256a18e65751e00aba866",
       "resource": "9c075652910059688a8e6f5701528a5a",
-      "feature": "da90783bf5885e0cafc3fd4d6dd6dbf8"
+      "feature": "da90783bf5885e0cafc3fd4d6dd6dbf8",
+      "enchant": "0ecddc40b3a5590a86fbdf8fcacbd075"
      }
     ],
     "passive": false,
@@ -1836,21 +1893,24 @@
        "max": 3,
        "ability": "8e08e8bf6c5e5ca5978f799ed2e42c91",
        "resource": "e91b3880eeec510aaf92d2cae3b193a6",
-       "feature": "220b230fecdd5ecd8ef24321ed3ad978"
+       "feature": "220b230fecdd5ecd8ef24321ed3ad978",
+       "enchant": "5a4c0a6d233454d196b13ad0a3353bf1"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "8132492adb22502aa3632ec4e9a37d58",
        "resource": "dc8a9a432c4850a2a0578d2a47a4a4fc",
-       "feature": "06340a04854655ba947d50d82b938b36"
+       "feature": "06340a04854655ba947d50d82b938b36",
+       "enchant": "f6552680a224514cbcb688b7da1957c8"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "ddaee812a23256a18e65751e00aba866",
        "resource": "9c075652910059688a8e6f5701528a5a",
-       "feature": "da90783bf5885e0cafc3fd4d6dd6dbf8"
+       "feature": "da90783bf5885e0cafc3fd4d6dd6dbf8",
+       "enchant": "0ecddc40b3a5590a86fbdf8fcacbd075"
       }
      ],
      "passive": false,
@@ -1994,21 +2054,24 @@
       "max": 3,
       "ability": "986ada72660c53a4905cc9267b2f4b63",
       "resource": "f3e62aab4cec514db53b1bb094e031de",
-      "feature": "cb9202bf15f05e7b88cc84ab0c71d488"
+      "feature": "cb9202bf15f05e7b88cc84ab0c71d488",
+      "enchant": "b3fab575e47b5dd88365e1ee6743e9c5"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "b978df41bc425f38af284d9d834b1bc0",
       "resource": "eb630d63184f59bc8bd0d3634ab97509",
-      "feature": "5ebba1802be451e69af4a20fb204c5c8"
+      "feature": "5ebba1802be451e69af4a20fb204c5c8",
+      "enchant": "eb6cc97e3b5e539aa701d769e50aa3e1"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "a3f7d298f9065b459c5377a264ec83a4",
       "resource": "49288f938e86566ebadbe37089f1d6f9",
-      "feature": "d4b2a254b6c6581482535950edc00236"
+      "feature": "d4b2a254b6c6581482535950edc00236",
+      "enchant": "e89403ff0e5a519cbf8564b81ce0372d"
      }
     ],
     "passive": false,
@@ -2024,21 +2087,24 @@
        "max": 3,
        "ability": "986ada72660c53a4905cc9267b2f4b63",
        "resource": "f3e62aab4cec514db53b1bb094e031de",
-       "feature": "cb9202bf15f05e7b88cc84ab0c71d488"
+       "feature": "cb9202bf15f05e7b88cc84ab0c71d488",
+       "enchant": "b3fab575e47b5dd88365e1ee6743e9c5"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "b978df41bc425f38af284d9d834b1bc0",
        "resource": "eb630d63184f59bc8bd0d3634ab97509",
-       "feature": "5ebba1802be451e69af4a20fb204c5c8"
+       "feature": "5ebba1802be451e69af4a20fb204c5c8",
+       "enchant": "eb6cc97e3b5e539aa701d769e50aa3e1"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "a3f7d298f9065b459c5377a264ec83a4",
        "resource": "49288f938e86566ebadbe37089f1d6f9",
-       "feature": "d4b2a254b6c6581482535950edc00236"
+       "feature": "d4b2a254b6c6581482535950edc00236",
+       "enchant": "e89403ff0e5a519cbf8564b81ce0372d"
       }
      ],
      "passive": false,
@@ -2204,21 +2270,24 @@
       "max": 3,
       "ability": "6a95f3fb4a0b5db58dddeffa184871fd",
       "resource": "b51d76d7ea3051d6a01cd12a804828a5",
-      "feature": "a574e6e275565a3c9f13e781e756455b"
+      "feature": "a574e6e275565a3c9f13e781e756455b",
+      "enchant": "8e3b5773abe9566fbbcfb6dcb017fc88"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "46cb65dfb43b5182a40c323f4de51d18",
       "resource": "790e25bd34da57dfb5a9e56d89dd9636",
-      "feature": "abe02dd62924568ea691381b5e3ac5fc"
+      "feature": "abe02dd62924568ea691381b5e3ac5fc",
+      "enchant": "6044419616165bdeb2dba89043325b71"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "3509fda4c979542f86a1871d99cc35c9",
       "resource": "2611d2ac052457d99f54a11171dc1861",
-      "feature": "aa9ef7519cb753deba42ad3386dc0d79"
+      "feature": "aa9ef7519cb753deba42ad3386dc0d79",
+      "enchant": "19ec1223bc3053b4aa32c4564547accf"
      }
     ],
     "passive": false,
@@ -2234,21 +2303,24 @@
        "max": 3,
        "ability": "6a95f3fb4a0b5db58dddeffa184871fd",
        "resource": "b51d76d7ea3051d6a01cd12a804828a5",
-       "feature": "a574e6e275565a3c9f13e781e756455b"
+       "feature": "a574e6e275565a3c9f13e781e756455b",
+       "enchant": "8e3b5773abe9566fbbcfb6dcb017fc88"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "46cb65dfb43b5182a40c323f4de51d18",
        "resource": "790e25bd34da57dfb5a9e56d89dd9636",
-       "feature": "abe02dd62924568ea691381b5e3ac5fc"
+       "feature": "abe02dd62924568ea691381b5e3ac5fc",
+       "enchant": "6044419616165bdeb2dba89043325b71"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "3509fda4c979542f86a1871d99cc35c9",
        "resource": "2611d2ac052457d99f54a11171dc1861",
-       "feature": "aa9ef7519cb753deba42ad3386dc0d79"
+       "feature": "aa9ef7519cb753deba42ad3386dc0d79",
+       "enchant": "19ec1223bc3053b4aa32c4564547accf"
       }
      ],
      "passive": false,
@@ -2457,6 +2529,7 @@
       "ability": null,
       "resource": "5578b13626344e6409c56bb024ec9529",
       "feature": "a418e00476dc5b97ae1940023040aca7",
+      "enchant": "becb2ca6dddf58fe87442fd2a68825b4",
       "path": "Angel",
       "plus": 5
      },
@@ -2466,6 +2539,7 @@
       "ability": null,
       "resource": "5578b13626344e6409c56bb024ec9529",
       "feature": "61aa3ec51aae5d689bbc8b6691fd5d35",
+      "enchant": "2e21a163b888584d8e1a1e58b32df808",
       "path": "Angel",
       "plus": 6
      },
@@ -2475,6 +2549,7 @@
       "ability": null,
       "resource": "5578b13626344e6409c56bb024ec9529",
       "feature": "b1965d505b155425a86a39f7f44d243b",
+      "enchant": "d4f6d1dd30c756a0918115cc4f0d38ce",
       "path": "Angel",
       "plus": 7
      },
@@ -2484,6 +2559,7 @@
       "ability": null,
       "resource": "f3bf174f0f86b4f45a823e9ed6ccc7a5",
       "feature": "c84566e4e2af5bac829698e4fb427e81",
+      "enchant": "e28041929f76574cb867790bf207d585",
       "path": "Demon",
       "plus": 5
      },
@@ -2493,6 +2569,7 @@
       "ability": null,
       "resource": "f3bf174f0f86b4f45a823e9ed6ccc7a5",
       "feature": "d917c693aac85ae2b0ee45cc3f4730ae",
+      "enchant": "1b03e665d4475ac0bc3f8d4c6262393e",
       "path": "Demon",
       "plus": 6
      },
@@ -2502,6 +2579,7 @@
       "ability": null,
       "resource": "f3bf174f0f86b4f45a823e9ed6ccc7a5",
       "feature": "2d0be4dad63556c69a2571f7b5ec8b50",
+      "enchant": "9efc37152e77568180a280ceeed3c58c",
       "path": "Demon",
       "plus": 7
      },
@@ -2511,6 +2589,7 @@
       "ability": null,
       "resource": "a708945b17c56fa4196e8d20f8af1b0d",
       "feature": "4c2a3f02ca09533c8b38055b14d251da",
+      "enchant": "b20aa7ab952f5348b5cc46724b0d1bb2",
       "path": "Aeon",
       "plus": 5
      },
@@ -2520,6 +2599,7 @@
       "ability": null,
       "resource": "a708945b17c56fa4196e8d20f8af1b0d",
       "feature": "216c84b58616574a9318c42a4ec19f92",
+      "enchant": "f3c0b54d3cb3555caaec4aaca6aeb11f",
       "path": "Aeon",
       "plus": 6
      },
@@ -2529,6 +2609,7 @@
       "ability": null,
       "resource": "a708945b17c56fa4196e8d20f8af1b0d",
       "feature": "c884b95b079d5e95a403fe7b4a2b24fc",
+      "enchant": "ca962334686b5737ac45d6dd7ac9add7",
       "path": "Aeon",
       "plus": 7
      },
@@ -2538,6 +2619,7 @@
       "ability": null,
       "resource": "83f8a1c45ed205a4a989b7826f5c0687",
       "feature": "6c490a9dc5845a2fb1735f02358a7a81",
+      "enchant": "c15cdfe74a1056b8bc0492f24db68f7b",
       "path": "Azata",
       "plus": 5
      },
@@ -2547,6 +2629,7 @@
       "ability": null,
       "resource": "83f8a1c45ed205a4a989b7826f5c0687",
       "feature": "db98199cdc7c57aa888bf4eca8338a11",
+      "enchant": "b86c3b00102a5182bc32e1da40dc6ac5",
       "path": "Azata",
       "plus": 6
      },
@@ -2556,6 +2639,7 @@
       "ability": null,
       "resource": "83f8a1c45ed205a4a989b7826f5c0687",
       "feature": "6b511cd22b2550f6a37f8698f89aa90e",
+      "enchant": "d2a9b8f0a67b562cbf4e5d47a244e315",
       "path": "Azata",
       "plus": 7
      },
@@ -2565,6 +2649,7 @@
       "ability": null,
       "resource": "a3441d150c5fec54bbbc04efdefaf6aa",
       "feature": "fea73be1f5ff537d90a41e3524e82fcc",
+      "enchant": "cd4c3e4b290f5118b6fc0df8b74410d0",
       "path": "Lich",
       "plus": 5
      },
@@ -2574,6 +2659,7 @@
       "ability": null,
       "resource": "a3441d150c5fec54bbbc04efdefaf6aa",
       "feature": "686e53baa9545e0588f6c07a3a1975a1",
+      "enchant": "1a70a7ba08e05ca795a96379d1903eec",
       "path": "Lich",
       "plus": 6
      },
@@ -2583,6 +2669,7 @@
       "ability": null,
       "resource": "a3441d150c5fec54bbbc04efdefaf6aa",
       "feature": "51d0fffe96bc5285b3cd6ae08ce21089",
+      "enchant": "18672721b3805960a9bcbdf98600f20c",
       "path": "Lich",
       "plus": 7
      },
@@ -2592,6 +2679,7 @@
       "ability": null,
       "resource": "caf0011c9757e5e4e9e7614632119c12",
       "feature": "340cc89f3d0759d98896c8eb74f86fbf",
+      "enchant": "c271f8f268715f39b245569f7e37d250",
       "path": "Trickster",
       "plus": 5
      },
@@ -2601,6 +2689,7 @@
       "ability": null,
       "resource": "caf0011c9757e5e4e9e7614632119c12",
       "feature": "6533b0b1dd8d5008a969373f5975e2cd",
+      "enchant": "881931d1538c584cb02ffae32506f518",
       "path": "Trickster",
       "plus": 6
      },
@@ -2610,6 +2699,7 @@
       "ability": null,
       "resource": "caf0011c9757e5e4e9e7614632119c12",
       "feature": "2e4706531dee52f8aacfa967d48b1e5a",
+      "enchant": "76ebd7cc93885ea8910b8c02d2b60622",
       "path": "Trickster",
       "plus": 7
      },
@@ -2619,6 +2709,7 @@
       "ability": null,
       "resource": "9dfd6b056c9632d4baa677b60fa44762",
       "feature": "2868a10bad6e54b48a7dd3e4f11ac7f6",
+      "enchant": "fcf3df8de0d256f28ce28dd9db5ae51f",
       "path": "Devil",
       "plus": 5
      },
@@ -2628,6 +2719,7 @@
       "ability": null,
       "resource": "9dfd6b056c9632d4baa677b60fa44762",
       "feature": "ee6d7dccd3915b0c8ce74de3fbc831a1",
+      "enchant": "34cbc22bd1c851c6bf524b73b5b84b96",
       "path": "Devil",
       "plus": 6
      },
@@ -2637,6 +2729,7 @@
       "ability": null,
       "resource": "9dfd6b056c9632d4baa677b60fa44762",
       "feature": "19dac9be6a605f339fcf1fdf94ad026f",
+      "enchant": "53cc956cfa80552c804bd5655ee55d99",
       "path": "Devil",
       "plus": 7
      }
@@ -2655,6 +2748,7 @@
        "ability": null,
        "resource": "5578b13626344e6409c56bb024ec9529",
        "feature": "a418e00476dc5b97ae1940023040aca7",
+       "enchant": "becb2ca6dddf58fe87442fd2a68825b4",
        "path": "Angel",
        "plus": 5
       },
@@ -2664,6 +2758,7 @@
        "ability": null,
        "resource": "5578b13626344e6409c56bb024ec9529",
        "feature": "61aa3ec51aae5d689bbc8b6691fd5d35",
+       "enchant": "2e21a163b888584d8e1a1e58b32df808",
        "path": "Angel",
        "plus": 6
       },
@@ -2673,6 +2768,7 @@
        "ability": null,
        "resource": "5578b13626344e6409c56bb024ec9529",
        "feature": "b1965d505b155425a86a39f7f44d243b",
+       "enchant": "d4f6d1dd30c756a0918115cc4f0d38ce",
        "path": "Angel",
        "plus": 7
       },
@@ -2682,6 +2778,7 @@
        "ability": null,
        "resource": "f3bf174f0f86b4f45a823e9ed6ccc7a5",
        "feature": "c84566e4e2af5bac829698e4fb427e81",
+       "enchant": "e28041929f76574cb867790bf207d585",
        "path": "Demon",
        "plus": 5
       },
@@ -2691,6 +2788,7 @@
        "ability": null,
        "resource": "f3bf174f0f86b4f45a823e9ed6ccc7a5",
        "feature": "d917c693aac85ae2b0ee45cc3f4730ae",
+       "enchant": "1b03e665d4475ac0bc3f8d4c6262393e",
        "path": "Demon",
        "plus": 6
       },
@@ -2700,6 +2798,7 @@
        "ability": null,
        "resource": "f3bf174f0f86b4f45a823e9ed6ccc7a5",
        "feature": "2d0be4dad63556c69a2571f7b5ec8b50",
+       "enchant": "9efc37152e77568180a280ceeed3c58c",
        "path": "Demon",
        "plus": 7
       },
@@ -2709,6 +2808,7 @@
        "ability": null,
        "resource": "a708945b17c56fa4196e8d20f8af1b0d",
        "feature": "4c2a3f02ca09533c8b38055b14d251da",
+       "enchant": "b20aa7ab952f5348b5cc46724b0d1bb2",
        "path": "Aeon",
        "plus": 5
       },
@@ -2718,6 +2818,7 @@
        "ability": null,
        "resource": "a708945b17c56fa4196e8d20f8af1b0d",
        "feature": "216c84b58616574a9318c42a4ec19f92",
+       "enchant": "f3c0b54d3cb3555caaec4aaca6aeb11f",
        "path": "Aeon",
        "plus": 6
       },
@@ -2727,6 +2828,7 @@
        "ability": null,
        "resource": "a708945b17c56fa4196e8d20f8af1b0d",
        "feature": "c884b95b079d5e95a403fe7b4a2b24fc",
+       "enchant": "ca962334686b5737ac45d6dd7ac9add7",
        "path": "Aeon",
        "plus": 7
       },
@@ -2736,6 +2838,7 @@
        "ability": null,
        "resource": "83f8a1c45ed205a4a989b7826f5c0687",
        "feature": "6c490a9dc5845a2fb1735f02358a7a81",
+       "enchant": "c15cdfe74a1056b8bc0492f24db68f7b",
        "path": "Azata",
        "plus": 5
       },
@@ -2745,6 +2848,7 @@
        "ability": null,
        "resource": "83f8a1c45ed205a4a989b7826f5c0687",
        "feature": "db98199cdc7c57aa888bf4eca8338a11",
+       "enchant": "b86c3b00102a5182bc32e1da40dc6ac5",
        "path": "Azata",
        "plus": 6
       },
@@ -2754,6 +2858,7 @@
        "ability": null,
        "resource": "83f8a1c45ed205a4a989b7826f5c0687",
        "feature": "6b511cd22b2550f6a37f8698f89aa90e",
+       "enchant": "d2a9b8f0a67b562cbf4e5d47a244e315",
        "path": "Azata",
        "plus": 7
       },
@@ -2763,6 +2868,7 @@
        "ability": null,
        "resource": "a3441d150c5fec54bbbc04efdefaf6aa",
        "feature": "fea73be1f5ff537d90a41e3524e82fcc",
+       "enchant": "cd4c3e4b290f5118b6fc0df8b74410d0",
        "path": "Lich",
        "plus": 5
       },
@@ -2772,6 +2878,7 @@
        "ability": null,
        "resource": "a3441d150c5fec54bbbc04efdefaf6aa",
        "feature": "686e53baa9545e0588f6c07a3a1975a1",
+       "enchant": "1a70a7ba08e05ca795a96379d1903eec",
        "path": "Lich",
        "plus": 6
       },
@@ -2781,6 +2888,7 @@
        "ability": null,
        "resource": "a3441d150c5fec54bbbc04efdefaf6aa",
        "feature": "51d0fffe96bc5285b3cd6ae08ce21089",
+       "enchant": "18672721b3805960a9bcbdf98600f20c",
        "path": "Lich",
        "plus": 7
       },
@@ -2790,6 +2898,7 @@
        "ability": null,
        "resource": "caf0011c9757e5e4e9e7614632119c12",
        "feature": "340cc89f3d0759d98896c8eb74f86fbf",
+       "enchant": "c271f8f268715f39b245569f7e37d250",
        "path": "Trickster",
        "plus": 5
       },
@@ -2799,6 +2908,7 @@
        "ability": null,
        "resource": "caf0011c9757e5e4e9e7614632119c12",
        "feature": "6533b0b1dd8d5008a969373f5975e2cd",
+       "enchant": "881931d1538c584cb02ffae32506f518",
        "path": "Trickster",
        "plus": 6
       },
@@ -2808,6 +2918,7 @@
        "ability": null,
        "resource": "caf0011c9757e5e4e9e7614632119c12",
        "feature": "2e4706531dee52f8aacfa967d48b1e5a",
+       "enchant": "76ebd7cc93885ea8910b8c02d2b60622",
        "path": "Trickster",
        "plus": 7
       },
@@ -2817,6 +2928,7 @@
        "ability": null,
        "resource": "9dfd6b056c9632d4baa677b60fa44762",
        "feature": "2868a10bad6e54b48a7dd3e4f11ac7f6",
+       "enchant": "fcf3df8de0d256f28ce28dd9db5ae51f",
        "path": "Devil",
        "plus": 5
       },
@@ -2826,6 +2938,7 @@
        "ability": null,
        "resource": "9dfd6b056c9632d4baa677b60fa44762",
        "feature": "ee6d7dccd3915b0c8ce74de3fbc831a1",
+       "enchant": "34cbc22bd1c851c6bf524b73b5b84b96",
        "path": "Devil",
        "plus": 6
       },
@@ -2835,6 +2948,7 @@
        "ability": null,
        "resource": "9dfd6b056c9632d4baa677b60fa44762",
        "feature": "19dac9be6a605f339fcf1fdf94ad026f",
+       "enchant": "53cc956cfa80552c804bd5655ee55d99",
        "path": "Devil",
        "plus": 7
       }
@@ -2963,7 +3077,8 @@
     "buckets": [],
     "passive": true,
     "kind": "passive",
-    "native_guid": "f5f500d6a2a39fc4181af32ad79af488"
+    "native_guid": "f5f500d6a2a39fc4181af32ad79af488",
+    "enchant": "8b91417d8958591d9535d41d786bddff"
    },
    "resonances": [
     {
@@ -2972,7 +3087,8 @@
      "buckets": [],
      "passive": true,
      "kind": "passive",
-     "native_guid": "f5f500d6a2a39fc4181af32ad79af488"
+     "native_guid": "f5f500d6a2a39fc4181af32ad79af488",
+     "enchant": "8b91417d8958591d9535d41d786bddff"
     }
    ]
   },
@@ -3098,7 +3214,8 @@
     "buckets": [],
     "passive": true,
     "kind": "passive",
-    "native_guid": "36ca5ecd8e755a34f8da6b42ad4c965f"
+    "native_guid": "36ca5ecd8e755a34f8da6b42ad4c965f",
+    "enchant": "bca54cda252958139d2d23e63d1e2cb5"
    },
    "resonances": [
     {
@@ -3107,7 +3224,8 @@
      "buckets": [],
      "passive": true,
      "kind": "passive",
-     "native_guid": "36ca5ecd8e755a34f8da6b42ad4c965f"
+     "native_guid": "36ca5ecd8e755a34f8da6b42ad4c965f",
+     "enchant": "bca54cda252958139d2d23e63d1e2cb5"
     }
    ]
   },
@@ -3384,21 +3502,24 @@
       "max": 3,
       "ability": "44b577cc1d6158c5bb0cff5fd8e4eace",
       "resource": "4e151153adbf5a019491ecf6ab112b4a",
-      "feature": "123bc2288fe35da39c227703303e8310"
+      "feature": "123bc2288fe35da39c227703303e8310",
+      "enchant": "ecf35ce9ecd6556da5f821f408bcf34d"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "c5cb128503d65b70b2bf5fb2b425c664",
       "resource": "f4e7d71e74345553891580c16045efa1",
-      "feature": "b0cde008f791594384c8dd5098f78132"
+      "feature": "b0cde008f791594384c8dd5098f78132",
+      "enchant": "5cb73174359d551cbd10813f7147d710"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "96a179e7005357a4b9185c902fcd70cb",
       "resource": "46a8e1705c575df3906a0e88912814cd",
-      "feature": "86e75d2cb3455809bbcb61acba826c7d"
+      "feature": "86e75d2cb3455809bbcb61acba826c7d",
+      "enchant": "a47123baec4f50d7ac0d9b9a93b11eb2"
      }
     ],
     "passive": false,
@@ -3414,21 +3535,24 @@
        "max": 3,
        "ability": "44b577cc1d6158c5bb0cff5fd8e4eace",
        "resource": "4e151153adbf5a019491ecf6ab112b4a",
-       "feature": "123bc2288fe35da39c227703303e8310"
+       "feature": "123bc2288fe35da39c227703303e8310",
+       "enchant": "ecf35ce9ecd6556da5f821f408bcf34d"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "c5cb128503d65b70b2bf5fb2b425c664",
        "resource": "f4e7d71e74345553891580c16045efa1",
-       "feature": "b0cde008f791594384c8dd5098f78132"
+       "feature": "b0cde008f791594384c8dd5098f78132",
+       "enchant": "5cb73174359d551cbd10813f7147d710"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "96a179e7005357a4b9185c902fcd70cb",
        "resource": "46a8e1705c575df3906a0e88912814cd",
-       "feature": "86e75d2cb3455809bbcb61acba826c7d"
+       "feature": "86e75d2cb3455809bbcb61acba826c7d",
+       "enchant": "a47123baec4f50d7ac0d9b9a93b11eb2"
       }
      ],
      "passive": false,
@@ -3565,21 +3689,24 @@
       "max": 3,
       "ability": "1f814d6f5dbd5803b0750e4db13e2b37",
       "resource": "65b14d4a42f554efa8785ecef2ec844a",
-      "feature": "c6907f125a5a5e21bf0bf6cfa7c88fd3"
+      "feature": "c6907f125a5a5e21bf0bf6cfa7c88fd3",
+      "enchant": "f9843c0e909359c18ca2218c0feb236b"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "c52c4dadd7545c4b9bb10502561a0047",
       "resource": "5deba067f611539cb008b4de28565f82",
-      "feature": "d299edbf723c5657ac1420aa14febb62"
+      "feature": "d299edbf723c5657ac1420aa14febb62",
+      "enchant": "160901083ad55a13bb47bcdca2d82719"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "358a10bc49ee5c929e3722d7d175a12c",
       "resource": "8981c541856a57ba8059d03d3a95cb13",
-      "feature": "5366b0d234ea5fdda75cf2ddde95aeb9"
+      "feature": "5366b0d234ea5fdda75cf2ddde95aeb9",
+      "enchant": "7d1a5853a1405d93af979fc94462ccde"
      }
     ],
     "passive": false,
@@ -3595,21 +3722,24 @@
        "max": 3,
        "ability": "1f814d6f5dbd5803b0750e4db13e2b37",
        "resource": "65b14d4a42f554efa8785ecef2ec844a",
-       "feature": "c6907f125a5a5e21bf0bf6cfa7c88fd3"
+       "feature": "c6907f125a5a5e21bf0bf6cfa7c88fd3",
+       "enchant": "f9843c0e909359c18ca2218c0feb236b"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "c52c4dadd7545c4b9bb10502561a0047",
        "resource": "5deba067f611539cb008b4de28565f82",
-       "feature": "d299edbf723c5657ac1420aa14febb62"
+       "feature": "d299edbf723c5657ac1420aa14febb62",
+       "enchant": "160901083ad55a13bb47bcdca2d82719"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "358a10bc49ee5c929e3722d7d175a12c",
        "resource": "8981c541856a57ba8059d03d3a95cb13",
-       "feature": "5366b0d234ea5fdda75cf2ddde95aeb9"
+       "feature": "5366b0d234ea5fdda75cf2ddde95aeb9",
+       "enchant": "7d1a5853a1405d93af979fc94462ccde"
       }
      ],
      "passive": false,
@@ -4907,21 +5037,24 @@
       "max": 3,
       "ability": "b733d76cd20a588292405c448a699b6e",
       "resource": "01818d00b389584bab0cdc23f0922c69",
-      "feature": "18987a7de3a859d1ace35d10a4f7ee47"
+      "feature": "18987a7de3a859d1ace35d10a4f7ee47",
+      "enchant": "fe556b0e069f5d2ca311821fc7a1a1d4"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "55944277fa505e5c80402f7b95b5eeb3",
       "resource": "2cdd4089f8605d9c855aa7a37f0ab9c9",
-      "feature": "31bc3b1a20e4528884de307402b0fe94"
+      "feature": "31bc3b1a20e4528884de307402b0fe94",
+      "enchant": "3318222b29b0529f97f44964dfda7b6b"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "132c62ecef3b52b0a6c44ae61807d6cc",
       "resource": "f8485b66ab9a59a6893361e6fef1d51a",
-      "feature": "b451bbd78205597fb5cacce24bf44834"
+      "feature": "b451bbd78205597fb5cacce24bf44834",
+      "enchant": "d19dc016c4e155519c6904679ef8e1e2"
      }
     ],
     "passive": false,
@@ -4937,21 +5070,24 @@
        "max": 3,
        "ability": "b733d76cd20a588292405c448a699b6e",
        "resource": "01818d00b389584bab0cdc23f0922c69",
-       "feature": "18987a7de3a859d1ace35d10a4f7ee47"
+       "feature": "18987a7de3a859d1ace35d10a4f7ee47",
+       "enchant": "fe556b0e069f5d2ca311821fc7a1a1d4"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "55944277fa505e5c80402f7b95b5eeb3",
        "resource": "2cdd4089f8605d9c855aa7a37f0ab9c9",
-       "feature": "31bc3b1a20e4528884de307402b0fe94"
+       "feature": "31bc3b1a20e4528884de307402b0fe94",
+       "enchant": "3318222b29b0529f97f44964dfda7b6b"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "132c62ecef3b52b0a6c44ae61807d6cc",
        "resource": "f8485b66ab9a59a6893361e6fef1d51a",
-       "feature": "b451bbd78205597fb5cacce24bf44834"
+       "feature": "b451bbd78205597fb5cacce24bf44834",
+       "enchant": "d19dc016c4e155519c6904679ef8e1e2"
       }
      ],
      "passive": false,
@@ -5082,7 +5218,8 @@
     "kind": "rage_plus",
     "rage_plus": 2,
     "native": "DemonRageResource",
-    "feature": "b3a7a267ad3a5b72b24dc16aaddb4783"
+    "feature": "b3a7a267ad3a5b72b24dc16aaddb4783",
+    "enchant": "4c8777ba092f58e79178205e0007a5bc"
    },
    "resonances": [
     {
@@ -5093,7 +5230,8 @@
      "kind": "rage_plus",
      "rage_plus": 2,
      "native": "DemonRageResource",
-     "feature": "b3a7a267ad3a5b72b24dc16aaddb4783"
+     "feature": "b3a7a267ad3a5b72b24dc16aaddb4783",
+     "enchant": "4c8777ba092f58e79178205e0007a5bc"
     }
    ]
   },
@@ -5559,21 +5697,24 @@
       "max": 3,
       "ability": "4a337b9199c558f28b1577ed3578ffaa",
       "resource": "85e4b699ed77516e87b94231ea103966",
-      "feature": "f7e51efa056e5bfb8aa3e4c7aa171138"
+      "feature": "f7e51efa056e5bfb8aa3e4c7aa171138",
+      "enchant": "6e63e289a09857efb1652323fd052a32"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "a485325d6b7950ec85675cd1bd13457c",
       "resource": "47921ae2e59a5fe99bcc815316035c67",
-      "feature": "d63f1ab1f2a55f2481f857c81e168ea1"
+      "feature": "d63f1ab1f2a55f2481f857c81e168ea1",
+      "enchant": "6989546957e5597facdd76da7c2060a7"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "82131da1d1915f3da4c67e7568eab243",
       "resource": "09faabb12722582cb43de022bf34bf1e",
-      "feature": "3bdcb83d679650fbbf809c17c17da8e5"
+      "feature": "3bdcb83d679650fbbf809c17c17da8e5",
+      "enchant": "abfd168d8a7d5891b888936e91f91eb7"
      }
     ],
     "passive": false,
@@ -5589,21 +5730,24 @@
        "max": 3,
        "ability": "4a337b9199c558f28b1577ed3578ffaa",
        "resource": "85e4b699ed77516e87b94231ea103966",
-       "feature": "f7e51efa056e5bfb8aa3e4c7aa171138"
+       "feature": "f7e51efa056e5bfb8aa3e4c7aa171138",
+       "enchant": "6e63e289a09857efb1652323fd052a32"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "a485325d6b7950ec85675cd1bd13457c",
        "resource": "47921ae2e59a5fe99bcc815316035c67",
-       "feature": "d63f1ab1f2a55f2481f857c81e168ea1"
+       "feature": "d63f1ab1f2a55f2481f857c81e168ea1",
+       "enchant": "6989546957e5597facdd76da7c2060a7"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "82131da1d1915f3da4c67e7568eab243",
        "resource": "09faabb12722582cb43de022bf34bf1e",
-       "feature": "3bdcb83d679650fbbf809c17c17da8e5"
+       "feature": "3bdcb83d679650fbbf809c17c17da8e5",
+       "enchant": "abfd168d8a7d5891b888936e91f91eb7"
       }
      ],
      "passive": false,
@@ -5766,21 +5910,24 @@
       "max": 3,
       "ability": "f5104e4460345e5d83335feeda71ea7b",
       "resource": "b51bfa3d17ca5cfd9846019c336eb2e8",
-      "feature": "7d55c6265b855ef19d5e1ad4e2c590c8"
+      "feature": "7d55c6265b855ef19d5e1ad4e2c590c8",
+      "enchant": "e7395e41975655d6b5d2d02ff8834353"
      },
      {
       "rank": 8,
       "max": 4,
       "ability": "74dcd29dfb43504f92cf12630fa8366f",
       "resource": "e828c0f106f0574ab76bd42250a8dc5e",
-      "feature": "7c221e53e7865ed5894543676f6fd394"
+      "feature": "7c221e53e7865ed5894543676f6fd394",
+      "enchant": "df841b9ad9f05d1ab2c7fda2bd77f61a"
      },
      {
       "rank": 10,
       "max": 5,
       "ability": "2cdbb809c47558a184902f9cbb09ea59",
       "resource": "3f34d14507f958ed8d5a14e5ea28c034",
-      "feature": "9ef6ebf659a354bc8135817e84908323"
+      "feature": "9ef6ebf659a354bc8135817e84908323",
+      "enchant": "c183b5dfec535cbdbbe88e88ad2f0a9b"
      }
     ],
     "passive": false,
@@ -5796,21 +5943,24 @@
        "max": 3,
        "ability": "f5104e4460345e5d83335feeda71ea7b",
        "resource": "b51bfa3d17ca5cfd9846019c336eb2e8",
-       "feature": "7d55c6265b855ef19d5e1ad4e2c590c8"
+       "feature": "7d55c6265b855ef19d5e1ad4e2c590c8",
+       "enchant": "e7395e41975655d6b5d2d02ff8834353"
       },
       {
        "rank": 8,
        "max": 4,
        "ability": "74dcd29dfb43504f92cf12630fa8366f",
        "resource": "e828c0f106f0574ab76bd42250a8dc5e",
-       "feature": "7c221e53e7865ed5894543676f6fd394"
+       "feature": "7c221e53e7865ed5894543676f6fd394",
+       "enchant": "df841b9ad9f05d1ab2c7fda2bd77f61a"
       },
       {
        "rank": 10,
        "max": 5,
        "ability": "2cdbb809c47558a184902f9cbb09ea59",
        "resource": "3f34d14507f958ed8d5a14e5ea28c034",
-       "feature": "9ef6ebf659a354bc8135817e84908323"
+       "feature": "9ef6ebf659a354bc8135817e84908323",
+       "enchant": "c183b5dfec535cbdbbe88e88ad2f0a9b"
       }
      ],
      "passive": false,

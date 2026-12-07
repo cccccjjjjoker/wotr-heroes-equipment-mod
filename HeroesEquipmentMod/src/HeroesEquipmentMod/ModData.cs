@@ -96,6 +96,8 @@ namespace HeroesEquipmentMod
         public string Resource;
         public string Feature;
         public BlueprintGuid FeatureGuid;
+        public string Enchant;
+        public BlueprintGuid EnchantGuid;
         /// <summary>path_resource resonance: the mythic path this bucket belongs to.</summary>
         public string Path;
     }
@@ -108,9 +110,11 @@ namespace HeroesEquipmentMod
         public string Native;
         public string Reason;
         public string Feature;
+        public string Enchant;
         public int RagePlus;
         public BlueprintGuid NativeBlueprintGuid;
         public BlueprintGuid FeatureGuid;
+        public BlueprintGuid EnchantGuid;
         public readonly List<BucketDef> Buckets = new List<BucketDef>();
     }
 
@@ -289,6 +293,7 @@ namespace HeroesEquipmentMod
         public readonly List<ResonanceDef> Resonances = new List<ResonanceDef>();
         public DisjunctionDef Disjunction;
         public readonly HashSet<BlueprintGuid> TierEnchantGuids = new HashSet<BlueprintGuid>();
+        public readonly HashSet<BlueprintGuid> ResonanceEnchantGuids = new HashSet<BlueprintGuid>();
         public readonly List<string> SetTags = new List<string>();
         public string WeaponBranch;
 
@@ -684,6 +689,17 @@ namespace HeroesEquipmentMod
             {
                 item.Resonance = item.Resonances[0];
             }
+            for (int i = 0; i < item.Resonances.Count; i++)
+            {
+                var r = item.Resonances[i];
+                if (r.EnchantGuid != BlueprintGuid.Empty)
+                    item.ResonanceEnchantGuids.Add(r.EnchantGuid);
+                for (int j = 0; j < r.Buckets.Count; j++)
+                {
+                    if (r.Buckets[j].EnchantGuid != BlueprintGuid.Empty)
+                        item.ResonanceEnchantGuids.Add(r.Buckets[j].EnchantGuid);
+                }
+            }
 
             if (o["disjunction"] is JObject dj)
             {
@@ -715,8 +731,10 @@ namespace HeroesEquipmentMod
         {
             var nativeStr = (string)ro["native_guid"];
             var featureStr = (string)ro["feature"];
+            var enchantStr = (string)ro["enchant"];
             TryParseGuid(nativeStr, out var nativeGuid);
             TryParseGuid(featureStr, out var featureGuid);
+            TryParseGuid(enchantStr, out var enchantGuid);
             var res = new ResonanceDef
             {
                 Kind = (string)ro["kind"] ?? "skipped",
@@ -725,9 +743,11 @@ namespace HeroesEquipmentMod
                 Native = (string)ro["native"],
                 Reason = (string)ro["reason"],
                 Feature = featureStr,
+                Enchant = enchantStr,
                 RagePlus = ro["rage_plus"] != null ? (int)ro["rage_plus"] : 0,
                 NativeBlueprintGuid = nativeGuid,
                 FeatureGuid = featureGuid,
+                EnchantGuid = enchantGuid,
             };
             if (ro["buckets"] is JArray buckets)
             {
@@ -735,7 +755,9 @@ namespace HeroesEquipmentMod
                 {
                     var bo = (JObject)b;
                     var bFeatureStr = (string)bo["feature"];
+                    var bEnchantStr = (string)bo["enchant"];
                     TryParseGuid(bFeatureStr, out var bFeatureGuid);
+                    TryParseGuid(bEnchantStr, out var bEnchantGuid);
                     res.Buckets.Add(new BucketDef
                     {
                         Rank = (int)bo["rank"],
@@ -744,6 +766,8 @@ namespace HeroesEquipmentMod
                         Resource = (string)bo["resource"],
                         Feature = bFeatureStr,
                         FeatureGuid = bFeatureGuid,
+                        Enchant = bEnchantStr,
+                        EnchantGuid = bEnchantGuid,
                         Path = (string)bo["path"],
                     });
                 }

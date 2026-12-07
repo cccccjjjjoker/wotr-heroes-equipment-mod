@@ -10,7 +10,7 @@
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <DebugType>portable</DebugType>
-    <Version>0.1.14.9</Version>
+    <Version>0.1.14.10</Version>
     <GameManaged Condition="'$(GameManaged)' == ''">D:\Steam\steamapps\common\Pathfinder Second Adventure\Wrath_Data\Managed</GameManaged>
     <NoWarn>CS0649;CS0169;CS0414</NoWarn>
   </PropertyGroup>

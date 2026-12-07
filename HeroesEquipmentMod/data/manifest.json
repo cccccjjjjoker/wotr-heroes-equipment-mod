@@ -17,6 +17,9 @@
      "level": 1,
      "feature": "6c8965220290554eb5288838e5225f61",
      "enchant": "94464e2f84885f0098495add34193617",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -29,6 +32,9 @@
      "level": 5,
      "feature": "de5d64a71c3d58a2990a29febe43eb08",
      "enchant": "3cf6eea96d535bbc9914099046029988",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -41,6 +47,9 @@
      "level": 9,
      "feature": "4e93a220f7b55647a8c344743aa9ff39",
      "enchant": "5e30d4989ede5ac78ca0f93963110ea7",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "9d8a9e35511f59fab2891bf8453d97bb"
      ],
@@ -61,6 +70,9 @@
      "level": 13,
      "feature": "d4234067d9655226b9b6e39ff999f19e",
      "enchant": "aa1c984f878157098151a1ab80b76400",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "c871c5739c135ff08fc9d9ef72497bb9",
       "cd1f99049dfb52ab88c0770c06a8e0ca"
@@ -85,6 +97,9 @@
      "level": 17,
      "feature": "a0e9a289254753c6b224eb0e6ff3c32a",
      "enchant": "27b5031245ae5008ac056bc10883898a",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "2ccfd443196c5067bc7009605d38cdf6",
       "9897c095315b52ab8f2670c16850e5c2"
@@ -229,6 +244,9 @@
      "level": 1,
      "feature": "e0f3e0e2270d5e55882cdd367f009e3f",
      "enchant": "2b15510f290f59f98ec0509b8fb53596",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -241,6 +259,9 @@
      "level": 5,
      "feature": "66b3a0545afb5c809a19814078f4e9f9",
      "enchant": "a4531964bc3f58e9af25d4300802b49e",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -253,6 +274,9 @@
      "level": 9,
      "feature": "43f51dfab5475f09bc76f4ee09fdfc18",
      "enchant": "a3062af683b7522cbcdaca66a35e67e1",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "aac354375026524484a8edbd8fa52e7a"
      ],
@@ -273,6 +297,9 @@
      "level": 13,
      "feature": "a7e63d57cdcd51b1b113fa1b96561072",
      "enchant": "1bcfb4d983ab5d5787f1d17bf34c5856",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "1a8cfacdabbf5dda8be334bb3fdc15fe"
      ],
@@ -293,6 +320,9 @@
      "level": 17,
      "feature": "bf8c82baf9505379bdad1adb4d26b01a",
      "enchant": "c641e38abb165e51bb9c2360c33441ea",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "890f8d5879f252668984a92505c60ea1"
      ],
@@ -432,6 +462,9 @@
      "level": 1,
      "feature": "c94167eb582c5934986c2a044c36ec46",
      "enchant": "f27cd16a6c9b521aa2c5ffbdb2d093a5",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -446,6 +479,9 @@
      "level": 5,
      "feature": "1f5c9a509dae5f52b8f91d7e99831bbb",
      "enchant": "4ca868a6b9395586a97a8bffd3e7fc01",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -460,6 +496,9 @@
      "level": 9,
      "feature": "3a62067a270851d49e6d689e8106c49f",
      "enchant": "0f1a70d1445a5d92a3657fe77810790d",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "796f620853bd5dc5adf6203c7278ad7b"
      ],
@@ -482,6 +521,9 @@
      "level": 13,
      "feature": "e30707b5aeff52a585af2b53d88072ef",
      "enchant": "70aac76591ed55f580242afa81907ecc",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "a8708185db0950d1acd1290bc6ceb8c2",
       "0ee2f2802e0d53b8a8263433fe3d9b42"
@@ -508,6 +550,9 @@
      "level": 17,
      "feature": "4a708a2faa5e574bbc5f01527acf2056",
      "enchant": "f93e9ba9706b5edb932b70f3fcf1c573",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "b8ce7f23d958507590e00a6dd8659956",
       "907417920aff530cbfe6986d1dd38d47",
@@ -661,6 +706,9 @@
      "level": 1,
      "feature": "e47541a8776c59c09a455edfce49e016",
      "enchant": "6875ab28a3ad54aca1c24bd01bf82075",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -673,6 +721,9 @@
      "level": 5,
      "feature": "37ac2d7700ad50ccb39f0863d370f3e6",
      "enchant": "e5d8f19fe02354c692fcf7a484b6ad9a",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -685,6 +736,9 @@
      "level": 9,
      "feature": "fec85da2694c5aa18c57eb0fab7e9a88",
      "enchant": "933bad23ec37570582b9582cca66cdf1",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "2e0f07be6cc35755a2499c38572c053f",
       "f6a738fad3cb5d2daa60ec6689b170fe",
@@ -713,6 +767,9 @@
      "level": 13,
      "feature": "4568ed8aa8b756aba499467a293b3ac8",
      "enchant": "d72777c1b96f54d183fed68bec500bc9",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "032610f442e256d8853534823d6eab8d",
       "809b2cefacb85285808c4c3e045aea26",
@@ -741,6 +798,9 @@
      "level": 17,
      "feature": "f42086e18d885734b624ec14f377efec",
      "enchant": "bae92ea2840f5ffc963ae95a821d24f0",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "a7fe423dae5956df89bc309623aaed68",
       "1caf8cfff329581db62751545fced11d",
@@ -888,6 +948,9 @@
      "level": 1,
      "feature": "3806e99afaf05bffb766ad01f8ac36ca",
      "enchant": "19b57e5df62d50429d35b4bb252aa3e9",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -900,6 +963,9 @@
      "level": 5,
      "feature": "aa41df41ccb4551992ad8095f0c8fdde",
      "enchant": "630fe743929f5509819224ddade30bb1",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -912,6 +978,9 @@
      "level": 9,
      "feature": "6878d84bf3da5702a368f6b648cc9d6b",
      "enchant": "75602767038459e88b8f3e7ee8c75fd6",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -924,6 +993,9 @@
      "level": 13,
      "feature": "11c5002936b95efbae391f56d4a6ed5e",
      "enchant": "b131266d28265f6d84cc36bed3521ed9",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -936,6 +1008,9 @@
      "level": 17,
      "feature": "690555b80c8b5d1d939d47199368ba06",
      "enchant": "47a77686d0345d48b7c0d03a7c9c18c3",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1064,6 +1139,9 @@
      "level": 1,
      "feature": "071ce774153b5c70bb49385ae925aac7",
      "enchant": "b7725b0916f9519694870cf3faab78c8",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1076,6 +1154,9 @@
      "level": 5,
      "feature": "aa12c64dcefb5c2bbc2a20fe3d4547d8",
      "enchant": "ac937de461685ff095e5f8f2e647e2c2",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1088,6 +1169,9 @@
      "level": 9,
      "feature": "be675e5f06705e2d92ecfec01ad52d26",
      "enchant": "700ed144f173597bb8dcad4023005044",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "84471e22b2445449b3998307b6a3c9d7"
      ],
@@ -1108,6 +1192,9 @@
      "level": 13,
      "feature": "a4195b0f449b562fabd5753eba33d273",
      "enchant": "d25da9d726de5aa7a713b074f9e16a27",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "7d752754c6ee591a8d0a68fc3dda93ad",
       "bf72f97e375f586db696cace1ee3ca07"
@@ -1132,6 +1219,9 @@
      "level": 17,
      "feature": "5837e2e466bd5df8a71e33afae2f9f6b",
      "enchant": "fb5f168af30258668be11de2c53255b3",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "bd97161bb38d58f99e24a6a1daae5fa0",
       "b5434692ba3457ceb49641268440195b"
@@ -1276,6 +1366,9 @@
      "level": 1,
      "feature": "d22e5c8c7e3e569b8bd2ef0d1c055ab0",
      "enchant": "d3788b9556565f6b8265f3faa3964e4d",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1288,6 +1381,9 @@
      "level": 5,
      "feature": "b0ec16b47852558e9a516af115af32a6",
      "enchant": "414bf4c260d851dbb7d340e5a8f0325a",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1300,6 +1396,9 @@
      "level": 9,
      "feature": "22ba8a82b5875f15b9c61f57dc532286",
      "enchant": "0faa7d6137db5ac499b3d7591430e482",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1312,6 +1411,9 @@
      "level": 13,
      "feature": "0eea2e50a01151d1894e15fd6cc761e4",
      "enchant": "233562e674355fb48a312363e6816c2c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1324,6 +1426,9 @@
      "level": 17,
      "feature": "07a199d6d96158cb8ecd3a4ab5539648",
      "enchant": "cc7584308c215223a1e31885ffb08afc",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1487,6 +1592,9 @@
      "level": 1,
      "feature": "036d101593f2582a82c6fd89515bcf64",
      "enchant": "5abf7d861c96516dac515c0cd8ed9b89",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1499,6 +1607,9 @@
      "level": 5,
      "feature": "caaa60d7212f585b99606ac7f50d422e",
      "enchant": "c4c2b963117f5fe796eb2f90728be1d5",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1511,6 +1622,9 @@
      "level": 9,
      "feature": "70feac1e596d5d528865c4c9a1de363d",
      "enchant": "fb76ab5e95b45a39a9721b4366d7d7e8",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "e62fcd9d31fe549da9ae1aec42624f30"
      ],
@@ -1531,6 +1645,9 @@
      "level": 13,
      "feature": "cd0ebc18b10d5b60acd42032321689cf",
      "enchant": "37d14312a9aa5da49327222fda62a4b4",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "f94e3f9a3ab05ea4910f98a09483e5f9"
      ],
@@ -1551,6 +1668,9 @@
      "level": 17,
      "feature": "2f68296583f85183a64c78b08419970b",
      "enchant": "c0965b745e88519bb5991bbd8ea3103b",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "6d4b3d1dcdcf5815a1638e024b22a7bc"
      ],
@@ -1728,6 +1848,9 @@
      "level": 1,
      "feature": "f02e0fb0b8b55aa3add042edb1aa1067",
      "enchant": "800ea7d4d06c5cac8953fba4cdf8e689",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1740,6 +1863,9 @@
      "level": 5,
      "feature": "6513368686075464b227eda5177bff2e",
      "enchant": "5903f65704575306bdd035ee001306fe",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1752,6 +1878,9 @@
      "level": 9,
      "feature": "6c42ad582ea459e0838bc47b3a9a9134",
      "enchant": "3094666709c856a6a9b76df2ab689d19",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "046af3fbedb95e988e6ee681d754e6b7"
      ],
@@ -1772,6 +1901,9 @@
      "level": 13,
      "feature": "79f06630b54258848c7559759c20f3a6",
      "enchant": "7c46a11fb1d551d894288ade3bf07414",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "66b6026d35805f16866d127330d5723d",
       "acfa626035f7535caacd99419244996a"
@@ -1796,6 +1928,9 @@
      "level": 17,
      "feature": "a085d2ba48c85b739d7e7a8f7e0d9319",
      "enchant": "9fcd8ec9a9235cb6a6f94bcc88be7446",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "9a19654e71c15fdca78c7c209cb495bd",
       "d091ea9923c25d95ad9c2e273e6d9466"
@@ -1935,6 +2070,9 @@
      "level": 1,
      "feature": "9397a5173e1b54eca777678a6a816754",
      "enchant": "489c7320e1ad53f38f341fdaaa74a111",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1947,6 +2085,9 @@
      "level": 5,
      "feature": "7342513d66595534b8b8507ff6273911",
      "enchant": "2e51328dfa345169b66fdfd74397dba5",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1959,6 +2100,9 @@
      "level": 9,
      "feature": "fc50b9d19c635369b7e1b03e988a2769",
      "enchant": "0c94cf96426b54f6a85369d4a193de5c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -1971,6 +2115,9 @@
      "level": 13,
      "feature": "7533f9dc76265b9b932b44989ffb9a14",
      "enchant": "1a13b2e2e9b85635b1494d425f488d68",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "89d63868ea4059daae93ab541d90bcff"
      ],
@@ -1991,6 +2138,9 @@
      "level": 17,
      "feature": "5bf686a19db75b4288940e3bf22d55e1",
      "enchant": "70c01f8571355c119cc50cfe839d9dd7",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "0067167139995f3c8c903e00ca23072d"
      ],
@@ -2129,6 +2279,9 @@
      "level": 1,
      "feature": "8838f1cb3ef85957b372cc84af6efd1f",
      "enchant": "f1ea23f68e7658eb8fc8f918c7d7cb89",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -2141,6 +2294,9 @@
      "level": 5,
      "feature": "36d6ee4824d85c0a9aa451abf8006bdb",
      "enchant": "1ff15f12842d5a3fa627c3e0b7458854",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -2153,6 +2309,9 @@
      "level": 9,
      "feature": "0e36a6e9bd8c58aeb3fece161941af1a",
      "enchant": "bde46b969fc35be9bfc65f85a4afc7a7",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "85a977451aac52ca87199620a94cddb8",
       "ea7700be04345408bd668c9bf20ddddd"
@@ -2177,6 +2336,9 @@
      "level": 13,
      "feature": "f64bbbab34db52398090bc5b28d2d29e",
      "enchant": "027c9032b9695613915026fade9b6163",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "d6ad07fe5a715fc9ad6f59da74685c7f",
       "ea6c952a53a15cb585646616bfba2243",
@@ -2205,6 +2367,9 @@
      "level": 17,
      "feature": "46c5543b34e154189941a5bb6ec98f87",
      "enchant": "2b46bf451f0c5f3caf3ff99c9bb26a6e",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "532bb3d9d8ac5ef08a9b4f557451419b",
       "8463156c33cf5cb68dd4c1e36dec2c02",
@@ -2345,6 +2510,9 @@
      "level": 1,
      "feature": "661e085e96125cbab2fa604511e0d56c",
      "enchant": "190c5b82991356d0b8af26ff55d9285c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -2357,6 +2525,9 @@
      "level": 5,
      "feature": "c5f48d5f0481529e9058d6265e73d86e",
      "enchant": "778d904debe2536981183c55f265f7d0",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -2369,6 +2540,9 @@
      "level": 9,
      "feature": "b7373e5a1dbc5d7ea9b9bf58e3e1d049",
      "enchant": "375527e61829529f96e5f0831855b5c8",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "644e419f29685b679e21b7f692917be4"
      ],
@@ -2389,6 +2563,9 @@
      "level": 13,
      "feature": "5a46a38527a95151ac24b65499be1748",
      "enchant": "9cc871e7c07d5ff6999ef5686ed69a6a",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "a4e5e6d9f17e5a78b1617ea3cbc94d23"
      ],
@@ -2409,6 +2586,9 @@
      "level": 17,
      "feature": "0ae213a0acd95c11a86d916c1556b3ab",
      "enchant": "f9de2356a8ec5e9d87e3ab91d0564922",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "b092b613b2d556549e39683d152f43f8"
      ],
@@ -2975,6 +3155,10 @@
      "level": 1,
      "feature": "4a5ba927e8ac5eda9e901573ee7b5896",
      "enchant": "3a63257dcbde5e52932ea5f622347f50",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -2987,6 +3171,11 @@
      "level": 5,
      "feature": "d5d304c9ff93568788e761d5196660fa",
      "enchant": "b2c94767ffdb5ce6bef5052772bb33d9",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "326da486cd9077242a0e25df7eb7cd78"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -2999,6 +3188,13 @@
      "level": 9,
      "feature": "ec0b8bf9d4d85bd0a0d0916d9c09ec92",
      "enchant": "03295cb4c6c55250a368e7d2a55de3ad",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "326da486cd9077242a0e25df7eb7cd78",
+      "28a9964d81fedae44bae3ca45710c140"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3011,6 +3207,14 @@
      "level": 13,
      "feature": "6ad5226973ad56448cc1b10201bc211d",
      "enchant": "d63d1ccf39915b628eddd7151360ce86",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "326da486cd9077242a0e25df7eb7cd78",
+      "28a9964d81fedae44bae3ca45710c140",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3023,6 +3227,16 @@
      "level": 17,
      "feature": "cd2359196f6a5a5fa08a52fc82421e4a",
      "enchant": "945b59ace86c54c99c2c47128da0eb0d",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "326da486cd9077242a0e25df7eb7cd78",
+      "28a9964d81fedae44bae3ca45710c140",
+      "20ba9055c6ae1e44ca270c03feacc53b",
+      "f1c0c50108025d546b2554674ea1c006",
+      "57b51dd8f352e99409dee709669e164f"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3056,7 +3270,6 @@
      "implemented": [
       "griffin_mark",
       "griffin_counter",
-      "aoo_2d6",
       "melee_miss_sunder_4"
      ],
      "blocked": []
@@ -3109,6 +3322,10 @@
      "level": 1,
      "feature": "9d83e3f48e105717966b4cfe38d24627",
      "enchant": "571891200d425845b21db4f2c937cc5d",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3121,6 +3338,10 @@
      "level": 5,
      "feature": "535ed86e3630584b9e410f00f3f8d6d9",
      "enchant": "7e80b47fef5c5459aa98144d51474eaa",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3133,6 +3354,11 @@
      "level": 9,
      "feature": "07e346f70ab154c7ba1e0649c42129fb",
      "enchant": "938a4914b8a758fdb236d10c7cfa1d8f",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3145,6 +3371,12 @@
      "level": 13,
      "feature": "523a7ecd81545d789aae13743bc39a5f",
      "enchant": "f640e28d443e58d393a1cc6b5454217d",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3157,6 +3389,14 @@
      "level": 17,
      "feature": "3aa2c1c204af5421adc11e59dfe49ddd",
      "enchant": "13685e0dbe9751618676a666ff72fc16",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "f1c0c50108025d546b2554674ea1c006",
+      "e1d6f5e3cd3855b43a0cb42f6c747e1c"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3174,15 +3414,13 @@
     },
     "2": {
      "implemented": [
-      "wolf_flank_atk_1",
-      "wolf_flank_first_2d6"
+      "wolf_flank_atk_1"
      ],
      "blocked": []
     },
     "3": {
      "implemented": [
       "wolf_flank_atk_1",
-      "wolf_flank_first_2d6",
       "wolf_flank_3",
       "melee_miss_sunder_3"
      ],
@@ -3191,7 +3429,6 @@
     "4": {
      "implemented": [
       "wolf_flank_atk_1",
-      "wolf_flank_first_4d6",
       "wolf_flank_3",
       "melee_miss_sunder_4"
      ],
@@ -3200,7 +3437,6 @@
     "5": {
      "implemented": [
       "wolf_flank_atk_1",
-      "wolf_flank_first_4d6",
       "wolf_flank_3",
       "wolf_flank_5",
       "melee_miss_sunder_5"
@@ -3246,6 +3482,10 @@
      "level": 1,
      "feature": "272f1221402f5d04a9c7aa1b3280db5b",
      "enchant": "ff759a5f5fd95cd6995e00105b60881b",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3258,6 +3498,10 @@
      "level": 5,
      "feature": "827b2a6d65045bad839a12420f6807e8",
      "enchant": "a06c29219ab9589d9295aa051c72f7f8",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3270,6 +3514,12 @@
      "level": 9,
      "feature": "a82da91a66a75d68a24308c1dc978ee7",
      "enchant": "8edef8cc3c04542686a9663c7452e068",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3282,6 +3532,13 @@
      "level": 13,
      "feature": "b8cf3820f4d05406a29fa42d0b65f9b3",
      "enchant": "c440b1f5b40f55229ee6b19761ba518d",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3294,6 +3551,14 @@
      "level": 17,
      "feature": "4b965956896553bfa9cedc5df2067a54",
      "enchant": "54b5956e424c58cb993a26ace46827f4",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006",
+      "57b51dd8f352e99409dee709669e164f"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3336,7 +3601,6 @@
       "iron_feather_downgrade",
       "iron_feather_parry",
       "iron_feather_reflect_lethal",
-      "crit_multiplier_plus_one",
       "melee_miss_sunder_5"
      ],
      "blocked": []
@@ -3361,6 +3625,11 @@
      "level": 1,
      "feature": "ac4e81addea85defac0ad544778abced",
      "enchant": "b0a9526b4b4b54b69e697f9aa8d0c11c",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8",
+      "326da486cd9077242a0e25df7eb7cd78"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3373,6 +3642,11 @@
      "level": 5,
      "feature": "8a9932ed77ed5a74a716ff70144d5d5a",
      "enchant": "a2e5df4c30655be1ac3221f923cf1c45",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "326da486cd9077242a0e25df7eb7cd78"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3385,6 +3659,14 @@
      "level": 9,
      "feature": "667b964ec4015318aa124c20da0467c3",
      "enchant": "57c27d67d4395ea8b134fe2068ef6818",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "326da486cd9077242a0e25df7eb7cd78",
+      "28a9964d81fedae44bae3ca45710c140",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [
       "2e51e95100125b74a76dafac127bf456"
      ],
@@ -3405,6 +3687,15 @@
      "level": 13,
      "feature": "94c37612c0d959c4b7423ed03f4fc3cd",
      "enchant": "a5a00c0d436a50909609e3eebf95e253",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "326da486cd9077242a0e25df7eb7cd78",
+      "28a9964d81fedae44bae3ca45710c140",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [
       "6c82752b264654f1ae913b7cd2e6f92c"
      ],
@@ -3425,6 +3716,17 @@
      "level": 17,
      "feature": "e1788749242f5356bf8c837cf9f3f9cb",
      "enchant": "e3b8454246d0569da09a6b152db445b9",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "326da486cd9077242a0e25df7eb7cd78",
+      "28a9964d81fedae44bae3ca45710c140",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006",
+      "57b51dd8f352e99409dee709669e164f",
+      "20ba9055c6ae1e44ca270c03feacc53b"
+     ],
      "abilities": [
       "63cdc6d80247589ca1203e2b07470c12",
       "7f1c36387c1b5f19b3050577796a956a"
@@ -3466,7 +3768,6 @@
      "implemented": [
       "holy_sweep_2d6",
       "ally_aura_sacred_3",
-      "melee_miss_sunder_3",
       "angelic_hearth_3"
      ],
      "blocked": []
@@ -3476,7 +3777,6 @@
       "breath_of_life_rescue",
       "holy_sweep_2d6",
       "ally_aura_sacred_4",
-      "melee_miss_sunder_4",
       "angelic_hearth_4"
      ],
      "blocked": []
@@ -3487,7 +3787,6 @@
       "crit_smiting_dispel_25",
       "holy_sweep_2d6",
       "ally_aura_sacred_5",
-      "melee_miss_sunder_5",
       "angelic_hearth_5"
      ],
      "blocked": []
@@ -3577,6 +3876,10 @@
      "level": 1,
      "feature": "b5b3d060c52b5733b19bc8a1b6731fc3",
      "enchant": "c1395995d6b65353a5f17caa6c38eaa1",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3589,6 +3892,11 @@
      "level": 5,
      "feature": "b0d1a3855f485770ba043efd0fb3eb7f",
      "enchant": "52f2282ed0f757d8ac345bea386f4d79",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "785f58ae4af37d041a6924634b0f238f"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3601,6 +3909,12 @@
      "level": 9,
      "feature": "b21c5e4607ab55a68eac8102dd275ef8",
      "enchant": "55a163b84a435a18a0b5a124b4b3f9f4",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "785f58ae4af37d041a6924634b0f238f",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3613,6 +3927,13 @@
      "level": 13,
      "feature": "51711475a5805ea7ad5a285a31df275f",
      "enchant": "d868e7a002b25c37a0e0caf5308e5f8e",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "785f58ae4af37d041a6924634b0f238f",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3625,6 +3946,16 @@
      "level": 17,
      "feature": "01fc14f7f5315b2b8e49adaf17c7b09d",
      "enchant": "cc982520356f59dbb31ae659dc787d68",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "785f58ae4af37d041a6924634b0f238f",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "57b51dd8f352e99409dee709669e164f",
+      "f1c0c50108025d546b2554674ea1c006",
+      "d05753b8df780fc4bb55b318f06af453"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3639,9 +3970,7 @@
    "weapon_branch": "sword",
    "specials": {
     "1": {
-     "implemented": [
-      "soul_neg_1d4"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "2": {
@@ -3654,8 +3983,7 @@
      "implemented": [
       "soul_shield_drain",
       "soul_neg_level_3",
-      "kill_fast_healing_8",
-      "melee_miss_sunder_3"
+      "kill_fast_healing_8"
      ],
      "blocked": []
     },
@@ -3663,8 +3991,7 @@
      "implemented": [
       "soul_shield_drain",
       "soul_neg_level_3",
-      "kill_fast_healing_8",
-      "melee_miss_sunder_4"
+      "kill_fast_healing_8"
      ],
      "blocked": []
     },
@@ -3673,9 +4000,7 @@
       "soul_shield_drain",
       "soul_neg_level_5",
       "soul_steal_shield_4d6",
-      "kill_fast_healing_8",
-      "hit_force_2d6",
-      "melee_miss_sunder_5"
+      "kill_fast_healing_8"
      ],
      "blocked": []
     }
@@ -3764,6 +4089,11 @@
      "level": 1,
      "feature": "9010e19f02995aca9523eb74fa68c9c7",
      "enchant": "95b91962549051e48b0fa9d633ae5d54",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3776,6 +4106,11 @@
      "level": 5,
      "feature": "31ebe6a2aefc58159e3212038cfac04c",
      "enchant": "27921aed0b4858648e804cb340001e83",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3788,6 +4123,13 @@
      "level": 9,
      "feature": "16e8a2840a9d5f63b493733361cba218",
      "enchant": "c8010dbe760b5416b71b551486b16007",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "0ca43051edefcad4b9b2240aa36dc8d4"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3800,6 +4142,14 @@
      "level": 13,
      "feature": "43af7790a667581394ccf5bbf3177059",
      "enchant": "c74c8c959d89526aa038d9b08ce9cf52",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "0ca43051edefcad4b9b2240aa36dc8d4",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [
       "88d1f3dcfa0053529f08452037e3675f"
      ],
@@ -3820,6 +4170,15 @@
      "level": 17,
      "feature": "0379424646705e5c84a4b1133f20e92a",
      "enchant": "80e3af79df985956b2609958b1732b29",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "0ca43051edefcad4b9b2240aa36dc8d4",
+      "f1c0c50108025d546b2554674ea1c006",
+      "57b51dd8f352e99409dee709669e164f"
+     ],
      "abilities": [
       "09db41e0d7ce5bab861c6e6c431961d8"
      ],
@@ -3838,56 +4197,30 @@
    ],
    "specials": {
     "1": {
-     "implemented": [
-      "binding_anchor_slow5",
-      "sweep"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "2": {
-     "implemented": [
-      "binding_anchor_slow5",
-      "sweep",
-      "charge_2d6_force",
-      "aoo_2d6_force"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "3": {
      "implemented": [
-      "binding_anchor_slow5",
-      "binding_shackle_anchor",
-      "binding_first_3d6_force",
-      "sweep",
-      "charge_2d6_force",
-      "aoo_2d6_force",
-      "melee_miss_sunder_3"
+      "binding_shackle_anchor"
      ],
      "blocked": []
     },
     "4": {
      "implemented": [
-      "binding_anchor_slow5",
-      "binding_shackle_anchor",
-      "binding_first_3d6_force",
-      "sweep",
-      "charge_4d6_force",
-      "aoo_4d6_force",
-      "melee_miss_sunder_4"
+      "binding_shackle_anchor"
      ],
      "blocked": []
     },
     "5": {
      "implemented": [
-      "binding_anchor_slow5",
       "binding_shackle_anchor",
-      "binding_first_3d6_force",
       "binding_team_res_2d6",
-      "sweep",
-      "charge_4d6_force",
-      "aoo_4d6_force",
-      "charge_extra_attack",
-      "melee_miss_sunder_5"
+      "charge_extra_attack"
      ],
      "blocked": []
     }
@@ -3911,6 +4244,10 @@
      "level": 1,
      "feature": "47ba8bbb9fa55d32a0defa4745bc97c5",
      "enchant": "04ae67ce4e5450029ba5c030f79ea741",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3923,6 +4260,11 @@
      "level": 5,
      "feature": "20c837b1a8ac5d718c2e452ebd7a16a0",
      "enchant": "e0c0d88fc5535c8e9390e49b6dc731e2",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "5781c3a3255f5be4a9f94c6faf0ac0c3"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3935,6 +4277,13 @@
      "level": 9,
      "feature": "7fc79f2b7f8d535a90367479b44e3eec",
      "enchant": "be799a8ef88f5bf0afcac9a9314c8096",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "5781c3a3255f5be4a9f94c6faf0ac0c3",
+      "57315bc1e1f62a741be0efde688087e9",
+      "47857e1a5a3ec1a46adf6491b1423b4f"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3947,6 +4296,14 @@
      "level": 13,
      "feature": "a5fd64320f0f5820bd184f1c3b45f701",
      "enchant": "839ad7f3f66d5b89b6ce93386705f937",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "5781c3a3255f5be4a9f94c6faf0ac0c3",
+      "57315bc1e1f62a741be0efde688087e9",
+      "47857e1a5a3ec1a46adf6491b1423b4f",
+      "b28d69b00bbd4e1438a3ca951ab8c860"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3959,6 +4316,16 @@
      "level": 17,
      "feature": "63aa71647dca56d192f4551bed8e33df",
      "enchant": "0f7ad39de2ff5a2ead3063a32715dbf9",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "5781c3a3255f5be4a9f94c6faf0ac0c3",
+      "57315bc1e1f62a741be0efde688087e9",
+      "47857e1a5a3ec1a46adf6491b1423b4f",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "57b51dd8f352e99409dee709669e164f",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -3969,41 +4336,29 @@
    ],
    "specials": {
     "1": {
-     "implemented": [
-      "chaos_1d4"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "2": {
-     "implemented": [
-      "chaos_1d4"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "3": {
      "implemented": [
-      "chaos_1d4",
-      "chaos_unbalance",
-      "melee_miss_sunder_3"
+      "chaos_unbalance"
      ],
      "blocked": []
     },
     "4": {
      "implemented": [
-      "chaos_1d4",
-      "chaos_unbalance",
-      "hit_force_2d6",
-      "melee_miss_sunder_4"
+      "chaos_unbalance"
      ],
      "blocked": []
     },
     "5": {
      "implemented": [
-      "chaos_1d4",
       "chaos_unbalance",
-      "chaos_crit_hammer_steal",
-      "hit_force_2d6",
-      "melee_miss_sunder_5"
+      "chaos_crit_hammer_steal"
      ],
      "blocked": []
     }
@@ -4026,6 +4381,10 @@
      "level": 1,
      "feature": "f1fd0f10d0c654ca9911f62e030627bb",
      "enchant": "403548f3317f56c8ac16a4045f61cbc1",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4038,6 +4397,11 @@
      "level": 5,
      "feature": "4726edd931a95377919e30eda5bac130",
      "enchant": "f30a875657845b81a8782aae6598b333",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "629c383ffb407224398bb71d1bd95d14"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4050,6 +4414,12 @@
      "level": 9,
      "feature": "c05deaec6e4458748e4a5ed0a0a82228",
      "enchant": "4b7fb58e39fc5c54aa4be2dc606612e8",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "629c383ffb407224398bb71d1bd95d14",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4062,6 +4432,13 @@
      "level": 13,
      "feature": "5d0d1b3816885695ae3da5bf0a2b2d11",
      "enchant": "933429fef3915f5498dfda8924eea7de",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "629c383ffb407224398bb71d1bd95d14",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4074,6 +4451,15 @@
      "level": 17,
      "feature": "0891ccb7fdeb54a785a56218511cb4ef",
      "enchant": "f1041de163455f89972cd92d344a51fa",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "629c383ffb407224398bb71d1bd95d14",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006",
+      "e252b26686ab66241afdf33f2adaead6",
+      "b28d69b00bbd4e1438a3ca951ab8c860"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4100,8 +4486,7 @@
      "implemented": [
       "arachne_silk_2",
       "arachne_debuff_atk_2",
-      "arachne_web_swift",
-      "melee_miss_sunder_3"
+      "arachne_web_swift"
      ],
      "blocked": []
     },
@@ -4110,8 +4495,7 @@
       "arachne_silk_2",
       "arachne_debuff_atk_2",
       "arachne_web_swift",
-      "arachne_crit_slow_28",
-      "melee_miss_sunder_4"
+      "arachne_crit_slow_28"
      ],
      "blocked": []
     },
@@ -4121,8 +4505,7 @@
       "arachne_debuff_atk_2",
       "arachne_web_swift",
       "arachne_crit_slow_28",
-      "arachne_crit_paralyze",
-      "melee_miss_sunder_5"
+      "arachne_crit_paralyze"
      ],
      "blocked": []
     }
@@ -4146,6 +4529,10 @@
      "level": 1,
      "feature": "72faea1262325af7be8989f7ade974c9",
      "enchant": "388515eb5b52556f91bbce7686fc3bcf",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4158,6 +4545,11 @@
      "level": 5,
      "feature": "58e7d19873be5e74904ee608cddea390",
      "enchant": "2b74b4af5ec65990af18c1e7bd436030",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "ac0108944bfaa7e48aa74f407e3944e3"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4170,6 +4562,12 @@
      "level": 9,
      "feature": "f2e998687237505fb7d74af921898d0b",
      "enchant": "9e722ea4d7585d64b98100d130694e2b",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ac0108944bfaa7e48aa74f407e3944e3",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4182,6 +4580,13 @@
      "level": 13,
      "feature": "877fdae871725069bedb8317a9060422",
      "enchant": "f6a2ce5ac90a5e92960eec3ecfac3e8c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ac0108944bfaa7e48aa74f407e3944e3",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4194,6 +4599,15 @@
      "level": 17,
      "feature": "9ae4185205155c14a107f9d09ec0a96e",
      "enchant": "59b4456abca0515bb7fba69abc4847ff",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ac0108944bfaa7e48aa74f407e3944e3",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "57b51dd8f352e99409dee709669e164f",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4220,8 +4634,7 @@
      "implemented": [
       "whistle_regen_half",
       "whistle_fort_ac_drain",
-      "bleed_2d6",
-      "melee_miss_sunder_3"
+      "bleed_2d6"
      ],
      "blocked": []
     },
@@ -4229,8 +4642,7 @@
      "implemented": [
       "whistle_regen_half",
       "whistle_fort_ac_drain",
-      "bleed_3d6",
-      "melee_miss_sunder_4"
+      "bleed_3d6"
      ],
      "blocked": []
     },
@@ -4239,8 +4651,7 @@
       "whistle_regen_half",
       "whistle_fort_ac_drain",
       "whistle_crit_detonate",
-      "bleed_5d6",
-      "melee_miss_sunder_5"
+      "bleed_5d6"
      ],
      "blocked": []
     }
@@ -4263,6 +4674,11 @@
      "level": 1,
      "feature": "8c7650b74b7e56abb094756eef0d19fd",
      "enchant": "02dd045c837951618d70f28a9cb7eb67",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8",
+      "57b51dd8f352e99409dee709669e164f"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4275,6 +4691,12 @@
      "level": 5,
      "feature": "6cb8db3dfbbd563f9cf76bd949655324",
      "enchant": "5cbf287566075d65b2c4c832cb7283fc",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "57b51dd8f352e99409dee709669e164f",
+      "ac0108944bfaa7e48aa74f407e3944e3"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4287,6 +4709,14 @@
      "level": 9,
      "feature": "8cd626441cc75b5e969f11f96db2c51f",
      "enchant": "2ae0659a55a7513d8ed085a7a8f16ee8",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "57b51dd8f352e99409dee709669e164f",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "ac0108944bfaa7e48aa74f407e3944e3"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4299,6 +4729,15 @@
      "level": 13,
      "feature": "4571a0b617185b6a95445c9ce3e39005",
      "enchant": "e769169fbd585e03b5d8c896c03e288e",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "57b51dd8f352e99409dee709669e164f",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "ac0108944bfaa7e48aa74f407e3944e3",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4311,6 +4750,15 @@
      "level": 17,
      "feature": "2e31b239d2215c3fb0f1ef5dad07763b",
      "enchant": "b70e636b5cf15dd59cf7e96e8b035caf",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "57b51dd8f352e99409dee709669e164f",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "ac0108944bfaa7e48aa74f407e3944e3",
+      "1e428c24d94987c4cb20e38bfbf4e164"
+     ],
      "abilities": [
       "c0dfac228f6c50dd86cec48b94475dd2"
      ],
@@ -4329,56 +4777,38 @@
    ],
    "specials": {
     "1": {
-     "implemented": [
-      "crit_multiplier_plus_one",
-      "sweep"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "2": {
      "implemented": [
-      "cleaver_shatter_6",
-      "crit_multiplier_plus_one",
-      "sweep"
+      "cleaver_shatter_6"
      ],
      "blocked": []
     },
     "3": {
      "implemented": [
       "cleaver_shatter_8",
-      "cleaver_combo",
-      "cleaver_frenzy_2",
-      "crit_multiplier_plus_one",
-      "crit_range_plus_one",
-      "sweep",
-      "melee_miss_sunder_3"
+      "cleaver_frenzy_2"
      ],
      "blocked": []
     },
     "4": {
      "implemented": [
       "cleaver_shatter_8",
-      "cleaver_combo",
       "cleaver_frenzy_2",
-      "crit_multiplier_plus_two",
-      "crit_range_plus_one",
-      "sweep",
-      "melee_miss_sunder_4"
+      "crit_multiplier_plus_one"
      ],
      "blocked": []
     },
     "5": {
      "implemented": [
       "cleaver_shatter_8",
-      "cleaver_combo",
       "cleaver_frenzy_2",
       "active_smiting_2",
       "crit_smiting_phys_2",
-      "crit_multiplier_plus_two",
-      "crit_range_plus_one",
-      "sweep",
       "battle_inspiration",
-      "melee_miss_sunder_5"
+      "crit_multiplier_plus_one"
      ],
      "blocked": []
     }
@@ -4401,6 +4831,10 @@
      "level": 1,
      "feature": "4752d355daf155ccbebd2c6cadabb1b1",
      "enchant": "0f7a467cb0365d6f995aa55cf48700c8",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4413,6 +4847,10 @@
      "level": 5,
      "feature": "066c233744fd5e0fae1f0c64b48920db",
      "enchant": "eceda5b49d2956b3968c3a37a439c334",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4425,6 +4863,11 @@
      "level": 9,
      "feature": "4c5b8d1fc9a45b4e8eb40d7719c25dec",
      "enchant": "6c962856a07754a49ba925a580d6a80d",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [
       "685113f8833f5722a179a5554822eca5"
      ],
@@ -4445,6 +4888,13 @@
      "level": 13,
      "feature": "9c1282335fda59e3881f7db4e657f4d1",
      "enchant": "9dc85bbb012d54ab8cd7537827ef94e5",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "f1c0c50108025d546b2554674ea1c006",
+      "47857e1a5a3ec1a46adf6491b1423b4f",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [
       "e4b5214daef35d94b823a4d510ed0a1c"
      ],
@@ -4465,6 +4915,14 @@
      "level": 17,
      "feature": "4abe75a4bd3354d788d515fb5cae321f",
      "enchant": "83ace5830ae450d3b076261a7b933b8f",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "1e428c24d94987c4cb20e38bfbf4e164",
+      "47857e1a5a3ec1a46adf6491b1423b4f",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860"
+     ],
      "abilities": [
       "44375404e20759d2ae34c30e0761b6e2"
      ],
@@ -4483,44 +4941,30 @@
    ],
    "specials": {
     "1": {
-     "implemented": [
-      "pirate_opening_1d6"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "2": {
-     "implemented": [
-      "pirate_opening_1d6",
-      "pirate_r1_atk_3"
-     ],
+     "implemented": [],
      "blocked": []
     },
     "3": {
      "implemented": [
-      "pirate_opening_1d6",
-      "pirate_r1_atk_3",
-      "pirate_haste_strip_2",
-      "melee_miss_sunder_3"
+      "pirate_haste_strip_2"
      ],
      "blocked": []
     },
     "4": {
      "implemented": [
-      "pirate_opening_1d6",
-      "pirate_r1_atk_3",
-      "pirate_haste_strip_2",
-      "melee_miss_sunder_4"
+      "pirate_haste_strip_2"
      ],
      "blocked": []
     },
     "5": {
      "implemented": [
-      "pirate_opening_1d6",
-      "pirate_r1_atk_3",
       "pirate_haste_strip_2",
       "pirate_r1_extra_atk",
-      "pirate_crit_team_buff",
-      "melee_miss_sunder_5"
+      "pirate_crit_team_buff"
      ],
      "blocked": []
     }
@@ -4543,6 +4987,10 @@
      "level": 1,
      "feature": "0a333667a8b15e71b9c0e1aed951f57d",
      "enchant": "4106e6c1601e5633859377a129f10f31",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4555,6 +5003,11 @@
      "level": 5,
      "feature": "3be1a329ee995ab09ce3fe058040ef47",
      "enchant": "4417b1e9fb6c5b63aca03d4962a5869f",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "421e54078b7719d40915ce0672511d0b"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4567,6 +5020,12 @@
      "level": 9,
      "feature": "e61730cc615c55caa190190814c0c8b3",
      "enchant": "90c6710387ee571f8324dd82abe4fedb",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "c9c2580b9b6c43e992acae157615deb5",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [
       "f4fd1c8064a1583097d182fcd57df184"
      ],
@@ -4587,6 +5046,13 @@
      "level": 13,
      "feature": "0396b7371b345cb88e78523097e37e45",
      "enchant": "e2a8da16531554b39d66232330742405",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "3011dd343b1b41c4b49734b65ca26c5d",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [
       "1d00035efc5e5f2d9c7689039b815711"
      ],
@@ -4607,6 +5073,14 @@
      "level": 17,
      "feature": "f41cb0f4b4da59f6bc7180a0f00d2b99",
      "enchant": "541d4e63c72e5876895b48b50ac4e4b4",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "3011dd343b1b41c4b49734b65ca26c5d",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006",
+      "57b51dd8f352e99409dee709669e164f"
+     ],
      "abilities": [
       "e69fb861e6d25711bdae3f0b4049c7e0"
      ],
@@ -4637,30 +5111,24 @@
     "3": {
      "implemented": [
       "kirin_chill",
-      "kirin_cold_2d6_4d6",
-      "ascendant_element_cold",
-      "melee_miss_sunder_3"
+      "ascendant_element_cold"
      ],
      "blocked": []
     },
     "4": {
      "implemented": [
       "kirin_chill",
-      "kirin_cold_2d6_4d6",
       "ascendant_element_cold",
-      "evasion",
-      "melee_miss_sunder_4"
+      "evasion"
      ],
      "blocked": []
     },
     "5": {
      "implemented": [
       "kirin_chill",
-      "kirin_cold_2d6_6d6",
       "kirin_ice_prison_burst",
       "ascendant_element_cold",
-      "evasion",
-      "melee_miss_sunder_5"
+      "evasion"
      ],
      "blocked": []
     }
@@ -4683,6 +5151,10 @@
      "level": 1,
      "feature": "de9add6a357a5aab9b21fd12880e8c93",
      "enchant": "47c9f05348a0580bbf1a6dda974700e1",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4695,6 +5167,10 @@
      "level": 5,
      "feature": "5f1c2059672058b39af0a56dee15dcf4",
      "enchant": "deb26e8644165ea1b143ee9b8c214dda",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4707,6 +5183,12 @@
      "level": 9,
      "feature": "7c82b1be24dd5ff8b223b7165bb5e04e",
      "enchant": "c954d429b9525d189d4c9a2ef0d586d4",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4719,6 +5201,14 @@
      "level": 13,
      "feature": "603ff56d7c8157b68b1e1c4022f7dc40",
      "enchant": "3d9f8c4f8b6051528707ab6b979c6673",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4731,6 +5221,16 @@
      "level": 17,
      "feature": "79b88967986357359e10806ffbb1546d",
      "enchant": "693b1cd5aff6534e8022576f0349e5c2",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "57b51dd8f352e99409dee709669e164f",
+      "f1c0c50108025d546b2554674ea1c006",
+      "2f60bfcba52e48a479e4a69868e24ebc"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4753,8 +5253,7 @@
     "3": {
      "implemented": [
       "flawless_opening_3",
-      "seeing_gap_touch_1",
-      "melee_miss_sunder_3"
+      "seeing_gap_touch_1"
      ],
      "blocked": []
     },
@@ -4762,8 +5261,7 @@
      "implemented": [
       "flawless_opening_3",
       "seeing_gap_touch_1",
-      "break_defect",
-      "melee_miss_sunder_4"
+      "break_defect"
      ],
      "blocked": []
     },
@@ -4772,9 +5270,7 @@
       "flawless_opening_3",
       "seeing_gap_touch_2",
       "weakness_sense",
-      "crit_range_plus_one",
-      "break_defect",
-      "melee_miss_sunder_5"
+      "break_defect"
      ],
      "blocked": []
     }
@@ -4797,6 +5293,10 @@
      "level": 1,
      "feature": "a9610f26d858538487799d33959417a8",
      "enchant": "7570b888b2145cba90d0b60c6669c39a",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4809,6 +5309,11 @@
      "level": 5,
      "feature": "b28b34fc8494500f9292dcc0a27fa698",
      "enchant": "00e40d951a485b7dbef76fb13678c0eb",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "629c383ffb407224398bb71d1bd95d14"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4821,6 +5326,14 @@
      "level": 9,
      "feature": "e3d4e54b249956f0bdcc2eff0abf4400",
      "enchant": "396241cfdf365b73950058277e8b9d49",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "5781c3a3255f5be4a9f94c6faf0ac0c3",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "629c383ffb407224398bb71d1bd95d14",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [
       "1414dc21c39e5f45a8d079b12690298a"
      ],
@@ -4841,6 +5354,16 @@
      "level": 13,
      "feature": "424f69093db95c80a7745c3fda8e11db",
      "enchant": "9336b49dc6c15220845ce6f76d3798b1",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "5781c3a3255f5be4a9f94c6faf0ac0c3",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "629c383ffb407224398bb71d1bd95d14",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "e252b26686ab66241afdf33f2adaead6",
+      "b28d69b00bbd4e1438a3ca951ab8c860"
+     ],
      "abilities": [
       "58a09782cbc457b8ab2f6a7e1a914b37"
      ],
@@ -4861,6 +5384,18 @@
      "level": 17,
      "feature": "6ea66a317c925d8aaf6d6dc84ec2180c",
      "enchant": "d4a1a3d3d3925e25912a662eed3c97dc",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "5781c3a3255f5be4a9f94c6faf0ac0c3",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "629c383ffb407224398bb71d1bd95d14",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "e252b26686ab66241afdf33f2adaead6",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "57b51dd8f352e99409dee709669e164f",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [
       "df1f54d09b305c4f8b5d7904939eb6c4"
      ],
@@ -4891,8 +5426,7 @@
     "3": {
      "implemented": [
       "assassin_pierce_imm",
-      "dex_damage_scimitar",
-      "melee_miss_sunder_3"
+      "dex_damage_scimitar"
      ],
      "blocked": []
     },
@@ -4900,8 +5434,7 @@
      "implemented": [
       "assassin_pierce_imm",
       "assassin_force_3d6",
-      "dex_damage_scimitar",
-      "melee_miss_sunder_4"
+      "dex_damage_scimitar"
      ],
      "blocked": []
     },
@@ -4910,8 +5443,7 @@
       "assassin_pierce_imm",
       "assassin_force_5d6",
       "assassin_auto_crit_opener",
-      "dex_damage_scimitar",
-      "melee_miss_sunder_5"
+      "dex_damage_scimitar"
      ],
      "blocked": []
     }
@@ -4934,6 +5466,10 @@
      "level": 1,
      "feature": "9b0cd529aee756038cca6c2e91c8affc",
      "enchant": "87e6e2dcbe095f62956d4faa39bba89b",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4946,6 +5482,10 @@
      "level": 5,
      "feature": "9d3d31ec9983596693f59e05b0c5e80e",
      "enchant": "65fec4a58cb658cba9fa76eb95428616",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4958,6 +5498,14 @@
      "level": 9,
      "feature": "bd58171f116053098290a0d0049173bc",
      "enchant": "4a5917731e12519a85f175447701f305",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "0ca43051edefcad4b9b2240aa36dc8d4",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4970,6 +5518,15 @@
      "level": 13,
      "feature": "16cbce3ee62d5982b279194286b4cd13",
      "enchant": "a96e792b786f5f7da3d83210f32c7b7a",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "0ca43051edefcad4b9b2240aa36dc8d4",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -4982,6 +5539,17 @@
      "level": 17,
      "feature": "a4e1e4c3385653ef9baca65099d589d7",
      "enchant": "5021332889ed5762b49edcb9b087df70",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "76c7f6e9f0618a64fa21905687e36133",
+      "0ca43051edefcad4b9b2240aa36dc8d4",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006",
+      "b28d69b00bbd4e1438a3ca951ab8c860",
+      "57b51dd8f352e99409dee709669e164f"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5004,8 +5572,7 @@
     "3": {
      "implemented": [
       "balance_unbalance_1",
-      "balance_dispel_18",
-      "melee_miss_sunder_3"
+      "balance_dispel_18"
      ],
      "blocked": []
     },
@@ -5013,8 +5580,7 @@
      "implemented": [
       "balance_unbalance_1",
       "balance_dispel_18",
-      "balance_crit_dispel_23",
-      "melee_miss_sunder_4"
+      "balance_crit_dispel_23"
      ],
      "blocked": []
     },
@@ -5022,8 +5588,7 @@
      "implemented": [
       "balance_unbalance_1",
       "balance_dispel_18",
-      "balance_crit_steal_28",
-      "melee_miss_sunder_5"
+      "balance_crit_steal_28"
      ],
      "blocked": []
     }
@@ -5112,6 +5677,10 @@
      "level": 1,
      "feature": "b05e4da6858f57bcb95510eeeb90bec7",
      "enchant": "94d3c89a88e553a4a1c7a3c7660ed507",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5124,6 +5693,11 @@
      "level": 5,
      "feature": "433c80d53b6e581e98cb6f913aabdaf3",
      "enchant": "bff23974a8a55fba845374005bad5c2a",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "7bda5277d36ad114f9f9fd21d0dab658"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5136,6 +5710,12 @@
      "level": 9,
      "feature": "5423cefcaccc574faa66a5e909d61f14",
      "enchant": "fe63016f23e7512a82c7862cc86ace3f",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "27e28279803f4ef58fdd3ab76e68c376",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5148,6 +5728,13 @@
      "level": 13,
      "feature": "27265f08b31553d99a5b6048015e6627",
      "enchant": "a2b44d3da792529983c8d27ad54369cd",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "a30a16ee048e4d1fb186c5cf4a0984b0",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5160,6 +5747,15 @@
      "level": 17,
      "feature": "2a97635a9dba5bed812281cfe1bf014c",
      "enchant": "7fe7947b17d35a9b91094497af1b85a4",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "a30a16ee048e4d1fb186c5cf4a0984b0",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "f1c0c50108025d546b2554674ea1c006",
+      "57b51dd8f352e99409dee709669e164f",
+      "20ba9055c6ae1e44ca270c03feacc53b"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5186,8 +5782,7 @@
      "implemented": [
       "nemesis_ally_mark",
       "nemesis_fury_5",
-      "ascendant_element_electricity",
-      "melee_miss_sunder_3"
+      "ascendant_element_electricity"
      ],
      "blocked": []
     },
@@ -5195,8 +5790,7 @@
      "implemented": [
       "nemesis_ally_mark",
       "nemesis_fury_5",
-      "ascendant_element_electricity",
-      "melee_miss_sunder_4"
+      "ascendant_element_electricity"
      ],
      "blocked": []
     },
@@ -5204,8 +5798,7 @@
      "implemented": [
       "nemesis_ally_mark",
       "nemesis_fury_5",
-      "ascendant_element_electricity",
-      "melee_miss_sunder_5"
+      "ascendant_element_electricity"
      ],
      "blocked": []
     }
@@ -5252,6 +5845,10 @@
      "level": 1,
      "feature": "5c3c18b83bf25f13ab961c46d6bbf5e0",
      "enchant": "7834a4bbfc155d589fd78a447ffeb839",
+     "native_enchants": [
+      "eb2faccc4c9487d43b3575d7e77ff3f5",
+      "e5990dc76d2a613409916071c898eee8"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5264,6 +5861,11 @@
      "level": 5,
      "feature": "04b60788bd045941b6c13b50a375f60a",
      "enchant": "6a9738485016561e80a538caffbf0ed6",
+     "native_enchants": [
+      "80bb8a737579e35498177e1e3c75899b",
+      "e5990dc76d2a613409916071c898eee8",
+      "30f90becaaac51f41bf56641966c4121"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5276,6 +5878,12 @@
      "level": 9,
      "feature": "842b3d07d6fc56738baf57452858d32e",
      "enchant": "bdf3147a011952b8b0f680db054c2043",
+     "native_enchants": [
+      "783d7d496da6ac44f9511011fc5f1979",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "1735064e8f614d8ca0a065b5e051dbc1"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5288,6 +5896,13 @@
      "level": 13,
      "feature": "fe36df3f3a71530abe8b4fa6fad65f1b",
      "enchant": "3854a1270ffe59cba7729e919b3a1366",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "9ab28e024ad2448f8c76c9f60b398e6a",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5300,6 +5915,15 @@
      "level": 17,
      "feature": "3b2ba4a01e7554e1b4dafa9f1d387cc0",
      "enchant": "df3033e9017451b9be5293828ff8034a",
+     "native_enchants": [
+      "0326d02d2e24d254a9ef626cc7a3850f",
+      "e5990dc76d2a613409916071c898eee8",
+      "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "9ab28e024ad2448f8c76c9f60b398e6a",
+      "102a9c8c9b7a75e4fb5844e79deaf4c0",
+      "57b51dd8f352e99409dee709669e164f",
+      "20ba9055c6ae1e44ca270c03feacc53b"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5325,8 +5949,7 @@
      "implemented": [
       "flame_mark_3",
       "flame_crit_kill_fireball",
-      "flame_pierce_res_vuln25",
-      "melee_miss_sunder_3"
+      "flame_pierce_res_vuln25"
      ],
      "blocked": []
     },
@@ -5334,9 +5957,7 @@
      "implemented": [
       "flame_mark_3",
       "flame_crit_kill_fireball",
-      "flame_pierce_res_vuln25",
-      "flame_first_hit_4d6",
-      "melee_miss_sunder_4"
+      "flame_pierce_res_vuln25"
      ],
      "blocked": []
     },
@@ -5345,10 +5966,8 @@
       "flame_mark_3",
       "flame_crit_kill_fireball",
       "flame_imm_ignore_vuln25",
-      "flame_first_hit_4d6",
       "flame_ash_storm_1",
-      "ascendant_element_fire",
-      "melee_miss_sunder_5"
+      "ascendant_element_fire"
      ],
      "blocked": []
     }
@@ -5475,6 +6094,9 @@
      "level": 1,
      "feature": "e7b2dcfb491a5b318258749ee4f5f9cb",
      "enchant": "21606ec1be3a5799839a3de14ffb63e1",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5487,6 +6109,9 @@
      "level": 5,
      "feature": "e2bcc77e8eb858a7b67170d9e23395e3",
      "enchant": "6798ad9f9f95574baaca846b113d676c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5499,6 +6124,9 @@
      "level": 9,
      "feature": "7ece5eb64b5857f2a0e94544bc5ced95",
      "enchant": "13736d8374145f4b86323c62cc68f28c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5511,6 +6139,9 @@
      "level": 13,
      "feature": "890631c8dc8a54c68316808e7d87fdf6",
      "enchant": "186e48bf6733537983fa2af562a6f039",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "beb5884731065b65a89067e0e5546117"
      ],
@@ -5531,6 +6162,9 @@
      "level": 17,
      "feature": "dfe14bb4d66a566fa7c8ec85a9554c19",
      "enchant": "29e1d4b4166d5e3f8188f05e9d35dd7f",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "6119bbdffa105ef994a439cea880ee54"
      ],
@@ -5600,6 +6234,9 @@
      "level": 1,
      "feature": "21cbbe9dccd15c4da12068c6c2b2d975",
      "enchant": "c33024521b96557c945747d678c06e9f",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5612,6 +6249,9 @@
      "level": 5,
      "feature": "471041fb102657af907a856421e4ef07",
      "enchant": "ebcf5ab9c7ce5b10b15c0beb280d9a4c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5624,6 +6264,9 @@
      "level": 9,
      "feature": "241b438cae455648a42ce2a62d8c9dbd",
      "enchant": "8a2eb18b1502526989b885947379d985",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5636,6 +6279,9 @@
      "level": 13,
      "feature": "e3de98dc8d8b580582bc2ff2fc1cb7f6",
      "enchant": "ffa077bc68d95e41be61fb84ecfe91ae",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5648,6 +6294,9 @@
      "level": 17,
      "feature": "437d0dd5823f5385bc43069ba9231d19",
      "enchant": "ca3b9605b5f652f3a722d07e1fd6b88d",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5772,6 +6421,9 @@
      "level": 1,
      "feature": "cde130a4fc045003b3b2cd9fc07c27f0",
      "enchant": "88b9dd7e3026580499bc98c1916a3138",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5784,6 +6436,9 @@
      "level": 5,
      "feature": "2c03324f65815caf8b1593850ceb8efb",
      "enchant": "af5a96e14e6b59a3936519fbca6c0fb2",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [],
      "ability_modes": [],
      "spell_guids": [],
@@ -5796,6 +6451,9 @@
      "level": 9,
      "feature": "88204d11c6a25563ba88f63504c3d1df",
      "enchant": "1cb99cdf134f56dfafb59cc55188a254",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "e745e737eb5e50e1a06b5e62f8d0d0ab",
       "a99ab55713a054179e380aa905ec909e"
@@ -5820,6 +6478,9 @@
      "level": 13,
      "feature": "cd4c9edc023454fa935286358be862a0",
      "enchant": "0792def6254d56949ec797a1b5a20261",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "e59a2628b5f25aaf9761afa2e8fd5af5",
       "596c77834185567b9fa73f67663513b2"
@@ -5844,6 +6505,9 @@
      "level": 17,
      "feature": "068483bff9b95b7aa64b05d260cb5401",
      "enchant": "043ea662b71152bc912fad31617b891c",
+     "native_enchants": [
+      "bdba267e951851449af552aa9f9e3992"
+     ],
      "abilities": [
       "0d7f2df07c3259c59647c1609201f106",
       "08079764c81b5151894cd381111bfbb1",
@@ -7931,14 +8595,6 @@
    "crit_bite": false
   },
   {
-   "feature": "535ed86e3630584b9e410f00f3f8d6d9",
-   "weapon": "3a0913fb6e785bc49b58ee204da6a559",
-   "slug": "sword-of-the-wolf",
-   "stage": 2,
-   "kind": "wolf_flank_first",
-   "dice": 2
-  },
-  {
    "feature": "07e346f70ab154c7ba1e0649c42129fb",
    "weapon": "3a0913fb6e785bc49b58ee204da6a559",
    "slug": "sword-of-the-wolf",
@@ -7950,14 +8606,6 @@
    "team_dice": 0,
    "trip": false,
    "crit_bite": false
-  },
-  {
-   "feature": "07e346f70ab154c7ba1e0649c42129fb",
-   "weapon": "3a0913fb6e785bc49b58ee204da6a559",
-   "slug": "sword-of-the-wolf",
-   "stage": 3,
-   "kind": "wolf_flank_first",
-   "dice": 2
   },
   {
    "feature": "07e346f70ab154c7ba1e0649c42129fb",
@@ -7999,14 +8647,6 @@
    "weapon": "3a0913fb6e785bc49b58ee204da6a559",
    "slug": "sword-of-the-wolf",
    "stage": 4,
-   "kind": "wolf_flank_first",
-   "dice": 4
-  },
-  {
-   "feature": "523a7ecd81545d789aae13743bc39a5f",
-   "weapon": "3a0913fb6e785bc49b58ee204da6a559",
-   "slug": "sword-of-the-wolf",
-   "stage": 4,
    "kind": "wolf_flank",
    "bonus_atk": 2,
    "tear_ac": 4,
@@ -8036,14 +8676,6 @@
    "team_dice": 0,
    "trip": false,
    "crit_bite": false
-  },
-  {
-   "feature": "3aa2c1c204af5421adc11e59dfe49ddd",
-   "weapon": "3a0913fb6e785bc49b58ee204da6a559",
-   "slug": "sword-of-the-wolf",
-   "stage": 5,
-   "kind": "wolf_flank_first",
-   "dice": 4
   },
   {
    "feature": "3aa2c1c204af5421adc11e59dfe49ddd",
@@ -8192,16 +8824,6 @@
    "rounds": 2
   },
   {
-   "feature": "667b964ec4015318aa124c20da0467c3",
-   "weapon": "39f6414c886c57c48c249f3746da0055",
-   "slug": "angelic-alliance",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "94c37612c0d959c4b7423ed03f4fc3cd",
    "weapon": "39f6414c886c57c48c249f3746da0055",
    "slug": "angelic-alliance",
@@ -8209,16 +8831,6 @@
    "kind": "breath_of_life_rescue",
    "spell": "d5847cad0b0e54c4d82d6c59a3cda6b0",
    "cl": 18
-  },
-  {
-   "feature": "94c37612c0d959c4b7423ed03f4fc3cd",
-   "weapon": "39f6414c886c57c48c249f3746da0055",
-   "slug": "angelic-alliance",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "e1788749242f5356bf8c837cf9f3f9cb",
@@ -8238,25 +8850,6 @@
    "mult": 2,
    "dispel_cl": 25,
    "dispel_count": 3
-  },
-  {
-   "feature": "e1788749242f5356bf8c837cf9f3f9cb",
-   "weapon": "39f6414c886c57c48c249f3746da0055",
-   "slug": "angelic-alliance",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
-   "feature": "b5b3d060c52b5733b19bc8a1b6731fc3",
-   "weapon": "65df8a5df9015c2cbaa122e92f899eab",
-   "slug": "souldrinker",
-   "stage": 1,
-   "kind": "hit_neg_dice",
-   "dice": 1,
-   "sides": 4
   },
   {
    "feature": "b0d1a3855f485770ba043efd0fb3eb7f",
@@ -8287,16 +8880,6 @@
    "rounds": 5
   },
   {
-   "feature": "b21c5e4607ab55a68eac8102dd275ef8",
-   "weapon": "65df8a5df9015c2cbaa122e92f899eab",
-   "slug": "souldrinker",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "51711475a5805ea7ad5a285a31df275f",
    "weapon": "65df8a5df9015c2cbaa122e92f899eab",
    "slug": "souldrinker",
@@ -8314,16 +8897,6 @@
    "buff": "c602ef36f33f51f9bcd420f0988b75d0",
    "max_ranks": 3,
    "rounds": 5
-  },
-  {
-   "feature": "51711475a5805ea7ad5a285a31df275f",
-   "weapon": "65df8a5df9015c2cbaa122e92f899eab",
-   "slug": "souldrinker",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "01fc14f7f5315b2b8e49adaf17c7b09d",
@@ -8353,43 +8926,6 @@
    "dice": 4
   },
   {
-   "feature": "01fc14f7f5315b2b8e49adaf17c7b09d",
-   "weapon": "65df8a5df9015c2cbaa122e92f899eab",
-   "slug": "souldrinker",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
-   "feature": "9010e19f02995aca9523eb74fa68c9c7",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 1,
-   "kind": "apply_buff_on_hit",
-   "buff": "4ec4d4d5e3e954b089b275f5ae032ea7",
-   "rounds": 2
-  },
-  {
-   "feature": "31ebe6a2aefc58159e3212038cfac04c",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 2,
-   "kind": "apply_buff_on_hit",
-   "buff": "11c265f0f32c539892b01a079ebad940",
-   "rounds": 2
-  },
-  {
-   "feature": "16e8a2840a9d5f63b493733361cba218",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 3,
-   "kind": "apply_buff_on_hit",
-   "buff": "83e4cc489a2b5a8387be9e4a3dde8201",
-   "rounds": 2
-  },
-  {
    "feature": "16e8a2840a9d5f63b493733361cba218",
    "weapon": "8409366de9325d89ab494f7de5ded4c0",
    "slug": "blade-of-binding",
@@ -8397,33 +8933,6 @@
    "kind": "binding_shackle",
    "anchor": "e68d6527396a4383b4600f56fe7aa201",
    "shackle": "b3507305b03350bab3e8798491dd1b1d",
-   "rounds": 2
-  },
-  {
-   "feature": "16e8a2840a9d5f63b493733361cba218",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 3,
-   "kind": "binding_first_force",
-   "dice": 3
-  },
-  {
-   "feature": "16e8a2840a9d5f63b493733361cba218",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
-   "feature": "43af7790a667581394ccf5bbf3177059",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 4,
-   "kind": "apply_buff_on_hit",
-   "buff": "a91080737a7551e783419da0b7d991bc",
    "rounds": 2
   },
   {
@@ -8437,33 +8946,6 @@
    "rounds": 2
   },
   {
-   "feature": "43af7790a667581394ccf5bbf3177059",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 4,
-   "kind": "binding_first_force",
-   "dice": 3
-  },
-  {
-   "feature": "43af7790a667581394ccf5bbf3177059",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
-  },
-  {
-   "feature": "0379424646705e5c84a4b1133f20e92a",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 5,
-   "kind": "apply_buff_on_hit",
-   "buff": "076560166bf7527dbd99908b6539c34b",
-   "rounds": 2
-  },
-  {
    "feature": "0379424646705e5c84a4b1133f20e92a",
    "weapon": "8409366de9325d89ab494f7de5ded4c0",
    "slug": "blade-of-binding",
@@ -8472,14 +8954,6 @@
    "anchor": "e68d6527396a4383b4600f56fe7aa201",
    "shackle": "d15cbbe55a6c5b6290557887b06e5ebe",
    "rounds": 2
-  },
-  {
-   "feature": "0379424646705e5c84a4b1133f20e92a",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 5,
-   "kind": "binding_first_force",
-   "dice": 3
   },
   {
    "feature": "0379424646705e5c84a4b1133f20e92a",
@@ -8498,43 +8972,6 @@
    "kind": "charge_extra_attack"
   },
   {
-   "feature": "0379424646705e5c84a4b1133f20e92a",
-   "weapon": "8409366de9325d89ab494f7de5ded4c0",
-   "slug": "blade-of-binding",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
-   "feature": "47ba8bbb9fa55d32a0defa4745bc97c5",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 1,
-   "kind": "hit_direct_dice",
-   "dice": 1,
-   "sides": 4
-  },
-  {
-   "feature": "20c837b1a8ac5d718c2e452ebd7a16a0",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 2,
-   "kind": "hit_direct_dice",
-   "dice": 1,
-   "sides": 4
-  },
-  {
-   "feature": "7fc79f2b7f8d535a90367479b44e3eec",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 3,
-   "kind": "hit_direct_dice",
-   "dice": 1,
-   "sides": 4
-  },
-  {
    "feature": "7fc79f2b7f8d535a90367479b44e3eec",
    "weapon": "8bf121dad7435190ab0142f54fb1b418",
    "slug": "edge-of-chaos",
@@ -8544,25 +8981,6 @@
    "rounds": 1
   },
   {
-   "feature": "7fc79f2b7f8d535a90367479b44e3eec",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
-   "feature": "a5fd64320f0f5820bd184f1c3b45f701",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 4,
-   "kind": "hit_direct_dice",
-   "dice": 1,
-   "sides": 4
-  },
-  {
    "feature": "a5fd64320f0f5820bd184f1c3b45f701",
    "weapon": "8bf121dad7435190ab0142f54fb1b418",
    "slug": "edge-of-chaos",
@@ -8570,25 +8988,6 @@
    "kind": "chaos_unbalance",
    "buff": "b2982c7687755ff9a337ddc58a8aeec3",
    "rounds": 1
-  },
-  {
-   "feature": "a5fd64320f0f5820bd184f1c3b45f701",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
-  },
-  {
-   "feature": "63aa71647dca56d192f4551bed8e33df",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 5,
-   "kind": "hit_direct_dice",
-   "dice": 1,
-   "sides": 4
   },
   {
    "feature": "63aa71647dca56d192f4551bed8e33df",
@@ -8610,16 +9009,6 @@
    "cl": 20,
    "dc": 30,
    "rounds": 3
-  },
-  {
-   "feature": "63aa71647dca56d192f4551bed8e33df",
-   "weapon": "8bf121dad7435190ab0142f54fb1b418",
-   "slug": "edge-of-chaos",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
   },
   {
    "feature": "f1fd0f10d0c654ca9911f62e030627bb",
@@ -8672,16 +9061,6 @@
    "dc": 26
   },
   {
-   "feature": "c05deaec6e4458748e4a5ed0a0a82228",
-   "weapon": "33e0182edbb058a2849af7bb3cd06aef",
-   "slug": "arachne",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "5d0d1b3816885695ae3da5bf0a2b2d11",
    "weapon": "33e0182edbb058a2849af7bb3cd06aef",
    "slug": "arachne",
@@ -8714,16 +9093,6 @@
    "kind": "arachne_crit_slow_28",
    "slow_buff": "0bc608c3f2b548b44b7146b7530613ac",
    "dc": 28
-  },
-  {
-   "feature": "5d0d1b3816885695ae3da5bf0a2b2d11",
-   "weapon": "33e0182edbb058a2849af7bb3cd06aef",
-   "slug": "arachne",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "0891ccb7fdeb54a785a56218511cb4ef",
@@ -8769,16 +9138,6 @@
    "stag_buff": "df3950af5a783bd4d91ab73eb8fa0fd3"
   },
   {
-   "feature": "0891ccb7fdeb54a785a56218511cb4ef",
-   "weapon": "33e0182edbb058a2849af7bb3cd06aef",
-   "slug": "arachne",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
    "feature": "58e7d19873be5e74904ee608cddea390",
    "weapon": "9e88be5801ce579798fcf99c15d9a598",
    "slug": "sword-of-whistlebone",
@@ -8803,16 +9162,6 @@
    "max_ranks": 2
   },
   {
-   "feature": "f2e998687237505fb7d74af921898d0b",
-   "weapon": "9e88be5801ce579798fcf99c15d9a598",
-   "slug": "sword-of-whistlebone",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "877fdae871725069bedb8317a9060422",
    "weapon": "9e88be5801ce579798fcf99c15d9a598",
    "slug": "sword-of-whistlebone",
@@ -8828,16 +9177,6 @@
    "buff": "4e5ef97dcc4b5b978ebc5f042740fccd",
    "rounds": 4,
    "max_ranks": 2
-  },
-  {
-   "feature": "877fdae871725069bedb8317a9060422",
-   "weapon": "9e88be5801ce579798fcf99c15d9a598",
-   "slug": "sword-of-whistlebone",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "9ae4185205155c14a107f9d09ec0a96e",
@@ -8865,16 +9204,6 @@
    "dice_per_round": 5
   },
   {
-   "feature": "9ae4185205155c14a107f9d09ec0a96e",
-   "weapon": "9e88be5801ce579798fcf99c15d9a598",
-   "slug": "sword-of-whistlebone",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
    "feature": "6cb8db3dfbbd563f9cf76bd949655324",
    "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
    "slug": "malathua-cleaver",
@@ -8899,27 +9228,8 @@
    "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
    "slug": "malathua-cleaver",
    "stage": 3,
-   "kind": "cleaver_combo",
-   "atk": 2,
-   "dice": 2
-  },
-  {
-   "feature": "8cd626441cc75b5e969f11f96db2c51f",
-   "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
-   "slug": "malathua-cleaver",
-   "stage": 3,
    "kind": "per_combat_res_only",
    "per_combat_res": "7d14130621e657079d94e62598650fdb"
-  },
-  {
-   "feature": "8cd626441cc75b5e969f11f96db2c51f",
-   "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
-   "slug": "malathua-cleaver",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
   },
   {
    "feature": "4571a0b617185b6a95445c9ce3e39005",
@@ -8936,27 +9246,8 @@
    "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
    "slug": "malathua-cleaver",
    "stage": 4,
-   "kind": "cleaver_combo",
-   "atk": 2,
-   "dice": 2
-  },
-  {
-   "feature": "4571a0b617185b6a95445c9ce3e39005",
-   "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
-   "slug": "malathua-cleaver",
-   "stage": 4,
    "kind": "per_combat_res_only",
    "per_combat_res": "fdb76164438a5c1ea5a5a61dd74b7635"
-  },
-  {
-   "feature": "4571a0b617185b6a95445c9ce3e39005",
-   "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
-   "slug": "malathua-cleaver",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "2e31b239d2215c3fb0f1ef5dad07763b",
@@ -8967,15 +9258,6 @@
    "buff": "78780fdbc6de5b77ace6d6748a8f570a",
    "max_ranks": 8,
    "rounds": 4
-  },
-  {
-   "feature": "2e31b239d2215c3fb0f1ef5dad07763b",
-   "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
-   "slug": "malathua-cleaver",
-   "stage": 5,
-   "kind": "cleaver_combo",
-   "atk": 2,
-   "dice": 2
   },
   {
    "feature": "2e31b239d2215c3fb0f1ef5dad07763b",
@@ -9003,51 +9285,6 @@
    "mult": 2
   },
   {
-   "feature": "2e31b239d2215c3fb0f1ef5dad07763b",
-   "weapon": "5ec26e0f4fe153dc8814c065defb1ab5",
-   "slug": "malathua-cleaver",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
-   "feature": "4752d355daf155ccbebd2c6cadabb1b1",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 1,
-   "kind": "pirate_opening_1d6"
-  },
-  {
-   "feature": "066c233744fd5e0fae1f0c64b48920db",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 2,
-   "kind": "pirate_opening_1d6"
-  },
-  {
-   "feature": "066c233744fd5e0fae1f0c64b48920db",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 2,
-   "kind": "pirate_r1_atk_3"
-  },
-  {
-   "feature": "4c5b8d1fc9a45b4e8eb40d7719c25dec",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 3,
-   "kind": "pirate_opening_1d6"
-  },
-  {
-   "feature": "4c5b8d1fc9a45b4e8eb40d7719c25dec",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 3,
-   "kind": "pirate_r1_atk_3"
-  },
-  {
    "feature": "4c5b8d1fc9a45b4e8eb40d7719c25dec",
    "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
    "slug": "sword-of-the-pirate-king",
@@ -9055,59 +9292,11 @@
    "kind": "pirate_haste_strip_2"
   },
   {
-   "feature": "4c5b8d1fc9a45b4e8eb40d7719c25dec",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
-   "feature": "9c1282335fda59e3881f7db4e657f4d1",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 4,
-   "kind": "pirate_opening_1d6"
-  },
-  {
-   "feature": "9c1282335fda59e3881f7db4e657f4d1",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 4,
-   "kind": "pirate_r1_atk_3"
-  },
-  {
    "feature": "9c1282335fda59e3881f7db4e657f4d1",
    "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
    "slug": "sword-of-the-pirate-king",
    "stage": 4,
    "kind": "pirate_haste_strip_2"
-  },
-  {
-   "feature": "9c1282335fda59e3881f7db4e657f4d1",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
-  },
-  {
-   "feature": "4abe75a4bd3354d788d515fb5cae321f",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 5,
-   "kind": "pirate_opening_1d6"
-  },
-  {
-   "feature": "4abe75a4bd3354d788d515fb5cae321f",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 5,
-   "kind": "pirate_r1_atk_3"
   },
   {
    "feature": "4abe75a4bd3354d788d515fb5cae321f",
@@ -9134,16 +9323,6 @@
    "radius": 30
   },
   {
-   "feature": "4abe75a4bd3354d788d515fb5cae321f",
-   "weapon": "6fb9c16c5614537eb7c697fd7a46312e",
-   "slug": "sword-of-the-pirate-king",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
    "feature": "3be1a329ee995ab09ce3fe058040ef47",
    "weapon": "5ffcee527b595371adcc42df09b5981b",
    "slug": "silksword-of-the-kirin",
@@ -9162,50 +9341,12 @@
    "rounds": 2
   },
   {
-   "feature": "e61730cc615c55caa190190814c0c8b3",
-   "weapon": "5ffcee527b595371adcc42df09b5981b",
-   "slug": "silksword-of-the-kirin",
-   "stage": 3,
-   "kind": "kirin_cold_strike",
-   "base_dice": 2,
-   "surge_dice": 4
-  },
-  {
-   "feature": "e61730cc615c55caa190190814c0c8b3",
-   "weapon": "5ffcee527b595371adcc42df09b5981b",
-   "slug": "silksword-of-the-kirin",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "0396b7371b345cb88e78523097e37e45",
    "weapon": "5ffcee527b595371adcc42df09b5981b",
    "slug": "silksword-of-the-kirin",
    "stage": 4,
    "kind": "kirin_chill",
    "buff": "a2f9b562a0795cac88e35be34fbbb54a",
-   "rounds": 2
-  },
-  {
-   "feature": "0396b7371b345cb88e78523097e37e45",
-   "weapon": "5ffcee527b595371adcc42df09b5981b",
-   "slug": "silksword-of-the-kirin",
-   "stage": 4,
-   "kind": "kirin_cold_strike",
-   "base_dice": 2,
-   "surge_dice": 4
-  },
-  {
-   "feature": "0396b7371b345cb88e78523097e37e45",
-   "weapon": "5ffcee527b595371adcc42df09b5981b",
-   "slug": "silksword-of-the-kirin",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
    "rounds": 2
   },
   {
@@ -9222,30 +9363,11 @@
    "weapon": "5ffcee527b595371adcc42df09b5981b",
    "slug": "silksword-of-the-kirin",
    "stage": 5,
-   "kind": "kirin_cold_strike",
-   "base_dice": 2,
-   "surge_dice": 6
-  },
-  {
-   "feature": "f41cb0f4b4da59f6bc7180a0f00d2b99",
-   "weapon": "5ffcee527b595371adcc42df09b5981b",
-   "slug": "silksword-of-the-kirin",
-   "stage": 5,
    "kind": "kirin_ice_prison_burst",
    "pen_buff": "ab64eea35fd55bce9f3498e8b7e7968b",
    "cd_buff": "95ef273b7d5b583d9ad9598457d1a1c3",
    "para_buff": "4397f91671007c5488e9787f5c0e6541",
    "dc": 32
-  },
-  {
-   "feature": "f41cb0f4b4da59f6bc7180a0f00d2b99",
-   "weapon": "5ffcee527b595371adcc42df09b5981b",
-   "slug": "silksword-of-the-kirin",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
   },
   {
    "feature": "5f1c2059672058b39af0a56dee15dcf4",
@@ -9279,16 +9401,6 @@
    "rounds": 3
   },
   {
-   "feature": "7c82b1be24dd5ff8b223b7165bb5e04e",
-   "weapon": "ed5257c5600150888e57c55fc98c9a02",
-   "slug": "perfect-silksword",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "603ff56d7c8157b68b1e1c4022f7dc40",
    "weapon": "ed5257c5600150888e57c55fc98c9a02",
    "slug": "perfect-silksword",
@@ -9308,16 +9420,6 @@
    "per_combat_res": "5c29967dcb7654fabc7258a21e9d34db",
    "extend_on_crit": false,
    "rounds": 3
-  },
-  {
-   "feature": "603ff56d7c8157b68b1e1c4022f7dc40",
-   "weapon": "ed5257c5600150888e57c55fc98c9a02",
-   "slug": "perfect-silksword",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "79b88967986357359e10806ffbb1546d",
@@ -9348,31 +9450,11 @@
    "kind": "reroll_damage_take_best"
   },
   {
-   "feature": "79b88967986357359e10806ffbb1546d",
-   "weapon": "ed5257c5600150888e57c55fc98c9a02",
-   "slug": "perfect-silksword",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
-  },
-  {
    "feature": "e3d4e54b249956f0bdcc2eff0abf4400",
    "weapon": "de8b4c90bc205ee7b603e23da1ac6bba",
    "slug": "assassins-blade",
    "stage": 3,
    "kind": "assassin_pierce_imm"
-  },
-  {
-   "feature": "e3d4e54b249956f0bdcc2eff0abf4400",
-   "weapon": "de8b4c90bc205ee7b603e23da1ac6bba",
-   "slug": "assassins-blade",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
   },
   {
    "feature": "424f69093db95c80a7745c3fda8e11db",
@@ -9388,16 +9470,6 @@
    "stage": 4,
    "kind": "sneak_force_bonus",
    "dice": 3
-  },
-  {
-   "feature": "424f69093db95c80a7745c3fda8e11db",
-   "weapon": "de8b4c90bc205ee7b603e23da1ac6bba",
-   "slug": "assassins-blade",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "6ea66a317c925d8aaf6d6dc84ec2180c",
@@ -9420,16 +9492,6 @@
    "slug": "assassins-blade",
    "stage": 5,
    "kind": "assassin_auto_crit_opener"
-  },
-  {
-   "feature": "6ea66a317c925d8aaf6d6dc84ec2180c",
-   "weapon": "de8b4c90bc205ee7b603e23da1ac6bba",
-   "slug": "assassins-blade",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
   },
   {
    "feature": "9d3d31ec9983596693f59e05b0c5e80e",
@@ -9458,16 +9520,6 @@
    "cl": 18,
    "count": 1,
    "only_crit": false
-  },
-  {
-   "feature": "bd58171f116053098290a0d0049173bc",
-   "weapon": "24107428f9d85593b43746ef377a50d2",
-   "slug": "edge-of-balance",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
   },
   {
    "feature": "16cbce3ee62d5982b279194286b4cd13",
@@ -9499,16 +9551,6 @@
    "only_crit": true
   },
   {
-   "feature": "16cbce3ee62d5982b279194286b4cd13",
-   "weapon": "24107428f9d85593b43746ef377a50d2",
-   "slug": "edge-of-balance",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
-  },
-  {
    "feature": "a4e1e4c3385653ef9baca65099d589d7",
    "weapon": "24107428f9d85593b43746ef377a50d2",
    "slug": "edge-of-balance",
@@ -9537,16 +9579,6 @@
    "count": 2,
    "only_crit": true,
    "clone": true
-  },
-  {
-   "feature": "a4e1e4c3385653ef9baca65099d589d7",
-   "weapon": "24107428f9d85593b43746ef377a50d2",
-   "slug": "edge-of-balance",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
   },
   {
    "feature": "b05e4da6858f57bcb95510eeeb90bec7",
@@ -9600,16 +9632,6 @@
    "stun_buff": "4397f91671007c5488e9787f5c0e6541"
   },
   {
-   "feature": "5423cefcaccc574faa66a5e909d61f14",
-   "weapon": "3712f5d43a885ccb81e415a1dc21d157",
-   "slug": "sword-of-nemesis",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "27265f08b31553d99a5b6048015e6627",
    "weapon": "3712f5d43a885ccb81e415a1dc21d157",
    "slug": "sword-of-nemesis",
@@ -9632,16 +9654,6 @@
    "stun_buff": "4397f91671007c5488e9787f5c0e6541"
   },
   {
-   "feature": "27265f08b31553d99a5b6048015e6627",
-   "weapon": "3712f5d43a885ccb81e415a1dc21d157",
-   "slug": "sword-of-nemesis",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
-  },
-  {
    "feature": "2a97635a9dba5bed812281cfe1bf014c",
    "weapon": "3712f5d43a885ccb81e415a1dc21d157",
    "slug": "sword-of-nemesis",
@@ -9662,16 +9674,6 @@
    "retaliate_arc": true,
    "finish_stun": true,
    "stun_buff": "4397f91671007c5488e9787f5c0e6541"
-  },
-  {
-   "feature": "2a97635a9dba5bed812281cfe1bf014c",
-   "weapon": "3712f5d43a885ccb81e415a1dc21d157",
-   "slug": "sword-of-nemesis",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
   },
   {
    "feature": "5c3c18b83bf25f13ab961c46d6bbf5e0",
@@ -9724,16 +9726,6 @@
    "vuln": 1.25
   },
   {
-   "feature": "842b3d07d6fc56738baf57452858d32e",
-   "weapon": "2fab2f3bb089590582f4056fecc8676b",
-   "slug": "dragon-flame-tongue",
-   "stage": 3,
-   "kind": "melee_miss_sunder",
-   "buff": "f3a0efd7998c566ebe2d7982c81fe8c9",
-   "ac_pen": 2,
-   "rounds": 2
-  },
-  {
    "feature": "fe36df3f3a71530abe8b4fa6fad65f1b",
    "weapon": "2fab2f3bb089590582f4056fecc8676b",
    "slug": "dragon-flame-tongue",
@@ -9762,23 +9754,6 @@
    "burn_dice": 2,
    "ignore_imm": false,
    "vuln": 1.25
-  },
-  {
-   "feature": "fe36df3f3a71530abe8b4fa6fad65f1b",
-   "weapon": "2fab2f3bb089590582f4056fecc8676b",
-   "slug": "dragon-flame-tongue",
-   "stage": 4,
-   "kind": "flame_first_hit_4d6"
-  },
-  {
-   "feature": "fe36df3f3a71530abe8b4fa6fad65f1b",
-   "weapon": "2fab2f3bb089590582f4056fecc8676b",
-   "slug": "dragon-flame-tongue",
-   "stage": 4,
-   "kind": "melee_miss_sunder",
-   "buff": "a7a5f96ed8e4535b85fd8533872fbeb5",
-   "ac_pen": 3,
-   "rounds": 2
   },
   {
    "feature": "3b2ba4a01e7554e1b4dafa9f1d387cc0",
@@ -9815,13 +9790,6 @@
    "weapon": "2fab2f3bb089590582f4056fecc8676b",
    "slug": "dragon-flame-tongue",
    "stage": 5,
-   "kind": "flame_first_hit_4d6"
-  },
-  {
-   "feature": "3b2ba4a01e7554e1b4dafa9f1d387cc0",
-   "weapon": "2fab2f3bb089590582f4056fecc8676b",
-   "slug": "dragon-flame-tongue",
-   "stage": 5,
    "kind": "ash_dragon_storm",
    "abil": "24547a3eca4f500d98540a56f6dc4871",
    "per_combat_res": "aa5a16de80f85959b41f0b50571cd032",
@@ -9829,16 +9797,6 @@
    "blind_buff": "187f88d96a0ef464280706b63635f2af",
    "cl": 20,
    "dc": 32
-  },
-  {
-   "feature": "3b2ba4a01e7554e1b4dafa9f1d387cc0",
-   "weapon": "2fab2f3bb089590582f4056fecc8676b",
-   "slug": "dragon-flame-tongue",
-   "stage": 5,
-   "kind": "melee_miss_sunder",
-   "buff": "8199e56de4085ec8b6464827a4bf9678",
-   "ac_pen": 4,
-   "rounds": 2
   },
   {
    "feature": "60c7dc0a5a7d51838cbc82a927533f40",

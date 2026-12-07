@@ -184,6 +184,17 @@ def descriptor_cl(descriptor_bits, value):
     )
 
 
+def save_type_dc(save_type, value):
+    # native QuarterstaffOfStrongwilledFeature shape: IncreaseCastersSavingThrowTypeDC
+    return comp(
+        "IncreaseCastersSavingThrowTypeDC",
+        BonusDC=int(value),
+        Type=save_type,
+        m_Flags=0,
+        m_Overrides=[],
+    )
+
+
 def caster_level_for_ability(spell_name, bonus):
     """+N caster level for one concrete spell blueprint (native Spell Specialization shape).
 

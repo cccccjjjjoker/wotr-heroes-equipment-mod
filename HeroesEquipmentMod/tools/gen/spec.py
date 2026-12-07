@@ -488,22 +488,144 @@ FLAVOR.update({
 
 
 # ---------------------------------------------------------------------------
-# 0.1.14c combat-log balance & utility pass:
-# 1) All 17 dynasty melee weapons: +2..+6 enhancement floor, untyped AB (+1/+3/+4/+6
-#    from II..V), insight Str/Dex (+2/+3/+4 from III..V), miss-sunder (-2/-3/-4 AC)
-# 2) All 15 dynasty staffs (III..V): 10-round 30ft team aura "Arcane Overcharge"
-#    (1/rest shared pool across all staffs) with post-expiry delayed backlash
-#    for every ally who benefited (T3: Exhausted + 2 temp neg levels; T4: Fatigued; T5: none)
-# 3) Angelic Alliance (I..V): 1/rest "Guarded Hearth" 30ft ally aura (+4/+5/+6/+8/+10
-#    Competence AB & Resistance all saves, 10 min, no Wisdom dependency)
+# 0.1.15 dynasty weapons overhaul (17 melee + 15 staffs):
+# 1) Native enchantment layer split (Enhancement, ColdIron/Adamantine separated,
+#    alignments, Keen/Lethal/CritMult/Speed/Quickblade/Vorpal/Holy/Burst/Bane)
+# 2) Melee multiplier pass: flat crit-scaling AdditionalDamage, Reach +5 ft on
+#    selected longblades, Lethal/CritMult/Speed/Quickblade/Vorpal, drop noisy
+#    micro-dice; miss-sunder (-2/-3/-4 AC) focused on longsword sunder core
+# 3) Staff pass: native +5 enhancement, saving-throw-type DC (Will/Fort/Ref)
+#    for control & elemental staffs, concise spell-name-only card descriptions
 # ---------------------------------------------------------------------------
 _MELEE_AB_FLOOR = (0, 1, 3, 4, 6)
-_MELEE_PHYS_INSIGHT = (0, 0, 2, 3, 4)
+_LONGSWORD_MISS_SUNDER = {"sword-of-the-griffin", "iron-feather", "sword-of-the-wolf"}
+
+_MELEE_0115 = {
+    # ---- Longsword group (7) ----
+    "sword-of-the-griffin": {
+        "pierce": (["ColdIron"], ["ColdIron", "Good"], ["ColdIron", "Adamantine", "Good"], ["ColdIron", "Adamantine", "Good"], ["ColdIron", "Adamantine", "Good"]),
+        "ench": ([], [], ["Holy"], ["Holy", "Speed"], ["Holy", "BaneOutsiderEvil", "Speed", "CritMult"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "reach": (0, 0, 5, 5, 5),
+        "drop_special": {"aoo_2d6"},
+    },
+    "iron-feather": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"]),
+        "ench": ([], [], ["Keen"], ["Keen", "Speed"], ["Keen", "Speed", "CritMult"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "drop_special": {"crit_multiplier_plus_one"},
+    },
+    "sword-of-the-wolf": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"]),
+        "ench": ([], [], ["Keen"], ["Keen", "Lethal"], ["Keen", "Lethal", "Speed", "BaneLiving"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "drop_special": {"wolf_flank_first_2d6", "wolf_flank_first_4d6"},
+    },
+    "edge-of-chaos": {
+        "pierce": (["ColdIron"], ["ColdIron", "Chaos"], ["ColdIron", "Chaos"], ["ColdIron", "Chaos"], ["ColdIron", "Chaos"]),
+        "ench": ([], [], ["Anarchic", "GhostTouch"], ["Anarchic", "GhostTouch", "Lethal"], ["Anarchic", "GhostTouch", "Lethal", "CritMult", "Speed"]),
+        "add_dmg": (0, 3, 5, 7, 10),
+        "drop_special": {"chaos_1d4", "hit_force_2d6"},
+    },
+    "arachne": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"]),
+        "ench": ([], ["Cruel"], ["Cruel", "Keen"], ["Cruel", "Keen", "Speed"], ["Cruel", "Keen", "Speed", "Heartseeker", "Lethal"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+    },
+    "sword-of-whistlebone": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"]),
+        "ench": ([], ["Bleed"], ["Bleed", "Keen"], ["Bleed", "Keen", "Lethal"], ["Bleed", "Keen", "Lethal", "CritMult", "Speed"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+    },
+    "dragon-flame-tongue": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"]),
+        "ench": ([], ["Flaming"], ["ElderFlaming"], ["ElderFlamingBurst", "Keen"], ["ElderFlamingBurst", "Keen", "CritMult", "BaneOutsiderEvil"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "drop_special": {"flame_first_hit_4d6"},
+    },
+    # ---- Estoc (1) ----
+    "angelic-alliance": {
+        "pierce": (["ColdIron", "Good"], ["ColdIron", "Good"], ["ColdIron", "Adamantine", "Good"], ["ColdIron", "Adamantine", "Good"], ["ColdIron", "Adamantine", "Good"]),
+        "ench": ([], [], ["Holy", "Keen"], ["Holy", "Keen", "Speed"], ["Holy", "Keen", "Speed", "CritMult", "BaneOutsiderEvil"]),
+        "add_dmg": (0, 3, 5, 7, 10),
+        "reach": (0, 0, 5, 5, 5),
+    },
+    # ---- Scimitar group (9) ----
+    "souldrinker": {
+        "pierce": (["ColdIron"], ["ColdIron", "Evil"], ["ColdIron", "Evil"], ["ColdIron", "Evil"], ["ColdIron", "Evil"]),
+        "ench": ([], [], ["Keen"], ["Keen", "Lethal"], ["Keen", "Lethal", "CritMult", "Speed", "Unholy"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "drop_special": {"soul_neg_1d4", "hit_force_2d6"},
+    },
+    "blade-of-binding": {
+        "pierce": (["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine", "Law"], ["ColdIron", "Adamantine", "Law"], ["ColdIron", "Adamantine", "Law"]),
+        "ench": ([], [], ["Axiomatic"], ["Axiomatic", "Speed"], ["Axiomatic", "Speed", "CritMult"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "reach": (0, 0, 5, 5, 5),
+        "drop_special": {"sweep", "binding_anchor_slow5", "charge_2d6_force", "charge_4d6_force", "aoo_2d6_force", "aoo_4d6_force", "binding_first_3d6_force"},
+    },
+    "malathua-cleaver": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"]),
+        "ench": (["CritMult"], ["CritMult", "Bleed"], ["CritMult", "Lethal", "Bleed"], ["CritMult", "Lethal", "Bleed", "Speed"], ["CritMult", "Lethal", "Bleed", "Quickblade"]),
+        "add_dmg": (0, 3, 5, 8, 10),
+        "drop_special": {"crit_multiplier_plus_one", "crit_multiplier_plus_two", "crit_range_plus_one", "sweep", "cleaver_combo"},
+        "add_special_by_tier": ((), (), (), ("crit_multiplier_plus_one",), ("crit_multiplier_plus_one",)),
+    },
+    "sword-of-the-pirate-king": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"]),
+        "ench": ([], [], ["Speed"], ["Speed", "GhostTouch", "Keen"], ["Quickblade", "GhostTouch", "Keen", "Lethal"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "drop_special": {"pirate_opening_1d6", "pirate_r1_atk_3"},
+    },
+    "silksword-of-the-kirin": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"]),
+        "ench": ([], ["Frost"], ["ElderFrost", "Keen"], ["ElderIcyBurst", "Keen", "Speed"], ["ElderIcyBurst", "Keen", "Speed", "CritMult"]),
+        "add_dmg": (2, 4, 6, 8, 10),
+        "drop_special": {"kirin_cold_2d6_4d6", "kirin_cold_2d6_6d6"},
+    },
+    "perfect-silksword": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"], ["ColdIron", "Adamantine"]),
+        "ench": ([], [], ["Keen"], ["Keen", "Lethal", "Speed"], ["Keen", "Lethal", "CritMult", "Speed", "Vorpal"]),
+        "add_dmg": (2, 4, 6, 8, 10),
+        "drop_special": {"crit_range_plus_one"},
+        "drop_feats": {"ImprovedCritical"},
+    },
+    "assassins-blade": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron", "Chaos", "Law"], ["ColdIron", "Chaos", "Law"], ["ColdIron", "Chaos", "Law"]),
+        "ench": ([], ["Cruel"], ["Cruel", "Keen"], ["Cruel", "Keen", "Heartseeker", "Lethal"], ["Cruel", "Keen", "Heartseeker", "Lethal", "CritMult", "Speed"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+    },
+    "edge-of-balance": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron", "Adamantine", "Law"], ["ColdIron", "Adamantine", "Law"], ["ColdIron", "Adamantine", "Law"]),
+        "ench": ([], [], ["Axiomatic", "Keen"], ["Axiomatic", "Keen", "Speed"], ["Axiomatic", "Keen", "Speed", "Lethal", "CritMult"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+        "reach": (0, 0, 5, 5, 5),
+    },
+    "sword-of-nemesis": {
+        "pierce": (["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"], ["ColdIron"]),
+        "ench": ([], ["Shock"], ["ElderShock", "Keen"], ["ElderShockingBurst", "Keen", "Speed"], ["ElderShockingBurst", "Keen", "Speed", "CritMult", "BaneOutsiderEvil"]),
+        "add_dmg": (0, 2, 4, 6, 8),
+    },
+}
+
+_STAFF_SAVE_DC_0115 = {
+    "soulreaver-staff": (None, None, {"Will": 1}, {"Will": 1}, {"Will": 2}),
+    "nameless-staff": (None, None, {"Will": 1}, {"Will": 1}, {"Will": 2}),
+    "batu-totem": (None, None, {"Fortitude": 1}, {"Fortitude": 1}, {"Fortitude": 2}),
+    "staff-of-the-tides": (None, None, {"Reflex": 1}, {"Reflex": 1}, {"Reflex": 2}),
+    "will-of-urgash": (None, None, {"Reflex": 1}, {"Reflex": 1}, {"Reflex": 2}),
+    "thunder-staff": (None, None, None, {"Reflex": 1}, {"Reflex": 2}),
+}
 
 for _it in ITEMS:
     if _it.get("static") or not _it.get("tiers"):
         continue
+    _slug = _it["slug"]
     if _it.get("kind") == "melee":
+        _cfg = _MELEE_0115.get(_slug) or {}
+        _drop_sp = _cfg.get("drop_special") or set()
+        _drop_ft = _cfg.get("drop_feats") or set()
+        _add_sp_seq = _cfg.get("add_special_by_tier")
         for _idx, _t in enumerate(_it["tiers"]):
             _stage = _idx + 1
             _t["enh"] = max(_t.get("enh") or 0, _stage + 1)
@@ -511,27 +633,37 @@ for _it in ITEMS:
             if _ab > 0:
                 _st = _t.setdefault("st", {})
                 _st["AdditionalAttackBonus"] = max(_st.get("AdditionalAttackBonus", 0), _ab)
-            _phys = _MELEE_PHYS_INSIGHT[_idx]
-            if _phys > 0:
-                _std = _t.setdefault("st_d", {})
-                for _stat_name in ("Strength", "Dexterity"):
-                    _prev_v, _prev_d = _std.get(_stat_name, (0, "Insight"))
-                    if _prev_d == "Insight":
-                        _std[_stat_name] = (max(_prev_v, _phys), "Insight")
-                    elif _prev_v == 0:
-                        _std[_stat_name] = (_phys, "Insight")
-            if _stage >= 3:
+            if "pierce" in _cfg:
+                _t["pierce"] = list(_cfg["pierce"][_idx])
+            if "ench" in _cfg:
+                _t["ench"] = list(_cfg["ench"][_idx])
+            if "add_dmg" in _cfg and _cfg["add_dmg"][_idx] > 0:
+                _st = _t.setdefault("st", {})
+                _st["AdditionalDamage"] = max(_st.get("AdditionalDamage", 0), _cfg["add_dmg"][_idx])
+            if "reach" in _cfg and _cfg["reach"][_idx] > 0:
+                _t["reach"] = _cfg["reach"][_idx]
+            if _drop_sp and _t.get("special"):
+                _t["special"] = [s for s in _t["special"] if s not in _drop_sp]
+            if _drop_ft and _t.get("feats"):
+                _t["feats"] = [f for f in _t["feats"] if f not in _drop_ft]
+            if _add_sp_seq and _add_sp_seq[_idx]:
+                _sp = _t.setdefault("special", [])
+                for _tag in _add_sp_seq[_idx]:
+                    if _tag not in _sp:
+                        _sp.append(_tag)
+            if _slug in _LONGSWORD_MISS_SUNDER and _stage >= 3:
                 _sp = _t.setdefault("special", [])
                 _tag = "melee_miss_sunder_%d" % _stage
                 if _tag not in _sp:
                     _sp.append(_tag)
-        if _it["slug"] == "angelic-alliance":
+        if _slug == "angelic-alliance":
             for _idx, _t in enumerate(_it["tiers"]):
                 _sp = _t.setdefault("special", [])
                 _htag = "angelic_hearth_%d" % (_idx + 1)
                 if _htag not in _sp:
                     _sp.append(_htag)
     elif _it.get("kind") == "staff":
+        _sdc_seq = _STAFF_SAVE_DC_0115.get(_slug)
         for _idx, _t in enumerate(_it["tiers"]):
             _stage = _idx + 1
             if _stage >= 3:
@@ -539,6 +671,13 @@ for _it in ITEMS:
                 _otag = "staff_overcharge_%d" % _stage
                 if _otag not in _sp:
                     _sp.append(_otag)
+            if _sdc_seq and _sdc_seq[_idx]:
+                _t["save_dc"] = dict(_sdc_seq[_idx])
+
+TIER_SPECIAL_TAGS = {
+    it["slug"]: {i + 1: list(t.get("special") or []) for i, t in enumerate(it.get("tiers") or [])}
+    for it in ITEMS
+}
 
 
 def validate():

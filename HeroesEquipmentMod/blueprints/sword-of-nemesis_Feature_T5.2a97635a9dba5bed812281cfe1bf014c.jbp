@@ -15,10 +15,19 @@
     "name": "$AddStatBonus$3105f460-dd46-53d5-8633-898a7c1398fc"
    },
    {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$8e2d639d-21b2-5f1b-926a-a81cefbdd2b1"
+   },
+   {
     "$type": "ed134c3349f647269ca648a850a41ebf, AscendantElement",
     "Element": "Electricity",
     "m_Flags": 0,
-    "name": "$AscendantElement$57594f6b-8529-5959-a38e-896d8cf1cb13"
+    "name": "$AscendantElement$8c5423fc-b94c-5187-b13e-6b5c0ce309df"
    }
   ],
   "Comment": "",

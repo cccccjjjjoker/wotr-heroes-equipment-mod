@@ -24,12 +24,21 @@
     "name": "$AddStatBonus$ceb660df-5a96-52ac-9f32-31a239a5e082"
    },
    {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$3d8d9a7c-3214-5ba6-9d10-b97969e08304"
+   },
+   {
     "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
     "m_Flags": 0,
     "m_CheckedFact": "!bp_90e54424d682d104ab36436bd527af09",
     "m_Feature": "!bp_90e54424d682d104ab36436bd527af09",
     "Not": true,
-    "name": "$AddFeatureIfHasFact$e5d11606-b889-5550-9f1a-98d23330059b"
+    "name": "$AddFeatureIfHasFact$f5cfce3d-65d5-50b5-adf6-43470484097b"
    },
    {
     "$type": "61c3c6437aa50674b9fdac581a5900c9, WeaponTypeDamageStatReplacement",
@@ -38,7 +47,7 @@
     "OnlyOneHanded": false,
     "TwoHandedBonus": true,
     "m_Flags": 0,
-    "name": "$WeaponTypeDamageStatReplacement$5f229770-ed61-5b9d-93aa-3ec85f8bfa66"
+    "name": "$WeaponTypeDamageStatReplacement$bee2e616-7418-5480-9e8b-72aa229130b7"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -51,7 +60,7 @@
     "m_Facts": [
      "!bp_df1f54d09b305c4f8b5d7904939eb6c4"
     ],
-    "name": "$AddFacts$c82ae21a-8a10-5c8b-839a-fcfeef21cbc7"
+    "name": "$AddFacts$08e7f3ed-5246-5edc-a11d-a57e8a0d1422"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -60,7 +69,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_be5c7371d5d75333936b271610623a7c",
-    "name": "$AddAbilityResources$404cb04e-084d-5a66-b912-20dd61e9b722"
+    "name": "$AddAbilityResources$cb4c680f-0e24-5416-ac97-683a5eebe494"
    }
   ],
   "Comment": "",

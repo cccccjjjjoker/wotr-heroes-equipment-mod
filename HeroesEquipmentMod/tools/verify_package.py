@@ -52,7 +52,7 @@ if info['Version'] in {'0.1.13e', '0.1.13g'}:
     with open(os.path.join(ROOT, 'tools', 'staff-preview-lengths.json'), encoding='utf-8') as fh:
         expected = {name: {'length': length} for name, length in json.load(fh).items()}
     check('trial targets only the 15 custom staff models', lengths == expected and len(lengths) == 15)
-elif info['Version'] in {'0.1.13j', '0.1.13k', '0.1.13l', '0.1.13m'} or info['Version'].startswith('0.1.14'):
+elif info['Version'] in {'0.1.13j', '0.1.13k', '0.1.13l', '0.1.13m'} or info['Version'].startswith(('0.1.14', '0.1.15', '0.1.16')):
     check('carries the 0.1.13i dragonbone staff length adjustment',
           lengths == {'DragonboneStaff': {'length': 2.28}}, str(lengths))
 else:

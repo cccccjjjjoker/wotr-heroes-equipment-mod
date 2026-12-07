@@ -8,43 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 5,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$63eb413b-88ad-58b5-928e-482e4897554a"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "m_Flags": 0,
-    "name": "$WeaponMaterial$182da583-94a5-4c12-9837-d81e2d2859a0",
-    "PrototypeLink": {
-     "guid": "",
-     "name": ""
-    },
-    "m_Overrides": [],
-    "Material": "Adamantite"
-   },
-   {
-    "$type": "afc2c445e2bcf4646b1002728c5f1cd7, WeaponCriticalEdgeIncrease",
-    "m_Flags": 0,
-    "name": "$WeaponCriticalEdgeIncrease$7b9ff2fb-26d6-438e-bb56-ce32ba91c212",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": []
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_603ff56d7c8157b68b1e1c4022f7dc40",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$aa0e4d6c-a1a4-502e-b3d0-124c0570d89c"
+    "name": "$AddUnitFeatureEquipment$26226750-c404-5ca2-bff5-46a3edd3e0ce"
    }
   ],
   "Comment": "",

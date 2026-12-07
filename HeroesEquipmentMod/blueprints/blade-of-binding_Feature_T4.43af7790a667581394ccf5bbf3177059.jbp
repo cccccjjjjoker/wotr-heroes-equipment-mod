@@ -15,293 +15,22 @@
     "name": "$AddStatBonus$298b4e19-2979-5e09-af81-0a0db9195c07"
    },
    {
-    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$ad305e81-43ae-5278-823a-9a6fb60463a6",
-    "WaitForAttackResolve": false,
-    "OnlyHit": true,
-    "OnMiss": false,
-    "OnlyOnFullAttack": false,
-    "OnlyOnFirstAttack": false,
-    "OnlyOnFirstHit": false,
-    "CriticalHit": false,
-    "OnlyNatural20": false,
-    "OnAttackOfOpportunity": false,
-    "NotCriticalHit": false,
-    "OnlySneakAttack": false,
-    "NotSneakAttack": false,
-    "CheckWeaponBlueprint": true,
-    "m_WeaponBlueprint": "!bp_8409366de9325d89ab494f7de5ded4c0",
-    "CheckWeaponCategory": false,
-    "Category": "UnarmedStrike",
-    "CheckWeaponGroup": false,
-    "Group": "None",
-    "CheckWeaponRangeType": false,
-    "RangeType": "Melee",
-    "ReduceHPToZero": false,
-    "DamageMoreTargetMaxHP": false,
-    "CheckDistance": false,
-    "AllNaturalAndUnarmed": false,
-    "DuelistWeapon": false,
-    "NotExtraAttack": false,
-    "OnCharge": false,
-    "ActionsOnInitiator": false,
-    "Action": {
-     "Actions": [
-      {
-       "$type": "2dcc60a5b076f0047b982e9d4c04b226, ContextActionOnRandomTargetsAround",
-       "name": "$ContextActionOnRandomTargetsAround$30cea4b0-13ef-5ddf-b58b-2b315dbbb2d0",
-       "OnEnemies": true,
-       "NumberOfTargets": 2,
-       "Radius": {
-        "m_Value": 10.0
-       },
-       "Actions": {
-        "Actions": [
-         {
-          "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-          "name": "$ContextActionDealDamage$c0b2803d-e385-5435-bd9a-68bfe4d10555",
-          "m_Type": "Damage",
-          "DamageType": {
-           "Type": "Physical",
-           "Common": {
-            "Reality": 0,
-            "Alignment": 0,
-            "Precision": false
-           },
-           "Physical": {
-            "Material": 0,
-            "Form": "Slashing",
-            "Enhancement": 0,
-            "EnhancementTotal": 0
-           },
-           "Energy": "Fire"
-          },
-          "Drain": false,
-          "AbilityType": "Unknown",
-          "EnergyDrainType": "Temporary",
-          "Duration": {},
-          "ReadPreRolledFromSharedValue": false,
-          "PreRolledSharedValue": "Damage",
-          "Value": {
-           "DiceType": "D6",
-           "DiceCountValue": {
-            "Property": "None",
-            "PropertyName": "Value1",
-            "Value": 1,
-            "ValueRank": "Default",
-            "ValueShared": "Damage",
-            "ValueType": "Simple",
-            "m_AbilityParameter": "Level",
-            "m_CustomProperty": null
-           },
-           "BonusValue": {
-            "Property": "None",
-            "PropertyName": "Value1",
-            "Value": 0,
-            "ValueRank": "Default",
-            "ValueShared": "Damage",
-            "ValueType": "Simple",
-            "m_AbilityParameter": "Level",
-            "m_CustomProperty": null
-           }
-          },
-          "Half": false,
-          "DisableSneakDamage": false,
-          "AlreadyHalved": false,
-          "IsAoE": false,
-          "HalfIfSaved": false,
-          "IgnoreCritical": true,
-          "IgnoreUnitModifiers": false
-         }
-        ]
-       }
-      }
-     ]
-    }
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6b4ef6e0-73bb-5399-936b-ab71e7823448"
    },
    {
-    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$4014a237-5ea4-597e-b22a-cd9cbc0e689f",
-    "WaitForAttackResolve": false,
-    "OnlyHit": true,
-    "OnMiss": false,
-    "OnlyOnFullAttack": false,
-    "OnlyOnFirstAttack": false,
-    "OnlyOnFirstHit": false,
-    "CriticalHit": false,
-    "OnlyNatural20": false,
-    "OnAttackOfOpportunity": false,
-    "NotCriticalHit": false,
-    "OnlySneakAttack": false,
-    "NotSneakAttack": false,
-    "CheckWeaponBlueprint": true,
-    "m_WeaponBlueprint": "!bp_8409366de9325d89ab494f7de5ded4c0",
-    "CheckWeaponCategory": false,
-    "Category": "UnarmedStrike",
-    "CheckWeaponGroup": false,
-    "Group": "None",
-    "CheckWeaponRangeType": false,
-    "RangeType": "Melee",
-    "ReduceHPToZero": false,
-    "DamageMoreTargetMaxHP": false,
-    "CheckDistance": false,
-    "AllNaturalAndUnarmed": false,
-    "DuelistWeapon": false,
-    "NotExtraAttack": false,
-    "OnCharge": true,
-    "ActionsOnInitiator": false,
-    "Action": {
-     "Actions": [
-      {
-       "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-       "name": "$ContextActionDealDamage$a0722ae4-1c44-556f-8787-07ef81e3086b",
-       "m_Type": "Damage",
-       "DamageType": {
-        "Type": "Force",
-        "Common": {
-         "Reality": 0,
-         "Alignment": 0,
-         "Precision": false
-        },
-        "Physical": {
-         "Material": 0,
-         "Form": "Slashing",
-         "Enhancement": 0,
-         "EnhancementTotal": 0
-        },
-        "Energy": "Fire"
-       },
-       "Drain": false,
-       "AbilityType": "Unknown",
-       "EnergyDrainType": "Temporary",
-       "Duration": {},
-       "ReadPreRolledFromSharedValue": false,
-       "PreRolledSharedValue": "Damage",
-       "Value": {
-        "DiceType": "D6",
-        "DiceCountValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 4,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        },
-        "BonusValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 0,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        }
-       },
-       "Half": false,
-       "DisableSneakDamage": false,
-       "AlreadyHalved": false,
-       "IsAoE": false,
-       "HalfIfSaved": false,
-       "IgnoreCritical": true,
-       "IgnoreUnitModifiers": false
-      }
-     ]
-    }
-   },
-   {
-    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$37f6f056-1d52-5496-b49e-d24d931cc504",
-    "WaitForAttackResolve": false,
-    "OnlyHit": true,
-    "OnMiss": false,
-    "OnlyOnFullAttack": false,
-    "OnlyOnFirstAttack": false,
-    "OnlyOnFirstHit": false,
-    "CriticalHit": false,
-    "OnlyNatural20": false,
-    "OnAttackOfOpportunity": true,
-    "NotCriticalHit": false,
-    "OnlySneakAttack": false,
-    "NotSneakAttack": false,
-    "CheckWeaponBlueprint": true,
-    "m_WeaponBlueprint": "!bp_8409366de9325d89ab494f7de5ded4c0",
-    "CheckWeaponCategory": false,
-    "Category": "UnarmedStrike",
-    "CheckWeaponGroup": false,
-    "Group": "None",
-    "CheckWeaponRangeType": false,
-    "RangeType": "Melee",
-    "ReduceHPToZero": false,
-    "DamageMoreTargetMaxHP": false,
-    "CheckDistance": false,
-    "AllNaturalAndUnarmed": false,
-    "DuelistWeapon": false,
-    "NotExtraAttack": false,
-    "OnCharge": false,
-    "ActionsOnInitiator": false,
-    "Action": {
-     "Actions": [
-      {
-       "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-       "name": "$ContextActionDealDamage$dab138f1-72f6-5be6-8d1a-9919cd4ad57a",
-       "m_Type": "Damage",
-       "DamageType": {
-        "Type": "Force",
-        "Common": {
-         "Reality": 0,
-         "Alignment": 0,
-         "Precision": false
-        },
-        "Physical": {
-         "Material": 0,
-         "Form": "Slashing",
-         "Enhancement": 0,
-         "EnhancementTotal": 0
-        },
-        "Energy": "Fire"
-       },
-       "Drain": false,
-       "AbilityType": "Unknown",
-       "EnergyDrainType": "Temporary",
-       "Duration": {},
-       "ReadPreRolledFromSharedValue": false,
-       "PreRolledSharedValue": "Damage",
-       "Value": {
-        "DiceType": "D6",
-        "DiceCountValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 4,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        },
-        "BonusValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 0,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        }
-       },
-       "Half": false,
-       "DisableSneakDamage": false,
-       "AlreadyHalved": false,
-       "IsAoE": false,
-       "HalfIfSaved": false,
-       "IgnoreCritical": true,
-       "IgnoreUnitModifiers": false
-      }
-     ]
-    }
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Reach",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$daacb799-b7e2-5756-a9ef-6078fd783e9f"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -314,7 +43,7 @@
     "m_Facts": [
      "!bp_88d1f3dcfa0053529f08452037e3675f"
     ],
-    "name": "$AddFacts$ee6c6a33-f014-5b39-a86e-2257874b3371"
+    "name": "$AddFacts$24ce029a-429a-5b34-b9c3-c470a8859fc4"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -323,7 +52,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_8ab8294d0c0752cba6cde2b263e9d760",
-    "name": "$AddAbilityResources$d584a842-cb45-5e7f-9d4c-179071eea760"
+    "name": "$AddAbilityResources$16a011eb-24b8-5ca3-8136-637d270d59ea"
    }
   ],
   "Comment": "",

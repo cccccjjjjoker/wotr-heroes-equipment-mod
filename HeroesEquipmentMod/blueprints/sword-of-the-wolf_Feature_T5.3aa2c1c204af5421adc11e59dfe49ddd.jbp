@@ -16,12 +16,21 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$729eb81f-9697-55fc-a941-12845b4fa52a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Insight",
     "ScaleByBasicAttackBonus": false,
     "Stat": "Initiative",
     "Value": 6,
     "m_Flags": 0,
-    "name": "$AddStatBonus$729eb81f-9697-55fc-a941-12845b4fa52a"
+    "name": "$AddStatBonus$820c494b-6cff-5e4b-aa0f-667b407a8a53"
    },
    {
     "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
@@ -29,7 +38,7 @@
     "m_CheckedFact": "!bp_2479395977cfeeb46b482bc3385f4647",
     "m_Feature": "!bp_2479395977cfeeb46b482bc3385f4647",
     "Not": true,
-    "name": "$AddFeatureIfHasFact$0ec8121a-a765-545d-9eac-8c3e696199f7"
+    "name": "$AddFeatureIfHasFact$68b3dc32-75ea-5a32-995e-fb11b2c4c3e7"
    },
    {
     "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
@@ -37,7 +46,7 @@
     "m_CheckedFact": "!bp_422dab7309e1ad343935f33a4d6e9f11",
     "m_Feature": "!bp_422dab7309e1ad343935f33a4d6e9f11",
     "Not": true,
-    "name": "$AddFeatureIfHasFact$68b3dc32-75ea-5a32-995e-fb11b2c4c3e7"
+    "name": "$AddFeatureIfHasFact$a2382eaf-f2b7-5a84-b80b-9cdfe24823c3"
    }
   ],
   "Comment": "",

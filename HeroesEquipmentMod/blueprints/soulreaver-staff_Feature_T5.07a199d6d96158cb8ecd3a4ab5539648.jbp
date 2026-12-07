@@ -78,6 +78,14 @@
     "name": "$IncreaseSpellSchoolCasterLevel$666c34e3-a0d3-5fb2-9f1a-a5470b005914"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 2,
+    "Type": "Will",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$6f72bcaf-368f-5880-8795-ee317cc36503"
+   },
+   {
     "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
     "BonusDC": 2,
     "Descriptor": {
@@ -86,7 +94,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorDC$59621497-9683-5911-8eb0-63a9f5e867c9"
+    "name": "$IncreaseSpellDescriptorDC$e315f207-8843-5153-b11c-f2844c7c23fb"
    },
    {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
@@ -103,11 +111,11 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$405bcd60-5d17-5aa9-be2a-712668cfd7d7"
+    "name": "$SpellPenetrationBonus$a3c04aa9-5357-58cd-9834-d8991d1a3ccc"
    },
    {
     "$type": "0a53ee09075a237408f1347648c1e91a, AddFeatureOnApply",
-    "name": "$AddFeatureOnApply$b8727c08-1eeb-5501-a0a7-dbee2ab00b39",
+    "name": "$AddFeatureOnApply$acf47d3b-401e-55d1-ab17-f4b690637db8",
     "m_Feature": "!bp_c96d5f43e4785a4d962df629c9b43fa5"
    },
    {
@@ -121,7 +129,7 @@
     "m_Facts": [
      "!bp_906a4bb1fdb350d99d525cb8d9f1862b"
     ],
-    "name": "$AddFacts$d9d21b0f-b1fb-5742-86bc-101b7450947a"
+    "name": "$AddFacts$f151b69c-42cf-5dc0-a661-c81f4b7cf31d"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -134,7 +142,7 @@
     "m_Facts": [
      "!bp_ece0a2b71a6b5a469876da53b2dbe379"
     ],
-    "name": "$AddFacts$f151b69c-42cf-5dc0-a661-c81f4b7cf31d"
+    "name": "$AddFacts$78cfd3d4-ef8d-5358-b3ef-02cd18d2427b"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -143,7 +151,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
-    "name": "$AddAbilityResources$65e0e861-27b3-59e2-8f9a-d67009c753fa"
+    "name": "$AddAbilityResources$b78a0b00-24b5-5ae7-99d0-35f822d2a69e"
    }
   ],
   "Comment": "",

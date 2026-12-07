@@ -93,7 +93,87 @@ ENCHANT_ALIASES = {
     "Law": "LawfulAligned",
     "Lawful": "LawfulAligned",
     "Evil": "EvilAligned",
+    "Lethal": "ElderToothEnchantmentLethal",
+    "CritMult": "ImprovedCriticalMultiplerEnchantment",
+    "Quickblade": "QuickbladeEnchant",
 }
+
+# Verified native BlueprintWeaponEnchantment GUIDs for split-layer dynasty weapons.
+# Pinned by exact GUID so colliding names (e.g. Speed.jbp) always resolve to the real blueprint.
+NATIVE_WEAPON_ENCHANT_GUIDS = {
+    "Enhancement1": "d42fc23b92c640846ac137dc26e000d4",
+    "Enhancement2": "eb2faccc4c9487d43b3575d7e77ff3f5",
+    "Enhancement3": "80bb8a737579e35498177e1e3c75899b",
+    "Enhancement4": "783d7d496da6ac44f9511011fc5f1979",
+    "Enhancement5": "bdba267e951851449af552aa9f9e3992",
+    "Enhancement6": "0326d02d2e24d254a9ef626cc7a3850f",
+    "ColdIron": "e5990dc76d2a613409916071c898eee8",
+    "Adamantine": "ab39e7d59dd12f4429ffef5dca88dc7b",
+    "Good": "326da486cd9077242a0e25df7eb7cd78",
+    "Evil": "785f58ae4af37d041a6924634b0f238f",
+    "Law": "76c7f6e9f0618a64fa21905687e36133",
+    "Lawful": "76c7f6e9f0618a64fa21905687e36133",
+    "Chaos": "5781c3a3255f5be4a9f94c6faf0ac0c3",
+    "Chaotic": "5781c3a3255f5be4a9f94c6faf0ac0c3",
+    "Keen": "102a9c8c9b7a75e4fb5844e79deaf4c0",
+    "Lethal": "b28d69b00bbd4e1438a3ca951ab8c860",
+    "CritMult": "57b51dd8f352e99409dee709669e164f",
+    "Speed": "f1c0c50108025d546b2554674ea1c006",
+    "Quickblade": "1e428c24d94987c4cb20e38bfbf4e164",
+    "Vorpal": "2f60bfcba52e48a479e4a69868e24ebc",
+    "Holy": "28a9964d81fedae44bae3ca45710c140",
+    "Unholy": "d05753b8df780fc4bb55b318f06af453",
+    "Anarchic": "57315bc1e1f62a741be0efde688087e9",
+    "Axiomatic": "0ca43051edefcad4b9b2240aa36dc8d4",
+    "GhostTouch": "47857e1a5a3ec1a46adf6491b1423b4f",
+    "Cruel": "629c383ffb407224398bb71d1bd95d14",
+    "Heartseeker": "e252b26686ab66241afdf33f2adaead6",
+    "Bleed": "ac0108944bfaa7e48aa74f407e3944e3",
+    "BaneOutsiderEvil": "20ba9055c6ae1e44ca270c03feacc53b",
+    "BaneLiving": "e1d6f5e3cd3855b43a0cb42f6c747e1c",
+    "Flaming": "30f90becaaac51f41bf56641966c4121",
+    "Frost": "421e54078b7719d40915ce0672511d0b",
+    "Shock": "7bda5277d36ad114f9f9fd21d0dab658",
+    "FlameBurst": "3f032a3cd54e57649a0cdad0434bf221",
+    "FlamingBurst": "3f032a3cd54e57649a0cdad0434bf221",
+    "ShockingBurst": "914d7ee77fb09d846924ca08bccee0ff",
+    "IcyBurst": "564a6924b246d254c920a7c44bf2a58b",
+    "ElderFlaming": "1735064e8f614d8ca0a065b5e051dbc1",
+    "ElderShock": "27e28279803f4ef58fdd3ab76e68c376",
+    "ElderFrost": "c9c2580b9b6c43e992acae157615deb5",
+    "ElderFlamingBurst": "9ab28e024ad2448f8c76c9f60b398e6a",
+    "ElderShockingBurst": "a30a16ee048e4d1fb186c5cf4a0984b0",
+    "ElderIcyBurst": "3011dd343b1b41c4b49734b65ca26c5d",
+}
+
+
+def is_split_native(it):
+    """True for the 32 tiered dynasty weapons whose standard enchants are split into native entries."""
+    return (not it.get("static")) and bool(it.get("tiers")) and it.get("kind") in ("melee", "staff")
+
+
+def resolve_tier_native_enchants(it, tier):
+    """Ordered, deduplicated native BlueprintWeaponEnchantment GUIDs for one dynasty weapon tier."""
+    if not is_split_native(it):
+        return []
+    names = []
+    enh = tier.get("enh") or 0
+    if enh:
+        names.append("Enhancement%d" % enh)
+    for p_name in tier.get("pierce", []):
+        names.append(p_name)
+    for ench_name in tier.get("ench", []):
+        names.append(ench_name)
+    out = []
+    seen = set()
+    for name in names:
+        guid = NATIVE_WEAPON_ENCHANT_GUIDS.get(name)
+        if not guid:
+            guid = load_native(name)["AssetId"]
+        if guid not in seen:
+            seen.add(guid)
+            out.append(guid)
+    return out
 
 
 def load_native(name):
@@ -393,13 +473,18 @@ def build_enchant(it, stage, tier, feature_guid):
     bp = json.loads(json.dumps(tpl_bp))
     bp["AssetId"] = guid_for(it["slug"], "enchant%d" % stage)
     bp["Data"]["name"] = "%s_Enchant_T%d" % (it["slug"], stage)
-    comps = [dsl.enhance_bonus(enh)] if enh else []
-    for p_name in tier.get("pierce", []):
-        native = load_native(p_name)
-        comps.extend(json.loads(json.dumps(native["Data"].get("Components", []))))
-    for ench_name in tier.get("ench", []):
-        native = load_native(ench_name)
-        comps.extend(json.loads(json.dumps(native["Data"].get("Components", []))))
+    if is_split_native(it):
+        # 0.1.15: Enhancement + pierce + standard weapon enchants are attached as separate native
+        # BlueprintWeaponEnchantments (manifest native_enchants); never duplicate them here.
+        comps = []
+    else:
+        comps = [dsl.enhance_bonus(enh)] if enh else []
+        for p_name in tier.get("pierce", []):
+            native = load_native(p_name)
+            comps.extend(json.loads(json.dumps(native["Data"].get("Components", []))))
+        for ench_name in tier.get("ench", []):
+            native = load_native(ench_name)
+            comps.extend(json.loads(json.dumps(native["Data"].get("Components", []))))
     for element, rolls, dice in tier.get("energy", []):
         comps.append(dsl.energy_dice(element, rolls, dice))
     comps.extend(specials.enchant_comps(tier))
@@ -492,6 +577,12 @@ def uid_comps(it, tier, stage=1):
             out.append(dsl.school_dc(school, val_spec))
     for school, value in tier.get("scl", {}).items():
         out.append(dsl.school_cl(school, value))
+
+    for save_type, value in (tier.get("save_dc") or {}).items():
+        out.append(dsl.save_type_dc(save_type, value))
+
+    if tier.get("reach"):
+        out.append(dsl.stat("Reach", int(tier["reach"]), "Enhancement"))
 
     ddc_list = list(tier.get("ddc", {}).items())
     for idx, (bits, val_spec) in enumerate(ddc_list):
@@ -1336,8 +1427,14 @@ def build_item(it, base_enchant_guid=None):
     bp["Data"]["m_Weight"] = bp["Data"].get("m_Weight", 0)
     enchs = ["!bp_" + base_enchant_guid] if base_enchant_guid else []
     tier0 = it.get("static") or (it["tiers"][0] if it.get("tiers") else {})
+    for ng in resolve_tier_native_enchants(it, tier0):
+        ref_str = "!bp_" + ng
+        if ref_str not in enchs:
+            enchs.append(ref_str)
     for ve in tier0.get("van_ench", []):
-        enchs.append("!bp_" + load_native(ve)["AssetId"])
+        ref_str = "!bp_" + load_native(ve)["AssetId"]
+        if ref_str not in enchs:
+            enchs.append(ref_str)
     bp["Data"]["m_Enchantments"] = enchs
     if not bp["Data"].get("m_Icon"):
         # 母本是没图标的白板件（例如穿甲剑只有 StandardEstoc 可当外壳）时借一件同类的图标，
@@ -1520,7 +1617,9 @@ def main():
                 write_bp(ench)
                 entry["tiers"].append(dict(stage=stage, level=spec.TIER_LEVELS[stage - 1],
                                            feature=feature["AssetId"],
-                                           enchant=ench["AssetId"], abilities=abilities,
+                                           enchant=ench["AssetId"],
+                                           native_enchants=resolve_tier_native_enchants(it, tier),
+                                           abilities=abilities,
                                            ability_modes=modes, spell_guids=spells,
                                            pool=tier.get("pool"), resource=res_guid,
                                            ability_resources=per_res))

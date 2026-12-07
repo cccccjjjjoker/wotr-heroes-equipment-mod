@@ -16,10 +16,10 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Luck",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveFortitude",
-    "Value": 2,
+    "Stat": "AdditionalDamage",
+    "Value": 5,
     "m_Flags": 0,
     "name": "$AddStatBonus$d947487c-aa73-5ab1-863a-567aa37f0c36"
    },
@@ -27,7 +27,7 @@
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Luck",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveReflex",
+    "Stat": "SaveFortitude",
     "Value": 2,
     "m_Flags": 0,
     "name": "$AddStatBonus$c738a9e4-c4b4-5062-82d5-2d580c10b61b"
@@ -36,10 +36,19 @@
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Luck",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveWill",
+    "Stat": "SaveReflex",
     "Value": 2,
     "m_Flags": 0,
     "name": "$AddStatBonus$6efa3cc9-6fd4-5bf6-a03c-76e35e7e917d"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$bdee49e6-2c76-5dce-9b66-1787de03344f"
    }
   ],
   "Comment": "",

@@ -43,12 +43,21 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$cb8b925b-6d96-5651-a9d6-d79b9b2e2a34"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Dodge",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 2,
     "m_Flags": 0,
-    "name": "$AddStatBonus$cb8b925b-6d96-5651-a9d6-d79b9b2e2a34"
+    "name": "$AddStatBonus$3c290f9f-0555-510f-9888-485e42d22d36"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -57,7 +66,7 @@
     "Stat": "SaveFortitude",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$3c290f9f-0555-510f-9888-485e42d22d36"
+    "name": "$AddStatBonus$ca2e61de-1222-5fa6-800a-03239056d219"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -66,7 +75,7 @@
     "Stat": "SaveReflex",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$ca2e61de-1222-5fa6-800a-03239056d219"
+    "name": "$AddStatBonus$5bdd7cbf-c6f0-55d6-b627-95884fd8326d"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -75,7 +84,7 @@
     "Stat": "SaveWill",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$5bdd7cbf-c6f0-55d6-b627-95884fd8326d"
+    "name": "$AddStatBonus$12fb923a-f725-5c51-a73b-1b8be167604e"
    },
    {
     "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
@@ -98,7 +107,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistancePhysical$c02d139a-9c5a-5d84-98bf-afb12d6031b2"
+    "name": "$AddDamageResistancePhysical$10be45b7-0f32-5e86-a3cc-3027142eca1a"
    },
    {
     "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
@@ -113,7 +122,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddFortification$27fffb1b-b218-5047-b276-db4c3e47e4b4"
+    "name": "$AddFortification$3616fb33-8668-5e19-b5f7-adfc2537d279"
    }
   ],
   "Comment": "",

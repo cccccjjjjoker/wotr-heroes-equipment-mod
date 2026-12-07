@@ -8,128 +8,16 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 6,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$e77f4d32-38bb-56a1-a623-d81000a5528a"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "m_Flags": 0,
-    "name": "$WeaponMaterial$182da583-94a5-4c12-9837-d81e2d2859a0",
-    "PrototypeLink": {
-     "guid": "",
-     "name": ""
-    },
-    "m_Overrides": [],
-    "Material": "Adamantite"
-   },
-   {
-    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "m_Flags": 0,
-    "name": "$AddInitiatorAttackWithWeaponTrigger$68fcacc1-f262-466e-a20d-63e32aff65c5",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "TriggerBeforeAttack": false,
-    "OnlyHit": true,
-    "OnMiss": false,
-    "OnlyOnFullAttack": false,
-    "OnlyOnFirstAttack": false,
-    "OnlyOnFirstHit": false,
-    "CriticalHit": false,
-    "OnlyNatural20": false,
-    "OnAttackOfOpportunity": false,
-    "NotCriticalHit": false,
-    "OnlySneakAttack": false,
-    "NotSneakAttack": false,
-    "CheckWeaponBlueprint": false,
-    "m_WeaponBlueprint": null,
-    "m_WeaponType": null,
-    "CheckWeaponCategory": false,
-    "Category": "UnarmedStrike",
-    "CheckWeaponGroup": false,
-    "Group": "None",
-    "CheckWeaponRangeType": false,
-    "RangeType": "Melee",
-    "CheckPhysicalDamageForm": false,
-    "DamageForm": 0,
-    "ReduceHPToZero": false,
-    "DamageMoreTargetMaxHP": false,
-    "CheckDistance": false,
-    "DistanceLessEqual": {
-     "m_Value": 0.0
-    },
-    "AllNaturalAndUnarmed": false,
-    "DuelistWeapon": false,
-    "NotExtraAttack": false,
-    "OnCharge": false,
-    "IgnoreAutoHit": false,
-    "ActionsOnInitiator": false,
-    "Action": {
-     "Actions": [
-      {
-       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
-       "name": "$ContextActionApplyBuff$af68bb18-6ec3-4fd1-abb4-bf7f656e781f",
-       "m_Buff": "!bp_dc9ed761b7721c64e98fab507e2a7755",
-       "Permanent": true,
-       "UseDurationSeconds": false,
-       "DurationValue": {
-        "Rate": "Rounds",
-        "DiceType": "Zero",
-        "DiceCountValue": {
-         "ValueType": "Simple",
-         "Value": 1,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "Property": "None",
-         "m_CustomProperty": null,
-         "m_AbilityParameter": "Level",
-         "PropertyName": "Value1"
-        },
-        "BonusValue": {
-         "ValueType": "Simple",
-         "Value": 0,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "Property": "None",
-         "m_CustomProperty": null,
-         "m_AbilityParameter": "Level",
-         "PropertyName": "Value1"
-        },
-        "m_IsExtendable": true
-       },
-       "DurationSeconds": 0.0,
-       "IsFromSpell": false,
-       "IsNotDispelable": false,
-       "ToCaster": false,
-       "AsChild": true,
-       "SameDuration": false,
-       "NotLinkToAreaEffect": false,
-       "IgnoreParentContext": false
-      }
-     ]
-    }
-   },
-   {
     "$type": "55a6dad31a2ba79488f7695531b5662b, WeaponCriticalMultiplierIncrease",
-    "AdditionalMultiplier": 2,
+    "AdditionalMultiplier": 1,
     "m_Flags": 0,
-    "name": "$WeaponCriticalMultiplierIncrease$d649f659-763c-53e2-984d-38e2a2e6cae4"
+    "name": "$WeaponCriticalMultiplierIncrease$b554efe4-306d-596d-bb1d-297cb857b44a"
    },
    {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_2e31b239d2215c3fb0f1ef5dad07763b",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$d905658d-ebac-5166-b2da-6ca755b4070e"
+    "name": "$AddUnitFeatureEquipment$0d4e7424-4f3e-567a-95e0-82fc206d7cb4"
    }
   ],
   "Comment": "",

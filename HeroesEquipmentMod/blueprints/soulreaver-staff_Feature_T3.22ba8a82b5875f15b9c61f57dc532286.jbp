@@ -78,6 +78,14 @@
     "name": "$IncreaseSpellSchoolCasterLevel$3ac839b8-7284-526c-985b-be149b0f7bb6"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 1,
+    "Type": "Will",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$a7535337-60c6-5d09-b78b-4df8d0ef0c8a"
+   },
+   {
     "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
     "BonusDC": 1,
     "Descriptor": {
@@ -86,7 +94,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorDC$559f5e21-f9fe-5068-998e-6d0c40bcea89"
+    "name": "$IncreaseSpellDescriptorDC$14ec3c40-1abb-5495-b38e-71914c1956c4"
    },
    {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
@@ -103,7 +111,7 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$cdd9086d-c510-5b4f-8d01-3c3917209e71"
+    "name": "$SpellPenetrationBonus$81b9cf49-4d95-5bcd-be9a-9cd7ac44f2f5"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -116,7 +124,7 @@
     "m_Facts": [
      "!bp_312e2e8f3ac35f8295a8049249ec2f03"
     ],
-    "name": "$AddFacts$fec5308d-7e02-5ed4-a5b8-a95ddf11c69a"
+    "name": "$AddFacts$c6b181fe-7920-54b6-bf86-cb7c7238a68a"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -125,7 +133,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
-    "name": "$AddAbilityResources$b8b7515e-7202-50be-a442-406a612f74e9"
+    "name": "$AddAbilityResources$8358b141-b4f0-56c9-b4c0-9b32d9d1211e"
    }
   ],
   "Comment": "",

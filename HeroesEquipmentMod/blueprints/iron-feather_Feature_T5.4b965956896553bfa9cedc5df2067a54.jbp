@@ -43,12 +43,21 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d48452b1-ede5-5d2d-a908-667fdab6f2fa"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Dodge",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 2,
     "m_Flags": 0,
-    "name": "$AddStatBonus$d48452b1-ede5-5d2d-a908-667fdab6f2fa"
+    "name": "$AddStatBonus$32be86c7-e3e6-5b0b-a5da-30a3f7f7fc71"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -57,7 +66,7 @@
     "Stat": "SaveFortitude",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$32be86c7-e3e6-5b0b-a5da-30a3f7f7fc71"
+    "name": "$AddStatBonus$b6ccfa66-95b9-5eb6-98a2-df420fe2b7c9"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -66,7 +75,7 @@
     "Stat": "SaveReflex",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$b6ccfa66-95b9-5eb6-98a2-df420fe2b7c9"
+    "name": "$AddStatBonus$562e935e-85ca-5186-b63b-1641f4f5238a"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -75,7 +84,7 @@
     "Stat": "SaveWill",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$562e935e-85ca-5186-b63b-1641f4f5238a"
+    "name": "$AddStatBonus$11cec09c-27ec-5bed-a1b0-f51b1a7897b9"
    },
    {
     "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
@@ -98,7 +107,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistancePhysical$b0f6bb2c-facc-5360-8c2c-fa83c53c6fd8"
+    "name": "$AddDamageResistancePhysical$319b8355-ffc7-5f67-bf34-b681c6ad7147"
    },
    {
     "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
@@ -113,17 +122,17 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddFortification$3395b864-df9d-58dd-b83d-49b40e075cdd"
+    "name": "$AddFortification$12f10928-0ad9-5302-9362-b12868aab7c9"
    },
    {
     "$type": "17ca5efa4aa3492bb1c13d862cdab05c, AddImmunityToCriticalHits",
     "m_Flags": 0,
-    "name": "$AddImmunityToCriticalHits$8415ca9e-9e99-52dc-9e77-dcbf499140eb"
+    "name": "$AddImmunityToCriticalHits$b004e7d6-5f97-5cbc-9ea9-0f61d4933a05"
    },
    {
     "$type": "63670bcdecce4b118b97964fcf09ef83, AddImmunityToPrecisionDamage",
     "m_Flags": 0,
-    "name": "$AddImmunityToPrecisionDamage$57977679-feb8-51ff-b7fc-67c8f34d93fa"
+    "name": "$AddImmunityToPrecisionDamage$a2d11e23-589a-58ee-becd-e731407c8558"
    }
   ],
   "Comment": "",

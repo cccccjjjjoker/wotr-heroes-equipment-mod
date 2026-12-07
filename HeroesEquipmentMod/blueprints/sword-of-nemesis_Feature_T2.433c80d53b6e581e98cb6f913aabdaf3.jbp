@@ -13,6 +13,15 @@
     "Value": 1,
     "m_Flags": 0,
     "name": "$AddStatBonus$c3aa99d3-3be3-58a4-b57c-b469b28e9dc7"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0ce25781-1dbb-5a9c-85c5-4c96a331d069"
    }
   ],
   "Comment": "",

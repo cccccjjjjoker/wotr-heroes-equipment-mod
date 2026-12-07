@@ -41,6 +41,7 @@ INIT = g("Initiative", "先攻")
 CMD = g("CMD", "CMD")
 
 SAVE_STATS = {"SaveFortitude": "强韧", "SaveReflex": "反射", "SaveWill": "意志"}
+SAVE_TYPE_CN = {"Fortitude": "强韧", "Reflex": "反射", "Will": "意志"}
 
 # 属性名取本体用词（智力，而不是旧表里的"智能"）
 STAT_TAGS = {
@@ -595,9 +596,9 @@ def special_line(tag, it, stage=1):
         "melee_miss_sunder_3": "近战未命中仍降目标 AC -2（2 轮）",
         "melee_miss_sunder_4": "近战未命中仍降目标 AC -3（2 轮）",
         "melee_miss_sunder_5": "近战未命中仍降目标 AC -4（2 轮）",
-        "staff_overcharge_3": "「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +3、全 DC +3、CL +2、法穿 +20、六维 +4；结束后受惠者 10 分钟力竭与 2 临时负向等级",
-        "staff_overcharge_4": "「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +4、全 DC +4、CL +3、法穿 +25、六维 +4；结束后受惠者 5 分钟疲劳",
-        "staff_overcharge_5": "「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +5、全 DC +5、CL +4、法穿 +30、六维 +6（无反噬）",
+        "staff_overcharge_3": "每天 1 次「亚山秘能过载」（全王朝法杖共用）",
+        "staff_overcharge_4": "每天 1 次「亚山秘能过载」（全王朝法杖共用）",
+        "staff_overcharge_5": "每天 1 次「亚山秘能过载」（全王朝法杖共用）",
         "angelic_hearth_1": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +4 表现、全豁免 +4 抗力",
         "angelic_hearth_2": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +5 表现、全豁免 +5 抗力",
         "angelic_hearth_3": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +6 表现、全豁免 +6 抗力",
@@ -644,10 +645,13 @@ def resonance_card_desc(name, path_cn, uses):
     return (body + "\n\n" + footer) if body else footer
 
 
-def ability_line(name, uses, cl, dc, opts=None):
+def ability_line(name, uses, cl, dc, opts=None, brief=False):
     opts = dict(opts or {})
-    act_cn = {"Swift": "迅捷", "Free": FREE}.get(opts.get("action"), "")
     freq = ("每战 %d 次" % uses) if opts.get("per_combat") else ("每天 %d 次" % uses)
+    disp = opts.get("name_cn") or name_cn(name)
+    if brief:
+        return "%s「%s」" % (freq, disp)
+    act_cn = {"Swift": "迅捷", "Free": FREE}.get(opts.get("action"), "")
     if name == "LichSummonAbilityTier9":
         return "%s「召唤掠劫亡龙」（1 分钟）" % freq
     cl_s = ("动态" + ("%+d" % opts["cl_bonus"] if opts.get("cl_bonus") else "")) if cl == "dyn" else str(cl)
@@ -656,7 +660,7 @@ def ability_line(name, uses, cl, dc, opts=None):
         meta.append("动态%s" % DC)
     elif dc and name not in vanilla_text.NO_SAVE_SPELLS:
         meta.append("%s %s" % (DC, dc))
-    return "%s「%s」（%s）" % (freq, name_cn(name), "，".join(meta))
+    return "%s「%s」（%s）" % (freq, disp, "，".join(meta))
 
 
 # ---------------------------------------------------------------- 差分
@@ -691,10 +695,11 @@ PROF_CN = {"Estoc": "穿甲剑", "Scimitar": "弯刀", "Longsword": "长剑", "G
            "Trident": "三叉戟", "HeavyCrossbow": "重弩", "Battleaxe": "战斧"}
 
 
-def tier_clauses(it, tier, prev, stage):
+def tier_clauses(it, tier, prev, stage, split_native=False):
     """本阶新增内容 → 子句列表。prev 为上一阶的累计 tier（一阶为 None）。"""
     prev = prev or {}
     out = []
+    is_staff = (it.get("kind") == "staff")
 
     for stat, value in (tier.get("st") or {}).items():
         before = (prev.get("st") or {}).get(stat) or 0
@@ -805,6 +810,16 @@ def tier_clauses(it, tier, prev, stage):
             joined = "、".join(names)
             out.append("%s%s %s %s%s" % (joined, SPELL, label, ("升至 +%d" % value) if had else ("+%d" % d), d_txt))
 
+    for stype, value in (tier.get("save_dc") or {}).items():
+        before = (prev.get("save_dc") or {}).get(stype) or 0
+        d = _delta(value, before)
+        if d:
+            sname = SAVE_TYPE_CN.get(stype, stype)
+            out.append("%s豁免%s %s %s" % (sname, SPELL, DC, ("升至 +%d" % value) if before else ("+%d" % d)))
+
+    if tier.get("reach") and tier.get("reach") != prev.get("reach"):
+        out.append("攻击距离 +%d 尺" % int(tier["reach"]))
+
     dgroups = {}
     for key, value in (tier.get("ddc") or {}).items():
         v_cur = value[1] if isinstance(value, tuple) else value
@@ -880,9 +895,10 @@ def tier_clauses(it, tier, prev, stage):
                 new_energy.append("每次命中额外造成 %s 点%s伤害" % (shown, element_cn(element)))
     out.extend(new_energy)
 
-    new_pierce = [p for p in (tier.get("pierce") or []) if p not in (prev.get("pierce") or [])]
-    if new_pierce:
-        out.append("%s攻击视为带有%s穿透" % (pronoun(it), "、".join(PIERCE_CN.get(p, p) for p in new_pierce)))
+    if not split_native:
+        new_pierce = [p for p in (tier.get("pierce") or []) if p not in (prev.get("pierce") or [])]
+        if new_pierce:
+            out.append("%s攻击视为带有%s穿透" % (pronoun(it), "、".join(PIERCE_CN.get(p, p) for p in new_pierce)))
 
     if tier.get("slots") and tier.get("slots") != prev.get("slots"):
         slot_bits = ["%d–%d 环各 +%d 个" % (lvls[0], lvls[-1], amt) for amt, lvls in tier["slots"]]
@@ -934,9 +950,10 @@ def tier_clauses(it, tier, prev, stage):
     if tier.get("imm_stat_dmg") and not prev.get("imm_stat_dmg"):
         out.append("免疫属性伤害与属性吸取")
 
-    new_ench = [e for e in (tier.get("ench") or []) if e not in (prev.get("ench") or [])]
-    if new_ench:
-        out.append("%s附带%s附魔" % (pronoun(it), "、".join(ENCH_CN.get(e, e) for e in new_ench)))
+    if not split_native:
+        new_ench = [e for e in (tier.get("ench") or []) if e not in (prev.get("ench") or [])]
+        if new_ench:
+            out.append("%s附带%s附魔" % (pronoun(it), "、".join(ENCH_CN.get(e, e) for e in new_ench)))
 
     new_feats = [f for f in (tier.get("feats") or []) if f not in (prev.get("feats") or [])]
     for feat in new_feats:
@@ -949,7 +966,7 @@ def tier_clauses(it, tier, prev, stage):
         a_opts = entry[4] if len(entry) > 4 else None
         if (a_name, a_cl) in prev_abil_pairs and a_name in prev_abil and not (a_opts or {}).get("force_line"):
             continue
-        out.append(ability_line(a_name, a_uses, a_cl, a_dc, opts=a_opts))
+        out.append(ability_line(a_name, a_uses, a_cl, a_dc, opts=a_opts, brief=is_staff))
 
     prev_listcl = prev.get("listcl") or {}
     by_value = {}
@@ -977,10 +994,16 @@ def tier_clauses(it, tier, prev, stage):
     for tag in new_special:
         if tag == "oblivion_greater_dispel":
             uses = tier.get("dispel_uses", 1)
-            out.append("每次%s可用 %d 次「高等解除魔法」（固定施法者等级 35，最多剥离 8 项敌方增益）" % (REST, uses))
+            if is_staff:
+                out.append("每天 %d 次「高等解除魔法」" % uses)
+            else:
+                out.append("每次%s可用 %d 次「高等解除魔法」（固定施法者等级 35，最多剥离 8 项敌方增益）" % (REST, uses))
             continue
         if tag == "oblivion_disjunction":
-            out.append("每次%s共享充能池解锁 TTT「法师裂解术」（固定 CL 35 / 意志 DC 38）" % REST)
+            if is_staff:
+                out.append("共用充能池可用「法师裂解术」")
+            else:
+                out.append("每次%s共享充能池解锁 TTT「法师裂解术」（固定 CL 35 / 意志 DC 38）" % REST)
             continue
         if tag.startswith("oblivion_"):
             continue
@@ -1180,11 +1203,14 @@ def static_polished_body(it):
 
 def enchant_full_desc(it, tier, stage):
     """当前激活档位的完整累计效果（不依赖上阶、不出现升至）。"""
-    clauses = tier_clauses(it, tier, None, stage)
+    split_native = (not it.get("static")) and bool(it.get("tiers")) and it.get("kind") in ("melee", "staff")
+    clauses = tier_clauses(it, tier, None, stage, split_native=split_native)
     enh = tier.get("enh") or 0
-    if enh and it.get("kind") in ("staff", "melee"):
+    if not split_native and enh and it.get("kind") in ("staff", "melee"):
         clauses = ["武器增强 +%d" % enh] + clauses
-    return ("；".join(clauses) + "。") if clauses else ("武器增强 +%d。" % enh)
+    return ("；".join(clauses) + "。") if clauses else (
+        it.get("cn", "") + "专属特效。" if split_native else ("武器增强 +%d。" % enh)
+    )
 
 
 def item_desc(it):

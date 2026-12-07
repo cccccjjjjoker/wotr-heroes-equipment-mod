@@ -33,6 +33,14 @@
     "name": "$AddStatBonus$cc6f33ab-f3d2-5e7f-a256-ff2336406c58"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 2,
+    "Type": "Reflex",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$37a23c17-b964-566c-9768-4a52743e83a9"
+   },
+   {
     "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
     "BonusDC": 3,
     "Descriptor": {
@@ -41,7 +49,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorDC$d77fb698-bff2-5a05-bf31-214411812fcc"
+    "name": "$IncreaseSpellDescriptorDC$deb9baaf-b616-51d1-915b-533893f3e363"
    },
    {
     "$type": "880972ba5502be24893f9a7d3eaf308e, IncreaseSpellDescriptorCasterLevel",
@@ -52,7 +60,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorCasterLevel$f66b0bfc-56bd-5b89-91b2-bd5b069b31fe"
+    "name": "$IncreaseSpellDescriptorCasterLevel$69fed41a-b241-52d2-a825-1ec589cc5edc"
    },
    {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
@@ -69,7 +77,7 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$3659607c-09c9-5de1-b2bc-923d6b15bac0"
+    "name": "$SpellPenetrationBonus$bfe8fd41-549c-5c7b-a586-3a116c499afb"
    },
    {
     "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
@@ -81,11 +89,11 @@
      4
     ],
     "DiceValues": [],
-    "name": "$AddSpellDiceBonusTrigger$9dbe6443-38e9-55af-80d9-f2d2af3fca28"
+    "name": "$AddSpellDiceBonusTrigger$43e407a2-500f-531d-b787-d4658b990c25"
    },
    {
     "$type": "0a53ee09075a237408f1347648c1e91a, AddFeatureOnApply",
-    "name": "$AddFeatureOnApply$513f4017-77b7-56d7-8ed6-5521173f876e",
+    "name": "$AddFeatureOnApply$9fd065cc-ab61-5f69-bab9-0c7da02d9e0e",
     "m_Feature": "!bp_b91dc388d4d657d28d226463b37395a7"
    },
    {
@@ -99,13 +107,13 @@
     "m_Facts": [
      "!bp_0fb2e8c2f7dd52b785f1cb9a9199a679"
     ],
-    "name": "$AddFacts$a1fa83a6-208e-5370-9584-4724df088bf8"
+    "name": "$AddFacts$cad18a24-5260-5be1-9dd0-0fdf8498b55b"
    },
    {
     "$type": "ed134c3349f647269ca648a850a41ebf, AscendantElement",
     "Element": "Fire",
     "m_Flags": 0,
-    "name": "$AscendantElement$7fed1c0c-54c3-5763-8980-9f559e3ec79f"
+    "name": "$AscendantElement$9a371271-81a4-5a00-b4a3-080c1099a4f8"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -120,7 +128,7 @@
      "!bp_b5434692ba3457ceb49641268440195b",
      "!bp_ece0a2b71a6b5a469876da53b2dbe379"
     ],
-    "name": "$AddFacts$12ed8157-061b-5a37-94ac-551e2aef8b3d"
+    "name": "$AddFacts$84453725-29b8-5371-ba05-6d5165fb6c03"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -129,15 +137,6 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_4535a2092a4a56fba58ddfee7c262624",
-    "name": "$AddAbilityResources$494f5458-ad79-592d-adc9-c4ae85e08fd2"
-   },
-   {
-    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
-    "Amount": 0,
-    "RestoreAmount": true,
-    "RestoreOnLevelUp": false,
-    "UseThisAsResource": false,
-    "m_Resource": "!bp_eaca01b9ccbd54d0807f2ee3b0a7557c",
     "name": "$AddAbilityResources$ba9462c6-b08d-5439-9bd4-070c52c0b79f"
    },
    {
@@ -146,8 +145,17 @@
     "RestoreAmount": true,
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
-    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "m_Resource": "!bp_eaca01b9ccbd54d0807f2ee3b0a7557c",
     "name": "$AddAbilityResources$5afd4917-4b48-5194-b769-3728cae172de"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$40699c35-f4e6-5f21-9599-6c54728d1b0e"
    }
   ],
   "Comment": "",

@@ -25,12 +25,21 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$859297b6-deb5-5bf0-8142-6bb3050a256f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Dodge",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 2,
     "m_Flags": 0,
-    "name": "$AddStatBonus$859297b6-deb5-5bf0-8142-6bb3050a256f"
+    "name": "$AddStatBonus$c2042f10-3ef8-588f-a889-5449b67acdce"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -39,7 +48,7 @@
     "Stat": "Initiative",
     "Value": 6,
     "m_Flags": 0,
-    "name": "$AddStatBonus$c2042f10-3ef8-588f-a889-5449b67acdce"
+    "name": "$AddStatBonus$05e0213d-7c02-5591-ad08-8361679fb934"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -52,7 +61,7 @@
     "m_Facts": [
      "!bp_e4b5214daef35d94b823a4d510ed0a1c"
     ],
-    "name": "$AddFacts$8cf431b0-0dfc-50eb-bb1e-2626b81fb826"
+    "name": "$AddFacts$5524b8a3-ced8-55bd-8aad-4c09e86ad57e"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -61,7 +70,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_a11a79c52e4c5a4a80fd497bafd0c7e9",
-    "name": "$AddAbilityResources$d9c8011c-7f27-58ba-adb3-b459888fc6f0"
+    "name": "$AddAbilityResources$5ac3cce4-0d11-5172-ab4c-1dfed2be32ca"
    }
   ],
   "Comment": "",

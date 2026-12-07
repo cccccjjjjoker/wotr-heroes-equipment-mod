@@ -15,12 +15,21 @@
     "name": "$AddStatBonus$e8cba051-a8f5-529c-9de9-4895d20c93bb"
    },
    {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$8286fabd-e39a-5db6-9d9c-a4057345c335"
+   },
+   {
     "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
     "m_Flags": 0,
     "m_CheckedFact": "!bp_2479395977cfeeb46b482bc3385f4647",
     "m_Feature": "!bp_2479395977cfeeb46b482bc3385f4647",
     "Not": true,
-    "name": "$AddFeatureIfHasFact$bde9a7a6-5d8e-5fef-8580-23e9abda0753"
+    "name": "$AddFeatureIfHasFact$5378987a-3682-57b5-a7e2-ad509c0ddb2d"
    }
   ],
   "Comment": "",

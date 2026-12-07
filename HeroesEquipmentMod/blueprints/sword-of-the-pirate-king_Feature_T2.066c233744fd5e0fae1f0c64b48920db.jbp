@@ -16,12 +16,21 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e43eea46-9d95-56c9-8a16-ab94e3988caf"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Dodge",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 2,
     "m_Flags": 0,
-    "name": "$AddStatBonus$e43eea46-9d95-56c9-8a16-ab94e3988caf"
+    "name": "$AddStatBonus$b26d69d3-e830-5249-87c9-240dc3b82eb1"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -30,7 +39,7 @@
     "Stat": "Initiative",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$b26d69d3-e830-5249-87c9-240dc3b82eb1"
+    "name": "$AddStatBonus$e144d37d-7032-5766-9adc-830a9bedcd13"
    }
   ],
   "Comment": "",

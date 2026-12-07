@@ -8,65 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 6,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$e28dcecd-e02d-5a70-b08e-8db871b3e5ab"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "m_Flags": 0,
-    "name": "$WeaponMaterial$182da583-94a5-4c12-9837-d81e2d2859a0",
-    "PrototypeLink": {
-     "guid": "",
-     "name": ""
-    },
-    "m_Overrides": [],
-    "Material": "Adamantite"
-   },
-   {
-    "$type": "48f7d20ff3876894b849cb234c542556, WeaponDamageAgainstAlignment",
-    "m_Flags": 0,
-    "name": "$WeaponDamageAgainstAlignment$3ac2acd7-5e33-4bca-a82e-e0f9805d79ce",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "EnemyAlignment": "Evil",
-    "WeaponAlignment": "Good",
-    "Value": {
-     "DiceType": "D6",
-     "DiceCountValue": {
-      "ValueType": "Simple",
-      "Value": 2,
-      "ValueRank": "Default",
-      "ValueShared": "Damage",
-      "Property": "None",
-      "m_CustomProperty": null
-     },
-     "BonusValue": {
-      "ValueType": "Simple",
-      "Value": 0,
-      "ValueRank": "Default",
-      "ValueShared": "Damage",
-      "Property": "None",
-      "m_CustomProperty": null
-     }
-    },
-    "DamageType": "Holy"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_e1788749242f5356bf8c837cf9f3f9cb",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$ff9e98f3-36db-5b4a-a87e-4aa6bb5b480a"
+    "name": "$AddUnitFeatureEquipment$455908c9-7efc-5367-8767-74417e41b09e"
    }
   ],
   "Comment": "",

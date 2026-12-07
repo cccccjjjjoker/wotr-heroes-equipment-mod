@@ -16,12 +16,30 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$f80fbd3f-daf0-5e16-9649-8425fcb7313c"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Sacred",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 1,
     "m_Flags": 0,
-    "name": "$AddStatBonus$f80fbd3f-daf0-5e16-9649-8425fcb7313c"
+    "name": "$AddStatBonus$00996fc5-debc-53ed-9486-ba252e087e92"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Reach",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$2a84bddf-5dbd-56d9-80e7-c52ba3fd2adf"
    },
    {
     "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
@@ -32,7 +50,7 @@
     "m_IgnoreFeature": null,
     "CheckFact": false,
     "m_FactToCheck": null,
-    "name": "$BuffDescriptorImmunity$96acf1e3-4517-584e-a3b7-f24eec189af5"
+    "name": "$BuffDescriptorImmunity$7774febb-b342-5b45-a595-fd3482d47669"
    },
    {
     "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
@@ -41,7 +59,7 @@
      "m_IntValue": 32
     },
     "m_CasterIgnoreImmunityFact": null,
-    "name": "$SpellImmunityToSpellDescriptor$0d4fcbad-8cb7-51a5-8837-9103bb7a4f2e"
+    "name": "$SpellImmunityToSpellDescriptor$b5b38f3b-662d-5fbb-b01a-b5039254a223"
    },
    {
     "$type": "6955f9c2e0424e7aa8c028b732d7809a, AttackOfOpportunityAttackBonus",
@@ -56,7 +74,7 @@
     "Descriptor": "Competence",
     "NotAttackOfOpportunity": false,
     "m_Flags": 0,
-    "name": "$AttackOfOpportunityAttackBonus$025c2049-f752-56e0-a5fb-be33bd9e08f6"
+    "name": "$AttackOfOpportunityAttackBonus$46d079b6-d2a3-52be-b0af-ad94f3a73e21"
    },
    {
     "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
@@ -64,99 +82,7 @@
     "m_CheckedFact": "!bp_0f8939ae6f220984e8fb568abbdfba95",
     "m_Feature": "!bp_0f8939ae6f220984e8fb568abbdfba95",
     "Not": true,
-    "name": "$AddFeatureIfHasFact$d8970acb-81e4-57c1-ba79-c75666e0f106"
-   },
-   {
-    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$1a2abbbc-aad8-5df5-b79c-3b6f8da46fa1",
-    "WaitForAttackResolve": false,
-    "OnlyHit": true,
-    "OnMiss": false,
-    "OnlyOnFullAttack": false,
-    "OnlyOnFirstAttack": false,
-    "OnlyOnFirstHit": false,
-    "CriticalHit": false,
-    "OnlyNatural20": false,
-    "OnAttackOfOpportunity": true,
-    "NotCriticalHit": false,
-    "OnlySneakAttack": false,
-    "NotSneakAttack": false,
-    "CheckWeaponBlueprint": true,
-    "m_WeaponBlueprint": "!bp_85639cfb746756c2ae1ea3dc12a37a97",
-    "CheckWeaponCategory": false,
-    "Category": "UnarmedStrike",
-    "CheckWeaponGroup": false,
-    "Group": "None",
-    "CheckWeaponRangeType": false,
-    "RangeType": "Melee",
-    "ReduceHPToZero": false,
-    "DamageMoreTargetMaxHP": false,
-    "CheckDistance": false,
-    "AllNaturalAndUnarmed": false,
-    "DuelistWeapon": false,
-    "NotExtraAttack": false,
-    "OnCharge": false,
-    "ActionsOnInitiator": false,
-    "Action": {
-     "Actions": [
-      {
-       "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-       "name": "$ContextActionDealDamage$3b98917e-961e-5e9d-af0a-1883adb22d4c",
-       "m_Type": "Damage",
-       "DamageType": {
-        "Type": "Physical",
-        "Common": {
-         "Reality": 0,
-         "Alignment": 0,
-         "Precision": false
-        },
-        "Physical": {
-         "Material": 0,
-         "Form": "Slashing",
-         "Enhancement": 0,
-         "EnhancementTotal": 0
-        },
-        "Energy": "Fire"
-       },
-       "Drain": false,
-       "AbilityType": "Unknown",
-       "EnergyDrainType": "Temporary",
-       "Duration": {},
-       "ReadPreRolledFromSharedValue": false,
-       "PreRolledSharedValue": "Damage",
-       "Value": {
-        "DiceType": "D6",
-        "DiceCountValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 2,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        },
-        "BonusValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 0,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        }
-       },
-       "Half": false,
-       "DisableSneakDamage": false,
-       "AlreadyHalved": false,
-       "IsAoE": false,
-       "HalfIfSaved": false,
-       "IgnoreCritical": true,
-       "IgnoreUnitModifiers": false
-      }
-     ]
-    }
+    "name": "$AddFeatureIfHasFact$a2ba27cb-2cd0-599e-88fd-036c86382a86"
    }
   ],
   "Comment": "",

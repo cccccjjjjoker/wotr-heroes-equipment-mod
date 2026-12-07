@@ -94,7 +94,8 @@
   "m_Type": "!bp_629736dabac7f9f4a819dc854eaed2d6",
   "m_Size": "Medium",
   "m_Enchantments": [
-   "!bp_88b9dd7e3026580499bc98c1916a3138"
+   "!bp_88b9dd7e3026580499bc98c1916a3138",
+   "!bp_bdba267e951851449af552aa9f9e3992"
   ],
   "m_OverrideDamageDice": false,
   "m_DamageDice": {

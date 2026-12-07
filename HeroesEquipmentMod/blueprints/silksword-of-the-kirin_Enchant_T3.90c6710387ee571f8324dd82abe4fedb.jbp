@@ -8,46 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 4,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$6b132338-6b6f-56ed-8470-13be41081284"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
-    "name": "$WeaponEnergyDamageDice$077d2129-bb6a-4092-ae10-554f046d1f4f",
-    "PrototypeLink": {
-     "guid": "",
-     "name": ""
-    },
-    "m_Overrides": [],
-    "EnergyDamageDice": {
-     "m_Rolls": 1,
-     "m_Dice": "D6"
-    },
-    "Element": "Cold"
-   },
-   {
-    "$type": "41441263d8474f659046657b3c1265b8, IgnoreResistanceForDamageFromEnchantment",
-    "name": "$IgnoreResistanceForDamageFromEnchantment$951e526f-1bbb-4cdf-95d1-f1fed8133953",
-    "PrototypeLink": {
-     "guid": "",
-     "name": ""
-    },
-    "m_Overrides": [],
-    "m_Type": "ReductionAndImmunities"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_e61730cc615c55caa190190814c0c8b3",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$fcff89c9-4bad-508b-b526-13050efb1bf7"
+    "name": "$AddUnitFeatureEquipment$a840a413-6664-5435-a7a9-62dc8d881fdc"
    }
   ],
   "Comment": "",

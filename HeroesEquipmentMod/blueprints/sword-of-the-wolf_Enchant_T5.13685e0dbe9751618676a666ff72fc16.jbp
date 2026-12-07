@@ -8,97 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 6,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$a96d96fe-08f9-5242-ba44-01e97b284732"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "b06355bd9ad62bc44ac461e18ab77ccb, WeaponConditionalEnhancementBonus",
-    "name": "$WeaponConditionalEnhancementBonus$c3420665-b0ee-4913-85da-cf1c29966347",
-    "m_Overrides": [],
-    "EnhancementBonus": 2,
-    "CheckWielder": false,
-    "IsBane": true,
-    "Conditions": {
-     "Operation": "Or",
-     "Conditions": [
-      {
-       "$type": "9706de75454abeb48bd4cfa7f526a1c2, ContextConditionHasFact",
-       "name": "$ContextConditionHasFact$48573d48-aac8-413b-9f3d-6a8cb4a31705",
-       "Not": true,
-       "m_Fact": "!bp_734a29b693e9ec346ba2951b27987e33"
-      },
-      {
-       "$type": "9706de75454abeb48bd4cfa7f526a1c2, ContextConditionHasFact",
-       "name": "$ContextConditionHasFact$64953afd-8423-43a1-a248-41e07bebbb23",
-       "Not": true,
-       "m_Fact": "!bp_fd389783027d63343b4a5634bd81645f"
-      }
-     ]
-    }
-   },
-   {
-    "$type": "4fdc3782474ae1549acb1ba5d1d1fe4a, WeaponConditionalDamageDice",
-    "name": "$WeaponConditionalDamageDice$ee0200bb-90c1-4625-855c-dab0de0d4557",
-    "m_Overrides": [],
-    "Damage": {
-     "Dice": {
-      "m_Rolls": 2,
-      "m_Dice": "D6"
-     },
-     "Bonus": 0,
-     "TypeDescription": {
-      "Type": "Force",
-      "Common": {
-       "Reality": 0,
-       "Alignment": 0,
-       "Precision": false
-      },
-      "Physical": {
-       "Material": 0,
-       "Form": "Slashing",
-       "Enhancement": 0,
-       "EnhancementTotal": 0
-      },
-      "Energy": "Fire"
-     },
-     "IgnoreReduction": false,
-     "IgnoreImmunities": false,
-     "EvaluatedBonus": null,
-     "CausedByCheckFail": false
-    },
-    "CheckWielder": false,
-    "IsBane": true,
-    "Conditions": {
-     "Operation": "Or",
-     "Conditions": [
-      {
-       "$type": "9706de75454abeb48bd4cfa7f526a1c2, ContextConditionHasFact",
-       "name": "$ContextConditionHasFact$6c68a6a4-3223-4fc6-8092-56c8d2424624",
-       "Not": true,
-       "m_Fact": "!bp_734a29b693e9ec346ba2951b27987e33"
-      },
-      {
-       "$type": "9706de75454abeb48bd4cfa7f526a1c2, ContextConditionHasFact",
-       "name": "$ContextConditionHasFact$fffb1eb6-9ee5-4c7f-9256-4ece032e7bb5",
-       "Not": true,
-       "m_Fact": "!bp_fd389783027d63343b4a5634bd81645f"
-      }
-     ]
-    }
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_3aa2c1c204af5421adc11e59dfe49ddd",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$ed46ba10-06d0-59b7-81c5-14225bda9901"
+    "name": "$AddUnitFeatureEquipment$35180cc2-2c1b-5f94-adec-9ab48435a701"
    }
   ],
   "Comment": "",

@@ -15,8 +15,17 @@
     "name": "$AddStatBonus$e31d090a-b392-5093-8786-242b97719de1"
    },
    {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$8deff3a5-9c9a-54f9-af33-3b7c9ebf0747"
+   },
+   {
     "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$05cd2150-77de-5828-9d7a-29d68a289e38",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$8c2870fb-010e-5bf9-9db2-09f648ac7301",
     "WaitForAttackResolve": false,
     "OnlyHit": true,
     "OnMiss": false,
@@ -49,7 +58,7 @@
      "Actions": [
       {
        "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
-       "name": "$ContextActionApplyBuff$13b673dd-6c61-5bb3-831b-ca1d07a2b247",
+       "name": "$ContextActionApplyBuff$03172b78-3a97-5c3b-bac9-573d465d6f9e",
        "m_Buff": "!bp_435f8892ef135c37af1da20ed186fd22",
        "Permanent": false,
        "UseDurationSeconds": false,

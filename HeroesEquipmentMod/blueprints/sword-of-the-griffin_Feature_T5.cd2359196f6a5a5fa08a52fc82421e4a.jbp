@@ -16,12 +16,30 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$1d52c9aa-e7ed-58b5-b554-2ce6e547ee0f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Sacred",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 1,
     "m_Flags": 0,
-    "name": "$AddStatBonus$1d52c9aa-e7ed-58b5-b554-2ce6e547ee0f"
+    "name": "$AddStatBonus$fdc3d5fb-6769-5b11-90bf-0c52c95655ee"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Reach",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0cfbec8f-a117-579a-898b-81f5f8ea28f9"
    },
    {
     "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
@@ -32,7 +50,7 @@
     "m_IgnoreFeature": null,
     "CheckFact": false,
     "m_FactToCheck": null,
-    "name": "$BuffDescriptorImmunity$83c1b595-3997-5ead-80d2-86bd08c6edd0"
+    "name": "$BuffDescriptorImmunity$e60a0fe8-85a2-5cb4-9e6d-b9732754873c"
    },
    {
     "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
@@ -41,7 +59,7 @@
      "m_IntValue": 32
     },
     "m_CasterIgnoreImmunityFact": null,
-    "name": "$SpellImmunityToSpellDescriptor$71f60102-6910-5608-aa33-631f27531310"
+    "name": "$SpellImmunityToSpellDescriptor$8e99f877-a286-5dbc-84d5-294aae8827e0"
    },
    {
     "$type": "6955f9c2e0424e7aa8c028b732d7809a, AttackOfOpportunityAttackBonus",
@@ -56,7 +74,7 @@
     "Descriptor": "Competence",
     "NotAttackOfOpportunity": false,
     "m_Flags": 0,
-    "name": "$AttackOfOpportunityAttackBonus$ed73db5c-12d1-5e3e-8335-1cee446719ab"
+    "name": "$AttackOfOpportunityAttackBonus$5e54ee2a-45d2-596d-9671-a5039d3859ea"
    },
    {
     "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
@@ -64,7 +82,7 @@
     "m_CheckedFact": "!bp_0f8939ae6f220984e8fb568abbdfba95",
     "m_Feature": "!bp_0f8939ae6f220984e8fb568abbdfba95",
     "Not": true,
-    "name": "$AddFeatureIfHasFact$b8774271-cbfe-5ea4-8a4f-ac4a8a0ba243"
+    "name": "$AddFeatureIfHasFact$c26ef72f-5e63-5ee1-ab37-2577fdd94598"
    }
   ],
   "Comment": "",

@@ -24,6 +24,15 @@
     "name": "$AddStatBonus$23abe0da-4364-5a24-a0ae-a4050ad08018"
    },
    {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ad0d77a2-3d74-5ca5-88f5-a253cd31ba9b"
+   },
+   {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
     "CasterLevel": 0,
     "DoNotRestoreMissingFacts": false,
@@ -34,7 +43,7 @@
     "m_Facts": [
      "!bp_0b06ee19ce0950ccafce4bfb63e29d8b"
     ],
-    "name": "$AddFacts$ad3bbc16-91ec-56b7-a76e-0fa987e93480"
+    "name": "$AddFacts$6616e763-c6ed-517b-9ca0-63ed373fc0e4"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -43,7 +52,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_7d765dfaa7e35c03af142fee50bf2463",
-    "name": "$AddAbilityResources$37342830-2b27-5e3a-88fb-92af7b701e2d"
+    "name": "$AddAbilityResources$34c3078c-4c29-5d11-8c49-85919b345b3d"
    }
   ],
   "Comment": "",

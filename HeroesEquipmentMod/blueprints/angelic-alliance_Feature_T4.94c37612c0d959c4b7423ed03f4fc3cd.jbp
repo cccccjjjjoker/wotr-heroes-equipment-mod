@@ -15,8 +15,26 @@
     "name": "$AddStatBonus$4cd245d1-06f9-54dd-9131-6194a111b9f8"
    },
    {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 7,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0690217c-6b83-5aef-957d-c99613f075de"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Reach",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$63b77e9f-b807-5591-84ab-58d4bcec52dc"
+   },
+   {
     "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$f4097b37-fbd9-585b-a516-8e9ddcb8688f",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$6e91cd7d-2825-528c-b62d-48d50ad20b75",
     "WaitForAttackResolve": false,
     "OnlyHit": true,
     "OnMiss": false,
@@ -49,7 +67,7 @@
      "Actions": [
       {
        "$type": "2dcc60a5b076f0047b982e9d4c04b226, ContextActionOnRandomTargetsAround",
-       "name": "$ContextActionOnRandomTargetsAround$11a98c96-d617-563a-b10d-967236b07838",
+       "name": "$ContextActionOnRandomTargetsAround$df5b684d-af2d-53f8-9677-bc7383de3137",
        "OnEnemies": true,
        "NumberOfTargets": 2,
        "Radius": {
@@ -59,7 +77,7 @@
         "Actions": [
          {
           "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-          "name": "$ContextActionDealDamage$d093c711-fa05-5705-8027-3810006fb5d9",
+          "name": "$ContextActionDealDamage$5ecc36d3-0a25-5c57-b5f1-2de633cc209f",
           "m_Type": "Damage",
           "DamageType": {
            "Type": "Energy",
@@ -123,7 +141,7 @@
     "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
     "m_Overrides": [],
     "m_Buff": "!bp_b77e1dd7b2b75d0990dd5febd1f36e27",
-    "name": "$AuraFeatureComponent$6cdc18de-ba25-555e-97ec-b806d3d3f896"
+    "name": "$AuraFeatureComponent$a7efadf6-20f2-5041-a496-ca0424f90aeb"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -137,7 +155,7 @@
      "!bp_6c82752b264654f1ae913b7cd2e6f92c",
      "!bp_249addffc9d65bfbaa4e1b76914514e9"
     ],
-    "name": "$AddFacts$0ef7533d-83b1-5e87-92f3-ec8f5ee890bb"
+    "name": "$AddFacts$e997ead3-4ae9-5dce-b5f5-a01c24be9cc2"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -146,7 +164,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_3a8fcecc848e575d95b710446e6a42d6",
-    "name": "$AddAbilityResources$7ce86f90-c732-51e7-9219-ade4ded46887"
+    "name": "$AddAbilityResources$bd172701-1bd1-5828-b823-30fd3b189411"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -155,7 +173,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_4506a8cb45fe539cadfe01e8dd14f5e8",
-    "name": "$AddAbilityResources$293528b4-9302-5fba-a1da-cfa603fa7b6b"
+    "name": "$AddAbilityResources$218d180f-15b5-5c86-af8a-b8beaee7471f"
    }
   ],
   "Comment": "",

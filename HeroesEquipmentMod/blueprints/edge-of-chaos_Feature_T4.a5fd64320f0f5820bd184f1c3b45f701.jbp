@@ -16,10 +16,10 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Luck",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveFortitude",
-    "Value": 3,
+    "Stat": "AdditionalDamage",
+    "Value": 7,
     "m_Flags": 0,
     "name": "$AddStatBonus$475cd876-291d-5126-a488-d334dccf37e2"
    },
@@ -27,7 +27,7 @@
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Luck",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveReflex",
+    "Stat": "SaveFortitude",
     "Value": 3,
     "m_Flags": 0,
     "name": "$AddStatBonus$6675fd1e-81b6-5a52-a26c-7b21d4382525"
@@ -36,102 +36,19 @@
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Luck",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveWill",
+    "Stat": "SaveReflex",
     "Value": 3,
     "m_Flags": 0,
     "name": "$AddStatBonus$947e658b-ccbc-5825-a6da-2e6e5f356a60"
    },
    {
-    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$0d1f3cbe-ee67-52ed-8b01-aced2930b4ff",
-    "WaitForAttackResolve": false,
-    "OnlyHit": true,
-    "OnMiss": false,
-    "OnlyOnFullAttack": false,
-    "OnlyOnFirstAttack": false,
-    "OnlyOnFirstHit": false,
-    "CriticalHit": false,
-    "OnlyNatural20": false,
-    "OnAttackOfOpportunity": false,
-    "NotCriticalHit": false,
-    "OnlySneakAttack": false,
-    "NotSneakAttack": false,
-    "CheckWeaponBlueprint": true,
-    "m_WeaponBlueprint": "!bp_8bf121dad7435190ab0142f54fb1b418",
-    "CheckWeaponCategory": false,
-    "Category": "UnarmedStrike",
-    "CheckWeaponGroup": false,
-    "Group": "None",
-    "CheckWeaponRangeType": false,
-    "RangeType": "Melee",
-    "ReduceHPToZero": false,
-    "DamageMoreTargetMaxHP": false,
-    "CheckDistance": false,
-    "AllNaturalAndUnarmed": false,
-    "DuelistWeapon": false,
-    "NotExtraAttack": false,
-    "OnCharge": false,
-    "ActionsOnInitiator": false,
-    "Action": {
-     "Actions": [
-      {
-       "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-       "name": "$ContextActionDealDamage$8a089c84-a4a7-5a52-8e3e-279eea2d1d11",
-       "m_Type": "Damage",
-       "DamageType": {
-        "Type": "Force",
-        "Common": {
-         "Reality": 0,
-         "Alignment": 0,
-         "Precision": false
-        },
-        "Physical": {
-         "Material": 0,
-         "Form": "Slashing",
-         "Enhancement": 0,
-         "EnhancementTotal": 0
-        },
-        "Energy": "Fire"
-       },
-       "Drain": false,
-       "AbilityType": "Unknown",
-       "EnergyDrainType": "Temporary",
-       "Duration": {},
-       "ReadPreRolledFromSharedValue": false,
-       "PreRolledSharedValue": "Damage",
-       "Value": {
-        "DiceType": "D6",
-        "DiceCountValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 2,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        },
-        "BonusValue": {
-         "Property": "None",
-         "PropertyName": "Value1",
-         "Value": 0,
-         "ValueRank": "Default",
-         "ValueShared": "Damage",
-         "ValueType": "Simple",
-         "m_AbilityParameter": "Level",
-         "m_CustomProperty": null
-        }
-       },
-       "Half": false,
-       "DisableSneakDamage": false,
-       "AlreadyHalved": false,
-       "IsAoE": false,
-       "HalfIfSaved": false,
-       "IgnoreCritical": false,
-       "IgnoreUnitModifiers": false
-      }
-     ]
-    }
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Luck",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 3,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$8b459837-a445-5000-8a74-58cb6856fc03"
    }
   ],
   "Comment": "",

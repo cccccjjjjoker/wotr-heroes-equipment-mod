@@ -8,24 +8,6 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 5,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$c61311cc-19b5-5b5c-bf7a-bde3b0b6eab7"
-   },
-   {
-    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
-    "name": "$WeaponAlignment$eba7092b-1bde-43b5-8cf4-6d0359ceb46d",
-    "m_Overrides": [],
-    "Alignment": "Evil"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
     "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
     "Element": "NegativeEnergy",
     "EnergyDamageDice": {
@@ -33,13 +15,13 @@
      "m_Rolls": 2
     },
     "m_Flags": 0,
-    "name": "$WeaponEnergyDamageDice$dc58adef-8105-5a5c-8445-ebaa33c04ea0"
+    "name": "$WeaponEnergyDamageDice$4e00080f-1d50-58d2-8f2b-c8bcb03c4417"
    },
    {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_51711475a5805ea7ad5a285a31df275f",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$f0f961c0-43a5-5b45-8a44-c066f64a75c5"
+    "name": "$AddUnitFeatureEquipment$abadb0f7-dc6d-5cc7-aac8-7b4fd60258a4"
    }
   ],
   "Comment": "",

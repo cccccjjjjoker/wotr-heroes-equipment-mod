@@ -683,11 +683,37 @@ def main():
           thunder_actual == [([], 0, 1), ([(8, 2)], 0, 1), ([(8, 2)], 2, 2),
                              ([(8, 3)], 3, 3), ([(8, 4)], 4, 4)], str(thunder_actual))
     cleaver = by_slug["malathua-cleaver"]["tiers"]
-    multipliers = [[c["AdditionalMultiplier"] for c in bps[t["enchant"]]["Components"]
-                    if "WeaponCriticalMultiplierIncrease" in c.get("$type", "")]
-                   for t in cleaver]
-    check("切肉刀：I–III 阶 +1 倍率，IV/V 阶各 +2，避免两个倍率组件叠加",
-          multipliers == [[1], [1], [1], [2], [2]], str(multipliers))
+    CRIT_MULT_NATIVE = "57b51dd8f352e99409dee709669e164f"
+    multipliers = [
+        (1 if CRIT_MULT_NATIVE in (t.get("native_enchants") or []) else 0)
+        + sum(c["AdditionalMultiplier"] for c in bps[t["enchant"]]["Components"]
+              if "WeaponCriticalMultiplierIncrease" in c.get("$type", ""))
+        for t in cleaver
+    ]
+    check("切肉刀：I–III 阶总倍率 +1，IV/V 阶总倍率 +2（原生重击倍率强化 + 专属倍率）",
+          multipliers == [1, 1, 1, 2, 2], str(multipliers))
+
+    split_bad = []
+    for it2 in items:
+        if it2.get("is_static") or not it2.get("tiers") or it2.get("kind") not in ("melee", "staff"):
+            continue
+        item_m_ench = bps[it2["guid"]].get("m_Enchantments") or []
+        for idx2, t2 in enumerate(it2["tiers"]):
+            nes = t2.get("native_enchants") or []
+            if not nes:
+                split_bad.append((it2["slug"], f"T{idx2+1} empty native_enchants"))
+            for ng in nes:
+                if ng not in native:
+                    split_bad.append((it2["slug"], f"T{idx2+1} unknown native {ng}"))
+            ench_comps = bps[t2["enchant"]].get("Components") or []
+            if any("WeaponEnhancementBonus" in (c.get("$type") or "") for c in ench_comps):
+                split_bad.append((it2["slug"], f"T{idx2+1} duplicate WeaponEnhancementBonus"))
+            if idx2 == 0:
+                for ng in nes:
+                    if ("!bp_" + ng) not in item_m_ench:
+                        split_bad.append((it2["slug"], f"T1 native {ng} missing on item shell"))
+    check("0.1.15 原生附魔拆层：32 把王朝武器全部独立挂载且专属附魔零重复增强",
+          not split_bad, str(split_bad[:6]))
     caps = [res_cap(g) for g in (th.get("ability_resources") or [])]
     ar = []
     find_components(bps[th["feature"]], "AddAbilityResources", ar)

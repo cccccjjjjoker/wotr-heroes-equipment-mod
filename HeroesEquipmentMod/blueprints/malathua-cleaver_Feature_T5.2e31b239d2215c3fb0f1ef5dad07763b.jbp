@@ -10,7 +10,7 @@
     "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AdditionalDamage",
-    "Value": 6,
+    "Value": 10,
     "m_Flags": 0,
     "name": "$AddStatBonus$30f8a605-47eb-51d8-afce-8e066b9db9db"
    },
@@ -22,121 +22,6 @@
     "Value": 6,
     "m_Flags": 0,
     "name": "$AddStatBonus$4b7985c5-f72e-5f49-8bf7-05f26a3eea28"
-   },
-   {
-    "$type": "ce3d90b3cfa65eb418d4fd6388c1cd3c, WeaponCriticalEdgeIncreaseStackable",
-    "Value": 1,
-    "ExcludeAttackTypes": [],
-    "ExcludeCategories": [],
-    "IncludeAttackTypes": [],
-    "IncludeCategories": [],
-    "m_Flags": 0,
-    "name": "$WeaponCriticalEdgeIncreaseStackable$3c946537-4ebd-512e-a4c9-22e2e65b5165"
-   },
-   {
-    "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$6f2d222a-a522-5bdf-98ba-f4bb99fe7c55",
-    "WaitForAttackResolve": false,
-    "OnlyHit": true,
-    "OnMiss": false,
-    "OnlyOnFullAttack": false,
-    "OnlyOnFirstAttack": false,
-    "OnlyOnFirstHit": false,
-    "CriticalHit": false,
-    "OnlyNatural20": false,
-    "OnAttackOfOpportunity": false,
-    "NotCriticalHit": false,
-    "OnlySneakAttack": false,
-    "NotSneakAttack": false,
-    "CheckWeaponBlueprint": true,
-    "m_WeaponBlueprint": "!bp_5ec26e0f4fe153dc8814c065defb1ab5",
-    "CheckWeaponCategory": false,
-    "Category": "UnarmedStrike",
-    "CheckWeaponGroup": false,
-    "Group": "None",
-    "CheckWeaponRangeType": false,
-    "RangeType": "Melee",
-    "ReduceHPToZero": false,
-    "DamageMoreTargetMaxHP": false,
-    "CheckDistance": false,
-    "AllNaturalAndUnarmed": false,
-    "DuelistWeapon": false,
-    "NotExtraAttack": false,
-    "OnCharge": false,
-    "ActionsOnInitiator": false,
-    "Action": {
-     "Actions": [
-      {
-       "$type": "2dcc60a5b076f0047b982e9d4c04b226, ContextActionOnRandomTargetsAround",
-       "name": "$ContextActionOnRandomTargetsAround$ea0f1b4b-026b-5f27-aad8-e751dfcd091e",
-       "OnEnemies": true,
-       "NumberOfTargets": 2,
-       "Radius": {
-        "m_Value": 10.0
-       },
-       "Actions": {
-        "Actions": [
-         {
-          "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-          "name": "$ContextActionDealDamage$b401bc52-bd57-52ff-923f-925aab40c1f9",
-          "m_Type": "Damage",
-          "DamageType": {
-           "Type": "Physical",
-           "Common": {
-            "Reality": 0,
-            "Alignment": 0,
-            "Precision": false
-           },
-           "Physical": {
-            "Material": 0,
-            "Form": "Slashing",
-            "Enhancement": 0,
-            "EnhancementTotal": 0
-           },
-           "Energy": "Fire"
-          },
-          "Drain": false,
-          "AbilityType": "Unknown",
-          "EnergyDrainType": "Temporary",
-          "Duration": {},
-          "ReadPreRolledFromSharedValue": false,
-          "PreRolledSharedValue": "Damage",
-          "Value": {
-           "DiceType": "D6",
-           "DiceCountValue": {
-            "Property": "None",
-            "PropertyName": "Value1",
-            "Value": 1,
-            "ValueRank": "Default",
-            "ValueShared": "Damage",
-            "ValueType": "Simple",
-            "m_AbilityParameter": "Level",
-            "m_CustomProperty": null
-           },
-           "BonusValue": {
-            "Property": "None",
-            "PropertyName": "Value1",
-            "Value": 0,
-            "ValueRank": "Default",
-            "ValueShared": "Damage",
-            "ValueType": "Simple",
-            "m_AbilityParameter": "Level",
-            "m_CustomProperty": null
-           }
-          },
-          "Half": false,
-          "DisableSneakDamage": false,
-          "AlreadyHalved": false,
-          "IsAoE": false,
-          "HalfIfSaved": false,
-          "IgnoreCritical": true,
-          "IgnoreUnitModifiers": false
-         }
-        ]
-       }
-      }
-     ]
-    }
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -151,7 +36,7 @@
      "!bp_eec613fe31c357918869db6a9bcf07eb",
      "!bp_4148170e6ada5df18e2b50518e5cfd13"
     ],
-    "name": "$AddFacts$e463fc29-f823-5bfe-9b5d-1c7e2a3ce637"
+    "name": "$AddFacts$a8d99af4-68f3-5ef8-a959-a631c24815c6"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -160,7 +45,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_4cc89d6ea36959009fccba820b9a04b6",
-    "name": "$AddAbilityResources$8b991d86-e3e7-5177-9a3e-afc1624dcc7f"
+    "name": "$AddAbilityResources$fa111fd4-2726-5ea6-834e-2f5127e17a25"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -169,7 +54,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_e436b66959fe5941878790cf8716716f",
-    "name": "$AddAbilityResources$798567fd-9448-5520-96bc-8fcf06775791"
+    "name": "$AddAbilityResources$f83dd426-8e22-521d-bad3-d66c785c1166"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -178,7 +63,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_e4220bc6e480570b90df824a4ac4dd1f",
-    "name": "$AddAbilityResources$b6ca60fd-f618-5839-81f8-3691dd0c5b02"
+    "name": "$AddAbilityResources$30111ea0-d1d8-517b-a697-ee994b93d90a"
    }
   ],
   "Comment": "",

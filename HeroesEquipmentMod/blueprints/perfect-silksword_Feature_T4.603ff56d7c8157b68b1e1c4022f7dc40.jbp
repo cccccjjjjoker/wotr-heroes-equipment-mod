@@ -10,7 +10,7 @@
     "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AdditionalDamage",
-    "Value": 2,
+    "Value": 8,
     "m_Flags": 0,
     "name": "$AddStatBonus$978db8c8-5ae8-5ef5-a773-1f24249d2c08"
    },
@@ -33,16 +33,8 @@
     "name": "$AddStatBonus$7b6a024c-33a2-5517-93a9-ddb358929440"
    },
    {
-    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
-    "m_Flags": 0,
-    "m_CheckedFact": "!bp_f4201c85a991369408740c6888362e20",
-    "m_Feature": "!bp_f4201c85a991369408740c6888362e20",
-    "Not": true,
-    "name": "$AddFeatureIfHasFact$c34ede4f-a5a3-5a77-9ac7-1f084c0d695c"
-   },
-   {
     "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$cc16f577-c71b-558c-97c8-c0a7d74bb22f",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$15577d51-b0bf-5396-aba2-54b5bfa700f5",
     "WaitForAttackResolve": false,
     "OnlyHit": true,
     "OnMiss": false,
@@ -75,7 +67,7 @@
      "Actions": [
       {
        "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
-       "name": "$ContextActionApplyBuff$24444ad1-b13a-599a-8506-8c9bf80169ed",
+       "name": "$ContextActionApplyBuff$af21e82c-a34e-5b79-8cf7-596fad50edc5",
        "m_Buff": "!bp_893080afbbb65d2f9664b9c779dc2d43",
        "Permanent": false,
        "UseDurationSeconds": false,
@@ -125,7 +117,7 @@
     "m_Facts": [
      "!bp_d296592701f059fda9dad4754eff6ebd"
     ],
-    "name": "$AddFacts$1b9edca1-0d9a-5ba3-a446-ff312b9258a3"
+    "name": "$AddFacts$7e92c996-b38f-58a7-9e1b-43e3870462e0"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -134,7 +126,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_5c29967dcb7654fabc7258a21e9d34db",
-    "name": "$AddAbilityResources$f3a78434-0bd1-5f7d-8e86-07188032a084"
+    "name": "$AddAbilityResources$a30cf2a3-ae1f-57ca-9bc5-b0eb44f9dd28"
    }
   ],
   "Comment": "",

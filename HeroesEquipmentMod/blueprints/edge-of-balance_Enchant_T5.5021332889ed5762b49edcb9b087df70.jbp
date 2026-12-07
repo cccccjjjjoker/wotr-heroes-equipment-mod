@@ -8,60 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 6,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$1dce9026-f382-54ce-bfc5-b6f0453a5de6"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
-    "name": "$WeaponAlignment$eba7092b-1bde-43b5-8cf4-6d0359ceb46d",
-    "m_Overrides": [],
-    "Alignment": "Lawful"
-   },
-   {
-    "$type": "48f7d20ff3876894b849cb234c542556, WeaponDamageAgainstAlignment",
-    "m_Flags": 0,
-    "name": "$WeaponDamageAgainstAlignment$3ac2acd7-5e33-4bca-a82e-e0f9805d79ce",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "EnemyAlignment": "Chaotic",
-    "WeaponAlignment": "Lawful",
-    "Value": {
-     "DiceType": "D6",
-     "DiceCountValue": {
-      "ValueType": "Simple",
-      "Value": 2,
-      "ValueRank": "Default",
-      "ValueShared": "Damage",
-      "Property": "None",
-      "m_CustomProperty": null
-     },
-     "BonusValue": {
-      "ValueType": "Simple",
-      "Value": 0,
-      "ValueRank": "Default",
-      "ValueShared": "Damage",
-      "Property": "None",
-      "m_CustomProperty": null
-     }
-    },
-    "DamageType": "Holy"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_a4e1e4c3385653ef9baca65099d589d7",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$3c7bfdec-0cbd-5401-a13c-868b312709df"
+    "name": "$AddUnitFeatureEquipment$d2649e99-baef-549c-ad6f-ac8c209a0d37"
    }
   ],
   "Comment": "",

@@ -8,37 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 4,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$315f39f1-940f-5b36-87d9-ccb1be350a73"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
-    "m_Flags": 0,
-    "name": "$WeaponEnergyDamageDice$077d2129-bb6a-4092-ae10-554f046d1f4f",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "EnergyDamageDice": {
-     "m_Rolls": 1,
-     "m_Dice": "D6"
-    },
-    "Element": "Fire"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_842b3d07d6fc56738baf57452858d32e",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$bc9eed71-37e8-5cc4-aa4a-981c2ad8e1aa"
+    "name": "$AddUnitFeatureEquipment$f923c2c7-3973-5eb9-bb1c-c2b5d135f808"
    }
   ],
   "Comment": "",

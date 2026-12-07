@@ -40,6 +40,14 @@
     "name": "$IncreaseSpellSchoolCasterLevel$ba9f786d-8cee-5f98-9172-c168c0d842b4"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 1,
+    "Type": "Reflex",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$f774f57c-24ea-517a-8d88-c25f2d7993ab"
+   },
+   {
     "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
     "BonusDC": 3,
     "Descriptor": {
@@ -48,7 +56,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorDC$98df582e-d792-5717-8e30-8167f0c2884a"
+    "name": "$IncreaseSpellDescriptorDC$6980964d-3862-5b73-bc3e-bbf70fe897be"
    },
    {
     "$type": "880972ba5502be24893f9a7d3eaf308e, IncreaseSpellDescriptorCasterLevel",
@@ -59,7 +67,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorCasterLevel$9cdff070-ca8c-59af-b0a5-fa87f3439c97"
+    "name": "$IncreaseSpellDescriptorCasterLevel$96cbfc2f-4207-5825-8a7f-31a9ec55e89b"
    },
    {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
@@ -76,7 +84,7 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$a5fbdf4b-66e7-5726-b6b7-98c52867b56c"
+    "name": "$SpellPenetrationBonus$795744de-877e-508e-a0df-f92cc4362657"
    },
    {
     "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
@@ -88,7 +96,7 @@
      3
     ],
     "DiceValues": [],
-    "name": "$AddSpellDiceBonusTrigger$68c45a38-af01-5d73-a720-401ecf064aef"
+    "name": "$AddSpellDiceBonusTrigger$e90446b9-dbe9-51e2-8e18-fec119a2921a"
    },
    {
     "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
@@ -100,7 +108,7 @@
      3
     ],
     "DiceValues": [],
-    "name": "$AddSpellDiceBonusTrigger$e90446b9-dbe9-51e2-8e18-fec119a2921a"
+    "name": "$AddSpellDiceBonusTrigger$9331e95a-a904-5430-a928-419a43d3be38"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -114,7 +122,7 @@
      "!bp_4cd2daa0c80956ff9682cc9874716b11",
      "!bp_ab0d668427f551ed99a44dfafeeff6fc"
     ],
-    "name": "$AddFacts$00a4b9a2-ecb6-5954-83eb-7e2088a19cb6"
+    "name": "$AddFacts$f2022f06-4b04-5056-b10a-de9bc065b5ec"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -127,7 +135,7 @@
     "m_Facts": [
      "!bp_65949ed00b305540bea3cf7d777f7a45"
     ],
-    "name": "$AddFacts$f2022f06-4b04-5056-b10a-de9bc065b5ec"
+    "name": "$AddFacts$b050c501-a4c8-5d7f-b604-efb51b97f4cf"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -142,7 +150,7 @@
      "!bp_0ee2f2802e0d53b8a8263433fe3d9b42",
      "!bp_b457fea7529255e7b2e5e0aa555ae657"
     ],
-    "name": "$AddFacts$b050c501-a4c8-5d7f-b604-efb51b97f4cf"
+    "name": "$AddFacts$4afe5c4c-b95a-5007-ae99-7d91c940b729"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -151,15 +159,6 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_e67150ca0d7c5f518bfbd0c1e2717fae",
-    "name": "$AddAbilityResources$1f30bc28-959b-57f7-b008-359e6386cfe9"
-   },
-   {
-    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
-    "Amount": 0,
-    "RestoreAmount": true,
-    "RestoreOnLevelUp": false,
-    "UseThisAsResource": false,
-    "m_Resource": "!bp_a672f3a0039a5543b419c0930720499d",
     "name": "$AddAbilityResources$875a83ab-5b2d-5bec-ae31-c699e3e66793"
    },
    {
@@ -168,8 +167,17 @@
     "RestoreAmount": true,
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
-    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "m_Resource": "!bp_a672f3a0039a5543b419c0930720499d",
     "name": "$AddAbilityResources$720e462b-502b-5986-91f8-36664bd5952f"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$cc900217-8e76-5ead-9b70-7984ab905bb1"
    }
   ],
   "Comment": "",

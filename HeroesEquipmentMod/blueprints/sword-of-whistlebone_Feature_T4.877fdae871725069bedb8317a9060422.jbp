@@ -16,10 +16,10 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Insight",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveFortitude",
-    "Value": 4,
+    "Stat": "AdditionalDamage",
+    "Value": 6,
     "m_Flags": 0,
     "name": "$AddStatBonus$3b107e65-f360-5428-99f8-62f92d371c5a"
    },
@@ -27,7 +27,7 @@
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Insight",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveReflex",
+    "Stat": "SaveFortitude",
     "Value": 4,
     "m_Flags": 0,
     "name": "$AddStatBonus$a6c864b6-89d2-5a04-bdb5-6b4bba87c623"
@@ -36,14 +36,23 @@
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Insight",
     "ScaleByBasicAttackBonus": false,
-    "Stat": "SaveWill",
+    "Stat": "SaveReflex",
     "Value": 4,
     "m_Flags": 0,
     "name": "$AddStatBonus$b12352d0-2f6c-5052-9bd8-e906f1e921ac"
    },
    {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Insight",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$90773c48-d004-5a03-973d-cdd16fcb3c46"
+   },
+   {
     "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$0d6fb60b-934d-5b19-8a87-4f465777d743",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$39bdb0ce-94a8-56ea-a720-a3b16a6510ba",
     "WaitForAttackResolve": false,
     "OnlyHit": true,
     "OnMiss": false,
@@ -76,7 +85,7 @@
      "Actions": [
       {
        "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
-       "name": "$ContextActionApplyBuff$302c6ff3-5cfe-5853-828b-bb90bcfe3b95",
+       "name": "$ContextActionApplyBuff$3a566f74-f44b-5cf8-bcf4-2f3ac203b1b6",
        "m_Buff": "!bp_f613dbd939fc5d4f8b0f4d32e9f05582",
        "Permanent": false,
        "UseDurationSeconds": false,

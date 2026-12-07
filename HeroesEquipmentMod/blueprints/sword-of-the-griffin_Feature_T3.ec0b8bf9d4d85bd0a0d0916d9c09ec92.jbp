@@ -16,12 +16,30 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$38d65898-6a56-5938-8991-a20ddaf19ca3"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Sacred",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 1,
     "m_Flags": 0,
-    "name": "$AddStatBonus$38d65898-6a56-5938-8991-a20ddaf19ca3"
+    "name": "$AddStatBonus$53ad4d6c-3cd6-56d9-a311-1679bf57554b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Reach",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$9fe26e83-9f6d-5066-be0c-89693d1e1974"
    },
    {
     "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
@@ -32,7 +50,7 @@
     "m_IgnoreFeature": null,
     "CheckFact": false,
     "m_FactToCheck": null,
-    "name": "$BuffDescriptorImmunity$efa2d5f0-27b5-5dd3-b05d-7c41671df279"
+    "name": "$BuffDescriptorImmunity$fd600d15-6e9b-5423-ae8a-4ccb245201a7"
    },
    {
     "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
@@ -41,7 +59,7 @@
      "m_IntValue": 32
     },
     "m_CasterIgnoreImmunityFact": null,
-    "name": "$SpellImmunityToSpellDescriptor$28a9d449-e5c5-5495-9a59-d612d15a758a"
+    "name": "$SpellImmunityToSpellDescriptor$4d41dd64-b55d-53ea-8eb5-9f0d62ba97ad"
    },
    {
     "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
@@ -49,7 +67,7 @@
     "m_CheckedFact": "!bp_0f8939ae6f220984e8fb568abbdfba95",
     "m_Feature": "!bp_0f8939ae6f220984e8fb568abbdfba95",
     "Not": true,
-    "name": "$AddFeatureIfHasFact$9449e9e5-0fbf-5cf8-ab16-77dfe2988e84"
+    "name": "$AddFeatureIfHasFact$6b1ec791-222c-52d6-8e85-760cb9390c6e"
    }
   ],
   "Comment": "",

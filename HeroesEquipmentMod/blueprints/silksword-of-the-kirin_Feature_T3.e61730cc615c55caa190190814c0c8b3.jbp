@@ -19,7 +19,7 @@
     "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AdditionalDamage",
-    "Value": 2,
+    "Value": 6,
     "m_Flags": 0,
     "name": "$AddStatBonus$daec7732-4a0b-58ea-85a3-55cf6ae9a302"
    },

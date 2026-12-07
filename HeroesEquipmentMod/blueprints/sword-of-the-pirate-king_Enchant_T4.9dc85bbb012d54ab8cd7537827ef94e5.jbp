@@ -8,33 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 5,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$1ee334b3-63e4-5c0a-9856-07780947e722"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "271fc6f7786c7bf4087c196cc8556738, WeaponReality",
-    "m_Flags": 0,
-    "name": "$WeaponReality$7e3ed999-10f0-4de4-a256-40e79a586e63",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "Reality": "Ghost"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_9c1282335fda59e3881f7db4e657f4d1",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$427f68bc-5b9e-5c78-a997-c314e2b3bf5d"
+    "name": "$AddUnitFeatureEquipment$e5c7643a-5434-53c9-be79-b336c1584ae4"
    }
   ],
   "Comment": "",

@@ -21,6 +21,14 @@
     "name": "$IncreaseSpellSchoolCasterLevel$4cc3ee1a-33a6-5ea4-ae39-a17000638339"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 1,
+    "Type": "Will",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$ee0e6b7b-9fd2-5995-85e1-7d4a36865970"
+   },
+   {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
     "CheckFact": false,
     "Descriptor": "UntypedStackable",
@@ -35,7 +43,7 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$aae6f3e4-308a-5740-b9fd-de7bdca545d0"
+    "name": "$SpellPenetrationBonus$8cca1421-7f4e-5c21-a75a-a9c1fa908274"
    },
    {
     "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
@@ -47,7 +55,7 @@
      "ValueType": "Simple",
      "m_CustomProperty": null
     },
-    "name": "$DispelCasterLevelCheckBonus$f0fe3cc9-ba37-577e-b816-0f4cb6c2e65e"
+    "name": "$DispelCasterLevelCheckBonus$64e1736c-7d37-575b-8275-651b5a3fc941"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -62,7 +70,7 @@
      "!bp_ea7700be04345408bd668c9bf20ddddd",
      "!bp_312e2e8f3ac35f8295a8049249ec2f03"
     ],
-    "name": "$AddFacts$df48ddac-1fd4-5578-a491-aeca8c03a987"
+    "name": "$AddFacts$6378cf1c-2be2-5937-b53c-94d46fbde00f"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -71,15 +79,6 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_a7cd96896a0b5b9ca2c0714f0d5eacb5",
-    "name": "$AddAbilityResources$6506758b-68b8-5366-9cfe-56d308e290e8"
-   },
-   {
-    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
-    "Amount": 0,
-    "RestoreAmount": true,
-    "RestoreOnLevelUp": false,
-    "UseThisAsResource": false,
-    "m_Resource": "!bp_a483c44415035b2ca3ed032b6e278fa5",
     "name": "$AddAbilityResources$5737e162-4bfe-5cb2-92c8-820f2eadcf10"
    },
    {
@@ -88,8 +87,17 @@
     "RestoreAmount": true,
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
-    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "m_Resource": "!bp_a483c44415035b2ca3ed032b6e278fa5",
     "name": "$AddAbilityResources$f5447e79-0377-52dc-a272-4f1889443b08"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$556dbe97-0051-5c70-936d-014f1743af41"
    }
   ],
   "Comment": "",

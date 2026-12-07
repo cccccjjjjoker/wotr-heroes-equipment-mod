@@ -48,6 +48,14 @@
     "name": "$IncreaseSpellSchoolCasterLevel$4579082e-a58b-5ef9-a97e-f25623418289"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 2,
+    "Type": "Will",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$002c8c88-0a6a-5f18-a540-d8673410f469"
+   },
+   {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
     "CheckFact": false,
     "Descriptor": "UntypedStackable",
@@ -62,7 +70,7 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$a786d9b8-3eff-5ae4-9d69-7a0cbb65c14c"
+    "name": "$SpellPenetrationBonus$f3e59829-6d44-59bb-8434-73ca41760a3f"
    },
    {
     "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
@@ -74,7 +82,7 @@
      "ValueType": "Simple",
      "m_CustomProperty": null
     },
-    "name": "$DispelCasterLevelCheckBonus$11272e89-1468-580d-870c-940de4e96abc"
+    "name": "$DispelCasterLevelCheckBonus$0338db8a-0d1c-588c-af15-32bd74c0679f"
    },
    {
     "$type": "858ec88a5ae7cf247aaff7776ff36fa7, AddDispelMagicSuccessTrigger",
@@ -89,7 +97,7 @@
         "Conditions": [
          {
           "$type": "b0c4370c781db0142b035f14ca13a6a5, ContextConditionIsEnemy",
-          "name": "$ContextConditionIsEnemy$b25379ec-30d6-515d-8ee7-90d9dd7c3b54",
+          "name": "$ContextConditionIsEnemy$b234dac0-b634-5f70-b094-323348537657",
           "Not": false
          }
         ]
@@ -122,7 +130,7 @@
               "Actions": [
                {
                 "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-                "name": "$ContextActionDealDamage$ff894cca-5279-562b-9782-12c60d0b3b41",
+                "name": "$ContextActionDealDamage$cee03e1a-ad19-5bcf-aaca-f3b537d0e247",
                 "m_Type": "Damage",
                 "DamageType": {
                  "Type": "Force",
@@ -182,7 +190,7 @@
               "Actions": [
                {
                 "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
-                "name": "$ContextActionDealDamage$cee03e1a-ad19-5bcf-aaca-f3b537d0e247",
+                "name": "$ContextActionDealDamage$6b287c2f-f5f2-55e4-ab6d-82e7f08eaf5f",
                 "m_Type": "Damage",
                 "DamageType": {
                  "Type": "Force",
@@ -238,7 +246,7 @@
                },
                {
                 "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
-                "name": "$ContextActionApplyBuff$e3ff90aa-6a3a-54db-8a9f-09bb1b9583b9",
+                "name": "$ContextActionApplyBuff$d93e4212-d16f-5903-9248-e2df91555556",
                 "m_Buff": "!bp_187f88d96a0ef464280706b63635f2af",
                 "Permanent": false,
                 "UseDurationSeconds": false,
@@ -276,20 +284,20 @@
                }
               ]
              },
-             "name": "$ContextActionConditionalSaved$e6bd944e-a932-59d3-9e43-cafe5e52a0a3"
+             "name": "$ContextActionConditionalSaved$25d20934-2cf3-553e-907d-daca82a70627"
             }
            ]
           },
-          "name": "$ContextActionSavingThrow$cfc89e12-192f-5eac-80f8-7f44196f51d0"
+          "name": "$ContextActionSavingThrow$9319e029-d746-5ec4-baeb-f282913965ec"
          }
         ]
        },
-       "name": "$Conditional$41672fd4-29d0-5b7a-88cd-6edd4eb2a73a"
+       "name": "$Conditional$eb387b19-8f84-5123-bf3d-b224addcf4f8"
       }
      ]
     },
     "m_Flags": 0,
-    "name": "$AddDispelMagicSuccessTrigger$7f2a38d0-1c38-50ee-8b34-f72c71980924"
+    "name": "$AddDispelMagicSuccessTrigger$6416bc7c-2dc4-5f5e-be50-1a410894f369"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -305,7 +313,7 @@
      "!bp_26ae8eed48d956e3b7c9b72e2cad66a7",
      "!bp_ece0a2b71a6b5a469876da53b2dbe379"
     ],
-    "name": "$AddFacts$b892339b-d352-5d1c-bd24-1b900b2efcc2"
+    "name": "$AddFacts$974e6c63-131c-517b-bd21-36e6d6538780"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -314,15 +322,6 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_5ee61d159a24565e890c66524a63d761",
-    "name": "$AddAbilityResources$3b2d1a79-77c1-5c74-a4a9-6fde2798fa2d"
-   },
-   {
-    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
-    "Amount": 0,
-    "RestoreAmount": true,
-    "RestoreOnLevelUp": false,
-    "UseThisAsResource": false,
-    "m_Resource": "!bp_ecb40ce857e15b5795a70e4063380e6c",
     "name": "$AddAbilityResources$4410f458-7a61-5cef-9d9a-71394ab7b2c6"
    },
    {
@@ -331,7 +330,7 @@
     "RestoreAmount": true,
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
-    "m_Resource": "!bp_848c85b7d0db5b798a7807b8f73500bb",
+    "m_Resource": "!bp_ecb40ce857e15b5795a70e4063380e6c",
     "name": "$AddAbilityResources$82f76196-f968-5f9d-99df-b14a7c7b6c3e"
    },
    {
@@ -340,8 +339,17 @@
     "RestoreAmount": true,
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
-    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "m_Resource": "!bp_848c85b7d0db5b798a7807b8f73500bb",
     "name": "$AddAbilityResources$1637f2b9-b96a-5e29-b94c-600bf9ba1db8"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$8fa1948d-a933-5baf-bd38-26d3c3e427e2"
    }
   ],
   "Comment": "",

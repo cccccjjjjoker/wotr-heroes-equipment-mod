@@ -20,6 +20,7 @@ namespace HeroesEquipmentMod
         public string Resource;
         public BlueprintGuid FeatureGuid;
         public BlueprintGuid EnchantGuid;
+        public readonly List<BlueprintGuid> NativeEnchantGuids = new List<BlueprintGuid>();
         public int Pool;
         public int ThunderClBonus;
         public int ThunderDiceBonus;
@@ -77,6 +78,7 @@ namespace HeroesEquipmentMod
         public string Resource;
         public BlueprintGuid FeatureGuid;
         public BlueprintGuid EnchantGuid;
+        public readonly List<BlueprintGuid> NativeEnchantGuids = new List<BlueprintGuid>();
         public readonly List<string> Abilities = new List<string>();
         public readonly List<string> AbilityModes = new List<string>();
         public readonly List<string> SpellGuids = new List<string>();
@@ -115,6 +117,7 @@ namespace HeroesEquipmentMod
         public BlueprintGuid NativeBlueprintGuid;
         public BlueprintGuid FeatureGuid;
         public BlueprintGuid EnchantGuid;
+        public readonly List<BlueprintGuid> NativeEnchantGuids = new List<BlueprintGuid>();
         public readonly List<BucketDef> Buckets = new List<BucketDef>();
     }
 
@@ -293,6 +296,7 @@ namespace HeroesEquipmentMod
         public readonly List<ResonanceDef> Resonances = new List<ResonanceDef>();
         public DisjunctionDef Disjunction;
         public readonly HashSet<BlueprintGuid> TierEnchantGuids = new HashSet<BlueprintGuid>();
+        public readonly HashSet<BlueprintGuid> ManagedNativeEnchantGuids = new HashSet<BlueprintGuid>();
         public readonly HashSet<BlueprintGuid> ResonanceEnchantGuids = new HashSet<BlueprintGuid>();
         public readonly List<string> SetTags = new List<string>();
         public string WeaponBranch;
@@ -630,6 +634,17 @@ namespace HeroesEquipmentMod
                     };
                     if (enchantGuid != BlueprintGuid.Empty)
                         item.TierEnchantGuids.Add(enchantGuid);
+                    if (to["native_enchants"] is JArray neArr)
+                    {
+                        foreach (var ne in neArr)
+                        {
+                            if (TryParseGuid((string)ne, out var neg))
+                            {
+                                tier.NativeEnchantGuids.Add(neg);
+                                item.ManagedNativeEnchantGuids.Add(neg);
+                            }
+                        }
+                    }
                     if (to["abilities"] is JArray ab)
                         foreach (var a in ab)
                             tier.Abilities.Add((string)a);

@@ -25,12 +25,21 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 2,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b6515814-325e-5439-8e91-aec63ef6eb54"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Insight",
     "ScaleByBasicAttackBonus": false,
     "Stat": "SaveWill",
     "Value": 2,
     "m_Flags": 0,
-    "name": "$AddStatBonus$b6515814-325e-5439-8e91-aec63ef6eb54"
+    "name": "$AddStatBonus$ebf8f670-38e8-579f-b370-2c97f5bfe9a6"
    }
   ],
   "Comment": "",

@@ -87,6 +87,8 @@ namespace HeroesEquipmentMod
         private readonly List<EntityFact> _orphanAbilitiesToRemove = new List<EntityFact>();
         private readonly HashSet<BlueprintGuid> _desiredResoEnchants = new HashSet<BlueprintGuid>();
         private readonly HashSet<BlueprintGuid> _keptResoEnchants = new HashSet<BlueprintGuid>();
+        private readonly HashSet<BlueprintGuid> _desiredNativeEnchants = new HashSet<BlueprintGuid>();
+        private readonly HashSet<BlueprintGuid> _keptNativeEnchants = new HashSet<BlueprintGuid>();
 
         internal void Init(ModData data, UnityModManagerNet.UnityModManager.ModEntry entry)
         {
@@ -681,7 +683,10 @@ namespace HeroesEquipmentMod
                 return;
             if (!_data.ItemsByGuid.TryGetValue(item.Blueprint.AssetGuid, out var def))
                 return;
-            var desired = TierEnchantGuid(def, unit);
+            var bestTier = BestTier(def, unit);
+            var desired = def.IsStatic
+                ? (def.Static != null ? def.Static.EnchantGuid : BlueprintGuid.Empty)
+                : (bestTier != null ? bestTier.EnchantGuid : BlueprintGuid.Empty);
             if (desired == BlueprintGuid.Empty)
                 return;
             try
@@ -716,12 +721,65 @@ namespace HeroesEquipmentMod
                     else
                         Warn("ench", "tier enchantment not found: " + desired);
                 }
+                if (def.ManagedNativeEnchantGuids.Count > 0 && bestTier != null)
+                    ReconcileNativeEnchantments(item, def, bestTier);
                 if (def.ResonanceEnchantGuids.Count > 0)
                     ReconcileResonanceEnchantments(unit, item, def);
             }
             catch (Exception e)
             {
                 Warn("ench", item.Blueprint.name + ": " + e.Message);
+            }
+        }
+
+        private void ReconcileNativeEnchantments(ItemEntity item, ItemDef def, TierDef bestTier)
+        {
+            _desiredNativeEnchants.Clear();
+            _keptNativeEnchants.Clear();
+            var list = bestTier.NativeEnchantGuids;
+            for (var i = 0; i < list.Count; i++)
+            {
+                if (list[i] != BlueprintGuid.Empty)
+                    _desiredNativeEnchants.Add(list[i]);
+            }
+
+            _staleEnchantments.Clear();
+            foreach (var ench in item.Enchantments)
+            {
+                var bp = ench?.Blueprint;
+                if (bp == null)
+                    continue;
+                var guid = bp.AssetGuid;
+                // Strictly whitelist-managed: never touch third-party mod enchantments on the item.
+                if (!def.ManagedNativeEnchantGuids.Contains(guid))
+                    continue;
+                if (_desiredNativeEnchants.Contains(guid) && _keptNativeEnchants.Add(guid))
+                    continue;
+                _staleEnchantments.Add(ench);
+            }
+            for (var i = 0; i < _staleEnchantments.Count; i++)
+                item.RemoveEnchantment(_staleEnchantments[i]);
+
+            for (var i = 0; i < list.Count; i++)
+            {
+                var guid = list[i];
+                if (guid == BlueprintGuid.Empty || _keptNativeEnchants.Contains(guid))
+                    continue;
+                if (!_enchantments.TryGetValue(guid, out var blueprint) || blueprint == null)
+                {
+                    blueprint = ResourcesLibrary.TryGetBlueprint<BlueprintItemEnchantment>(guid);
+                    if (blueprint != null)
+                        _enchantments[guid] = blueprint;
+                }
+                if (blueprint != null)
+                {
+                    item.AddEnchantment(blueprint, null);
+                    _keptNativeEnchants.Add(guid);
+                }
+                else
+                {
+                    Warn("native-ench", "native enchantment not found: " + guid);
+                }
             }
         }
 
@@ -848,11 +906,11 @@ namespace HeroesEquipmentMod
             }
         }
 
-        private static BlueprintGuid TierEnchantGuid(ItemDef def, UnitEntityData unit)
+        private static TierDef BestTier(ItemDef def, UnitEntityData unit)
         {
+            if (def == null || def.IsStatic || unit?.Descriptor?.Progression == null)
+                return null;
             var level = unit.Descriptor.Progression.CharacterLevel;
-            if (def.IsStatic)
-                return def.Static.EnchantGuid;
             TierDef best = null;
             for (var i = 0; i < def.Tiers.Count; i++)
             {
@@ -860,7 +918,7 @@ namespace HeroesEquipmentMod
                 if (level >= t.Level && (best == null || t.Stage > best.Stage))
                     best = t;
             }
-            return best != null ? best.EnchantGuid : BlueprintGuid.Empty;
+            return best;
         }
 
         private Dictionary<BlueprintGuid, BlueprintUnitFact> Desired(UnitEntityData unit)

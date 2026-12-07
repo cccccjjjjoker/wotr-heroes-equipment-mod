@@ -8,22 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 2,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$7a59453e-a134-5613-a037-a2c4e43a4bbe"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_ac4e81addea85defac0ad544778abced",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$015f7ec1-bd54-5137-ba03-7a0445189405"
+    "name": "$AddUnitFeatureEquipment$a04778b4-0f27-54f4-8c15-0cc27d4e8a14"
    }
   ],
   "Comment": "",

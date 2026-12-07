@@ -10,7 +10,7 @@
     "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AdditionalDamage",
-    "Value": 2,
+    "Value": 10,
     "m_Flags": 0,
     "name": "$AddStatBonus$31f3ac44-f963-544a-b04a-07f28b45a9a6"
    },
@@ -33,26 +33,8 @@
     "name": "$AddStatBonus$b6d31929-ceed-5345-a1bc-f1577f2bfb96"
    },
    {
-    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
-    "m_Flags": 0,
-    "m_CheckedFact": "!bp_f4201c85a991369408740c6888362e20",
-    "m_Feature": "!bp_f4201c85a991369408740c6888362e20",
-    "Not": true,
-    "name": "$AddFeatureIfHasFact$d3557c60-cade-5963-baa9-7d51c190b880"
-   },
-   {
-    "$type": "ce3d90b3cfa65eb418d4fd6388c1cd3c, WeaponCriticalEdgeIncreaseStackable",
-    "Value": 1,
-    "ExcludeAttackTypes": [],
-    "ExcludeCategories": [],
-    "IncludeAttackTypes": [],
-    "IncludeCategories": [],
-    "m_Flags": 0,
-    "name": "$WeaponCriticalEdgeIncreaseStackable$b28a4fd4-9ace-5d05-99d7-c48d40d36b4e"
-   },
-   {
     "$type": "bdbdc2afaa197d4479e112a32f9bdab5, AddInitiatorAttackWithWeaponTrigger",
-    "name": "$AddInitiatorAttackWithWeaponTrigger$9bf3acc0-6173-5253-999b-d0a7296c1fcc",
+    "name": "$AddInitiatorAttackWithWeaponTrigger$e82f5e27-8405-5a43-aa5f-5513bf492af7",
     "WaitForAttackResolve": false,
     "OnlyHit": true,
     "OnMiss": false,
@@ -85,7 +67,7 @@
      "Actions": [
       {
        "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
-       "name": "$ContextActionApplyBuff$b8708310-aa1e-5bf3-ae3b-e63ad99a1b22",
+       "name": "$ContextActionApplyBuff$9e9eeae4-3b52-5958-aa4e-23f7154505a6",
        "m_Buff": "!bp_df83aef0de7253d5b70ef0afe087334b",
        "Permanent": false,
        "UseDurationSeconds": false,
@@ -135,7 +117,7 @@
     "m_Facts": [
      "!bp_ef4265dfe6465967ad1e22670baf33ba"
     ],
-    "name": "$AddFacts$c4613733-aff8-50c5-b1bb-c8f96004c8de"
+    "name": "$AddFacts$25678cdd-82ff-55af-8d76-fa33e6c77f93"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -144,7 +126,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_217d7242e0c15df5b62868ce2f8ce2aa",
-    "name": "$AddAbilityResources$cf66828b-25fd-5dc0-be13-2cd8030c031d"
+    "name": "$AddAbilityResources$4d8be054-de2f-5206-a424-f605f9dd8c41"
    }
   ],
   "Comment": "",

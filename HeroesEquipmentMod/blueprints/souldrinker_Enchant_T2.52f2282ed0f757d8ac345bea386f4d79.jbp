@@ -8,12 +8,6 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 3,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$afbb5784-e7c5-5821-ad50-99de7191aed7"
-   },
-   {
     "$type": "85cc7fcfde33d3048b360b41182268d9, WeaponEnergyDamageDice",
     "Element": "NegativeEnergy",
     "EnergyDamageDice": {
@@ -21,13 +15,13 @@
      "m_Rolls": 1
     },
     "m_Flags": 0,
-    "name": "$WeaponEnergyDamageDice$60a0cd97-8a0f-5e2c-94cc-393699571560"
+    "name": "$WeaponEnergyDamageDice$3c554422-91b1-5d69-85f9-a9ff09528a21"
    },
    {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_b0d1a3855f485770ba043efd0fb3eb7f",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$31c9c9b2-654c-5598-97a1-7307ed8905af"
+    "name": "$AddUnitFeatureEquipment$ea5a562a-f9ea-57b1-84ea-997934266c39"
    }
   ],
   "Comment": "",

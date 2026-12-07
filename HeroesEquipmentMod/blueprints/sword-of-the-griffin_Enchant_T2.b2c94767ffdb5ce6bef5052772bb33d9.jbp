@@ -8,16 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 3,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$175b1179-1ab9-5edf-b683-d62d1a24e408"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_d5d304c9ff93568788e761d5196660fa",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$ad952c82-2a9f-562a-8e40-19d288fac9dc"
+    "name": "$AddUnitFeatureEquipment$e62fbe1c-03f0-5236-b23d-3cafbec926ce"
    }
   ],
   "Comment": "",

@@ -25,12 +25,30 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AdditionalDamage",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e7c6fa54-15a5-573e-b1af-d6d608ec0875"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Insight",
     "ScaleByBasicAttackBonus": false,
     "Stat": "SaveWill",
     "Value": 4,
     "m_Flags": 0,
-    "name": "$AddStatBonus$e7c6fa54-15a5-573e-b1af-d6d608ec0875"
+    "name": "$AddStatBonus$a2e9137d-23d7-51e2-a5dd-28e436cf7395"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Reach",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$c62873de-0bfb-5f44-897f-d7b535cae949"
    }
   ],
   "Comment": "",

@@ -48,6 +48,14 @@
     "name": "$IncreaseSpellSchoolCasterLevel$e2ddbbcd-dab7-57f9-a8d6-0c01b5fb64dd"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 1,
+    "Type": "Will",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$2baf3fa0-1d01-582d-addc-648bf9932c33"
+   },
+   {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
     "CheckFact": false,
     "Descriptor": "UntypedStackable",
@@ -62,7 +70,7 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$73173142-4b92-5bae-8b01-430e1d2c0f4b"
+    "name": "$SpellPenetrationBonus$c6fac711-3038-5b6a-9d25-6acbbbb3b9b3"
    },
    {
     "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
@@ -74,7 +82,7 @@
      "ValueType": "Simple",
      "m_CustomProperty": null
     },
-    "name": "$DispelCasterLevelCheckBonus$094c8f2a-a903-53e6-9894-59e3a9145a68"
+    "name": "$DispelCasterLevelCheckBonus$45597987-a2c5-5377-b507-881916e63627"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -90,7 +98,7 @@
      "!bp_0e6b06df8fc45ea9bba19d0ebdbd0248",
      "!bp_b457fea7529255e7b2e5e0aa555ae657"
     ],
-    "name": "$AddFacts$09687c36-3688-5962-9d5b-ffc6de583340"
+    "name": "$AddFacts$8adb46c0-4b41-5ebd-98fc-4db8539b95e5"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -99,15 +107,6 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_6ac04d398dba568189b4f8c41fceffa9",
-    "name": "$AddAbilityResources$f6e39701-c2c8-556e-81c6-dae565d0dd2b"
-   },
-   {
-    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
-    "Amount": 0,
-    "RestoreAmount": true,
-    "RestoreOnLevelUp": false,
-    "UseThisAsResource": false,
-    "m_Resource": "!bp_4b3e9e4f85255953927df9db1425cb23",
     "name": "$AddAbilityResources$34d7c8a7-0c86-59b5-9aed-fceac4b468cb"
    },
    {
@@ -116,7 +115,7 @@
     "RestoreAmount": true,
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
-    "m_Resource": "!bp_a29060cc009456df9d894eb7c339bf4f",
+    "m_Resource": "!bp_4b3e9e4f85255953927df9db1425cb23",
     "name": "$AddAbilityResources$a512dc3f-a278-5701-a7fe-2d0e2146fab9"
    },
    {
@@ -125,8 +124,17 @@
     "RestoreAmount": true,
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
-    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "m_Resource": "!bp_a29060cc009456df9d894eb7c339bf4f",
     "name": "$AddAbilityResources$2dfe9bd7-9831-53e5-a0ab-2b7c193a09c0"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
+    "name": "$AddAbilityResources$2ccb5f7a-1477-5cec-a38a-fade8ba9e061"
    }
   ],
   "Comment": "",

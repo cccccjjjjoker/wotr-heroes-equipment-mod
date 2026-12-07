@@ -8,73 +8,10 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 6,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$92a9be58-3cb7-5842-a7bd-c8c45a225353"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
-    "name": "$WeaponAlignment$eba7092b-1bde-43b5-8cf4-6d0359ceb46d",
-    "m_Overrides": [],
-    "Alignment": "Chaotic"
-   },
-   {
-    "$type": "48f7d20ff3876894b849cb234c542556, WeaponDamageAgainstAlignment",
-    "m_Flags": 0,
-    "name": "$WeaponDamageAgainstAlignment$3ac2acd7-5e33-4bca-a82e-e0f9805d79ce",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "EnemyAlignment": "Lawful",
-    "WeaponAlignment": "Chaotic",
-    "Value": {
-     "DiceType": "D6",
-     "DiceCountValue": {
-      "ValueType": "Simple",
-      "Value": 2,
-      "ValueRank": "Default",
-      "ValueShared": "Damage",
-      "Property": "None",
-      "m_CustomProperty": null,
-      "m_AbilityParameter": "Level"
-     },
-     "BonusValue": {
-      "ValueType": "Simple",
-      "Value": 0,
-      "ValueRank": "Default",
-      "ValueShared": "Damage",
-      "Property": "None",
-      "m_CustomProperty": null,
-      "m_AbilityParameter": "Level"
-     }
-    },
-    "DamageType": "Unholy"
-   },
-   {
-    "$type": "271fc6f7786c7bf4087c196cc8556738, WeaponReality",
-    "m_Flags": 0,
-    "name": "$WeaponReality$7e3ed999-10f0-4de4-a256-40e79a586e63",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "Reality": "Ghost"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_63aa71647dca56d192f4551bed8e33df",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$f7eeab9c-c283-5553-8714-868627c73343"
+    "name": "$AddUnitFeatureEquipment$8ee2c149-8faf-593a-a52f-c93684332447"
    }
   ],
   "Comment": "",

@@ -33,6 +33,14 @@
     "name": "$AddStatBonus$8a5bd832-d220-5dcb-9cca-c121413be7d0"
    },
    {
+    "$type": "979ce164064f5434c9d4306e5cf3566a, IncreaseCastersSavingThrowTypeDC",
+    "BonusDC": 1,
+    "Type": "Reflex",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$IncreaseCastersSavingThrowTypeDC$cd246c49-68a7-5673-97b6-a504cc2ea521"
+   },
+   {
     "$type": "e3857501f2619604594cdf33155f91f7, IncreaseSpellDescriptorDC",
     "BonusDC": 4,
     "Descriptor": {
@@ -41,7 +49,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorDC$65e5fcf4-bc08-5daa-b7fe-6d1a98fc2d7a"
+    "name": "$IncreaseSpellDescriptorDC$2b260099-92a5-5ba1-8856-f4d73348b19d"
    },
    {
     "$type": "880972ba5502be24893f9a7d3eaf308e, IncreaseSpellDescriptorCasterLevel",
@@ -52,7 +60,7 @@
     "ModifierDescriptor": "UntypedStackable",
     "SpellsOnly": false,
     "m_Flags": 0,
-    "name": "$IncreaseSpellDescriptorCasterLevel$07923f0d-d8f4-5384-a83e-b073ab2aa931"
+    "name": "$IncreaseSpellDescriptorCasterLevel$74aa1c28-0260-52ec-bda4-18294fd92ab5"
    },
    {
     "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
@@ -69,7 +77,7 @@
     },
     "m_Flags": 0,
     "m_RequiredFact": null,
-    "name": "$SpellPenetrationBonus$1e2a69df-8d85-5419-b430-a2c012dfc621"
+    "name": "$SpellPenetrationBonus$878f21bb-665a-5437-8a7b-3e2d6e854d2a"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -101,7 +109,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$a0a0750f-e2c7-5ac2-b63f-dcfb79db9aa4"
+    "name": "$AddDamageResistanceEnergy$62a5483d-54f8-5598-8334-51f29e8b805c"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -114,7 +122,7 @@
     "m_Facts": [
      "!bp_312e2e8f3ac35f8295a8049249ec2f03"
     ],
-    "name": "$AddFacts$71192da3-4a47-5972-a99d-6eebe92f1214"
+    "name": "$AddFacts$4b51c07f-5a11-5d55-9761-68c6d474af41"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -123,7 +131,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
-    "name": "$AddAbilityResources$1540d014-ef08-5659-8e6d-780ca5e43a8b"
+    "name": "$AddAbilityResources$67cea276-d1d6-5ce1-aa1b-de3bdd3ba7c9"
    }
   ],
   "Comment": "",

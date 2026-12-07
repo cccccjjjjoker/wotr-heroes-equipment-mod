@@ -6,7 +6,7 @@
 
 | 模块 | Mod ID | 版本 | 内容 |
 | :--- | :--- | :---: | :--- |
-| [HeroesEquipmentMod](HeroesEquipmentMod/) | `HeroesEquipmentMod` | `0.1.15` | 51 件装备：32 把随等级成长的王朝武器（含独立 3D 模型）、4 件静态武器、15 件死灵防具/饰品与 3 套死灵套装（大巫妖 / 鬼王斗篷 / 诅咒铠甲） |
+| [HeroesEquipmentMod](HeroesEquipmentMod/) | `HeroesEquipmentMod` | `0.1.15a` | 51 件装备：32 把随等级成长的王朝武器（含独立 3D 模型）、4 件静态武器、15 件死灵防具/饰品与 3 套死灵套装（大巫妖 / 鬼王斗篷 / 诅咒铠甲） |
 | [HeroesEquipmentExpansion](HeroesEquipmentExpansion/) | `HeroesEquipmentExpansion` | `0.2.1` | 35 件装备：补齐眼部、快捷栏圣物、盾牌、长弓与衬衫法袍等槽位；新增 5 套套装（魔导师与先知 / 圣堂守护与天使联盟 / 军阀战神 / 暗影猎手 / 龙之祝福）、《亚莎之泪》及 3 件死灵套装通用替补 |
 
 ---
@@ -14,7 +14,7 @@
 ## 安装
 
 1. 在右侧 **[Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)** 下载安装包：
-   - 一期：`HeroesEquipmentMod-0.1.15.zip`
+   - 一期：`HeroesEquipmentMod-0.1.15a.zip`
    - 二期：`HeroesEquipmentExpansion-0.2.1.zip`
 2. 拖入 Unity Mod Manager（UMM）安装即可。两期可任选其一或同时启用，不限加载顺序。
 

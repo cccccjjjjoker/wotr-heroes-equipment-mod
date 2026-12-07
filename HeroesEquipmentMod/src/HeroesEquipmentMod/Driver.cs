@@ -14,6 +14,7 @@ using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Abilities;
 using Kingmaker.UnitLogic.ActivatableAbilities;
 using Kingmaker.UnitLogic.FactLogic;
+using Kingmaker.UnitLogic.Parts;
 using UnityEngine;
 using UnityModManagerNet;
 
@@ -48,12 +49,16 @@ namespace HeroesEquipmentMod
             public int Level;
             public int Mythic;
             public string LastMythicClassName;
-            public readonly ItemEntity[] Slots = new ItemEntity[14];
+            public int ActiveHandSetIndex;
+            public readonly ItemEntity[] Slots = new ItemEntity[22];
             public bool IsDead;
         }
 
         private readonly List<ItemDef> _equippedDefsBuffer = new List<ItemDef>();
         private readonly HashSet<ItemEntity> _visitedItemsBuffer = new HashSet<ItemEntity>();
+        private readonly List<UnitEntityData> _trackedUnitsBuffer = new List<UnitEntityData>();
+        private readonly HashSet<UnitEntityData> _trackedUnitsSeen = new HashSet<UnitEntityData>();
+        private bool _pendingInventorySweep = true;
 
         private static Driver _instance;
 
@@ -123,7 +128,11 @@ namespace HeroesEquipmentMod
         public void HandleEquipmentSlotUpdated(ItemSlot slot, ItemEntity previousItem)
         {
             if (previousItem != null)
+            {
                 StripResonanceEnchantments(previousItem);
+                if (previousItem.HoldingSlot == null)
+                    ResetUnequippedToBaseTier(previousItem);
+            }
             var unit = slot?.Owner?.Unit;
             if (unit == null || unit.IsPlayerFaction)
             {
@@ -163,6 +172,7 @@ namespace HeroesEquipmentMod
         {
             EquipmentMechanics.InvalidateAllCaches();
             _dirty = true;
+            _pendingInventorySweep = true;
             var player = Game.Instance?.Player;
             if (player != null && !player.IsInCombat)
                 _pendingCombatSettle = true;
@@ -175,6 +185,7 @@ namespace HeroesEquipmentMod
             _legacySwept.Clear();
             EquipmentMechanics.OnAreaUnload();
             _dirty = true;
+            _pendingInventorySweep = true;
         }
 
         public void OnAreaDidLoad()
@@ -298,20 +309,52 @@ namespace HeroesEquipmentMod
                 }
             }
 
+            if (_pendingInventorySweep)
+            {
+                _pendingInventorySweep = false;
+                SweepInventoryDynastyWeapons(player);
+            }
+
             PruneStaleUnits(units);
             EquipmentMechanics.SyncPartyWide();
         }
 
-        private static List<UnitEntityData> GetPartyUnits(Player player)
+        private List<UnitEntityData> GetPartyUnits(Player player)
         {
-            try
+            _trackedUnitsBuffer.Clear();
+            _trackedUnitsSeen.Clear();
+            if (player == null)
+                return _trackedUnitsBuffer;
+
+            void AddList(List<UnitEntityData> src)
             {
-                return player.PartyAndPets;
+                if (src == null)
+                    return;
+                for (var i = 0; i < src.Count; i++)
+                {
+                    var u = src[i];
+                    if (u == null || u.Descriptor == null)
+                        continue;
+                    var root = u.Master ?? u;
+                    var comp = root.Get<UnitPartCompanion>();
+                    if (comp != null && comp.State == CompanionState.ExCompanion)
+                        continue;
+                    if (!u.IsPlayerFaction && !root.IsPlayerFaction)
+                        continue;
+                    if (_trackedUnitsSeen.Add(u))
+                        _trackedUnitsBuffer.Add(u);
+                }
             }
+
+            try { AddList(player.PartyAndPets); }
             catch (Exception)
             {
-                return player.Party;
+                try { AddList(player.Party); } catch (Exception) { }
             }
+            // In capital/hub mode (CapitalPartyMode == true, e.g. Defender's Heart / Drezen),
+            // PartyAndPets contains ONLY the main character; companions live in AllCharacters.
+            try { AddList(player.AllCharacters); } catch (Exception) { }
+            return _trackedUnitsBuffer;
         }
 
         private static ItemEntity GetBodySlotItem(UnitBody body, int index)
@@ -333,7 +376,13 @@ namespace HeroesEquipmentMod
                 case 11: return body.Ring2?.MaybeItem;
                 case 12: return body.Wrist?.MaybeItem;
                 case 13: return body.Shoulders?.MaybeItem;
-                default: return null;
+                default:
+                    var setIdx = (index - 14) / 2;
+                    var isSec = ((index - 14) % 2) == 1;
+                    var sets = body.HandsEquipmentSets;
+                    if (sets == null || setIdx < 0 || setIdx >= sets.Count || sets[setIdx] == null)
+                        return null;
+                    return isSec ? sets[setIdx].SecondaryHand?.MaybeItem : sets[setIdx].PrimaryHand?.MaybeItem;
             }
         }
 
@@ -364,11 +413,12 @@ namespace HeroesEquipmentMod
                 var body = unit.Body;
                 if (snap.Level != prog.CharacterLevel ||
                     snap.Mythic != prog.MythicLevel ||
+                    snap.ActiveHandSetIndex != (body != null ? body.CurrentHandEquipmentSetIndex : -1) ||
                     !string.Equals(snap.LastMythicClassName, prog.LastMythicClass?.name, StringComparison.Ordinal))
                 {
                     return true;
                 }
-                for (int s = 0; s < 14; s++)
+                for (int s = 0; s < 22; s++)
                 {
                     if (!ReferenceEquals(snap.Slots[s], GetBodySlotItem(body, s)))
                         return true;
@@ -387,7 +437,8 @@ namespace HeroesEquipmentMod
             snap.IsDead = isDead;
             if (isDead)
             {
-                for (int s = 0; s < 14; s++)
+                snap.ActiveHandSetIndex = -1;
+                for (int s = 0; s < 22; s++)
                     snap.Slots[s] = null;
                 return;
             }
@@ -396,7 +447,8 @@ namespace HeroesEquipmentMod
             snap.Level = prog.CharacterLevel;
             snap.Mythic = prog.MythicLevel;
             snap.LastMythicClassName = prog.LastMythicClass?.name;
-            for (int s = 0; s < 14; s++)
+            snap.ActiveHandSetIndex = body != null ? body.CurrentHandEquipmentSetIndex : -1;
+            for (int s = 0; s < 20; s++)
                 snap.Slots[s] = GetBodySlotItem(body, s);
         }
 
@@ -642,20 +694,20 @@ namespace HeroesEquipmentMod
             if (body == null)
                 return;
             _visitedItemsBuffer.Clear();
-            ReconcileSlotEnchantment(unit, body.PrimaryHand);
-            ReconcileSlotEnchantment(unit, body.SecondaryHand);
-            ReconcileSlotEnchantment(unit, body.Armor);
-            ReconcileSlotEnchantment(unit, body.Shirt);
-            ReconcileSlotEnchantment(unit, body.Belt);
-            ReconcileSlotEnchantment(unit, body.Head);
-            ReconcileSlotEnchantment(unit, body.Glasses);
-            ReconcileSlotEnchantment(unit, body.Feet);
-            ReconcileSlotEnchantment(unit, body.Gloves);
-            ReconcileSlotEnchantment(unit, body.Neck);
-            ReconcileSlotEnchantment(unit, body.Ring1);
-            ReconcileSlotEnchantment(unit, body.Ring2);
-            ReconcileSlotEnchantment(unit, body.Wrist);
-            ReconcileSlotEnchantment(unit, body.Shoulders);
+            ReconcileSlotEnchantment(unit, body.PrimaryHand, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.SecondaryHand, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Armor, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Shirt, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Belt, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Head, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Glasses, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Feet, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Gloves, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Neck, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Ring1, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Ring2, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Wrist, allowResonance: true);
+            ReconcileSlotEnchantment(unit, body.Shoulders, allowResonance: true);
             var sets = body.HandsEquipmentSets;
             if (sets != null)
             {
@@ -664,17 +716,15 @@ namespace HeroesEquipmentMod
                     var hs = sets[i];
                     if (hs == null)
                         continue;
-                    var p = hs.PrimaryHand?.MaybeItem;
-                    if (p != null && !_visitedItemsBuffer.Contains(p))
-                        StripResonanceEnchantments(p);
-                    var s = hs.SecondaryHand?.MaybeItem;
-                    if (s != null && !_visitedItemsBuffer.Contains(s))
-                        StripResonanceEnchantments(s);
+                    // Also sync tier & native enchants on inactive weapon sets so tooltips match the wielder's
+                    // level and never carry stale T1+T2 duplicates, while keeping resonance display active-only.
+                    ReconcileSlotEnchantment(unit, hs.PrimaryHand, allowResonance: false);
+                    ReconcileSlotEnchantment(unit, hs.SecondaryHand, allowResonance: false);
                 }
             }
         }
 
-        private void ReconcileSlotEnchantment(UnitEntityData unit, ItemSlot slot)
+        private void ReconcileSlotEnchantment(UnitEntityData unit, ItemSlot slot, bool allowResonance)
         {
             var item = slot?.MaybeItem;
             if (item == null || item.Blueprint == null)
@@ -691,44 +741,95 @@ namespace HeroesEquipmentMod
                 return;
             try
             {
-                ItemEnchantment keep = null;
-                _staleEnchantments.Clear();
-                foreach (var ench in item.Enchantments)
-                {
-                    var bp = ench.Blueprint;
-                    if (bp == null)
-                        continue;
-                    var guid = bp.AssetGuid;
-                    if (!def.TierEnchantGuids.Contains(guid))
-                        continue;
-                    if (keep == null && guid == desired)
-                        keep = ench;
-                    else
-                        _staleEnchantments.Add(ench);
-                }
-                for (var i = 0; i < _staleEnchantments.Count; i++)
-                    item.RemoveEnchantment(_staleEnchantments[i]);
-                if (keep == null)
-                {
-                    if (!_enchantments.TryGetValue(desired, out var blueprint) || blueprint == null)
-                    {
-                        blueprint = ResourcesLibrary.TryGetBlueprint<BlueprintItemEnchantment>(desired);
-                        if (blueprint != null)
-                            _enchantments[desired] = blueprint;
-                    }
-                    if (blueprint != null)
-                        item.AddEnchantment(blueprint, null);
-                    else
-                        Warn("ench", "tier enchantment not found: " + desired);
-                }
-                if (def.ManagedNativeEnchantGuids.Count > 0 && bestTier != null)
-                    ReconcileNativeEnchantments(item, def, bestTier);
+                ApplyTierAndNativeEnchantments(item, def, desired, bestTier);
                 if (def.ResonanceEnchantGuids.Count > 0)
-                    ReconcileResonanceEnchantments(unit, item, def);
+                {
+                    if (allowResonance)
+                        ReconcileResonanceEnchantments(unit, item, def);
+                    else
+                        StripResonanceEnchantments(item);
+                }
             }
             catch (Exception e)
             {
                 Warn("ench", item.Blueprint.name + ": " + e.Message);
+            }
+        }
+
+        private void ApplyTierAndNativeEnchantments(ItemEntity item, ItemDef def, BlueprintGuid desiredTierEnchant, TierDef targetTier)
+        {
+            ItemEnchantment keep = null;
+            _staleEnchantments.Clear();
+            foreach (var ench in item.Enchantments)
+            {
+                var bp = ench.Blueprint;
+                if (bp == null)
+                    continue;
+                var guid = bp.AssetGuid;
+                if (!def.TierEnchantGuids.Contains(guid))
+                    continue;
+                if (keep == null && guid == desiredTierEnchant)
+                    keep = ench;
+                else
+                    _staleEnchantments.Add(ench);
+            }
+            for (var i = 0; i < _staleEnchantments.Count; i++)
+                item.RemoveEnchantment(_staleEnchantments[i]);
+            if (keep == null)
+            {
+                if (!_enchantments.TryGetValue(desiredTierEnchant, out var blueprint) || blueprint == null)
+                {
+                    blueprint = ResourcesLibrary.TryGetBlueprint<BlueprintItemEnchantment>(desiredTierEnchant);
+                    if (blueprint != null)
+                        _enchantments[desiredTierEnchant] = blueprint;
+                }
+                if (blueprint != null)
+                    item.AddEnchantment(blueprint, null);
+                else
+                    Warn("ench", "tier enchantment not found: " + desiredTierEnchant);
+            }
+            if (def.ManagedNativeEnchantGuids.Count > 0 && targetTier != null)
+                ReconcileNativeEnchantments(item, def, targetTier);
+        }
+
+        private void ResetUnequippedToBaseTier(ItemEntity item)
+        {
+            if (item == null || item.Blueprint == null || _data == null)
+                return;
+            if (!_data.ItemsByGuid.TryGetValue(item.Blueprint.AssetGuid, out var def))
+                return;
+            if (def.IsStatic || def.Tiers.Count == 0)
+                return;
+            var baseTier = def.Tiers[0];
+            if (baseTier == null || baseTier.EnchantGuid == BlueprintGuid.Empty)
+                return;
+            try
+            {
+                ApplyTierAndNativeEnchantments(item, def, baseTier.EnchantGuid, baseTier);
+                if (def.ResonanceEnchantGuids.Count > 0)
+                    StripResonanceEnchantments(item);
+            }
+            catch (Exception e)
+            {
+                Warn("unequip-reset", item.Blueprint.name + ": " + e.Message);
+            }
+        }
+
+        private void SweepInventoryDynastyWeapons(Player player)
+        {
+            var inv = player?.Inventory?.Items;
+            if (inv == null || _data == null)
+                return;
+            for (var i = 0; i < inv.Count; i++)
+            {
+                var item = inv[i];
+                if (item == null || item.Blueprint == null || item.HoldingSlot != null)
+                    continue;
+                if (!_data.ItemsByGuid.TryGetValue(item.Blueprint.AssetGuid, out var def))
+                    continue;
+                if (def.IsStatic || def.Tiers.Count == 0)
+                    continue;
+                ResetUnequippedToBaseTier(item);
             }
         }
 

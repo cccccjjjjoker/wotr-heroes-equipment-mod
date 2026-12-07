@@ -1,15 +1,15 @@
 PASS 原生游戏 GUID 索引存在 (all_guids.json) (E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-mod-0.1.14\tools\index\all_guids.json)
 PASS Info.json 存在 (E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-expansion\Info.json)
-PASS Info.json 独立扩展 Mod 身份字段正确 ({"Id": "HeroesEquipmentExpansion", "DisplayName": "英雄无敌装备扩展 Mod", "Author": "YG", "Version": "0.2.0", "ManagerVersion": "0.23.0", "AssemblyName": "HeroesEquipmentExpansion.dll", "EntryMethod": "HeroesEquipmentExpansion.Main.Load"})
+PASS Info.json 独立扩展 Mod 身份字段正确 ({"Id": "HeroesEquipmentExpansion", "DisplayName": "英雄无敌装备扩展 Mod", "Author": "YG", "Version": "0.2.1", "ManagerVersion": "0.23.0", "AssemblyName": "HeroesEquipmentExpansion.dll", "EntryMethod": "HeroesEquipmentExpansion.Main.Load"})
 PASS 核心数据目录与清单文件齐全 (manifest/localization/vendors/blueprints) (bp_dir=True)
-PASS 所有 .jbp 蓝图解析成功 (parsed=183/183 err=[])
+PASS 所有 .jbp 蓝图解析成功 (parsed=185/185 err=[])
 PASS 所有蓝图 GUID 唯一且为 32 位小写十六进制 (dup=[] bad_hex=[])
 PASS 单蓝图内所有组件 name 非空且唯一 ([])
 PASS 蓝图伤害枚举合法（无 Force 混入 Energy / 无 Negative 简称） ([])
 PASS data/blueprints.lst 与 blueprints/*.jbp 集合完全一致 (missing=[] extra=[])
 PASS 全部 !bp_ 引用可解析（内部或原生 all_guids.json） (unresolved=0 sample=[])
-PASS 一期基线扫描完整（1191 蓝图与本地化表） (phase1_bps=1191 phase1_loc=1764)
-PASS 跨 Mod 零碰撞：与一期 1191 个蓝图 GUID 0 冲突 (collisions=[])
+PASS 一期基线扫描完整（蓝图与本地化表） (phase1_bps=1193 phase1_loc=1768)
+PASS 跨 Mod 零碰撞：与一期全部蓝图 GUID 0 冲突 (collisions=[])
 PASS 跨 Mod 零碰撞：与一期全部本地化 Key 0 冲突 (collisions=[])
 PASS 恰好 35 件新装备且 slug 唯一、集合与设计总表一致 (count=35 missing=[] extra=[])
 PASS 35 件物品 GUID 唯一且全部存在于 blueprints/ (missing=[])
@@ -25,7 +25,7 @@ PASS 35 件装备商店分配与设计明细表逐件一致 (diffs=[] tables={'C
 PASS 35 张图标硬核验（128×128 8-bit RGBA PNG，与 data/icons/manifest.json 一一对应，0 缺失 0 孤儿） ([])
 PASS 5 大新套装共 12 个可见套装 Feature 完整存在 ([])
 PASS 死灵泛用替补 necro_wildcards 覆盖 N1/N2/E2（3 件） (got=['dragon-skull', 'mask-of-false-face', 'tuidhanas-ashes'])
-PASS 本地化 Key 唯一且全量含非空 zhCN (count=345 dup=[] empty_zh=[])
+PASS 本地化 Key 唯一且全量含非空 zhCN (count=349 dup=[] empty_zh=[])
 PASS 蓝图全部本地化 m_Key 均在 localization.json 中可解析 ([])
 PASS 35 件装备本地化中文名与设计总表 100% 一致 ([])
 PASS 所有非隐藏 Buff 具备独立图标、有效名称与干净短描述（无裸装备名/无觉醒长文） (([], [], []))
@@ -37,5 +37,5 @@ PASS 全工程 0 禁词（blueprints / data / src / tools / Info.json） ([])
 PASS C# 运行时源码存在且 0 自定义 UnitFactComponentDelegate 持久化 (cs_files=13 delegates=[])
 
 summary: 37/37 checks passed
-blueprints=183 loc=345 vendors=35 items=35
+blueprints=185 loc=349 vendors=35 items=35
 RESULT: OK

@@ -328,8 +328,8 @@ def build_item_specials(ctx, it, mechanics_out, dyn_out, codex_rods_out):
             sr_emp_buff = _make_buff(
                 ctx, slug, "sr_emp_buff",
                 "法抗反哺", "Spell Resistance Feedback",
-                "下一次施放的法术免费附加「强效」超魔，且不提升法术环位。",
-                "Your next spell is Empowered for free without increasing spell level.",
+                "下一次施放的法术附加「法术强效」。",
+                "Your next spell is Empowered for free.",
                 spec.ICONS["m3_sr_emp"],
                 comps=[],
             )
@@ -361,16 +361,16 @@ def build_item_specials(ctx, it, mechanics_out, dyn_out, codex_rods_out):
             gm_toggle, gm_buff, gm_res = _make_codex_rod(
                 ctx, it, "grandmaster", "Masterpiece", "Empower, Maximize",
                 "宗师秘法", "Grandmaster Metamagic",
-                "开启后，1 至 10 环法术附加「强效＋极效」并无视法术抗力与魔法免疫，原环位不变。每次休息可用 3 次。",
-                "Applies Empower + Maximize and ignores SR/Magic Immunity to lvl 1-10 spells (3/rest).",
+                "赋予持用者每天施放 3 个强效且极效法术的能力，并无视目标法术抗力与魔法免疫。",
+                "Grants the ability to cast 3 Empowered and Maximized spells per day, ignoring Spell Resistance and Magic Immunity.",
                 spec.ICONS["codex_master"], uses=3,
                 force_ignore_sr=True, max_sl=10,
             )
             qk_toggle, qk_buff, qk_res = _make_codex_rod(
                 ctx, it, "quicken", "Quicken", "Quicken",
                 "瞬发秘法", "Quicken Metamagic",
-                "开启后，1 至 10 环法术附加「瞬发」超魔，原环位不变。每次休息可用 3 次，击杀敌人可回复 1 次充能（每战至多回充 2 次）。",
-                "Applies Quicken to lvl 1-10 spells (3/rest; +1 charge on kill up to 2/combat).",
+                "赋予持用者每天施放 3 个瞬发法术的能力（击杀敌人回充 1 次，每场战斗至多回充 2 次）。",
+                "Grants the ability to cast 3 Quickened spells per day (+1 charge on kill, up to 2 per combat).",
                 spec.ICONS["codex_quicken"], uses=3,
                 force_ignore_sr=False, max_sl=10,
             )
@@ -395,8 +395,8 @@ def build_item_specials(ctx, it, mechanics_out, dyn_out, codex_rods_out):
             recall_ab, recall_res = _make_self_active(
                 ctx, it, "mana_recall",
                 "魔力回溯", "Mana Recall",
-                "每次休息可用 3 次（迅捷动作）：立即恢复 1 个最高 9 环的已消耗法术位（同时兼容准备与自发施法）。",
-                "3/rest (Swift): immediately restores 1 spent spell slot up to 9th level.",
+                "每天 3 次（迅捷动作）：恢复 1 个最高 9 环的已消耗法术位。",
+                "3/day (Swift): restores 1 spent spell slot up to 9th level.",
                 spec.ICONS["mana_recall"], "Swift", 3, [],
                 per_combat=False,
             )
@@ -1041,3 +1041,57 @@ def build_sets(ctx, item_guid_by_slug, v1_guid_by_slug, mechanics_out):
             "tiers": tiers_out,
         })
     return sets_out
+
+
+ENDURING_SPELLS_GUID = "2f206e6d292bdfb4d981e99dcf08153f"
+ENDURING_SPELLS_GREATER_GUID = "13f9269b3b48ae94c896f0371ce5e23c"
+
+
+def build_commander_enduring(ctx):
+    """Build protagonist-only staged Mythic Enduring Spells set resonance features (2pc -> Enduring, 3/4pc -> Greater)."""
+    slug = "set-commander-enduring"
+    out = {}
+    specs = (
+        (
+            "t1",
+            "HEE_CommanderSetEnduring_T1_Feature",
+            "指挥官套装共鸣·持久法术",
+            "Commander Set Resonance: Enduring Spells",
+            "仅主角生效：激活任意 2 件及以上本 Mod 套装时，获得「持久法术」（持续 1 小时及以上的法术延长至 24 小时）。",
+            "Main character only: activating any 2-piece set grants Enduring Spells.",
+            spec.ICONS["set_grd_2"],
+            [dsl.add_feature_if_has_fact(ENDURING_SPELLS_GUID, ENDURING_SPELLS_GUID, not_flag=True)],
+        ),
+        (
+            "t2",
+            "HEE_CommanderSetEnduring_T2_Feature",
+            "指挥官套装共鸣·高等持久法术",
+            "Commander Set Resonance: Greater Enduring Spells",
+            "仅主角生效：激活任意 3 件及以上本 Mod 套装时，获得「高等持久法术」（持续 5 分钟及以上的法术延长至 24 小时）。",
+            "Main character only: activating any 3+ piece set grants Greater Enduring Spells.",
+            spec.ICONS["set_grd_4"],
+            [
+                dsl.add_feature_if_has_fact(ENDURING_SPELLS_GUID, ENDURING_SPELLS_GUID, not_flag=True),
+                dsl.add_feature_if_has_fact(ENDURING_SPELLS_GREATER_GUID, ENDURING_SPELLS_GREATER_GUID, not_flag=True),
+            ],
+        ),
+    )
+    for part, name_str, cn, en, dcn, den, icon_guid, comps in specs:
+        bp = copy.deepcopy(ctx.tpl("tpl_BlueprintFeature.json"))
+        bp["AssetId"] = ctx.guid_for(slug, part)
+        bp["Data"]["name"] = name_str
+        bp["Data"]["Components"] = list(comps)
+        ctx.add_loc(slug, part + ".name", cn, en)
+        ctx.add_loc(slug, part + ".desc", dcn, den)
+        bp["Data"]["m_DisplayName"] = ctx.loc_ref(ctx.loc_key(slug, part + ".name"))
+        bp["Data"]["m_Description"] = ctx.loc_ref(ctx.loc_key(slug, part + ".desc"))
+        bp["Data"]["m_DescriptionShort"] = dsl.empty_loc()
+        bp["Data"]["m_Icon"] = dsl.icon(icon_guid)
+        bp["Data"]["HideInUI"] = False
+        bp["Data"]["HideInCharacterSheetAndLevelUp"] = True
+        bp["Data"]["Ranks"] = 1
+        bp["Data"]["ReapplyOnLevelUp"] = False
+        bp["Data"]["IsClassFeature"] = True
+        ctx.write_bp(bp)
+        out[part] = bp["AssetId"]
+    return out

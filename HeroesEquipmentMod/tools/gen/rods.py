@@ -93,40 +93,60 @@ def rod_toggle(ctx, item, mode, flags, cn, en, uses, spell_filter,
     title_en = item["en"] + " · " + en
     restriction_cn = {
         "Support": "仅适用于防死结界、行动自如和高等英雄气概。",
-        "SupportHymn": "适用于支援增益与治疗法术。",
-        "Persistent": "已享受常驻顽强的白名单法术不扣此开关的次数。",
-        "UrgashFire": "仅适用于带有火焰描述符或火焰伤害的法术（战斗结束重置充能）。",
-        "TidesCold": "仅适用于带有寒冷描述符的法术（战斗结束重置充能）。",
-        "Grandmaster": "无视目标法术抗力，所有 10 环及以下合格法书法术皆可使用。",
+        "SupportHymn": "仅适用于支援增益与治疗法术。",
+        "Persistent": "已常驻顽强的白名单法术不消耗次数。",
+        "UrgashFire": "仅适用于火焰法术。",
+        "TidesCold": "仅适用于寒冷法术。",
+        "Grandmaster": "并无视目标法术抗力。",
     }.get(mode, "")
     restriction_en = {
-        "Support": "Applies to Death Ward, Freedom of Movement, and Greater Heroism.",
-        "SupportHymn": "Applies to support and healing spells.",
-        "Persistent": "Does not consume charges for spells granted persistent metamagic passively.",
-        "UrgashFire": "Applies to fire spells (recharges after combat).",
-        "TidesCold": "Applies to cold spells (recharges after combat).",
-        "Grandmaster": "Ignores Spell Resistance; applies to eligible spells up to level 10.",
+        "Support": "Applies only to Death Ward, Freedom of Movement, and Greater Heroism.",
+        "SupportHymn": "Applies only to support and healing spells.",
+        "Persistent": "Does not consume uses for passively persistent spells.",
+        "UrgashFire": "Applies only to fire spells.",
+        "TidesCold": "Applies only to cold spells.",
+        "Grandmaster": "Also ignores Spell Resistance.",
     }.get(mode, "")
 
-    freq_cn = "每场战斗 %d 次" % uses if per_combat else "每次休息 %d 次" % uses
-    freq_en = "%d uses per combat" % uses if per_combat else "%d uses per rest" % uses
+    period_cn = "每场战斗" if per_combat else "每天"
+    period_en = "per combat" if per_combat else "per day"
     ctx.add_loc(slug, stem + ".name", title_cn, title_en)
-    _clean_static_rod = {
-        "Persistent8": "开启后，穿戴者施放 8 环及以下法术书法术时自动附加顽强超魔，原环位不变。每次休息可用 %d 次，每次施法消耗 1 次。" % uses,
-        "Maximize7": "开启后，穿戴者施放 7 环及以下法术书法术时自动附加极效超魔，原环位不变。每次休息可用 %d 次，每次施法消耗 1 次。" % uses,
-        "Quicken5": "开启后，穿戴者施放 5 环及以下法术书法术时自动附加瞬发超魔，原环位不变。每次休息可用 %d 次，每次施法消耗 1 次。" % uses,
-    }
-    desc_zh = _clean_static_rod.get(
-        mode,
-        "启用后，为持用者合格的 %d 环及以下法书法术附加%s，原环位不变。%s，每发扣 1 次。%s"
-        % (max_sl, cn, freq_cn, restriction_cn),
-    )
-    ctx.add_loc(
-        slug, stem + ".desc",
-        desc_zh,
-        "Applies %s to eligible spellbook spells of level %d or lower without increasing slot level. "
-        "%s, one charge per cast. %s" % (en, max_sl, freq_en, restriction_en),
-    )
+
+    if mode == "Grandmaster":
+        desc_zh = "赋予持用者%s施放 %d 个强效且极效法术的能力，并无视目标法术抗力。" % (period_cn, uses)
+        desc_en = "Grants the ability to cast %d Empowered and Maximized spells %s, ignoring Spell Resistance." % (uses, period_en)
+    else:
+        mode_short_cn = {
+            "MaximizeQuicken": "极效且瞬发",
+            "PersistentQuicken": "顽强且瞬发",
+            "SandroT3Max": "极效",
+            "SandroT3Quicken": "瞬发",
+            "Asha": "强效、极效且增效",
+            "AshaT3": "强效且增效",
+            "Persistent": "顽强",
+            "Persistent8": "顽强",
+            "Maximize7": "极效",
+            "Quicken5": "瞬发",
+            "SupportHymn": "延时且极效",
+            "UrgashFire": "强效且极效",
+            "TidesCold": "极效且顽强",
+            "ExtendT3": "延时",
+            "Extend": "延时",
+            "Support": "延时",
+        }.get(mode, cn)
+        desc_zh = "赋予持用者%s施放 %d 个%s法术的能力。" % (period_cn, uses, mode_short_cn)
+        if max_sl < 10:
+            desc_zh += "\n仅适用于不超过 %d 环的法术。" % max_sl
+        if restriction_cn:
+            desc_zh += "\n" + restriction_cn
+
+        desc_en = "Grants the ability to cast %d %s spells %s." % (uses, en, period_en)
+        if max_sl < 10:
+            desc_en += "\nApplies to spells of level %d or lower." % max_sl
+        if restriction_en:
+            desc_en += "\n" + restriction_en
+
+    ctx.add_loc(slug, stem + ".desc", desc_zh, desc_en)
     name = ctx.loc_ref(ctx.loc_key(slug, stem + ".name"), "", "")
     description = ctx.loc_ref(ctx.loc_key(slug, stem + ".desc"), "", "")
     mode_icon = dsl.icon(MODE_ICONS.get(mode))

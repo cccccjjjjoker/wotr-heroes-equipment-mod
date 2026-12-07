@@ -34,7 +34,7 @@
    "Key": "424776b1-9b91-540c-90ea-026471623e74",
    "SimpleName": "crystal-eyeglass.desc",
    "enGB": "Permanent True Seeing; Spell Penetration +4; Dispel checks +4; roll Spell Penetration and Dispel checks twice and take best.\n\nPart of MagisterSet.",
-   "zhCN": "常驻《真实目光》；法术穿透提高 4；解除魔法施法者等级检定提高 4；「魔力破法」：进行法术穿透检定与解除魔法检定时双骰取高。\n\n【套装：魔导师与先知（6 件）】可与一期 12 根非死灵王朝法杖共鸣（计 +1 件）。\n· 2 件：法术穿透 +4，全法术 CL +2，全法术 DC +1。\n· 4 件：法术每个伤害骰额外造成 +2 点力场伤害；免疫心智影响与麻痹；每场战斗首次施放 6 环+法术时目标豁免 -3。\n· 6 件·大法师真传：智力/感知/魅力各 +4（无类型）；每日 6–9 环法术位各 +1；每轮 1 次单体伤害或控制法术向 30 尺内另一名敌人弹射。"
+   "zhCN": "常驻《真实目光》；法术穿透提高 4；解除魔法施法者等级检定提高 4；「魔力破法」：进行法术穿透检定与解除魔法检定时双骰取高。\n\n套装·魔导师与先知（2/4/6 件，共鸣一期 12 把非死灵王朝法杖 +1）：\n· 2 件：法穿 +4、全法术 CL +2、全 DC +1。\n· 4 件：法术每骰 +2 力场伤；免疫心智影响与麻痹；每战首发 ≥6 环法术目标豁免 -3。\n· 6 件：智/感/魅 +4（无类型）；6–9 环法术位 +1；每轮 1 次单体伤害或控制法术弹射 30 尺内另 1 敌。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "d0efa38f-ef33-5aba-84a2-dc089c7727e2",
@@ -76,7 +76,7 @@
    "Key": "bda4119d-4baa-5888-b29e-31bce83167d0",
    "SimpleName": "sandals-of-the-prophet.desc",
    "enGB": "Speed +15 ft; Initiative +6 Luck; Reflex +4 Insight; permanent Freedom of Movement; Concentration +10 and casting does not provoke attacks of opportunity.\n\nPart of MagisterSet.",
-   "zhCN": "移动速度 +15 尺；先攻检定获得 +6 幸运加值；反射豁免检定获得 +4 洞察加值；常驻《行动自如》；专注检定 +10，且施法不会触发借机攻击。\n\n【套装：魔导师与先知（6 件）】可与一期 12 根非死灵王朝法杖共鸣（计 +1 件）。\n· 2 件：法术穿透 +4，全法术 CL +2，全法术 DC +1。\n· 4 件：法术每个伤害骰额外造成 +2 点力场伤害；免疫心智影响与麻痹；每场战斗首次施放 6 环+法术时目标豁免 -3。\n· 6 件·大法师真传：智力/感知/魅力各 +4（无类型）；每日 6–9 环法术位各 +1；每轮 1 次单体伤害或控制法术向 30 尺内另一名敌人弹射。"
+   "zhCN": "移动速度 +15 尺；先攻检定获得 +6 幸运加值；反射豁免检定获得 +4 洞察加值；常驻《行动自如》；专注检定 +10，且施法不会触发借机攻击。\n\n套装·魔导师与先知（2/4/6 件，共鸣一期 12 把非死灵王朝法杖 +1）：\n· 2 件：法穿 +4、全法术 CL +2、全 DC +1。\n· 4 件：法术每骰 +2 力场伤；免疫心智影响与麻痹；每战首发 ≥6 环法术目标豁免 -3。\n· 6 件：智/感/魅 +4（无类型）；6–9 环法术位 +1；每轮 1 次单体伤害或控制法术弹射 30 尺内另 1 敌。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "87cf5e36-79d8-54a8-a527-673171a770c7",
@@ -93,8 +93,8 @@
   {
    "Key": "73839303-1bd4-5b57-9fa6-30c2d94e7934",
    "SimpleName": "archmage-gauntlets.sr_emp_buff.desc",
-   "enGB": "Your next spell is Empowered for free without increasing spell level.",
-   "zhCN": "下一次施放的法术免费附加「强效」超魔，且不提升法术环位。"
+   "enGB": "Your next spell is Empowered for free.",
+   "zhCN": "下一次施放的法术附加「法术强效」。"
   },
   {
    "Key": "fc10c993-1942-5463-a684-42015c587b98",
@@ -136,7 +136,7 @@
    "Key": "8b64a1c9-472b-5ef6-9fcf-e250bbea486d",
    "SimpleName": "archmage-gauntlets.feature.desc",
    "enGB": "Int/Wis/Cha +4 Luck; Ranged Touch attack +4; SR Feedback (1/round, enemy caster only): next spell is Empowered for free; Swift active (1/combat, 2 rounds): +35% spell damage.",
-   "zhCN": "智力、感知与魅力各获得 +4 幸运加值；远程接触攻击命中检定 +4；「法抗反哺」：每轮限 1 次，当敌方施法者的法术被你的法术抗力挡下时，你的下一次法术免费附加「强效」超魔；迅捷主动「魔力导流」（每场战斗 1 次，持续 2 轮）：法术伤害提高 35%。"
+   "zhCN": "智/感/魅 +4 幸运；远程接触命中 +4；法抗反哺（每轮 1 次）：敌方法术被自身 SR 挡下时，下发法术附加「法术强效」；迅捷主动「魔力导流」（每战 1 次，2 轮）：法术伤害 +35%。"
   },
   {
    "Key": "1db454e7-7787-5eb8-9ff3-268e1e6c29e4",
@@ -148,7 +148,7 @@
    "Key": "ae44d735-9f96-5909-bb5c-6062a400823a",
    "SimpleName": "archmage-gauntlets.enchant.desc",
    "enGB": "Int/Wis/Cha +4 Luck; Ranged Touch attack +4; SR Feedback (1/round, enemy caster only): next spell is Empowered for free; Swift active (1/combat, 2 rounds): +35% spell damage.",
-   "zhCN": "智力、感知与魅力各获得 +4 幸运加值；远程接触攻击命中检定 +4；「法抗反哺」：每轮限 1 次，当敌方施法者的法术被你的法术抗力挡下时，你的下一次法术免费附加「强效」超魔；迅捷主动「魔力导流」（每场战斗 1 次，持续 2 轮）：法术伤害提高 35%。"
+   "zhCN": "智/感/魅 +4 幸运；远程接触命中 +4；法抗反哺（每轮 1 次）：敌方法术被自身 SR 挡下时，下发法术附加「法术强效」；迅捷主动「魔力导流」（每战 1 次，2 轮）：法术伤害 +35%。"
   },
   {
    "Key": "bc8f7dc0-7cc1-57e2-9045-df11ab033c14",
@@ -160,7 +160,7 @@
    "Key": "1ddef268-c010-5f23-a516-2975bfeb8831",
    "SimpleName": "archmage-gauntlets.desc",
    "enGB": "Int/Wis/Cha +4 Luck; Ranged Touch attack +4; SR Feedback (1/round, enemy caster only): next spell is Empowered for free; Swift active (1/combat, 2 rounds): +35% spell damage.\n\nPart of MagisterSet.",
-   "zhCN": "智力、感知与魅力各获得 +4 幸运加值；远程接触攻击命中检定 +4；「法抗反哺」：每轮限 1 次，当敌方施法者的法术被你的法术抗力挡下时，你的下一次法术免费附加「强效」超魔；迅捷主动「魔力导流」（每场战斗 1 次，持续 2 轮）：法术伤害提高 35%。\n\n【套装：魔导师与先知（6 件）】可与一期 12 根非死灵王朝法杖共鸣（计 +1 件）。\n· 2 件：法术穿透 +4，全法术 CL +2，全法术 DC +1。\n· 4 件：法术每个伤害骰额外造成 +2 点力场伤害；免疫心智影响与麻痹；每场战斗首次施放 6 环+法术时目标豁免 -3。\n· 6 件·大法师真传：智力/感知/魅力各 +4（无类型）；每日 6–9 环法术位各 +1；每轮 1 次单体伤害或控制法术向 30 尺内另一名敌人弹射。"
+   "zhCN": "智/感/魅 +4 幸运；远程接触命中 +4；法抗反哺（每轮 1 次）：敌方法术被自身 SR 挡下时，下发法术附加「法术强效」；迅捷主动「魔力导流」（每战 1 次，2 轮）：法术伤害 +35%。\n\n套装·魔导师与先知（2/4/6 件，共鸣一期 12 把非死灵王朝法杖 +1）：\n· 2 件：法穿 +4、全法术 CL +2、全 DC +1。\n· 4 件：法术每骰 +2 力场伤；免疫心智影响与麻痹；每战首发 ≥6 环法术目标豁免 -3。\n· 6 件：智/感/魅 +4（无类型）；6–9 环法术位 +1；每轮 1 次单体伤害或控制法术弹射 30 尺内另 1 敌。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "b8b7f543-8c2e-5242-87db-a1967274b8e8",
@@ -183,8 +183,8 @@
   {
    "Key": "9ea63ad5-2e14-54f7-8ae4-300760f70462",
    "SimpleName": "archmages-codex.grandmaster.desc",
-   "enGB": "Applies Empower + Maximize and ignores SR/Magic Immunity to lvl 1-10 spells (3/rest).",
-   "zhCN": "开启后，1 至 10 环法术附加「强效＋极效」并无视法术抗力与魔法免疫，原环位不变。每次休息可用 3 次。"
+   "enGB": "Grants the ability to cast 3 Empowered and Maximized spells per day, ignoring Spell Resistance and Magic Immunity.",
+   "zhCN": "赋予持用者每天施放 3 个强效且极效法术的能力，并无视目标法术抗力与魔法免疫。"
   },
   {
    "Key": "e3783e8f-194c-554d-a4f1-ebabfa1dc962",
@@ -201,8 +201,8 @@
   {
    "Key": "22ed49d1-68c6-5bbe-b9da-faf9f5c998b2",
    "SimpleName": "archmages-codex.quicken.desc",
-   "enGB": "Applies Quicken to lvl 1-10 spells (3/rest; +1 charge on kill up to 2/combat).",
-   "zhCN": "开启后，1 至 10 环法术附加「瞬发」超魔，原环位不变。每次休息可用 3 次，击杀敌人可回复 1 次充能（每战至多回充 2 次）。"
+   "enGB": "Grants the ability to cast 3 Quickened spells per day (+1 charge on kill, up to 2 per combat).",
+   "zhCN": "赋予持用者每天施放 3 个瞬发法术的能力（击杀敌人回充 1 次，每场战斗至多回充 2 次）。"
   },
   {
    "Key": "68a7836a-5b42-5f6f-8627-e801601520a0",
@@ -219,8 +219,8 @@
   {
    "Key": "d2a230b2-a15f-533f-a1b3-0b564b284742",
    "SimpleName": "archmages-codex.abil_mana_recall.desc",
-   "enGB": "3/rest (Swift): immediately restores 1 spent spell slot up to 9th level.",
-   "zhCN": "每次休息可用 3 次（迅捷动作）：立即恢复 1 个最高 9 环的已消耗法术位（同时兼容准备与自发施法）。"
+   "enGB": "3/day (Swift): restores 1 spent spell slot up to 9th level.",
+   "zhCN": "每天 3 次（迅捷动作）：恢复 1 个最高 9 环的已消耗法术位。"
   },
   {
    "Key": "0424baf4-d5bb-5c5d-b5bd-30ae3d3de8ae",
@@ -232,7 +232,7 @@
    "Key": "c13235ac-2494-52ff-8afe-f19556466c5b",
    "SimpleName": "archmages-codex.feature.desc",
    "enGB": "Permanent All Spells CL +2 and DC +2 (Insight); Grandmaster Toggle (3/rest, lvl 1-10 Empower+Maximize+Ignore SR+PrimalMagicEssence); Quicken Toggle (3/rest, lvl 1-10 Quicken, +1 charge on kill up to 2/combat); Swift active Mana Recall (3/rest, restores 1 spent spell slot up to 9th).",
-   "zhCN": "常驻全法术施法者等级 +2（洞察）、豁免难度等级 +2（洞察）；「宗师秘法」开关（每次休息 3 次）：使 1 至 10 环法术附加「强效＋极效」且无视法术抗力与魔法免疫，原环位不变；「瞬发秘法」开关（每次休息 3 次，击杀回充 1 次且每战上限 2 次）：使 1 至 10 环法术变为迅捷瞬发，原环位不变；迅捷主动「魔力回溯」（每次休息 3 次）：立即恢复 1 个最高 9 环的已消耗法术位。"
+   "zhCN": "全法术 CL +2、DC +2（洞察）；每天可施放 3 个强效且极效法术并无视法术抗力与魔法免疫；每天可施放 3 个瞬发法术（击杀敌人回充 1 次，每战至多 2 次）；迅捷主动「魔力回溯」（每天 3 次）：恢复 1 个最高 9 环已消耗法术位。"
   },
   {
    "Key": "3c42c7d6-e74c-5a05-9c2e-ed7faf6dfa1c",
@@ -244,7 +244,7 @@
    "Key": "06246498-cc14-56cf-8d6f-64bd19190d5d",
    "SimpleName": "archmages-codex.enchant.desc",
    "enGB": "Permanent All Spells CL +2 and DC +2 (Insight); Grandmaster Toggle (3/rest, lvl 1-10 Empower+Maximize+Ignore SR+PrimalMagicEssence); Quicken Toggle (3/rest, lvl 1-10 Quicken, +1 charge on kill up to 2/combat); Swift active Mana Recall (3/rest, restores 1 spent spell slot up to 9th).",
-   "zhCN": "常驻全法术施法者等级 +2（洞察）、豁免难度等级 +2（洞察）；「宗师秘法」开关（每次休息 3 次）：使 1 至 10 环法术附加「强效＋极效」且无视法术抗力与魔法免疫，原环位不变；「瞬发秘法」开关（每次休息 3 次，击杀回充 1 次且每战上限 2 次）：使 1 至 10 环法术变为迅捷瞬发，原环位不变；迅捷主动「魔力回溯」（每次休息 3 次）：立即恢复 1 个最高 9 环的已消耗法术位。"
+   "zhCN": "全法术 CL +2、DC +2（洞察）；每天可施放 3 个强效且极效法术并无视法术抗力与魔法免疫；每天可施放 3 个瞬发法术（击杀敌人回充 1 次，每战至多 2 次）；迅捷主动「魔力回溯」（每天 3 次）：恢复 1 个最高 9 环已消耗法术位。"
   },
   {
    "Key": "a1b1737a-91bb-5c8e-92d4-11b2664d1a40",
@@ -256,7 +256,7 @@
    "Key": "aee50aa4-df95-543c-aa0f-3b291bfcd4d1",
    "SimpleName": "archmages-codex.desc",
    "enGB": "Permanent All Spells CL +2 and DC +2 (Insight); Grandmaster Toggle (3/rest, lvl 1-10 Empower+Maximize+Ignore SR+PrimalMagicEssence); Quicken Toggle (3/rest, lvl 1-10 Quicken, +1 charge on kill up to 2/combat); Swift active Mana Recall (3/rest, restores 1 spent spell slot up to 9th).\n\nPart of MagisterSet.",
-   "zhCN": "常驻全法术施法者等级 +2（洞察）、豁免难度等级 +2（洞察）；「宗师秘法」开关（每次休息 3 次）：使 1 至 10 环法术附加「强效＋极效」且无视法术抗力与魔法免疫，原环位不变；「瞬发秘法」开关（每次休息 3 次，击杀回充 1 次且每战上限 2 次）：使 1 至 10 环法术变为迅捷瞬发，原环位不变；迅捷主动「魔力回溯」（每次休息 3 次）：立即恢复 1 个最高 9 环的已消耗法术位。\n\n【套装：魔导师与先知（6 件）】可与一期 12 根非死灵王朝法杖共鸣（计 +1 件）。\n· 2 件：法术穿透 +4，全法术 CL +2，全法术 DC +1。\n· 4 件：法术每个伤害骰额外造成 +2 点力场伤害；免疫心智影响与麻痹；每场战斗首次施放 6 环+法术时目标豁免 -3。\n· 6 件·大法师真传：智力/感知/魅力各 +4（无类型）；每日 6–9 环法术位各 +1；每轮 1 次单体伤害或控制法术向 30 尺内另一名敌人弹射。"
+   "zhCN": "全法术 CL +2、DC +2（洞察）；每天可施放 3 个强效且极效法术并无视法术抗力与魔法免疫；每天可施放 3 个瞬发法术（击杀敌人回充 1 次，每战至多 2 次）；迅捷主动「魔力回溯」（每天 3 次）：恢复 1 个最高 9 环已消耗法术位。\n\n套装·魔导师与先知（2/4/6 件，共鸣一期 12 把非死灵王朝法杖 +1）：\n· 2 件：法穿 +4、全法术 CL +2、全 DC +1。\n· 4 件：法术每骰 +2 力场伤；免疫心智影响与麻痹；每战首发 ≥6 环法术目标豁免 -3。\n· 6 件：智/感/魅 +4（无类型）；6–9 环法术位 +1；每轮 1 次单体伤害或控制法术弹射 30 尺内另 1 敌。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "0ccd098e-b880-5dd3-be7e-54c66ae8fcdb",
@@ -298,7 +298,7 @@
    "Key": "9f6b0f8f-a618-5414-ae32-88398d311603",
    "SimpleName": "supreme-crown-magister.desc",
    "enGB": "Int/Wis/Cha +8 Enhancement; All spells DC +2; Evocation/Conjuration/Illusion/Transmutation DC +1; Arcane Persistence: +4 effective CL for spell durations.\n\nPart of MagisterSet.",
-   "zhCN": "智力、感知与魅力各获得 +8 增强加值；所有法术的豁免难度等级提高 2（无类型可叠加）；塑能系、咒法系、幻术系与变化系法术的豁免难度等级额外各提高 1；「奥术持久」：计算法术持续时间时施法者等级视为提高 4 级。\n\n【套装：魔导师与先知（6 件）】可与一期 12 根非死灵王朝法杖共鸣（计 +1 件）。\n· 2 件：法术穿透 +4，全法术 CL +2，全法术 DC +1。\n· 4 件：法术每个伤害骰额外造成 +2 点力场伤害；免疫心智影响与麻痹；每场战斗首次施放 6 环+法术时目标豁免 -3。\n· 6 件·大法师真传：智力/感知/魅力各 +4（无类型）；每日 6–9 环法术位各 +1；每轮 1 次单体伤害或控制法术向 30 尺内另一名敌人弹射。"
+   "zhCN": "智力、感知与魅力各获得 +8 增强加值；所有法术的豁免难度等级提高 2（无类型可叠加）；塑能系、咒法系、幻术系与变化系法术的豁免难度等级额外各提高 1；「奥术持久」：计算法术持续时间时施法者等级视为提高 4 级。\n\n套装·魔导师与先知（2/4/6 件，共鸣一期 12 把非死灵王朝法杖 +1）：\n· 2 件：法穿 +4、全法术 CL +2、全 DC +1。\n· 4 件：法术每骰 +2 力场伤；免疫心智影响与麻痹；每战首发 ≥6 环法术目标豁免 -3。\n· 6 件：智/感/魅 +4（无类型）；6–9 环法术位 +1；每轮 1 次单体伤害或控制法术弹射 30 尺内另 1 敌。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "5eb2a511-9174-517d-9a07-c86644cc8281",
@@ -340,7 +340,7 @@
    "Key": "e2facc18-c392-58ad-b5ef-9da4eb1e5903",
    "SimpleName": "robe-of-sar-issus.desc",
    "enGB": "+8 Armor AC; Spell Resistance 20 + Character Level; All spells DC +2 (Insight); +1 daily spell slot for levels 1-5; Spell Penetration +3.\n\nPart of MagisterSet.",
-   "zhCN": "防御等级获得 +8 护甲加值；获得法术抗力「20 + 角色等级」；所有法术的豁免难度等级获得 +2 洞察加值；每日 1 至 5 环法术位各增加 1 个；法术穿透提高 3。\n\n【套装：魔导师与先知（6 件）】可与一期 12 根非死灵王朝法杖共鸣（计 +1 件）。\n· 2 件：法术穿透 +4，全法术 CL +2，全法术 DC +1。\n· 4 件：法术每个伤害骰额外造成 +2 点力场伤害；免疫心智影响与麻痹；每场战斗首次施放 6 环+法术时目标豁免 -3。\n· 6 件·大法师真传：智力/感知/魅力各 +4（无类型）；每日 6–9 环法术位各 +1；每轮 1 次单体伤害或控制法术向 30 尺内另一名敌人弹射。"
+   "zhCN": "防御等级获得 +8 护甲加值；获得法术抗力「20 + 角色等级」；所有法术的豁免难度等级获得 +2 洞察加值；每日 1 至 5 环法术位各增加 1 个；法术穿透提高 3。\n\n套装·魔导师与先知（2/4/6 件，共鸣一期 12 把非死灵王朝法杖 +1）：\n· 2 件：法穿 +4、全法术 CL +2、全 DC +1。\n· 4 件：法术每骰 +2 力场伤；免疫心智影响与麻痹；每战首发 ≥6 环法术目标豁免 -3。\n· 6 件：智/感/魅 +4（无类型）；6–9 环法术位 +1；每轮 1 次单体伤害或控制法术弹射 30 尺内另 1 敌。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "39786be3-0dc0-5023-bdb9-e0340eb025e5",
@@ -394,7 +394,7 @@
    "Key": "df6a3ba2-811a-5e53-a831-c6faf7e3bf02",
    "SimpleName": "crest-of-courage.desc",
    "enGB": "+5 Natural Armor Enhancement AC; +3 Sacred saves; 30-ft aura grants allies Fear immunity and +2 Sacred attack; healing spells and channel healing +30%.\n\nPart of GuardianAllianceSet.",
-   "zhCN": "防御等级获得 +5 天生护甲增强加值；所有豁免检定获得 +3 崇圣加值；展开 30 尺勇气灵光，使范围内友军免疫恐惧并获得 +2 崇圣攻击加值；自身施放的治疗法术与引导治疗效果提高 30%。\n\n【套装：圣堂守护与天使联盟（6 件）】可与一期《天使联盟》《天界法杖》《狮鹫之剑》《净化法杖》共鸣（计 +1 件）。\n· 2 件：防御等级 +4 崇圣加值，伤害减免 15/—，免疫能量与属性吸取。\n· 4 件：30 尺「圣堂光辉灵光」——友军攻击与全豁免 +3 崇圣、武器视同善良与寒铁穿透，范围内邪恶敌人攻击 -2。\n· 6 件·天使联盟降临：每回合首次命中触发 15 尺圣光震荡（敌方 6d6 神圣伤、友方回血 30）；全队每战 1 次濒死触发满效《生命之息》。"
+   "zhCN": "防御等级获得 +5 天生护甲增强加值；所有豁免检定获得 +3 崇圣加值；展开 30 尺勇气灵光，使范围内友军免疫恐惧并获得 +2 崇圣攻击加值；自身施放的治疗法术与引导治疗效果提高 30%。\n\n套装·圣堂守护与天使联盟（2/4/6 件，共鸣一期圣光兵器 +1）：\n· 2 件：AC +4 崇圣、DR 15/—、免疫能量与属性吸取。\n· 4 件：30 尺灵光——友军攻与全豁免 +3 崇圣、武器视同善良与寒铁；邪恶敌攻击 -2。\n· 6 件：每轮首击触发 15 尺圣光震荡（敌 6d6 神圣伤、友回 30 HP）；全队每战 1 次濒死满效《生命之息》。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "e80b22bb-710d-5406-b069-25f13aeeaee7",
@@ -448,7 +448,7 @@
    "Key": "f40fe49a-7929-5d9b-81f9-419732f0eb18",
    "SimpleName": "lions-shield.desc",
    "enGB": "+4 Adamantine heavy shield (lightened ACP); 25% Fortification; inflicts -2 attack penalty for 2 rounds on melee attackers.\n\nPart of GuardianAllianceSet.",
-   "zhCN": "+4 精金重盾（轻量化降检定惩罚）；提供 25% 护命防护；每当遭受近战攻击命中或格挡时，对攻击者施加持续 2 轮的「震慑压迫」（攻击检定 -2）。\n\n【套装：圣堂守护与天使联盟（6 件）】可与一期《天使联盟》《天界法杖》《狮鹫之剑》《净化法杖》共鸣（计 +1 件）。\n· 2 件：防御等级 +4 崇圣加值，伤害减免 15/—，免疫能量与属性吸取。\n· 4 件：30 尺「圣堂光辉灵光」——友军攻击与全豁免 +3 崇圣、武器视同善良与寒铁穿透，范围内邪恶敌人攻击 -2。\n· 6 件·天使联盟降临：每回合首次命中触发 15 尺圣光震荡（敌方 6d6 神圣伤、友方回血 30）；全队每战 1 次濒死触发满效《生命之息》。"
+   "zhCN": "+4 精金重盾（轻量化降检定惩罚）；提供 25% 护命防护；每当遭受近战攻击命中或格挡时，对攻击者施加持续 2 轮的「震慑压迫」（攻击检定 -2）。\n\n套装·圣堂守护与天使联盟（2/4/6 件，共鸣一期圣光兵器 +1）：\n· 2 件：AC +4 崇圣、DR 15/—、免疫能量与属性吸取。\n· 4 件：30 尺灵光——友军攻与全豁免 +3 崇圣、武器视同善良与寒铁；邪恶敌攻击 -2。\n· 6 件：每轮首击触发 15 尺圣光震荡（敌 6d6 神圣伤、友回 30 HP）；全队每战 1 次濒死满效《生命之息》。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "5a86bba5-d15c-5c36-94d9-54436b407f3d",
@@ -490,7 +490,7 @@
    "Key": "9bd14ae0-40b5-5a8f-b78b-6e00b301a1e2",
    "SimpleName": "guardians-helm.desc",
    "enGB": "Wis/Cha +6 Enhancement; immunity to Fear, Confusion, Blindness, and Death effects; Paladin Lay on Hands/Smite Evil and Cleric Channel Energy effective level +4.\n\nPart of GuardianAllianceSet.",
-   "zhCN": "感知与魅力各获得 +6 增强加值；免疫恐惧、困惑、目盲与即死效应；圣武士的「圣疗」「制裁邪恶」与牧师的「引导能量」有效职业等级提高 4 级。\n\n【套装：圣堂守护与天使联盟（6 件）】可与一期《天使联盟》《天界法杖》《狮鹫之剑》《净化法杖》共鸣（计 +1 件）。\n· 2 件：防御等级 +4 崇圣加值，伤害减免 15/—，免疫能量与属性吸取。\n· 4 件：30 尺「圣堂光辉灵光」——友军攻击与全豁免 +3 崇圣、武器视同善良与寒铁穿透，范围内邪恶敌人攻击 -2。\n· 6 件·天使联盟降临：每回合首次命中触发 15 尺圣光震荡（敌方 6d6 神圣伤、友方回血 30）；全队每战 1 次濒死触发满效《生命之息》。"
+   "zhCN": "感知与魅力各获得 +6 增强加值；免疫恐惧、困惑、目盲与即死效应；圣武士的「圣疗」「制裁邪恶」与牧师的「引导能量」有效职业等级提高 4 级。\n\n套装·圣堂守护与天使联盟（2/4/6 件，共鸣一期圣光兵器 +1）：\n· 2 件：AC +4 崇圣、DR 15/—、免疫能量与属性吸取。\n· 4 件：30 尺灵光——友军攻与全豁免 +3 崇圣、武器视同善良与寒铁；邪恶敌攻击 -2。\n· 6 件：每轮首击触发 15 尺圣光震荡（敌 6d6 神圣伤、友回 30 HP）；全队每战 1 次濒死满效《生命之息》。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "42d88cd1-4bc2-5d6d-967b-479dec42f65e",
@@ -532,7 +532,7 @@
    "Key": "eddd9a68-c5d1-5c0a-adeb-e02460da89cc",
    "SimpleName": "cloak-of-elrath.desc",
    "enGB": "+6 Resistance to all saves; Spell Resistance 30; Fire and Negative Energy resistance 30; once per combat when HP drops below 25%, triggers a 30-ft healing wave (10d6+20 HP).\n\nPart of GuardianAllianceSet.",
-   "zhCN": "所有豁免检定获得 +6 抗力加值；获得法术抗力 30；获得火焰与负能量抗性 30；每场战斗 1 次，当生命值跌破 25% 时自动触发 30 尺强效治愈波（为自身及友军回复 10d6+20 点生命值）。\n\n【套装：圣堂守护与天使联盟（6 件）】可与一期《天使联盟》《天界法杖》《狮鹫之剑》《净化法杖》共鸣（计 +1 件）。\n· 2 件：防御等级 +4 崇圣加值，伤害减免 15/—，免疫能量与属性吸取。\n· 4 件：30 尺「圣堂光辉灵光」——友军攻击与全豁免 +3 崇圣、武器视同善良与寒铁穿透，范围内邪恶敌人攻击 -2。\n· 6 件·天使联盟降临：每回合首次命中触发 15 尺圣光震荡（敌方 6d6 神圣伤、友方回血 30）；全队每战 1 次濒死触发满效《生命之息》。"
+   "zhCN": "所有豁免检定获得 +6 抗力加值；获得法术抗力 30；获得火焰与负能量抗性 30；每场战斗 1 次，当生命值跌破 25% 时自动触发 30 尺强效治愈波（为自身及友军回复 10d6+20 点生命值）。\n\n套装·圣堂守护与天使联盟（2/4/6 件，共鸣一期圣光兵器 +1）：\n· 2 件：AC +4 崇圣、DR 15/—、免疫能量与属性吸取。\n· 4 件：30 尺灵光——友军攻与全豁免 +3 崇圣、武器视同善良与寒铁；邪恶敌攻击 -2。\n· 6 件：每轮首击触发 15 尺圣光震荡（敌 6d6 神圣伤、友回 30 HP）；全队每战 1 次濒死满效《生命之息》。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "c1b28adf-934e-5bf9-be22-b3f5293037c4",
@@ -616,7 +616,7 @@
    "Key": "b2bed545-6a59-519e-9c16-d05559bca1d4",
    "SimpleName": "celestial-shield.desc",
    "enGB": "+5 Adamantine heavy shield (50% Fortification); 30-ft aura grants allies +4 Deflection AC (+2 extra vs Evil); retaliates 3d6 Holy damage to Evil enemies within 15 ft when hit; Swift active (1/combat): gain 100 temp HP for 10 rounds.\n\nPart of GuardianAllianceSet.",
-   "zhCN": "+5 精金重盾（50% 护命）；展开 30 尺「天界圣盾灵光」，使范围内友军获得 +4 偏斜防御等级（对抗邪恶敌人时额外 +2）；受击时向 15 尺内邪恶敌人反震 3d6 点神圣伤害；迅捷主动「圣盾护体」（每场战斗 1 次）：立即获得 100 点临时生命值，持续 10 轮。\n\n【套装：圣堂守护与天使联盟（6 件）】可与一期《天使联盟》《天界法杖》《狮鹫之剑》《净化法杖》共鸣（计 +1 件）。\n· 2 件：防御等级 +4 崇圣加值，伤害减免 15/—，免疫能量与属性吸取。\n· 4 件：30 尺「圣堂光辉灵光」——友军攻击与全豁免 +3 崇圣、武器视同善良与寒铁穿透，范围内邪恶敌人攻击 -2。\n· 6 件·天使联盟降临：每回合首次命中触发 15 尺圣光震荡（敌方 6d6 神圣伤、友方回血 30）；全队每战 1 次濒死触发满效《生命之息》。"
+   "zhCN": "+5 精金重盾（50% 护命）；展开 30 尺「天界圣盾灵光」，使范围内友军获得 +4 偏斜防御等级（对抗邪恶敌人时额外 +2）；受击时向 15 尺内邪恶敌人反震 3d6 点神圣伤害；迅捷主动「圣盾护体」（每场战斗 1 次）：立即获得 100 点临时生命值，持续 10 轮。\n\n套装·圣堂守护与天使联盟（2/4/6 件，共鸣一期圣光兵器 +1）：\n· 2 件：AC +4 崇圣、DR 15/—、免疫能量与属性吸取。\n· 4 件：30 尺灵光——友军攻与全豁免 +3 崇圣、武器视同善良与寒铁；邪恶敌攻击 -2。\n· 6 件：每轮首击触发 15 尺圣光震荡（敌 6d6 神圣伤、友回 30 HP）；全队每战 1 次濒死满效《生命之息》。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "bfc2e07d-5c45-57b3-b6e1-1a0e02fad8e2",
@@ -658,7 +658,7 @@
    "Key": "0b754e93-265c-5b60-a420-07a3bc5313d7",
    "SimpleName": "guardians-breastplate.desc",
    "enGB": "+5 Mithral Fullplate (Max Dex +5, no armor speed penalty); DR 12/Evil; Resist 20 Fire/Cold/Electricity/Acid/Sonic; Str/Con +6 Sacred; Fast Healing 5.\n\nPart of GuardianAllianceSet.",
-   "zhCN": "+5 秘银全板甲（最大敏捷加值上限提升至 +5，检定减值降至 -3，奥术失败率降至 25%，穿戴不降低移动速度）；伤害减免 12/邪恶；全五系能量抗性 20；力量与体质各获得 +6 崇圣加值；常驻快速治疗 5。\n\n【套装：圣堂守护与天使联盟（6 件）】可与一期《天使联盟》《天界法杖》《狮鹫之剑》《净化法杖》共鸣（计 +1 件）。\n· 2 件：防御等级 +4 崇圣加值，伤害减免 15/—，免疫能量与属性吸取。\n· 4 件：30 尺「圣堂光辉灵光」——友军攻击与全豁免 +3 崇圣、武器视同善良与寒铁穿透，范围内邪恶敌人攻击 -2。\n· 6 件·天使联盟降临：每回合首次命中触发 15 尺圣光震荡（敌方 6d6 神圣伤、友方回血 30）；全队每战 1 次濒死触发满效《生命之息》。"
+   "zhCN": "+5 秘银全板甲（最大敏捷加值上限提升至 +5，检定减值降至 -3，奥术失败率降至 25%，穿戴不降低移动速度）；伤害减免 12/邪恶；全五系能量抗性 20；力量与体质各获得 +6 崇圣加值；常驻快速治疗 5。\n\n套装·圣堂守护与天使联盟（2/4/6 件，共鸣一期圣光兵器 +1）：\n· 2 件：AC +4 崇圣、DR 15/—、免疫能量与属性吸取。\n· 4 件：30 尺灵光——友军攻与全豁免 +3 崇圣、武器视同善良与寒铁；邪恶敌攻击 -2。\n· 6 件：每轮首击触发 15 尺圣光震荡（敌 6d6 神圣伤、友回 30 HP）；全队每战 1 次濒死满效《生命之息》。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "a8917114-7762-59ee-89d8-cf1ce8a009ef",
@@ -730,7 +730,7 @@
    "Key": "c0046014-1d78-59c1-94b8-791d84670191",
    "SimpleName": "sun-cross.desc",
    "enGB": "30-ft aura makes ally weapons count as Good/Cold Iron and deal +2d6 Holy vs Evil/Undead; healing and Holy spells +40%; 7/rest on crit or 6th+ Holy spell triggers 30-ft 20d6 Holy burst vs Evil (dynamic Reflex half) and Blinds for 2 rounds.\n\nPart of GuardianAllianceSet.",
-   "zhCN": "展开 30 尺「太阳圣徽灵光」，使友军武器视同善良与寒铁穿透，并对邪恶或不死生物额外造成 2d6 点神圣伤害；治疗与神圣法术效果提高 40%；「烈日审判」（每日 7 次）：确认重击或施放 6 环及以上神圣法术时，对 30 尺内所有邪恶敌人爆发 20d6 点神圣伤害（反射减半，DC 随等级与主属性缩放）并致盲 2 轮。\n\n【套装：圣堂守护与天使联盟（6 件）】可与一期《天使联盟》《天界法杖》《狮鹫之剑》《净化法杖》共鸣（计 +1 件）。\n· 2 件：防御等级 +4 崇圣加值，伤害减免 15/—，免疫能量与属性吸取。\n· 4 件：30 尺「圣堂光辉灵光」——友军攻击与全豁免 +3 崇圣、武器视同善良与寒铁穿透，范围内邪恶敌人攻击 -2。\n· 6 件·天使联盟降临：每回合首次命中触发 15 尺圣光震荡（敌方 6d6 神圣伤、友方回血 30）；全队每战 1 次濒死触发满效《生命之息》。"
+   "zhCN": "展开 30 尺「太阳圣徽灵光」，使友军武器视同善良与寒铁穿透，并对邪恶或不死生物额外造成 2d6 点神圣伤害；治疗与神圣法术效果提高 40%；「烈日审判」（每日 7 次）：确认重击或施放 6 环及以上神圣法术时，对 30 尺内所有邪恶敌人爆发 20d6 点神圣伤害（反射减半，DC 随等级与主属性缩放）并致盲 2 轮。\n\n套装·圣堂守护与天使联盟（2/4/6 件，共鸣一期圣光兵器 +1）：\n· 2 件：AC +4 崇圣、DR 15/—、免疫能量与属性吸取。\n· 4 件：30 尺灵光——友军攻与全豁免 +3 崇圣、武器视同善良与寒铁；邪恶敌攻击 -2。\n· 6 件：每轮首击触发 15 尺圣光震荡（敌 6d6 神圣伤、友回 30 HP）；全队每战 1 次濒死满效《生命之息》。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "bd2c265e-1bb5-5bfe-a3ba-9ba380d5e781",
@@ -772,7 +772,7 @@
    "Key": "5873b792-1924-5193-aa57-d23cb24baf50",
    "SimpleName": "amulet-of-the-jaguar.desc",
    "enGB": "+5 Natural Armor Enhancement AC; Speed +10 ft; Charge attacks gain +4 hit and +3d6 slashing damage; the first charge hit per round triggers one free full-BAB attack.\n\nPart of WarlordSet.",
-   "zhCN": "防御等级获得 +5 天生护甲增强加值；移动速度 +10 尺；冲锋攻击命中检定 +4 并额外造成 3d6 点撕裂伤害；每轮首次冲锋命中后免费追加 1 次全基础攻击加值猛袭。\n\n【套装：军阀战神（4 件套）】可与一期 9 把力量近战兵器共鸣（计 +1 件）。\n· 2 件：力量与体质各 +4 洞察；移动与冲锋无视困难地形；武器视同精金与寒铁穿透。\n· 4 件·战神无双：确认重击立即回复 40 点生命，并使本轮下一次攻击按接触防御等级结算且物理伤害提高 35%。"
+   "zhCN": "防御等级获得 +5 天生护甲增强加值；移动速度 +10 尺；冲锋攻击命中检定 +4 并额外造成 3d6 点撕裂伤害；每轮首次冲锋命中后免费追加 1 次全基础攻击加值猛袭。\n\n套装·军阀战神（2/4 件，共鸣一期 9 把力量近战兵器 +1）：\n· 2 件：力/体 +4 洞察；无视困难地形；武器视同精金与寒铁。\n· 4 件：重击回 40 HP，且本轮下击按接触 AC 结算并物理伤害 +35%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "adafbdd4-e2d8-5b34-bc5e-4a34867d90c9",
@@ -856,7 +856,7 @@
    "Key": "fcd97634-6d3c-540e-8b96-10386e8d8c5e",
    "SimpleName": "legions-war-banner.desc",
    "enGB": "+4 Luck attack/damage, +6 CMB/CMD; weapon hits deal +3d6 Force damage; up to 5/combat (1/round) on crit or kill triggers 30-ft 15d6 Sonic shockwave (Fort or Prone 1 rd) and +4 Competence attack/damage to allies for 2 rds; Swift active (1/combat, 3 rds): 30-ft allies gain Fear immunity, +20 ft speed, and +1 extra full-BAB attack.\n\nPart of WarlordSet.",
-   "zhCN": "常驻武器命中与伤害获得 +4 幸运加值、战技检定与 CMD +6；每次武器命中额外造成 3d6 点无视伤害减免的力场战意伤害；确认重击或击杀敌人时（每战至多 5 次、每轮限 1 次）震荡 30 尺范围，对敌人造成 15d6 点音波力场震击（强韧豁免失败则倒地 1 轮）并赋予友军 2 轮 +4 表现攻击与伤害加值；迅捷主动「军团总攻」（每场战斗 1 次，持续 3 轮）：30 尺内友军免疫恐惧、移速 +20 尺且每轮额外获得 1 次全 BAB 攻击。\n\n【套装：军阀战神（4 件套）】可与一期 9 把力量近战兵器共鸣（计 +1 件）。\n· 2 件：力量与体质各 +4 洞察；移动与冲锋无视困难地形；武器视同精金与寒铁穿透。\n· 4 件·战神无双：确认重击立即回复 40 点生命，并使本轮下一次攻击按接触防御等级结算且物理伤害提高 35%。"
+   "zhCN": "常驻武器命中与伤害获得 +4 幸运加值、战技检定与 CMD +6；每次武器命中额外造成 3d6 点无视伤害减免的力场战意伤害；确认重击或击杀敌人时（每战至多 5 次、每轮限 1 次）震荡 30 尺范围，对敌人造成 15d6 点音波力场震击（强韧豁免失败则倒地 1 轮）并赋予友军 2 轮 +4 表现攻击与伤害加值；迅捷主动「军团总攻」（每场战斗 1 次，持续 3 轮）：30 尺内友军免疫恐惧、移速 +20 尺且每轮额外获得 1 次全 BAB 攻击。\n\n套装·军阀战神（2/4 件，共鸣一期 9 把力量近战兵器 +1）：\n· 2 件：力/体 +4 洞察；无视困难地形；武器视同精金与寒铁。\n· 4 件：重击回 40 HP，且本轮下击按接触 AC 结算并物理伤害 +35%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "d24e30cc-3e46-5889-9ce9-4a808b243b4c",
@@ -898,7 +898,7 @@
    "Key": "bf6cd5ac-5f87-5afa-a6be-253dfd538e09",
    "SimpleName": "crag-hack-helmet.desc",
    "enGB": "Strength +8 Enhancement; Critical Confirmation +6; Initiative +5 Competence; twice per combat downgrades Stunned/Paralyzed/Confused to 1-round Staggered.\n\nPart of WarlordSet.",
-   "zhCN": "力量获得 +8 增强加值；重击确认检定 +6；先攻检定获得 +5 表现加值；「野蛮硬心」：每场战斗前 2 次承受震慑、麻痹或困惑效应时，自动将其降级为持续 1 轮的恍惚状态。\n\n【套装：军阀战神（4 件套）】可与一期 9 把力量近战兵器共鸣（计 +1 件）。\n· 2 件：力量与体质各 +4 洞察；移动与冲锋无视困难地形；武器视同精金与寒铁穿透。\n· 4 件·战神无双：确认重击立即回复 40 点生命，并使本轮下一次攻击按接触防御等级结算且物理伤害提高 35%。"
+   "zhCN": "力量获得 +8 增强加值；重击确认检定 +6；先攻检定获得 +5 表现加值；「野蛮硬心」：每场战斗前 2 次承受震慑、麻痹或困惑效应时，自动将其降级为持续 1 轮的恍惚状态。\n\n套装·军阀战神（2/4 件，共鸣一期 9 把力量近战兵器 +1）：\n· 2 件：力/体 +4 洞察；无视困难地形；武器视同精金与寒铁。\n· 4 件：重击回 40 HP，且本轮下击按接触 AC 结算并物理伤害 +35%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "1874c2fa-c97a-5251-b984-1371a3d1aad8",
@@ -970,7 +970,7 @@
    "Key": "b6836ca1-0e61-56c8-b36c-7d62e8c9d277",
    "SimpleName": "primal-rage-belt.desc",
    "enGB": "Str/Dex/Con +8 Enhancement; immunity to Fatigue and Exhaustion; Rage/Bloodrage rounds +6; Swift active Bloodsurge (1/combat, 3 rounds) for non-ragers.\n\nPart of WarlordSet.",
-   "zhCN": "力量、敏捷与体质各获得 +8 增强加值；免疫疲劳与力竭；狂暴与血怒每日可用轮数上限提高 6 轮；若不具备狂暴能力，每场战斗可迅捷开启 1 次「狂战血涌」（持续 3 轮：力量与体质 +4 士气加值、意志豁免 +2 士气加值、移速 +10 尺、每轮额外 1 次全 BAB 攻击）。\n\n【套装：军阀战神（4 件套）】可与一期 9 把力量近战兵器共鸣（计 +1 件）。\n· 2 件：力量与体质各 +4 洞察；移动与冲锋无视困难地形；武器视同精金与寒铁穿透。\n· 4 件·战神无双：确认重击立即回复 40 点生命，并使本轮下一次攻击按接触防御等级结算且物理伤害提高 35%。"
+   "zhCN": "力量、敏捷与体质各获得 +8 增强加值；免疫疲劳与力竭；狂暴与血怒每日可用轮数上限提高 6 轮；若不具备狂暴能力，每场战斗可迅捷开启 1 次「狂战血涌」（持续 3 轮：力量与体质 +4 士气加值、意志豁免 +2 士气加值、移速 +10 尺、每轮额外 1 次全 BAB 攻击）。\n\n套装·军阀战神（2/4 件，共鸣一期 9 把力量近战兵器 +1）：\n· 2 件：力/体 +4 洞察；无视困难地形；武器视同精金与寒铁。\n· 4 件：重击回 40 HP，且本轮下击按接触 AC 结算并物理伤害 +35%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "69e861e9-96fd-5599-b4ec-a73efc6e328e",
@@ -1012,7 +1012,7 @@
    "Key": "ad04aa59-94be-5736-85a6-8f6e0c3324db",
    "SimpleName": "gauntlets-of-the-cyclops.desc",
    "enGB": "Strength +4 Insight; Fighter Weapon Training +2 (other classes gain +2 Insight attack and +4 damage); melee attacks ignore 10 points of physical Damage Reduction.\n\nPart of WarlordSet.",
-   "zhCN": "力量获得 +4 洞察加值；战士职业的武器训练加值提高 2 点（不具备武器训练的其他职业则获得 +2 洞察攻击加值与 +4 伤害加值）；近战攻击无视目标 10 点物理伤害减免。\n\n【套装：军阀战神（4 件套）】可与一期 9 把力量近战兵器共鸣（计 +1 件）。\n· 2 件：力量与体质各 +4 洞察；移动与冲锋无视困难地形；武器视同精金与寒铁穿透。\n· 4 件·战神无双：确认重击立即回复 40 点生命，并使本轮下一次攻击按接触防御等级结算且物理伤害提高 35%。"
+   "zhCN": "力量获得 +4 洞察加值；战士职业的武器训练加值提高 2 点（不具备武器训练的其他职业则获得 +2 洞察攻击加值与 +4 伤害加值）；近战攻击无视目标 10 点物理伤害减免。\n\n套装·军阀战神（2/4 件，共鸣一期 9 把力量近战兵器 +1）：\n· 2 件：力/体 +4 洞察；无视困难地形；武器视同精金与寒铁。\n· 4 件：重击回 40 HP，且本轮下击按接触 AC 结算并物理伤害 +35%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "c658e095-0de2-593a-82cc-3b43453a0aff",
@@ -1054,7 +1054,7 @@
    "Key": "94fc4b32-4f77-5fe9-b09e-b335f7cc3706",
    "SimpleName": "pauldrons-of-the-avenger.desc",
    "enGB": "+8 Armor AC; +3 Insight melee attack; +2 Attacks of Opportunity per round; automatically makes a free melee counter-strike when hit in melee.\n\nPart of WarlordSet.",
-   "zhCN": "防御等级获得 +8 护甲加值；近战攻击检定获得 +3 洞察加值；每轮额外获得 2 次借机攻击机会；每当遭到近战攻击命中时，若目标在近战触及范围内则自动免费反斩 1 次。\n\n【套装：军阀战神（4 件套）】可与一期 9 把力量近战兵器共鸣（计 +1 件）。\n· 2 件：力量与体质各 +4 洞察；移动与冲锋无视困难地形；武器视同精金与寒铁穿透。\n· 4 件·战神无双：确认重击立即回复 40 点生命，并使本轮下一次攻击按接触防御等级结算且物理伤害提高 35%。"
+   "zhCN": "防御等级获得 +8 护甲加值；近战攻击检定获得 +3 洞察加值；每轮额外获得 2 次借机攻击机会；每当遭到近战攻击命中时，若目标在近战触及范围内则自动免费反斩 1 次。\n\n套装·军阀战神（2/4 件，共鸣一期 9 把力量近战兵器 +1）：\n· 2 件：力/体 +4 洞察；无视困难地形；武器视同精金与寒铁。\n· 4 件：重击回 40 HP，且本轮下击按接触 AC 结算并物理伤害 +35%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "a0c192eb-40cd-5077-bdfe-89ecdb9f0011",
@@ -1108,7 +1108,7 @@
    "Key": "0bee9aec-1cd1-545a-b487-3edcbe79e859",
    "SimpleName": "vial-of-poison.desc",
    "enGB": "Weapon hits deal +3d6 unmitigated venom damage and apply Corrosive Venom (AC -2, Fort/Ref -1 per stack, max 5 stacks, 3 rounds); on crit or 5 stacks (1/round) triggers 15-ft 12d6 Toxic Burst + Sickened/Nauseated.\n\nPart of ShadowHunterSet.",
-   "zhCN": "常驻每次武器命中额外造成 3d6 点无视毒素免疫的腐毒穿透伤，并为目标叠加「蚀骨之毒」（每层防御等级 -2、强韧与反射豁免 -1，最多叠加 5 层，持续 3 轮）；确认重击或目标叠满 5 层时触发「剧毒爆裂」（每轮限 1 次）：向目标周围 15 尺敌方爆发 12d6 点腐毒穿透伤并施加恶心状态（豁免失败则反胃 1 轮）。\n\n【套装：暗影刺客与精灵射手（4 件套）】可与一期《黑暗斗篷》《刺客之刃》《完美软剑》《麒麟软剑》《矮人弩》共鸣（计 +1 件）。\n· 2 件：敏捷 +4（无类型）；偷袭伤害 +3d6；武器攻击无视普通隐蔽失手率。\n· 4 件·暗影猎手：先攻双骰取高；每场战斗第 1 轮全部攻击自动打措手不及 AC；对生命低于 50% 的敌人武器伤害提高 30%。"
+   "zhCN": "常驻每次武器命中额外造成 3d6 点无视毒素免疫的腐毒穿透伤，并为目标叠加「蚀骨之毒」（每层防御等级 -2、强韧与反射豁免 -1，最多叠加 5 层，持续 3 轮）；确认重击或目标叠满 5 层时触发「剧毒爆裂」（每轮限 1 次）：向目标周围 15 尺敌方爆发 12d6 点腐毒穿透伤并施加恶心状态（豁免失败则反胃 1 轮）。\n\n套装·暗影猎手（2/4 件，共鸣一期黑暗斗篷与刺客兵器 +1）：\n· 2 件：敏捷 +4（无类型）；偷袭 +3d6；武器无视普通隐蔽。\n· 4 件：先攻双骰取高；首轮攻击按措手不及 AC 结算；对低于 50% 血敌人武器伤害 +30%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "94998810-f348-5cb5-ab94-a644d43aafe0",
@@ -1150,7 +1150,7 @@
    "Key": "94bf046e-e0c6-5e0a-ac66-337a261a26bc",
    "SimpleName": "assassins-gloves.desc",
    "enGB": "Dexterity +6 Enhancement; Two-Weapon Fighting penalty reduced by 2; +3 Insight attack and +4 damage with finesse or ranged weapons; grants Improved Precise Shot.\n\nPart of ShadowHunterSet.",
-   "zhCN": "敏捷获得 +6 增强加值；双持武器攻击惩罚减轻 2 点；使用灵巧或远程武器时命中获得 +3 洞察加值、伤害 +4；获得常驻专长「精通精准射击」。\n\n【套装：暗影刺客与精灵射手（4 件套）】可与一期《黑暗斗篷》《刺客之刃》《完美软剑》《麒麟软剑》《矮人弩》共鸣（计 +1 件）。\n· 2 件：敏捷 +4（无类型）；偷袭伤害 +3d6；武器攻击无视普通隐蔽失手率。\n· 4 件·暗影猎手：先攻双骰取高；每场战斗第 1 轮全部攻击自动打措手不及 AC；对生命低于 50% 的敌人武器伤害提高 30%。"
+   "zhCN": "敏捷获得 +6 增强加值；双持武器攻击惩罚减轻 2 点；使用灵巧或远程武器时命中获得 +3 洞察加值、伤害 +4；获得常驻专长「精通精准射击」。\n\n套装·暗影猎手（2/4 件，共鸣一期黑暗斗篷与刺客兵器 +1）：\n· 2 件：敏捷 +4（无类型）；偷袭 +3d6；武器无视普通隐蔽。\n· 4 件：先攻双骰取高；首轮攻击按措手不及 AC 结算；对低于 50% 血敌人武器伤害 +30%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "fefd4c24-4f45-5ca0-895e-1a87e0b2d64d",
@@ -1192,7 +1192,7 @@
    "Key": "2a493e2a-079f-5db9-838e-1adda53308d1",
    "SimpleName": "assassins-boots.desc",
    "enGB": "Speed +20 ft; +4 Dodge AC; permanent Freedom of Movement and Haste; grants Evasion (or Improved Evasion if already possessed).\n\nPart of ShadowHunterSet.",
-   "zhCN": "移动速度 +20 尺；防御等级获得 +4 闪避加值；常驻《行动自如》与《加速术》效果；获得「反射闪避」（若已拥有则自动升级为「精通反射闪避」）。\n\n【套装：暗影刺客与精灵射手（4 件套）】可与一期《黑暗斗篷》《刺客之刃》《完美软剑》《麒麟软剑》《矮人弩》共鸣（计 +1 件）。\n· 2 件：敏捷 +4（无类型）；偷袭伤害 +3d6；武器攻击无视普通隐蔽失手率。\n· 4 件·暗影猎手：先攻双骰取高；每场战斗第 1 轮全部攻击自动打措手不及 AC；对生命低于 50% 的敌人武器伤害提高 30%。"
+   "zhCN": "移动速度 +20 尺；防御等级获得 +4 闪避加值；常驻《行动自如》与《加速术》效果；获得「反射闪避」（若已拥有则自动升级为「精通反射闪避」）。\n\n套装·暗影猎手（2/4 件，共鸣一期黑暗斗篷与刺客兵器 +1）：\n· 2 件：敏捷 +4（无类型）；偷袭 +3d6；武器无视普通隐蔽。\n· 4 件：先攻双骰取高；首轮攻击按措手不及 AC 结算；对低于 50% 血敌人武器伤害 +30%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "a7bd585f-e8c8-5b67-a365-865169f65082",
@@ -1234,7 +1234,7 @@
    "Key": "06260c99-5001-5969-96ee-f526fb6d3d56",
    "SimpleName": "assassins-mask.desc",
    "enGB": "Perception and Stealth +10 Insight; Blindsight 30 ft and See Invisibility; Sneak Attack +2d6; +4 attack and +1 critical threat range against flat-footed targets.\n\nPart of ShadowHunterSet.",
-   "zhCN": "察觉与隐匿检定各获得 +10 洞察加值；获得盲视 30 尺与常驻《识破隐形》；偷袭伤害增加 2d6；攻击处于措手不及状态的目标时，命中 +4 且重击威胁范围扩大 1。\n\n【套装：暗影刺客与精灵射手（4 件套）】可与一期《黑暗斗篷》《刺客之刃》《完美软剑》《麒麟软剑》《矮人弩》共鸣（计 +1 件）。\n· 2 件：敏捷 +4（无类型）；偷袭伤害 +3d6；武器攻击无视普通隐蔽失手率。\n· 4 件·暗影猎手：先攻双骰取高；每场战斗第 1 轮全部攻击自动打措手不及 AC；对生命低于 50% 的敌人武器伤害提高 30%。"
+   "zhCN": "察觉与隐匿检定各获得 +10 洞察加值；获得盲视 30 尺与常驻《识破隐形》；偷袭伤害增加 2d6；攻击处于措手不及状态的目标时，命中 +4 且重击威胁范围扩大 1。\n\n套装·暗影猎手（2/4 件，共鸣一期黑暗斗篷与刺客兵器 +1）：\n· 2 件：敏捷 +4（无类型）；偷袭 +3d6；武器无视普通隐蔽。\n· 4 件：先攻双骰取高；首轮攻击按措手不及 AC 结算；对低于 50% 血敌人武器伤害 +30%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "eb2cd0c9-a6ce-5d2a-810c-f5ea9c1a5866",
@@ -1276,7 +1276,7 @@
    "Key": "af7fc3d2-ed2a-5635-b11d-b9a43e9aa435",
    "SimpleName": "unicorn-horn-bow.desc",
    "enGB": "+5 Holy, Adamantine, Cold Iron Composite Longbow; 100-ft range; ignores concealment; first shot each round fires an extra radiant arrow dealing +3d6 Force damage.\n\nPart of ShadowHunterSet.",
-   "zhCN": "+5 神圣、精金、寒铁复合长弓；射程延伸至 100 尺；无视掩蔽失手率；每轮首次射击时，额外射出一支附带 3d6 点力场穿透伤害的圣角光矢。\n\n【套装：暗影刺客与精灵射手（4 件套）】可与一期《黑暗斗篷》《刺客之刃》《完美软剑》《麒麟软剑》《矮人弩》共鸣（计 +1 件）。\n· 2 件：敏捷 +4（无类型）；偷袭伤害 +3d6；武器攻击无视普通隐蔽失手率。\n· 4 件·暗影猎手：先攻双骰取高；每场战斗第 1 轮全部攻击自动打措手不及 AC；对生命低于 50% 的敌人武器伤害提高 30%。"
+   "zhCN": "+5 神圣、精金、寒铁复合长弓；射程延伸至 100 尺；无视掩蔽失手率；每轮首次射击时，额外射出一支附带 3d6 点力场穿透伤害的圣角光矢。\n\n套装·暗影猎手（2/4 件，共鸣一期黑暗斗篷与刺客兵器 +1）：\n· 2 件：敏捷 +4（无类型）；偷袭 +3d6；武器无视普通隐蔽。\n· 4 件：先攻双骰取高；首轮攻击按措手不及 AC 结算；对低于 50% 血敌人武器伤害 +30%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "50fddf4d-5246-5825-b3b9-cb327b7ac1a3",
@@ -1318,7 +1318,7 @@
    "Key": "7e4a715c-1324-5b2d-b1aa-1a89967823d0",
    "SimpleName": "ring-of-celerity.desc",
    "enGB": "+6 Deflection AC; +8 Initiative Insight; Dexterity +4 Luck; grants Greater Invisibility and +1 extra full-BAB attack on round 1 of every combat.\n\nPart of ShadowHunterSet.",
-   "zhCN": "防御等级获得 +6 偏斜加值；先攻检定获得 +8 洞察加值；敏捷获得 +4 幸运加值；每场战斗第 1 轮自动获得《高等隐形术》并额外获得 1 次全基础攻击加值攻击。\n\n【套装：暗影刺客与精灵射手（4 件套）】可与一期《黑暗斗篷》《刺客之刃》《完美软剑》《麒麟软剑》《矮人弩》共鸣（计 +1 件）。\n· 2 件：敏捷 +4（无类型）；偷袭伤害 +3d6；武器攻击无视普通隐蔽失手率。\n· 4 件·暗影猎手：先攻双骰取高；每场战斗第 1 轮全部攻击自动打措手不及 AC；对生命低于 50% 的敌人武器伤害提高 30%。"
+   "zhCN": "防御等级获得 +6 偏斜加值；先攻检定获得 +8 洞察加值；敏捷获得 +4 幸运加值；每场战斗第 1 轮自动获得《高等隐形术》并额外获得 1 次全基础攻击加值攻击。\n\n套装·暗影猎手（2/4 件，共鸣一期黑暗斗篷与刺客兵器 +1）：\n· 2 件：敏捷 +4（无类型）；偷袭 +3d6；武器无视普通隐蔽。\n· 4 件：先攻双骰取高；首轮攻击按措手不及 AC 结算；对低于 50% 血敌人武器伤害 +30%。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "3d930e51-8c2e-5e56-8972-2a1b8dac899a",
@@ -1360,7 +1360,7 @@
    "Key": "a557fe34-136e-59c0-bc08-9cb60b116434",
    "SimpleName": "dragon-eye-pendant.desc",
    "enGB": "All ability scores +4 Luck; +7 Natural Armor Enhancement AC; Blindsight 60 ft and True Seeing; immunity to Paralysis and Sleep.\n\nPart of DragonBlessingSet.",
-   "zhCN": "全六维属性各获得 +4 幸运加值；防御等级获得 +7 天生护甲增强加值；获得盲视 60 尺与常驻《真实目光》；免疫麻痹与睡眠效应。\n\n【套装：龙之祝福（4 件套）】可与一期《炎龙火舌》《龙骨法杖》《泰坦三叉戟》《亚莎八蛇杖》共鸣（计 +1 件）。\n· 2 件：最大生命提高「角色等级 × 5」，全豁免 +3（无类型），免疫眩晕与恐惧。\n· 4 件·龙神降福：全六维 +4（无类型）；每战 1 次「龙鳞护体」免死锁 1 HP 并回复 120 点生命；攻击与施法无视常规元素抗性。"
+   "zhCN": "全六维属性各获得 +4 幸运加值；防御等级获得 +7 天生护甲增强加值；获得盲视 60 尺与常驻《真实目光》；免疫麻痹与睡眠效应。\n\n套装·龙之祝福（2/4 件，共鸣一期龙系兵器 +1）：\n· 2 件：最大生命 +（等级 × 5）、全豁免 +3（无类型）、免疫震慑与恐惧。\n· 4 件：全六维 +4（无类型）；每战 1 次免死锁 1 HP 并回 120 HP；攻击与施法无视常规元素抗性。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "b7c210e2-69c4-5c59-8122-7adf1fbfbc33",
@@ -1402,7 +1402,7 @@
    "Key": "745b5273-dddd-59d5-8cd6-307d21153c2e",
    "SimpleName": "dragonscale-armor.desc",
    "enGB": "+5 Dragonscale Light Armor (Max Dex +10, 0 ACP, 0% ASF); Resist 30 to all 5 elements; DR 10/-; Str/Dex +6 Insight.\n\nPart of DragonBlessingSet.",
-   "zhCN": "+5 龙鳞轻甲（基础护甲 +2、最大敏捷加值 +10、0 护甲检定减值、0% 奥术失败率，全职业兼容）；全五系能量抗性 30；伤害减免 10/—；力量与敏捷各获得 +6 洞察加值。\n\n【套装：龙之祝福（4 件套）】可与一期《炎龙火舌》《龙骨法杖》《泰坦三叉戟》《亚莎八蛇杖》共鸣（计 +1 件）。\n· 2 件：最大生命提高「角色等级 × 5」，全豁免 +3（无类型），免疫眩晕与恐惧。\n· 4 件·龙神降福：全六维 +4（无类型）；每战 1 次「龙鳞护体」免死锁 1 HP 并回复 120 点生命；攻击与施法无视常规元素抗性。"
+   "zhCN": "+5 龙鳞轻甲（基础护甲 +2、最大敏捷加值 +10、0 护甲检定减值、0% 奥术失败率，全职业兼容）；全五系能量抗性 30；伤害减免 10/—；力量与敏捷各获得 +6 洞察加值。\n\n套装·龙之祝福（2/4 件，共鸣一期龙系兵器 +1）：\n· 2 件：最大生命 +（等级 × 5）、全豁免 +3（无类型）、免疫震慑与恐惧。\n· 4 件：全六维 +4（无类型）；每战 1 次免死锁 1 HP 并回 120 HP；攻击与施法无视常规元素抗性。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "34b0aa0e-7a10-5556-b5fa-a7ea75e272a0",
@@ -1444,7 +1444,7 @@
    "Key": "bca91ff6-6fe4-5cc6-991d-305bc0cab039",
    "SimpleName": "cloak-of-shalassa.desc",
    "enGB": "+7 Resistance saves; Spell Resistance 36; 50% Fortification; absorbs 30% of elemental damage taken as temporary HP.\n\nPart of DragonBlessingSet.",
-   "zhCN": "所有豁免检定获得 +7 抗力加值；获得法术抗力 36；提供 50% 护命防护；每当承受火焰、寒冷、电击、酸液或音波元素伤害时，吸收其中 30% 转化为临时生命值。\n\n【套装：龙之祝福（4 件套）】可与一期《炎龙火舌》《龙骨法杖》《泰坦三叉戟》《亚莎八蛇杖》共鸣（计 +1 件）。\n· 2 件：最大生命提高「角色等级 × 5」，全豁免 +3（无类型），免疫眩晕与恐惧。\n· 4 件·龙神降福：全六维 +4（无类型）；每战 1 次「龙鳞护体」免死锁 1 HP 并回复 120 点生命；攻击与施法无视常规元素抗性。"
+   "zhCN": "所有豁免检定获得 +7 抗力加值；获得法术抗力 36；提供 50% 护命防护；每当承受火焰、寒冷、电击、酸液或音波元素伤害时，吸收其中 30% 转化为临时生命值。\n\n套装·龙之祝福（2/4 件，共鸣一期龙系兵器 +1）：\n· 2 件：最大生命 +（等级 × 5）、全豁免 +3（无类型）、免疫震慑与恐惧。\n· 4 件：全六维 +4（无类型）；每战 1 次免死锁 1 HP 并回 120 HP；攻击与施法无视常规元素抗性。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "5ddd6ebe-d4b2-570d-8c2f-1bd10dc493a8",
@@ -1486,7 +1486,7 @@
    "Key": "fd999621-6cde-561f-99c9-fffeaacdc6f4",
    "SimpleName": "elemental-ring.desc",
    "enGB": "+7 Deflection AC; +4 Luck saves; Fire/Cold/Electricity/Acid spells deal +2 damage per die; weapon hits deal +3d6 unmitigated elemental damage.\n\nPart of DragonBlessingSet.",
-   "zhCN": "防御等级获得 +7 偏斜加值；所有豁免检定获得 +4 幸运加值；火焰、寒冷、电击与酸液法术每个伤害骰额外造成 2 点伤害；武器命中时额外造成 3d6 点穿透元素伤害。\n\n【套装：龙之祝福（4 件套）】可与一期《炎龙火舌》《龙骨法杖》《泰坦三叉戟》《亚莎八蛇杖》共鸣（计 +1 件）。\n· 2 件：最大生命提高「角色等级 × 5」，全豁免 +3（无类型），免疫眩晕与恐惧。\n· 4 件·龙神降福：全六维 +4（无类型）；每战 1 次「龙鳞护体」免死锁 1 HP 并回复 120 点生命；攻击与施法无视常规元素抗性。"
+   "zhCN": "防御等级获得 +7 偏斜加值；所有豁免检定获得 +4 幸运加值；火焰、寒冷、电击与酸液法术每个伤害骰额外造成 2 点伤害；武器命中时额外造成 3d6 点穿透元素伤害。\n\n套装·龙之祝福（2/4 件，共鸣一期龙系兵器 +1）：\n· 2 件：最大生命 +（等级 × 5）、全豁免 +3（无类型）、免疫震慑与恐惧。\n· 4 件：全六维 +4（无类型）；每战 1 次免死锁 1 HP 并回 120 HP；攻击与施法无视常规元素抗性。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "7ac17f2b-853e-50fc-9b3d-97817b683626",
@@ -1558,7 +1558,7 @@
    "Key": "568343c8-1ccd-5038-a975-78b7c3cc627e",
    "SimpleName": "cup-of-thunder.desc",
    "enGB": "+4 Attack, +2 All Spell DC, +2 CL (untyped); weapon or spell hits deal +3d6 unmitigated Thunder damage; 1/round on crit or kill chains 12d6 Thunder to up to 3 enemies within 30 ft; Swift active Thunder Breath (3/rest, dynamic CL/DC): 25d6 unmitigated breath and +6 all stats for 3 rounds.\n\nPart of DragonBlessingSet.",
-   "zhCN": "常驻攻击检定 +4、全法术豁免难度等级 +2、全法术施法者等级 +2（均为无类型可叠加）；每次武器或法术命中额外造成 3d6 点穿透雷霆伤害；确认重击或击杀敌人时（每轮限 1 次），降下连锁天雷弹射 30 尺内至多 3 名敌人各造成 12d6 点穿透电击伤害；迅捷主动「雷霆龙息」（每次休息 3 次，动态 CL/DC）：释放 25d6 点破免雷霆吐息并赋予自身 3 轮全属性 +6。\n\n【套装：龙之祝福（4 件套）】可与一期《炎龙火舌》《龙骨法杖》《泰坦三叉戟》《亚莎八蛇杖》共鸣（计 +1 件）。\n· 2 件：最大生命提高「角色等级 × 5」，全豁免 +3（无类型），免疫眩晕与恐惧。\n· 4 件·龙神降福：全六维 +4（无类型）；每战 1 次「龙鳞护体」免死锁 1 HP 并回复 120 点生命；攻击与施法无视常规元素抗性。"
+   "zhCN": "常驻攻击检定 +4、全法术豁免难度等级 +2、全法术施法者等级 +2（均为无类型可叠加）；每次武器或法术命中额外造成 3d6 点穿透雷霆伤害；确认重击或击杀敌人时（每轮限 1 次），降下连锁天雷弹射 30 尺内至多 3 名敌人各造成 12d6 点穿透电击伤害；迅捷主动「雷霆龙息」（每次休息 3 次，动态 CL/DC）：释放 25d6 点破免雷霆吐息并赋予自身 3 轮全属性 +6。\n\n套装·龙之祝福（2/4 件，共鸣一期龙系兵器 +1）：\n· 2 件：最大生命 +（等级 × 5）、全豁免 +3（无类型）、免疫震慑与恐惧。\n· 4 件：全六维 +4（无类型）；每战 1 次免死锁 1 HP 并回 120 HP；攻击与施法无视常规元素抗性。\n（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "fb706702-8b7d-5955-8172-540787649174",
@@ -1606,7 +1606,7 @@
    "Key": "500a5e99-410e-59e4-ac55-c55b6c2a37e8",
    "SimpleName": "tear-of-asha.feature.desc",
    "enGB": "Independent Supreme Relic: All stats +4 (untyped), All saves +4 Luck, All CL +2, Weapon attack/damage +4 Luck; 30-ft aura grants party +2 Sacred all stats/saves and Fast Healing 5; Swift active (3/rest): 30-ft party cleanse, heal 150 HP + 120 temp HP, and restore 1 spent spell slot up to 8th level.",
-   "zhCN": "【全阵营独立至尊圣物】常驻全六维属性 +4（无类型可叠加）、全豁免 +4 幸运加值、全法术施法者等级 +2、武器攻击与伤害 +4 幸运加值；展开 30 尺「亚莎神恩灵光」（全队全属性 +2 崇圣、全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每次休息 3 次）：为 30 尺内全队净化全部减益与负向等级、回复 150 点生命值并赋予 120 点临时生命值，同时为施法者恢复 1 个最高 8 环已消耗法术位。"
+   "zhCN": "全六维 +4（无类型）、全豁免 +4 幸运、全法术 CL +2、武器攻伤 +4 幸运；30 尺「亚莎神恩灵光」（全队全属性/全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每天 3 次）：30 尺全队净化全减益与负向等级、回复 150 HP 与 120 临时 HP，并为自身恢复 1 个最高 8 环已消耗法术位。"
   },
   {
    "Key": "829a53fa-937c-57e9-8cdd-98230385d24b",
@@ -1618,7 +1618,7 @@
    "Key": "3ac06cdc-72c8-5ffd-941b-9fdef26636ce",
    "SimpleName": "tear-of-asha.enchant.desc",
    "enGB": "Independent Supreme Relic: All stats +4 (untyped), All saves +4 Luck, All CL +2, Weapon attack/damage +4 Luck; 30-ft aura grants party +2 Sacred all stats/saves and Fast Healing 5; Swift active (3/rest): 30-ft party cleanse, heal 150 HP + 120 temp HP, and restore 1 spent spell slot up to 8th level.",
-   "zhCN": "【全阵营独立至尊圣物】常驻全六维属性 +4（无类型可叠加）、全豁免 +4 幸运加值、全法术施法者等级 +2、武器攻击与伤害 +4 幸运加值；展开 30 尺「亚莎神恩灵光」（全队全属性 +2 崇圣、全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每次休息 3 次）：为 30 尺内全队净化全部减益与负向等级、回复 150 点生命值并赋予 120 点临时生命值，同时为施法者恢复 1 个最高 8 环已消耗法术位。"
+   "zhCN": "全六维 +4（无类型）、全豁免 +4 幸运、全法术 CL +2、武器攻伤 +4 幸运；30 尺「亚莎神恩灵光」（全队全属性/全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每天 3 次）：30 尺全队净化全减益与负向等级、回复 150 HP 与 120 临时 HP，并为自身恢复 1 个最高 8 环已消耗法术位。"
   },
   {
    "Key": "6b3cab49-79e7-5cb7-b11c-41f5f7842cdf",
@@ -1630,7 +1630,7 @@
    "Key": "b5e29de2-eeea-58fd-b3b1-0f54a5d76e7a",
    "SimpleName": "tear-of-asha.desc",
    "enGB": "Independent Supreme Relic: All stats +4 (untyped), All saves +4 Luck, All CL +2, Weapon attack/damage +4 Luck; 30-ft aura grants party +2 Sacred all stats/saves and Fast Healing 5; Swift active (3/rest): 30-ft party cleanse, heal 150 HP + 120 temp HP, and restore 1 spent spell slot up to 8th level.",
-   "zhCN": "【全阵营独立至尊圣物】常驻全六维属性 +4（无类型可叠加）、全豁免 +4 幸运加值、全法术施法者等级 +2、武器攻击与伤害 +4 幸运加值；展开 30 尺「亚莎神恩灵光」（全队全属性 +2 崇圣、全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每次休息 3 次）：为 30 尺内全队净化全部减益与负向等级、回复 150 点生命值并赋予 120 点临时生命值，同时为施法者恢复 1 个最高 8 环已消耗法术位。"
+   "zhCN": "全六维 +4（无类型）、全豁免 +4 幸运、全法术 CL +2、武器攻伤 +4 幸运；30 尺「亚莎神恩灵光」（全队全属性/全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每天 3 次）：30 尺全队净化全减益与负向等级、回复 150 HP 与 120 临时 HP，并为自身恢复 1 个最高 8 环已消耗法术位。"
   },
   {
    "Key": "0ed1f397-6e84-5cfc-afaf-4b444dc678a6",
@@ -1678,7 +1678,7 @@
    "Key": "30134df6-ef24-51ce-aec8-251db3c343b7",
    "SimpleName": "dragon-skull.feature.desc",
    "enGB": "Universal Necro Wildcard: Necromancy/Conjuration CL +2, DC +2 (untyped); 1/round on Necromancy spell damage or kill triggers 20-ft 6d6 Unholy burst and -2 Fort/Will for 2 rounds; Swift active (3/rest, dynamic CL/DC): 40-ft cone 20d6 Negative/Unholy breath + 2 negative levels on failed save.",
-   "zhCN": "【死灵泛用替补】常驻死灵系与咒法系法术施法者等级提高 2、豁免难度等级提高 2（无类型可叠加）；施放死灵法术造成伤害或击杀敌人时，在目标周围 20 尺爆发「亡龙哀啸」（每轮限 1 次）：造成 6d6 点污邪伤害并使敌人强韧与意志豁免承受 -2 减值，持续 2 轮；迅捷主动「冥龙吐息」（每次休息 3 次，动态 CL/DC）：释放 40 尺锥形 20d6 点负能量与污邪吐息，豁免失败附加 2 个负向等级。"
+   "zhCN": "死灵与咒法 CL +2、DC +2（无类型）；死灵法术造成伤害或击杀时在目标周围 20 尺爆发「亡龙哀啸」（每轮 1 次）：6d6 污邪伤并降强韧与意志 -2（2 轮）；迅捷主动「冥龙吐息」（每天 3 次，动态 CL/DC）：40 尺锥形 20d6 负能量与污邪吐息，豁免失败附加 2 个负向等级。"
   },
   {
    "Key": "75b49c44-8967-5883-a7bb-338288a213b0",
@@ -1690,7 +1690,7 @@
    "Key": "1b0e3123-006d-539b-b959-af04bcdd2068",
    "SimpleName": "dragon-skull.enchant.desc",
    "enGB": "Universal Necro Wildcard: Necromancy/Conjuration CL +2, DC +2 (untyped); 1/round on Necromancy spell damage or kill triggers 20-ft 6d6 Unholy burst and -2 Fort/Will for 2 rounds; Swift active (3/rest, dynamic CL/DC): 40-ft cone 20d6 Negative/Unholy breath + 2 negative levels on failed save.",
-   "zhCN": "【死灵泛用替补】常驻死灵系与咒法系法术施法者等级提高 2、豁免难度等级提高 2（无类型可叠加）；施放死灵法术造成伤害或击杀敌人时，在目标周围 20 尺爆发「亡龙哀啸」（每轮限 1 次）：造成 6d6 点污邪伤害并使敌人强韧与意志豁免承受 -2 减值，持续 2 轮；迅捷主动「冥龙吐息」（每次休息 3 次，动态 CL/DC）：释放 40 尺锥形 20d6 点负能量与污邪吐息，豁免失败附加 2 个负向等级。"
+   "zhCN": "死灵与咒法 CL +2、DC +2（无类型）；死灵法术造成伤害或击杀时在目标周围 20 尺爆发「亡龙哀啸」（每轮 1 次）：6d6 污邪伤并降强韧与意志 -2（2 轮）；迅捷主动「冥龙吐息」（每天 3 次，动态 CL/DC）：40 尺锥形 20d6 负能量与污邪吐息，豁免失败附加 2 个负向等级。"
   },
   {
    "Key": "5ca2e23b-1536-5bf5-b54b-c6e3f6f173b7",
@@ -1702,7 +1702,7 @@
    "Key": "14088245-4f40-581e-848d-0fb2d75eb757",
    "SimpleName": "dragon-skull.desc",
    "enGB": "Universal Necro Wildcard: Necromancy/Conjuration CL +2, DC +2 (untyped); 1/round on Necromancy spell damage or kill triggers 20-ft 6d6 Unholy burst and -2 Fort/Will for 2 rounds; Swift active (3/rest, dynamic CL/DC): 40-ft cone 20d6 Negative/Unholy breath + 2 negative levels on failed save.\n\nUniversal Necromancy Wildcard: counts toward Phase-1 necromancy sets (+1 cap) when both mods are installed.",
-   "zhCN": "【死灵泛用替补】常驻死灵系与咒法系法术施法者等级提高 2、豁免难度等级提高 2（无类型可叠加）；施放死灵法术造成伤害或击杀敌人时，在目标周围 20 尺爆发「亡龙哀啸」（每轮限 1 次）：造成 6d6 点污邪伤害并使敌人强韧与意志豁免承受 -2 减值，持续 2 轮；迅捷主动「冥龙吐息」（每次休息 3 次，动态 CL/DC）：释放 40 尺锥形 20d6 点负能量与污邪吐息，豁免失败附加 2 个负向等级。\n\n【跨 Mod 死灵泛用替补】同时启用一期《英雄无敌装备 Mod》时，此圣物可自动计入「大巫妖的法衣」「鬼王斗篷」「被诅咒的铠甲」套装计数（单角色至多替补 +1 件）。"
+   "zhCN": "死灵与咒法 CL +2、DC +2（无类型）；死灵法术造成伤害或击杀时在目标周围 20 尺爆发「亡龙哀啸」（每轮 1 次）：6d6 污邪伤并降强韧与意志 -2（2 轮）；迅捷主动「冥龙吐息」（每天 3 次，动态 CL/DC）：40 尺锥形 20d6 负能量与污邪吐息，豁免失败附加 2 个负向等级。\n\n死灵泛用替补：启用一期《英雄无敌装备 Mod》时，可替补三大死灵套装计件 +1（单角色上限 +1）。"
   },
   {
    "Key": "03231585-daad-5b56-9edc-67d4f8cf06df",
@@ -1762,7 +1762,7 @@
    "Key": "34468e64-36b4-5ca0-9395-b293215c2254",
    "SimpleName": "tuidhanas-ashes.feature.desc",
    "enGB": "Universal Necro Wildcard: All spells DC +2 (Insight), Spell Pen +4, immunity to Death/Energy Drain; 1/round on enemy failed save vs Necro/Mind or kill gain 30 temp HP and next spell ignores SR; Swift active (1/combat, 3 rds): 30-ft enemies lose concealment/mirror image, take -3 saves and 8d6 Unholy direct damage per round.",
-   "zhCN": "【死灵泛用替补】常驻全法术豁免难度等级获得 +2 洞察加值、法术穿透提高 4、免疫即死与能量吸取；当敌人因你的死灵或心智控制法术豁免失败或死亡时（每轮限 1 次），获得 30 点临时生命值并使下一次法术无视法术抗力；迅捷主动「亡魂灰烬」（每场战斗 1 次，持续 3 轮）：30 尺内所有敌人破除隐蔽与镜像、全豁免 -3，且每轮承受 8d6 点污邪直伤。"
+   "zhCN": "全法术 DC +2（洞察）、法穿 +4、免疫即死与能量吸取；敌人因死灵或心智控制法术受控或死亡时（每轮 1 次），获 30 临时生命并令下发法术无视法抗；迅捷主动「亡魂灰烬」（每战 1 次，3 轮）：30 尺敌人破除隐蔽与镜像、全豁免 -3、每轮受 8d6 污邪直伤。"
   },
   {
    "Key": "a8ae994a-00fa-5845-bca4-b49dba9a6b18",
@@ -1774,7 +1774,7 @@
    "Key": "99b384c7-5562-59da-afb2-1eaade731eab",
    "SimpleName": "tuidhanas-ashes.enchant.desc",
    "enGB": "Universal Necro Wildcard: All spells DC +2 (Insight), Spell Pen +4, immunity to Death/Energy Drain; 1/round on enemy failed save vs Necro/Mind or kill gain 30 temp HP and next spell ignores SR; Swift active (1/combat, 3 rds): 30-ft enemies lose concealment/mirror image, take -3 saves and 8d6 Unholy direct damage per round.",
-   "zhCN": "【死灵泛用替补】常驻全法术豁免难度等级获得 +2 洞察加值、法术穿透提高 4、免疫即死与能量吸取；当敌人因你的死灵或心智控制法术豁免失败或死亡时（每轮限 1 次），获得 30 点临时生命值并使下一次法术无视法术抗力；迅捷主动「亡魂灰烬」（每场战斗 1 次，持续 3 轮）：30 尺内所有敌人破除隐蔽与镜像、全豁免 -3，且每轮承受 8d6 点污邪直伤。"
+   "zhCN": "全法术 DC +2（洞察）、法穿 +4、免疫即死与能量吸取；敌人因死灵或心智控制法术受控或死亡时（每轮 1 次），获 30 临时生命并令下发法术无视法抗；迅捷主动「亡魂灰烬」（每战 1 次，3 轮）：30 尺敌人破除隐蔽与镜像、全豁免 -3、每轮受 8d6 污邪直伤。"
   },
   {
    "Key": "4f9b6cb7-5f68-5503-b817-8407d7186ec0",
@@ -1786,7 +1786,7 @@
    "Key": "7e9c7d46-e6e9-500c-9036-0946efcf9ea7",
    "SimpleName": "tuidhanas-ashes.desc",
    "enGB": "Universal Necro Wildcard: All spells DC +2 (Insight), Spell Pen +4, immunity to Death/Energy Drain; 1/round on enemy failed save vs Necro/Mind or kill gain 30 temp HP and next spell ignores SR; Swift active (1/combat, 3 rds): 30-ft enemies lose concealment/mirror image, take -3 saves and 8d6 Unholy direct damage per round.\n\nUniversal Necromancy Wildcard: counts toward Phase-1 necromancy sets (+1 cap) when both mods are installed.",
-   "zhCN": "【死灵泛用替补】常驻全法术豁免难度等级获得 +2 洞察加值、法术穿透提高 4、免疫即死与能量吸取；当敌人因你的死灵或心智控制法术豁免失败或死亡时（每轮限 1 次），获得 30 点临时生命值并使下一次法术无视法术抗力；迅捷主动「亡魂灰烬」（每场战斗 1 次，持续 3 轮）：30 尺内所有敌人破除隐蔽与镜像、全豁免 -3，且每轮承受 8d6 点污邪直伤。\n\n【跨 Mod 死灵泛用替补】同时启用一期《英雄无敌装备 Mod》时，此圣物可自动计入「大巫妖的法衣」「鬼王斗篷」「被诅咒的铠甲」套装计数（单角色至多替补 +1 件）。"
+   "zhCN": "全法术 DC +2（洞察）、法穿 +4、免疫即死与能量吸取；敌人因死灵或心智控制法术受控或死亡时（每轮 1 次），获 30 临时生命并令下发法术无视法抗；迅捷主动「亡魂灰烬」（每战 1 次，3 轮）：30 尺敌人破除隐蔽与镜像、全豁免 -3、每轮受 8d6 污邪直伤。\n\n死灵泛用替补：启用一期《英雄无敌装备 Mod》时，可替补三大死灵套装计件 +1（单角色上限 +1）。"
   },
   {
    "Key": "36307426-31c4-58a3-93d1-b56d01f77dda",
@@ -1846,7 +1846,7 @@
    "Key": "4e414a48-e565-5d47-8725-16b3c3b40029",
    "SimpleName": "mask-of-false-face.feature.desc",
    "enGB": "Universal Necro Wildcard: Permanent See Invisibility, 50% Fortification, 20% concealment; Cha/Wis +4 Insight; all spells DC +2 (untyped).",
-   "zhCN": "【死灵泛用替补】常驻《识破隐形》、50% 护命防护与 20% 隐蔽失手率；魅力与感知各获得 +4 洞察加值；所有法术的豁免难度等级提高 2（无类型可叠加）。"
+   "zhCN": "常驻《识破隐形》、50% 护命、20% 隐蔽；魅/感 +4 洞察；全法术 DC +2（无类型）。"
   },
   {
    "Key": "c61a7d32-1292-5126-9189-b37bf69d2e2e",
@@ -1858,7 +1858,7 @@
    "Key": "02c6b410-c3af-507e-975a-e3b6a7a66bbe",
    "SimpleName": "mask-of-false-face.enchant.desc",
    "enGB": "Universal Necro Wildcard: Permanent See Invisibility, 50% Fortification, 20% concealment; Cha/Wis +4 Insight; all spells DC +2 (untyped).",
-   "zhCN": "【死灵泛用替补】常驻《识破隐形》、50% 护命防护与 20% 隐蔽失手率；魅力与感知各获得 +4 洞察加值；所有法术的豁免难度等级提高 2（无类型可叠加）。"
+   "zhCN": "常驻《识破隐形》、50% 护命、20% 隐蔽；魅/感 +4 洞察；全法术 DC +2（无类型）。"
   },
   {
    "Key": "d567c8f6-fbac-5f0a-9247-0702604f62ed",
@@ -1870,7 +1870,7 @@
    "Key": "e871aa8a-b43c-59ab-bd08-50aba2fe8a49",
    "SimpleName": "mask-of-false-face.desc",
    "enGB": "Universal Necro Wildcard: Permanent See Invisibility, 50% Fortification, 20% concealment; Cha/Wis +4 Insight; all spells DC +2 (untyped).\n\nUniversal Necromancy Wildcard: counts toward Phase-1 necromancy sets (+1 cap) when both mods are installed.",
-   "zhCN": "【死灵泛用替补】常驻《识破隐形》、50% 护命防护与 20% 隐蔽失手率；魅力与感知各获得 +4 洞察加值；所有法术的豁免难度等级提高 2（无类型可叠加）。\n\n【跨 Mod 死灵泛用替补】同时启用一期《英雄无敌装备 Mod》时，此圣物可自动计入「大巫妖的法衣」「鬼王斗篷」「被诅咒的铠甲」套装计数（单角色至多替补 +1 件）。"
+   "zhCN": "常驻《识破隐形》、50% 护命、20% 隐蔽；魅/感 +4 洞察；全法术 DC +2（无类型）。\n\n死灵泛用替补：启用一期《英雄无敌装备 Mod》时，可替补三大死灵套装计件 +1（单角色上限 +1）。"
   },
   {
    "Key": "3c6094be-7678-5e93-ae8d-ee19fbb41444",
@@ -2069,6 +2069,30 @@
    "SimpleName": "set-dragonblessingset.4pc.desc",
    "enGB": "All ability scores +4 (untyped); once per combat Dragonscale Ward prevents death (1 HP floor for 1 round + heal 120 HP); attacks and spells ignore normal elemental resistance.",
    "zhCN": "全六维属性各提高 4（无类型可叠加）；每场战斗 1 次免死「龙鳞护体」（承受致命伤害时锁定 1 点生命值持续 1 轮并回复 120 点生命值）；攻击与施法无视敌方常规元素抗性。"
+  },
+  {
+   "Key": "e9cf810b-fe52-5b94-a725-8fb2328a80ab",
+   "SimpleName": "set-commander-enduring.t1.name",
+   "enGB": "Commander Set Resonance: Enduring Spells",
+   "zhCN": "指挥官套装共鸣·持久法术"
+  },
+  {
+   "Key": "cd1bc3c7-9b2b-5296-9d93-1bb4d25b65be",
+   "SimpleName": "set-commander-enduring.t1.desc",
+   "enGB": "Main character only: activating any 2-piece set grants Enduring Spells.",
+   "zhCN": "仅主角生效：激活任意 2 件及以上本 Mod 套装时，获得「持久法术」（持续 1 小时及以上的法术延长至 24 小时）。"
+  },
+  {
+   "Key": "8eaae77c-e6b8-5992-b38b-8eb0caee49ba",
+   "SimpleName": "set-commander-enduring.t2.name",
+   "enGB": "Commander Set Resonance: Greater Enduring Spells",
+   "zhCN": "指挥官套装共鸣·高等持久法术"
+  },
+  {
+   "Key": "578f06f5-5a2c-5be2-8597-85a6e0b1619a",
+   "SimpleName": "set-commander-enduring.t2.desc",
+   "enGB": "Main character only: activating any 3+ piece set grants Greater Enduring Spells.",
+   "zhCN": "仅主角生效：激活任意 3 件及以上本 Mod 套装时，获得「高等持久法术」（持续 5 分钟及以上的法术延长至 24 小时）。"
   }
  ]
 }

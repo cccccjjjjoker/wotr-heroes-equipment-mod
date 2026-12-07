@@ -58,6 +58,8 @@ namespace HeroesEquipmentExpansion
         private static object _phase1Wildcard;
         private BlueprintGuid[] _phase1SetGuids;
         private readonly HashSet<BlueprintGuid> _setFeatureGuids = new HashSet<BlueprintGuid>();
+        private static readonly BlueprintGuid NativeEnduringSpellsGuid = BlueprintGuid.Parse("2f206e6d292bdfb4d981e99dcf08153f");
+        private static readonly BlueprintGuid NativeEnduringSpellsGreaterGuid = BlueprintGuid.Parse("13f9269b3b48ae94c896f0371ce5e23c");
 
         private ModData _data;
         private UnityModManager.ModEntry _entry;
@@ -94,6 +96,10 @@ namespace HeroesEquipmentExpansion
             foreach (var set in data.Sets)
                 foreach (var tier in set.Tiers)
                     _setFeatureGuids.Add(tier.FeatureGuid);
+            if (data.CommanderEnduringT1 != BlueprintGuid.Empty)
+                _setFeatureGuids.Add(data.CommanderEnduringT1);
+            if (data.CommanderEnduringT2 != BlueprintGuid.Empty)
+                _setFeatureGuids.Add(data.CommanderEnduringT2);
             _phase1SetGuids = new[]
             {
                 Phase1NecroCatalog.Lich2, Phase1NecroCatalog.Lich4, Phase1NecroCatalog.Lich6,
@@ -623,8 +629,37 @@ namespace HeroesEquipmentExpansion
                     Warn("grant", "AddFact returned null for " + pair.Value.name);
             }
 
+            ReconcileCommanderEnduringSync(unit, desired, applied);
             SweepOrphanModAbilities(unit, desired, applied);
             ExpansionMechanics.SyncUnit(unit);
+        }
+
+        private void ReconcileCommanderEnduringSync(
+            UnitEntityData unit,
+            Dictionary<BlueprintGuid, BlueprintUnitFact> desired,
+            Dictionary<BlueprintGuid, EntityFact> applied)
+        {
+            if (_data == null || unit == null || !unit.IsMainCharacter)
+                return;
+            EnsureNativeFactBacked(unit, desired, applied, _data.CommanderEnduringT1, NativeEnduringSpellsGuid);
+            EnsureNativeFactBacked(unit, desired, applied, _data.CommanderEnduringT2, NativeEnduringSpellsGreaterGuid);
+        }
+
+        private void EnsureNativeFactBacked(
+            UnitEntityData unit,
+            Dictionary<BlueprintGuid, BlueprintUnitFact> desired,
+            Dictionary<BlueprintGuid, EntityFact> applied,
+            BlueprintGuid carrierGuid,
+            BlueprintGuid nativeGuid)
+        {
+            if (carrierGuid == BlueprintGuid.Empty || !desired.TryGetValue(carrierGuid, out var carrierBp))
+                return;
+            var nativeBp = Fact(nativeGuid);
+            if (nativeBp == null || unit.HasFact(nativeBp))
+                return;
+            if (applied.TryGetValue(carrierGuid, out var existing) && IsLiveFact(existing))
+                unit.Descriptor.RemoveFact(existing);
+            applied[carrierGuid] = unit.Descriptor.AddFact(carrierBp);
         }
 
         private Dictionary<BlueprintGuid, BlueprintUnitFact> EvaluateDesired(UnitEntityData unit)
@@ -648,12 +683,14 @@ namespace HeroesEquipmentExpansion
             if (_equippedGuidsBuffer.Count == 0)
                 return _desiredBuffer;
 
-            EvaluateExpansionSets();
+            EvaluateExpansionSets(unit);
             return _desiredBuffer;
         }
 
-        private void EvaluateExpansionSets()
+        private void EvaluateExpansionSets(UnitEntityData unit)
         {
+            bool hasTier2 = false;
+            bool hasTier3Plus = false;
             for (int i = 0; i < _data.Sets.Count; i++)
             {
                 var set = _data.Sets[i];
@@ -682,7 +719,29 @@ namespace HeroesEquipmentExpansion
                 {
                     var tier = set.Tiers[t];
                     if (total >= tier.Threshold && Registrar.RegisteredModGuids.Contains(tier.FeatureGuid))
+                    {
                         AddDesired(_desiredBuffer, tier.FeatureGuid, tier.Feature);
+                        if (tier.Threshold >= 2)
+                            hasTier2 = true;
+                        if (tier.Threshold >= 3)
+                            hasTier3Plus = true;
+                    }
+                }
+            }
+
+            if (unit != null && unit.IsMainCharacter)
+            {
+                if ((hasTier2 || hasTier3Plus)
+                    && _data.CommanderEnduringT1 != BlueprintGuid.Empty
+                    && Registrar.RegisteredModGuids.Contains(_data.CommanderEnduringT1))
+                {
+                    AddDesired(_desiredBuffer, _data.CommanderEnduringT1, null);
+                }
+                if (hasTier3Plus
+                    && _data.CommanderEnduringT2 != BlueprintGuid.Empty
+                    && Registrar.RegisteredModGuids.Contains(_data.CommanderEnduringT2))
+                {
+                    AddDesired(_desiredBuffer, _data.CommanderEnduringT2, null);
                 }
             }
         }

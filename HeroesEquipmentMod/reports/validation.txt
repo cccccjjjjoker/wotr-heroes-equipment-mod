@@ -1,4 +1,4 @@
-PASS blueprint files parsed (1191 files)
+PASS blueprint files parsed (1193 files)
 PASS no duplicate blueprint ids (dups=[])
 PASS all ids are 32 hex
 PASS 51 items (51)
@@ -8,7 +8,7 @@ PASS item guids present in blueprints (missing=[])
 PASS 51 items total: 32 dynasty weapons + 5 phase-1 static + 14 phase-2 necro (total=51 dynasty=32 static=19 kinds={'staff': 16, 'melee': 20, 'equipment': 1, 'shoulders': 2, 'belt': 1, 'feet': 1, 'neck': 2, 'armor': 2, 'ring': 2, 'shirt': 1, 'wrist': 1, 'gloves': 1, 'head': 1})
 PASS per-vendor distribution (5/6+6/7+9/9+9) ({'C1Barkeep': 6, 'PrologueVendor': 5, 'C2Scroll': 9, 'C3Arsinoe': 9, 'C1Jorum': 6, 'C2Wilcer': 7, 'C3Exotic': 9})
 PASS chapter totals 5/12/16/18 ({'第一章': 12, '序章': 5, '第二章': 16, '第三章': 18})
-PASS localisation keys unique (1764)
+PASS localisation keys unique (1768)
 PASS every string has zhCN (missing=[])
 PASS item zhCN names match design names (mismatch=[])
 PASS tier blueprints all resolvable ([])
@@ -72,5 +72,5 @@ PASS 百宝袋颜色档：I 阶橙色、V 阶粉色、120 档青色 ([])
 PASS 法杖背景故事：16 把法杖 flavor 均已写入 ([])
 PASS 物品类型 × 附魔蓝图类型严格匹配（防商店实例化 NRE） ([])
 
-blueprints=1191 loc=1764 vendors=51 items=51
+blueprints=1193 loc=1768 vendors=51 items=51
 RESULT: OK

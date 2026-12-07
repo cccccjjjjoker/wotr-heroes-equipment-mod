@@ -323,279 +323,268 @@ def element_cn(key):
 
 # ---------------------------------------------------------------- 单词条
 def _up(text):
-    """把增量句改成累计句：获得 +2 → 提升为 +2。"""
-    return text.replace("获得 ", "提升为 ")
+    """把增量句改成累计句。"""
+    if "提高 " in text:
+        return text.replace("提高 ", "提高至 ", 1)
+    if " +" in text:
+        return text.replace(" +", " 升至 +", 1)
+    return text
 
 
 def stat_line(stat, value, descr=None):
     suffix = ""
     if descr:
         word = DESCRIPTOR_CN.get(descr, descr)
-        suffix = (" " + word + BONUS) if word else "（无类型）"
+        suffix = (" " + word) if word else "（无类型）"
     if stat in SAVE_STATS:
-        return "使持用者在%s上获得 %+d%s" % (SAVE(SAVE_STATS[stat]), value, suffix)
+        return "%s %+d%s" % (SAVE(SAVE_STATS[stat]), value, suffix)
     if stat == "Initiative":
-        return "使持用者的%s获得 %+d%s" % (INIT, value, suffix)
+        return "%s %+d%s" % (INIT, value, suffix)
     if stat == "AdditionalCMD":
-        return "使持用者的%s获得 %+d%s" % (CMD, value, suffix)
+        return "%s %+d%s" % (CMD, value, suffix)
     if stat == "AdditionalAttackBonus":
-        return "使持用者的%s检定获得 %+d%s" % (ATK, value, suffix)
+        return "%s %+d%s" % (ATK, value, suffix)
     if stat == "AC":
-        if descr and suffix:
-            return "使持用者的%s获得 %+d%s" % (g("Armor_Class", "防御等级"), value, suffix)
-        return "使持用者的%s提高 %d" % (g("Armor_Class", "防御等级"), value)
+        return "%s %+d%s" % (g("Armor_Class", "防御等级"), value, suffix)
     if stat == "BaseAttackBonus":
-        return "使持用者的基础攻击加值提高 %d" % value
+        return "基础攻击加值 +%d" % value
     if stat == "AdditionalDamage":
-        return "使持用者的武器伤害获得 %+d%s" % (value, suffix)
+        return "武器伤害 %+d%s" % (value, suffix)
     if stat == "Speed":
-        return "使持用者的移动速度提高 %d 尺%s" % (value, suffix)
+        return "移动速度 +%d 尺%s" % (value, suffix)
     if stat in STAT_TAGS:
         tag, cn = STAT_TAGS[stat]
         disp = g(tag, cn) if tag else cn
-        if not descr:
-            return "使持用者的%s提高 %d" % (disp, value)
-        return "使持用者的%s获得 %+d%s" % (disp, value, suffix)
-    return "使持用者的%s获得 %+d%s" % (stat, value, suffix)
+        return "%s %+d%s" % (disp, value, suffix)
+    return "%s %+d%s" % (stat, value, suffix)
 
 
 def special_line(tag, it):
     p = pronoun(it)
     table = {
-        "greater_persistent_metamagic": (
-            "合格的巫妖及死灵白名单法术常驻顽强；其余合格法书法术可开启顽强超魔（最高 10 环，不升环，每次休息 3 次）"),
-        "greater_maximize_metamagic": (
-            "可切换「极效＋瞬发」或「顽强＋瞬发」（最高 10 环，不升环，每次休息各 3 次）"),
-        "sandro_lesser_metamagic": (
-            "提前解锁 1 次/休息的「极效 / 瞬发」小充能池（最高 10 环，不升环）"),
-        "masterpiece_metamagic": (
-            "额外获得「宗师权杖模式开关」：全 1–10 环法书法术皆可附加「强效＋极效＋无视法术抗力」，每次休息 3 次"),
-        "heartrend_hymn_metamagic": (
-            "解锁「悲歌大赞美诗」开关：施放支援或治疗法术时免升环附加延时与极效，每次休息 4 次"),
-        "urgash_fire_metamagic": (
-            "每场战斗可用 2 次「深渊烈焰超魔」开关：免费不升环施放「强效＋极效」火焰爆发法术"),
-        "tides_cold_metamagic": (
-            "每场战斗可用 2 次「寒潮极效」开关：免费不升环施放「极效＋顽强」冰系爆发法术"),
-        "lesser_extend_metamagic": (
-            "可开启延时超魔（最高 10 环，不升环，每次休息 3 次）"),
-        "greater_extend_metamagic_5": (
-            "延时超魔开关提升至每次休息 5 次（10 环以下不升环）"),
-        "lesser_asha_metamagic": (
-            "解锁「小八蛇」开关：2 次/休息同时附加「强效＋增效」不升环"),
-        "empower_maximize_metamagic": (
-            "可开启「强效＋极效＋增效」同发超魔，最高 10 环，原环位不变，每次休息 4 次"),
+        "greater_persistent_metamagic": "白名单死灵法术常驻顽强；每天可施放 3 个顽强法术",
+        "greater_maximize_metamagic": "每天可施放 3 个极效且瞬发法术与 3 个顽强且瞬发法术",
+        "sandro_lesser_metamagic": "每天可施放 1 个极效或瞬发法术（共用充能）",
+        "masterpiece_metamagic": "每天可施放 3 个强效且极效法术，并无视目标法术抗力",
+        "heartrend_hymn_metamagic": "每天可施放 4 个延时且极效支援或治疗法术",
+        "urgash_fire_metamagic": "每场战斗可施放 2 个强效且极效火焰法术",
+        "tides_cold_metamagic": "每场战斗可施放 2 个极效且顽强寒冷法术",
+        "lesser_extend_metamagic": "每天可施放 3 个延时法术",
+        "greater_extend_metamagic_5": "每天可施放 5 个延时法术",
+        "lesser_asha_metamagic": "每天可施放 2 个强效且增效法术",
+        "empower_maximize_metamagic": "每天可施放 4 个强效、极效且增效法术",
         "greater_extend_metamagic": (
-            "可开启延时超魔，最高 10 环，原环位不变，每次休息 3 次"
-            + ("（限防死结界、行动自如、高等英雄气概与支援列表）" if it["slug"] == "heartrending-song" else "")),
-        "persistent_sl8_metamagic": "解锁每次休息 3 次 1–8 环免升环「顽强超魔」",
-        "maximize_sl7_metamagic": "解锁每次休息 3 次 ≤7 环「极效超魔」开关",
-        "quicken_sl5_metamagic": "解锁每次休息 2 次 ≤5 环「瞬发超魔」开关",
-        "reroll_sr": "克服敌方法术抗力检定可掷两次骰取高",
-        "dex_damage_scimitar": "以%s进行弯刀类攻击时直接改以敏捷调整值附加武器伤害（不消耗专长栏位）" % p,
-        "evasion": "获得常驻{g|Encyclopedia:Evasion}反射闪避{/g}能力",
-        "ascendant_element_electricity": "以%s或法术造成的电击伤害无视敌人的%s与%s" % (p, RES, IMM),
-        "ascendant_element_fire": "全部火焰伤害彻底无视敌人的%s与%s" % (RES, IMM),
-        "ascendant_element_cold": "寒冷武器伤害彻底无视敌人的%s与%s" % (RES, IMM),
-        "element_toggle_electric": "持用者能以%s把火焰、寒冷、酸液与音波法术伤害转为电击伤害" % FREE,
+            "每天可施放 3 个延时法术"
+            + ("（限支援法术）" if it["slug"] == "heartrending-song" else "")),
+        "persistent_sl8_metamagic": "每天可施放 3 个顽强法术（不超过 8 环）",
+        "maximize_sl7_metamagic": "每天可施放 3 个极效法术（不超过 7 环）",
+        "quicken_sl5_metamagic": "每天可施放 2 个瞬发法术（不超过 5 环）",
+        "reroll_sr": "法术穿透检定双骰取高",
+        "dex_damage_scimitar": "弯刀攻击以敏捷调整值计算伤害",
+        "evasion": "常驻{g|Encyclopedia:Evasion}反射闪避{/g}",
+        "ascendant_element_electricity": "电击伤害无视%s与%s" % (RES, IMM),
+        "ascendant_element_fire": "火焰伤害无视%s与%s" % (RES, IMM),
+        "ascendant_element_cold": "寒冷武器伤害无视%s与%s" % (RES, IMM),
+        "element_toggle_electric": "可以%s将火、寒、酸、音法术伤害转为电击" % FREE,
         "spell_slot_refund": (
-            "灵魂回响完整版：造成伤害或控制压制敌人积累回响（1 轮限攒 1 次且有可返高环时优先积攒）："
-            "1 次回响返还 1–4 环法术位、2 次返还 5–7 环、3 次返还 8–10 环（8环日3/9环日2/10环日1，其余每日各4次）"),
-        "soul_slot_refund_4": "解锁「初级灵魂回响」：每场战斗至多返还 2 个已消耗的 1–4 环法术位",
-        "soul_slot_refund_6": "「灵魂回响」范围扩展至 1–6 环，每场战斗至多返还 3 个法术位",
-        "first_hit_2d6": "每%s首次命中时额外造成 %s 点挥砍伤害" % (ROUND, DICE("2d6")),
-        "first_hit_4d6_fire": "每%s首次命中时额外造成 %s 点火焰伤害" % (ROUND, DICE("4d6")),
-        "first_hit_6d6_fire": "每%s首次命中时额外造成 %s 点火焰伤害" % (ROUND, DICE("6d6")),
-        "first_hit_heal_2d6": "每%s首次命中目标时为自己恢复 %s 点%s" % (ROUND, DICE("2d6"), HP),
-        "first_hit_heal_4d6": "每%s首次命中目标时为自己恢复 %s 点%s" % (ROUND, DICE("4d6"), HP),
-        "break_defect": "每%s首次命中留下「大破绽」：下一名盟友武器命中时额外造成 %s 点无视伤害减免真伤" % (ROUND, DICE("6d6")),
-        "sweep": "命中时波及目标周围 10 尺内至多 2 名其他敌人各造成 %s 点挥砍伤害" % DICE("1d6"),
-        "holy_sweep_1d6": "命中波及 10 尺内至多 2 名敌人，各造成 %s 点神圣伤害" % DICE("1d6"),
-        "holy_sweep_2d6": "命中波及 10 尺内至多 2 名敌人，各造成 %s 点神圣伤害" % DICE("2d6"),
-        "holy_sweep_3d6": "命中波及 10 尺内至多 2 名敌人，各造成 %s 点神圣伤害" % DICE("3d6"),
-        "crit_multiplier_plus_one": "%s的%s倍率提高 1" % (p, CRIT),
-        "crit_multiplier_plus_two": "%s的%s倍率提高至 ×4" % (p, CRIT),
-        "crit_range_plus_one": "%s的%s威胁范围扩大 1" % (p, CRIT),
-        "crit_slow": "造成%s时使目标减速 5 %s" % (CRIT, ROUND),
-        "crit_dispel_15": "造成%s时以 15 级%s解除目标 1 项增益" % (CRIT, CL),
-        "crit_dispel_20": "造成%s时以 20 级%s解除目标 1 项增益" % (CRIT, CL),
-        "evil_target_bonus": "对邪恶生物额外造成 %s 点神圣/魔法伤害" % DICE("2d6"),
-        "hit_force_2d6": "每次命中额外造成 %s 点力场穿透伤害" % DICE("2d6"),
-        "hit_force_4d6": "每次命中额外造成 %s 点无视DR的力场真伤" % DICE("4d6"),
-        "hit_force_1d8": "每次命中额外造成 %s 点力场穿透伤害" % DICE("1d8"),
-        "aoo_2d6": "发动%s命中额外造成 %s 点挥砍伤害" % (AOO, DICE("2d6")),
-        "aoo_4d6": "发动%s命中额外造成 %s 点挥砍伤害" % (AOO, DICE("4d6")),
-        "aoo_2d6_force": "发动%s命中额外造成 %s 点力场穿透伤害" % (AOO, DICE("2d6")),
-        "aoo_4d6_force": "发动%s命中额外造成 %s 点力场真伤" % (AOO, DICE("4d6")),
-        "aoo_2d6_cold": "发动%s命中额外造成 %s 点寒冷伤害" % (AOO, DICE("2d6")),
-        "aoo_4d6_cold": "发动%s命中额外造成 %s 点寒冷伤害" % (AOO, DICE("4d6")),
-        "kill_fast_healing": "击杀敌人后获得快速治疗 5，持续 3 %s" % ROUND,
-        "kill_fast_healing_8": "击杀敌人后获得快速治疗 8，持续 3 %s" % ROUND,
-        "kill_bonus_2": "击杀敌人后获得 +2 攻击，持续 3 %s" % ROUND,
-        "kill_bonus_4": "击杀敌人后获得 +4 攻击，持续 3 %s" % ROUND,
-        "kill_energy_2d6": "击杀后武器附带 %s 点电击伤，持续 3 %s" % (DICE("2d6"), ROUND),
-        "kill_energy_4d6": "击杀后武器附带 %s 点电击伤，持续 3 %s" % (DICE("4d6"), ROUND),
-        "charge_2d6_slashing": "冲锋时额外造成 %s 点挥砍伤害" % DICE("2d6"),
-        "charge_4d6_slashing": "冲锋时额外造成 %s 点挥砍伤害" % DICE("4d6"),
-        "charge_2d6_cold": "冲锋或发动%s额外造成 %s 点寒冷伤害" % (AOO, DICE("2d6")),
-        "charge_4d6_cold": "冲锋或发动%s额外造成 %s 点寒冷伤害" % (AOO, DICE("4d6")),
-        "charge_2d6_force": "冲锋时额外造成 %s 点力场伤害" % DICE("2d6"),
-        "charge_4d6_force": "冲锋或发动%s额外造成 %s 点力场真伤" % (AOO, DICE("4d6")),
-        "charge_extra_attack": "冲锋后立刻额外获得 1 次完整全 BAB 武器攻击",
-        "bleed_1d6": "命中施加「深渊骨蚀」（每%s造成 %s 点直伤）" % (ROUND, DICE("1d6")),
-        "bleed_2d6": "命中施加「深渊骨蚀」（每%s造成 %s 点直伤）" % (ROUND, DICE("2d6")),
-        "bleed_3d6": "命中施加「深渊骨蚀」（每%s造成 %s 点直伤）" % (ROUND, DICE("3d6")),
-        "bleed_4d6": "命中施加「深渊骨蚀」（每%s造成 %s 点直伤）" % (ROUND, DICE("4d6")),
-        "bleed_5d6": "命中施加「深渊骨蚀」（每%s造成 %s 点直伤）" % (ROUND, DICE("5d6")),
-        "battle_inspiration": "赋予《战斗鼓舞》（每%s 3 次，以%s获得额外 1 次攻击持续 1 小时）" % (REST, FREE),
-        "sneak_extra_2d6": "偷袭额外造成 %s 点伤害" % DICE("2d6"),
-        "sneak_extra_4d6": "偷袭额外造成 %s 点伤害" % DICE("4d6"),
-        "first_shot_double_bolt": "每轮第一次射击同时射出两支弩矢",
-        "ally_aura_morale_1": "30 尺友军灵光赋予攻击与全豁免 +1 士气%s" % BONUS,
-        "ally_aura_morale_2": "30 尺友军灵光提升为攻击与全豁免 +2 士气%s" % BONUS,
-        "ally_aura_ac_saves": "30 尺友军%s与%s获得 +3 崇圣%s" % (AC, SAVE("所有"), BONUS),
-        "ally_aura_sacred_1": "30 尺友军灵光使全队在%s与%s获得 +1 崇圣%s" % (AC, SAVE("所有"), BONUS),
-        "ally_aura_sacred_2": "30 尺友军灵光升为%s与全豁免 +2 崇圣、%s +1 崇圣" % (AC, ATK),
-        "ally_aura_sacred_3": "30 尺友军灵光升为%s +2 崇圣、%s与全豁免 +3 崇圣，并免疫恐惧效应" % (ATK, AC),
-        "ally_aura_sacred_4": "30 尺友军灵光升为%s +3 崇圣、%s与全豁免 +4 崇圣，并免疫恐惧效应" % (ATK, AC),
-        "ally_aura_sacred_5": "30 尺友军灵光升为全队%s +5 无类型可叠加、免疫恐惧/即死与心智控制，且友军武器视同善良与神圣" % INIT,
-        "ally_aura_cold_20": "15 尺友军光环赋予寒冷抗性 20",
-        "ally_aura_cleansing_v": "30 尺团队守护灵光赋予法术抗力 15 + 等级/2，并免疫疾病、毒素与能量吸取",
-        "ally_aura_celestial": "30 尺天界壁垒灵光使全队%s与全豁免获得 +4 崇圣%s、全五系抗性 20 并免疫恐惧与支配" % (AC, BONUS),
-        "breath_of_life_rescue": "持用者生命跌至 0 以下时每日 1 次自动触发满效《生命之息》（固定 CL 18）",
-        "crit_smiting_dispel_25": "确认重击或爆发时触发《噬敌》（本次打击总物理伤害 ×2 并触发固定 CL 25 高解）",
-        "active_smiting_2": "每场战斗 2 次（迅捷动作）主动开启《噬敌》爆发（下次攻击总物理伤害 ×2）",
-        "crit_smiting_phys_2": "确认重击触发《噬敌》（本次打击总物理伤害 ×2）",
-        "griffin_mark": "受敌方近战攻击（含未中）立即标记目标「狮鹫标记」",
-        "griffin_counter": "每轮首次被攻击时自动免费反斩 1 刀，借机攻击使目标 AC -2 持续 2 轮（可叠 2 层共 -4）",
-        "griffin_aoo_touch_trip": "每轮额外获得 2 次借机机会；借机按接触 AC 结算并附带自动免费绊摔",
-        "iron_feather_stun": "受击时使攻击者陷入「铁羽震慑」（-2 攻击，III 阶起再降 -2 AC 持续 1 轮）",
-        "iron_feather_downgrade": "每场战斗 2 次自动将强控（震慑/麻痹/晕眩等）降级为《恍惚》1 轮",
-        "iron_feather_parry": "强化受击格挡反击反馈",
-        "iron_feather_reflect_lethal": "每场 1 次直觉偏斜护壁（全免致死能量/法术伤害并向施法者反弹一半）",
-        "flawless_opening_2": "每次命中叠 1 层「无瑕破绽」（AC -2，最多 2 层共 -4）",
-        "flawless_opening_3": "「无瑕破绽」叠加上限提升至 3 层（共 -6 AC，全队共享）",
-        "seeing_gap_touch_1": "获得「见隙刺击」（每场 1 次迅捷开启 3 轮，以接触 AC 结算攻击）",
-        "seeing_gap_touch_2": "「见隙刺击」提升至每场 2 次，且确认重击自动续杯 3 轮",
-        "weakness_sense": "获得永久《弱点感知》（全部伤害骰掷两次取高）",
-        "cleaver_shatter_6": "命中附加流血与「碎甲」（每次命中 -1 天生 AC，最多叠 6 层）",
-        "cleaver_shatter_8": "「碎甲」叠加上限提升至 8 层（共 -8 天生 AC）",
-        "cleaver_combo": "同一轮连击从第 2 刀起额外获得 +2 无类型命中与 %s 钝击碾压" % DICE("2d6"),
-        "cleaver_frenzy_2": "解锁「狂斩沸腾」（每场 2 次自由动作开启 5 轮，额外 +1 全 BAB 主手攻击）",
-        "assassin_pierce_imm": "夹击或目标有异常时强行触发偷袭且穿透 50% 重击与偷袭免疫；每轮首次偷袭直接打接触 AC",
-        "assassin_force_3d6": "偷袭命中额外造成 %s 点无视 DR 的力场伤害" % DICE("3d6"),
-        "assassin_force_5d6": "偷袭额外力场伤提升至 %s" % DICE("5d6"),
-        "assassin_auto_crit_opener": "战斗首轮或隐匿脱离后首次命中自动确认重击",
-        "chaos_1d4": "每次挥击附带 %s 点直伤" % DICE("1d4"),
-        "chaos_unbalance": "命中注入混沌失衡使目标失敏（失去敏捷 AC）且全豁免 -2 持续 1 轮",
-        "chaos_crit_hammer_steal": "重击触发《混乱之锤》（固定 CL 20 / DC 30）并窃取目标 1 项增益化为自身 +3d6 全伤持续 3 轮",
-        "pirate_opening_1d6": "每回合先手或首次命中额外造成 %s 点掠夺伤害" % DICE("1d6"),
-        "pirate_r1_atk_3": "每场战斗首轮额外获得 +3 攻击检定",
-        "pirate_haste_strip_2": "处于加速或先手出手时，全攻击 +2 无类型命中并剥夺目标 2 点闪避/敏捷 AC",
-        "pirate_r1_extra_atk": "战斗首轮直接获得额外 1 次完整全 BAB 攻击（与加速叠加）",
-        "pirate_crit_team_buff": "确认重击鼓舞 30 尺内友军获得 +2 士气攻击与伤害持续 1 轮",
-        "flame_mark_3": "命中叠加「龙炎印记」（-5 火抗/层，最高 3 层共 -15 火抗，II 阶起火焰伤直接穿透 15 点抗性）",
-        "flame_crit_kill_fireball": "重击或击杀目标时自动朝目标释放《火球术》（固定 CL 15 / DC 26，不占动作）",
-        "flame_pierce_res_vuln25": "火焰伤害无视目标常规火焰抗性，命中附带 2d6 灼烧并叠至 +25% 火焰易伤",
-        "flame_imm_ignore_vuln25": "全部火焰伤害无视免疫，命中附带 2d6 灼烧并叠至 +25% 火焰易伤",
-        "flame_first_hit_4d6": "每轮首次命中额外附加 %s 点破防火焰伤" % DICE("4d6"),
-        "flame_ash_storm_1": "每场 1 次（迅捷动作）释放不伤友军的「灰烬龙息风暴」（固定 CL 20 / DC 32 致盲与 +50% 火焰易伤）",
-        "kirin_chill": "每次挥砍使目标陷入「麒麟冰缓」（移速减半、反射 -2）",
-        "kirin_cold_2d6_4d6": "每次近战命中固定附带 %s 真寒伤，冲锋或借机翻倍为 %s" % (DICE("2d6"), DICE("4d6")),
-        "kirin_cold_2d6_6d6": "冲锋或借机真寒伤进一步提高至 %s" % DICE("6d6"),
-        "kirin_ice_prison_burst": "每场战斗首次命中或重击引爆 15 尺「冰狱震爆」（强韧 DC 32 失败僵直，成功亦降全 AC 与属性 2 点）",
-        "soul_neg_1d4": "命中额外附加 %s 点负能量伤害" % DICE("1d4"),
-        "soul_shield_drain": "吸取伤害溢出转化 1 分钟临时生命护盾（IV 阶起每轮首击直接回复 3d6 生命并溢转盾）",
-        "soul_neg_level_3": "每轮首击或重击施加 1 层「临时负向等级」（最高 3 层：-3 攻/-3 豁免/-15 血上限）",
-        "soul_neg_level_5": "临时负向等级上限提升至 5 层",
-        "soul_steal_shield_4d6": "每击窃取目标护盾或抗性化为自身 %s 点临时生命护盾" % DICE("4d6"),
-        "nemesis_ally_mark": "对刚攻击过自己或 15 尺内友军的敌方目标攻击额外 +1",
-        "nemesis_fury_4": "自身或 30 尺内友军受击立即叠 1 层「复仇怒火」（最高 4 层，每层 +1 攻与 +1d4 电伤）",
-        "nemesis_fury_5": "「复仇怒火」扩至 5 层（总计最高 +3 攻击与 +2d6 破免电伤）；击杀叠满、IV 阶受击反震、V 阶满层泄放附固定 DC 32 震慑与 6d6 力电爆发",
-        "balance_dispel_18": "每轮首次命中或重击自动对目标执行 1 次高固定 CL 18 解除魔法（至多剥 1 项增益）",
-        "balance_unbalance_1": "攻击施加「失衡烙印」使目标全豁免 -1",
-        "balance_crit_dispel_23": "确认重击触发固定 CL 23 解除魔法（至多剥 2 项增益）",
-        "balance_crit_steal_28": "《窃法之刃》：确认重击剥除增益时（固定 CL 28），最多将敌方 2 项正面增益直接窃取到自身",
-        "arachne_silk_2": "命中施加「蛛毒丝络」（移速 -10 尺、敏捷 -2/-4，III 阶起即使目标免疫毒素也必降敏捷与 2 闪避 AC）",
-        "arachne_debuff_atk_2": "对受减速、纠缠或属性减损目标命中额外 +2",
-        "arachne_web_swift": "解锁迅捷主动「黏网束缚」（固定 DC 26，3 次/休息），重击亦自动喷射黏网",
-        "arachne_crit_slow_28": "确认重击附加《缓慢术》（固定 CL 18 / DC 28）与 2d4 敏力减损",
-        "arachne_crit_paralyze": "重击令非免疫强敌麻痹 1 轮（免疫者亦陷入 3 轮《重度蹒跚》）",
-        "binding_anchor_slow5": "命中使目标移速降低 5 尺",
-        "binding_shackle_anchor": "「异界锁链」：命中直接施加《次元锚》禁瞬移并剥 -2 AC 持续 2 轮",
-        "binding_first_3d6_force": "冲锋与每轮首次接战斩出 %s 点力场真伤" % DICE("3d6"),
-        "binding_team_res_2d6": "命中为被锁目标挂「锁链共鸣」，下次承受任意盟友攻击额外引爆 %s 点力场伤" % DICE("2d6"),
-        "whistle_regen_half": "受骨蚀影响目标的快速治疗与再生效果减半",
-        "whistle_fort_ac_drain": "骨蚀每轮初跳伤顺带剥除目标 1 点强韧与 2 点天生 AC（最多叠 2 层共 -4 AC）",
-        "whistle_crit_detonate": "重击立刻引爆目标身上全部残留流血直接造成高额真实伤害",
-        "wolf_flank_atk_1": "与队友或动物伙伴夹击目标时攻击检定再 +1",
-        "wolf_flank_first_2d6": "每轮首次夹击命中额外造成 %s 挥砍撕裂" % DICE("2d6"),
+            "灵魂回响：伤害或控场敌人积累回响（每轮 1 次），战后按 1/2/3 层返还 1–4/5–7/8–10 环法术位"
+            "（8 环日 3 / 9 环日 2 / 10 环日 1，其余每日各 4 次）"),
+        "soul_slot_refund_4": "初级灵魂回响：每战至多返还 2 个 1–4 环已消耗法术位",
+        "soul_slot_refund_6": "灵魂回响扩展至 1–6 环，每战至多返还 3 个法术位",
+        "first_hit_2d6": "每%s首次命中额外造成 %s 挥砍伤害" % (ROUND, DICE("2d6")),
+        "first_hit_4d6_fire": "每%s首次命中额外造成 %s 火焰伤害" % (ROUND, DICE("4d6")),
+        "first_hit_6d6_fire": "每%s首次命中额外造成 %s 火焰伤害" % (ROUND, DICE("6d6")),
+        "first_hit_heal_2d6": "每%s首次命中回复自身 %s %s" % (ROUND, DICE("2d6"), HP),
+        "first_hit_heal_4d6": "每%s首次命中回复自身 %s %s" % (ROUND, DICE("4d6"), HP),
+        "break_defect": "每%s首次命中标记「大破绽」：下名盟友命中额外造成 %s 无视 DR 真伤" % (ROUND, DICE("6d6")),
+        "sweep": "命中波及 10 尺内至多 2 敌各受 %s 挥砍伤害" % DICE("1d6"),
+        "holy_sweep_1d6": "命中波及 10 尺内至多 2 敌各受 %s 神圣伤害" % DICE("1d6"),
+        "holy_sweep_2d6": "命中波及 10 尺内至多 2 敌各受 %s 神圣伤害" % DICE("2d6"),
+        "holy_sweep_3d6": "命中波及 10 尺内至多 2 敌各受 %s 神圣伤害" % DICE("3d6"),
+        "crit_multiplier_plus_one": "%s倍率 +1" % CRIT,
+        "crit_multiplier_plus_two": "%s倍率提高至 ×4" % CRIT,
+        "crit_range_plus_one": "%s威胁范围 +1" % CRIT,
+        "crit_slow": "%s使目标减速 5 %s" % (CRIT, ROUND),
+        "crit_dispel_15": "%s以 15 级%s解除目标 1 项增益" % (CRIT, CL),
+        "crit_dispel_20": "%s以 20 级%s解除目标 1 项增益" % (CRIT, CL),
+        "evil_target_bonus": "对邪恶生物额外造成 %s 神圣/魔法伤害" % DICE("2d6"),
+        "hit_force_2d6": "命中额外造成 %s 力场伤害" % DICE("2d6"),
+        "hit_force_4d6": "命中额外造成 %s 无视 DR 力场伤害" % DICE("4d6"),
+        "hit_force_1d8": "命中额外造成 %s 力场伤害" % DICE("1d8"),
+        "aoo_2d6": "%s命中额外造成 %s 挥砍伤害" % (AOO, DICE("2d6")),
+        "aoo_4d6": "%s命中额外造成 %s 挥砍伤害" % (AOO, DICE("4d6")),
+        "aoo_2d6_force": "%s命中额外造成 %s 力场伤害" % (AOO, DICE("2d6")),
+        "aoo_4d6_force": "%s命中额外造成 %s 无视 DR 力场伤害" % (AOO, DICE("4d6")),
+        "aoo_2d6_cold": "%s命中额外造成 %s 寒冷伤害" % (AOO, DICE("2d6")),
+        "aoo_4d6_cold": "%s命中额外造成 %s 寒冷伤害" % (AOO, DICE("4d6")),
+        "kill_fast_healing": "击杀后获快速治疗 5（3 %s）" % ROUND,
+        "kill_fast_healing_8": "击杀后获快速治疗 8（3 %s）" % ROUND,
+        "kill_bonus_2": "击杀后攻击 +2（3 %s）" % ROUND,
+        "kill_bonus_4": "击杀后攻击 +4（3 %s）" % ROUND,
+        "kill_energy_2d6": "击杀后武器附 %s 电击伤（3 %s）" % (DICE("2d6"), ROUND),
+        "kill_energy_4d6": "击杀后武器附 %s 电击伤（3 %s）" % (DICE("4d6"), ROUND),
+        "charge_2d6_slashing": "冲锋额外造成 %s 挥砍伤害" % DICE("2d6"),
+        "charge_4d6_slashing": "冲锋额外造成 %s 挥砍伤害" % DICE("4d6"),
+        "charge_2d6_cold": "冲锋或%s额外造成 %s 寒冷伤害" % (AOO, DICE("2d6")),
+        "charge_4d6_cold": "冲锋或%s额外造成 %s 寒冷伤害" % (AOO, DICE("4d6")),
+        "charge_2d6_force": "冲锋额外造成 %s 力场伤害" % DICE("2d6"),
+        "charge_4d6_force": "冲锋或%s额外造成 %s 无视 DR 力场伤害" % (AOO, DICE("4d6")),
+        "charge_extra_attack": "冲锋后额外获得 1 次全 BAB 攻击",
+        "bleed_1d6": "命中施加「深渊骨蚀」（每%s %s 直伤）" % (ROUND, DICE("1d6")),
+        "bleed_2d6": "命中施加「深渊骨蚀」（每%s %s 直伤）" % (ROUND, DICE("2d6")),
+        "bleed_3d6": "命中施加「深渊骨蚀」（每%s %s 直伤）" % (ROUND, DICE("3d6")),
+        "bleed_4d6": "命中施加「深渊骨蚀」（每%s %s 直伤）" % (ROUND, DICE("4d6")),
+        "bleed_5d6": "命中施加「深渊骨蚀」（每%s %s 直伤）" % (ROUND, DICE("5d6")),
+        "battle_inspiration": "主动「战斗鼓舞」（每%s 3 次，%s，1 小时内额外 +1 次攻击）" % (REST, FREE),
+        "sneak_extra_2d6": "偷袭额外 +%s 伤害" % DICE("2d6"),
+        "sneak_extra_4d6": "偷袭额外 +%s 伤害" % DICE("4d6"),
+        "first_shot_double_bolt": "每轮首次射击射出两支弩矢",
+        "ally_aura_morale_1": "30 尺友军攻击与全豁免 +1 士气",
+        "ally_aura_morale_2": "30 尺友军攻击与全豁免 +2 士气",
+        "ally_aura_ac_saves": "30 尺友军%s与全豁免 +3 崇圣" % AC,
+        "ally_aura_sacred_1": "30 尺友军%s与全豁免 +1 崇圣" % AC,
+        "ally_aura_sacred_2": "30 尺友军%s +1、%s与全豁免 +2（崇圣）" % (ATK, AC),
+        "ally_aura_sacred_3": "30 尺友军%s +2、%s与全豁免 +3（崇圣），免疫恐惧" % (ATK, AC),
+        "ally_aura_sacred_4": "30 尺友军%s +3、%s与全豁免 +4（崇圣），免疫恐惧" % (ATK, AC),
+        "ally_aura_sacred_5": "30 尺友军%s +5（无类型），免疫恐惧、即死与心智控制，武器视同善良与神圣" % INIT,
+        "ally_aura_cold_20": "15 尺友军寒冷抗性 20",
+        "ally_aura_cleansing_v": "30 尺友军 SR 15 + 等级/2，免疫疾病、毒素与能量吸取",
+        "ally_aura_celestial": "30 尺友军%s与全豁免 +4 崇圣、全五系抗性 20，免疫恐惧与支配" % AC,
+        "breath_of_life_rescue": "每日 1 次濒死自动触发满效《生命之息》（CL 18）",
+        "crit_smiting_dispel_25": "重击或爆发触发《噬敌》（物理伤 ×2 + CL 25 高等解除）",
+        "active_smiting_2": "每战 2 次（迅捷动作）开启《噬敌》（下次物理伤 ×2）",
+        "crit_smiting_phys_2": "确认重击触发《噬敌》（物理伤 ×2）",
+        "griffin_mark": "受近战攻击（含未中）标记攻击者",
+        "griffin_counter": "每轮首次受击自动反斩 1 次；借机降目标 AC -2（2 轮，至多 2 层）",
+        "griffin_aoo_touch_trip": "每轮额外 2 次借机；借机按接触 AC 结算并附免费绊摔",
+        "iron_feather_stun": "受击令攻击者攻击 -2（III 阶起再降 AC -2，1 轮）",
+        "iron_feather_downgrade": "每战 2 次将震慑/麻痹/晕眩等强控降级为 1 轮《恍惚》",
+        "iron_feather_parry": "强化受击格挡反击",
+        "iron_feather_reflect_lethal": "每战 1 次免疫致死能量/法术伤害并反弹一半",
+        "flawless_opening_2": "命中叠「无瑕破绽」（AC -2，至多 2 层）",
+        "flawless_opening_3": "「无瑕破绽」上限升至 3 层（全队共享）",
+        "seeing_gap_touch_1": "「见隙刺击」（每战 1 次，迅捷，3 轮内按接触 AC 结算）",
+        "seeing_gap_touch_2": "「见隙刺击」升至每战 2 次，重击续延 3 轮",
+        "weakness_sense": "常驻《弱点感知》（伤害骰双骰取高）",
+        "cleaver_shatter_6": "命中附流血与「碎甲」（天生 AC -1，至多 6 层）",
+        "cleaver_shatter_8": "「碎甲」上限升至 8 层",
+        "cleaver_combo": "同轮第 2 刀起命中 +2、附 %s 钝击伤害" % DICE("2d6"),
+        "cleaver_frenzy_2": "「狂斩沸腾」（每战 2 次，自由动作，5 轮内主手额外 +1 次全 BAB 攻击）",
+        "assassin_pierce_imm": "夹击或异常目标强行偷袭并穿透 50% 重击/偷袭免疫；每轮首次偷袭按接触 AC 结算",
+        "assassin_force_3d6": "偷袭额外造成 %s 无视 DR 力场伤" % DICE("3d6"),
+        "assassin_force_5d6": "偷袭额外无视 DR 力场伤升至 %s" % DICE("5d6"),
+        "assassin_auto_crit_opener": "战斗首轮或脱隐首击自动确认重击",
+        "chaos_1d4": "每次攻击附 %s 直伤" % DICE("1d4"),
+        "chaos_unbalance": "命中令目标失敏且全豁免 -2（1 轮）",
+        "chaos_crit_hammer_steal": "重击触发《混乱之锤》（CL 20 / DC 30）并窃取 1 项增益化为 +3d6 全伤（3 轮）",
+        "pirate_opening_1d6": "每轮先手或首击额外造成 %s 伤害" % DICE("1d6"),
+        "pirate_r1_atk_3": "战斗首轮攻击 +3",
+        "pirate_haste_strip_2": "加速或先手时攻击 +2 并剥除目标 2 点闪避/敏捷 AC",
+        "pirate_r1_extra_atk": "战斗首轮额外 +1 次全 BAB 攻击（与加速叠加）",
+        "pirate_crit_team_buff": "重击使 30 尺友军攻伤 +2 士气（1 轮）",
+        "flame_mark_3": "命中叠「龙炎印记」（火抗 -5/层，至多 3 层；II 阶起无视 15 火抗）",
+        "flame_crit_kill_fireball": "重击或击杀自动施放《火球术》（CL 15 / DC 26）",
+        "flame_pierce_res_vuln25": "火焰伤无视常规火抗，命中附 2d6 灼烧并叠至 +25% 火焰易伤",
+        "flame_imm_ignore_vuln25": "火焰伤无视免疫，命中附 2d6 灼烧并叠至 +25% 火焰易伤",
+        "flame_first_hit_4d6": "每轮首击额外造成 %s 破防火焰伤" % DICE("4d6"),
+        "flame_ash_storm_1": "每战 1 次（迅捷）释放「灰烬龙息风暴」（不伤友军，CL 20 / DC 32 致盲与 +50% 火焰易伤）",
+        "kirin_chill": "命中施加「麒麟冰缓」（移速减半、反射 -2）",
+        "kirin_cold_2d6_4d6": "近战命中附 %s 寒冷伤，冲锋或借机升至 %s" % (DICE("2d6"), DICE("4d6")),
+        "kirin_cold_2d6_6d6": "冲锋或借机寒冷伤升至 %s" % DICE("6d6"),
+        "kirin_ice_prison_burst": "每战首击或重击触发 15 尺「冰狱震爆」（强韧 DC 32 僵直，成功仍降全 AC 与属性 2 点）",
+        "soul_neg_1d4": "命中附 %s 负能量伤" % DICE("1d4"),
+        "soul_shield_drain": "溢出吸血转 1 分钟临时生命（IV 阶起每轮首击回复 3d6 并溢转盾）",
+        "soul_neg_level_3": "每轮首击或重击施加 1 层临时负向等级（至多 3 层）",
+        "soul_neg_level_5": "临时负向等级上限升至 5 层",
+        "soul_steal_shield_4d6": "命中窃取目标护盾/抗性化为 %s 临时生命" % DICE("4d6"),
+        "nemesis_ally_mark": "对刚攻击自身或 15 尺友军的敌人命中 +1",
+        "nemesis_fury_4": "自身或 30 尺友军受击叠「复仇怒火」（至多 4 层，每层 +1 攻与 +1d4 电伤）",
+        "nemesis_fury_5": "「复仇怒火」扩至 5 层（最高 +3 攻、+2d6 破免电伤）；击杀叠满，IV 阶受击反震，V 阶满层泄放附 DC 32 震慑与 6d6 力电爆发",
+        "balance_dispel_18": "每轮首击或重击触发 CL 18 解除魔法（至多 1 项增益）",
+        "balance_unbalance_1": "命中令目标全豁免 -1",
+        "balance_crit_dispel_23": "重击触发 CL 23 解除魔法（至多 2 项增益）",
+        "balance_crit_steal_28": "重击以 CL 28 解除并将至多 2 项敌方增益窃取至自身",
+        "arachne_silk_2": "命中施加「蛛毒丝络」（移速 -10 尺、敏捷 -2/-4；III 阶起无视毒免必降敏捷与 2 闪避 AC）",
+        "arachne_debuff_atk_2": "对减速、纠缠或属性减损目标命中 +2",
+        "arachne_web_swift": "迅捷主动「黏网束缚」（DC 26，3 次/休）；重击亦自动喷射黏网",
+        "arachne_crit_slow_28": "重击附加《缓慢术》（CL 18 / DC 28）与 2d4 力敏减损",
+        "arachne_crit_paralyze": "重击令非免疫强敌麻痹 1 轮（免疫者陷入 3 轮蹒跚）",
+        "binding_anchor_slow5": "命中降目标移速 5 尺",
+        "binding_shackle_anchor": "命中施加《次元锚》并降 AC -2（2 轮）",
+        "binding_first_3d6_force": "冲锋与每轮首击额外造成 %s 力场真伤" % DICE("3d6"),
+        "binding_team_res_2d6": "命中挂「锁链共鸣」，下次盟友命中额外引爆 %s 力场伤" % DICE("2d6"),
+        "whistle_regen_half": "骨蚀目标的快速治疗与再生减半",
+        "whistle_fort_ac_drain": "骨蚀每跳降目标强韧 -1、天生 AC -2（至多 2 层）",
+        "whistle_crit_detonate": "重击立即引爆目标残留流血造成直伤",
+        "wolf_flank_atk_1": "夹击目标命中 +1",
+        "wolf_flank_first_2d6": "每轮首次夹击命中额外造成 %s 挥砍伤" % DICE("2d6"),
         "wolf_flank_first_4d6": "每轮首次夹击撕裂升至 %s 挥砍伤" % DICE("4d6"),
-        "wolf_flank_3": "夹击目标额外 +2 无类型命中并撕裂 4 点AC；重击以武器总 AB 替代战技免费绊摔",
-        "wolf_flank_5": "被持剑者夹击的目标承受全队额外 %s 伤；重击立刻重置追咬 1 刀" % DICE("2d6"),
-        "dirge_hymn_t1": "【战地圣咏】施放有益或治疗法术自动为 30 尺友军附加 +1 崇圣全豁免、敌军 -1 攻击",
-        "dirge_hymn_t2": "圣咏提升为友军 +2 崇圣全豁免并赋予 5 点临时生命；支援列表延长 50% 时长",
-        "dirge_guard_t3": "【悲歌护卫】每场 3 次当 30 尺友军受损濒死时自动弹出 15 点护盾并解除恐惧与恍惚",
-        "dirge_hymn_t4": "圣咏提升为友军 +3 崇圣全豁免、15 点临时生命，且范围内敌军全豁免 -2",
-        "dirge_hymn_t5": "圣咏光环巩固最高阶战地庇佑效果",
-        "rose_res_t1": "施放防护/变化/治疗/幻术法术充盈「玫瑰共鸣」（下一发法术 +1 法穿与 +1 DC）",
-        "rose_res_t3": "高阶玫瑰共鸣使下一发法术获得 +6 法穿并免费强效，并对近身 15 尺敌人反震 4d6 穿甲棘刺力场伤",
-        "rose_death_ward_t5": "每场 1 次受到致命伤时锁底保命 1 HP 并本轮免伤，对 15 尺敌人爆发 10d6 力场反伤",
-        "thunder_dual_stack": "电击与音波双系各自独立计算 CL / DC / 每骰加值（兼带电与音的法术完整享受双份叠加）",
-        "thunder_pierce_res": "电击法术与武器伤害无视敌方常规电击抗性",
-        "thunder_arc_bounce": "电击类法术或武器命中目标后自动跳电弹射 1 名邻近敌人造成 4d6 破免电伤",
-        "urgash_scorch_10": "法术与武器命中施加「恶魔焦痕」（目标火焰抗性 -10）",
-        "urgash_fire_meta_cost": "为火焰法术附加《强效》或《极效》超魔时环位消耗 -1",
-        "urgash_fire_pierce_res": "火焰伤害无视目标常规火焰抗性",
-        "urgash_scorch_vuln25": "「恶魔焦痕」同时使目标额外承受 25% 火焰易伤",
-        "tides_pierce_cold_50": "寒冷伤害无视目标常规寒冷抗性；遭遇寒免敌人时仍强行穿透造成 50% 冻伤",
-        "tides_pierce_cold_100": "全面无视寒冷抗性与寒冷免疫",
-        "tides_ice_brittle": "「冰脆破甲」寒冷伤害降低目标 3 点 AC 持续 2 轮（助力物理菜刀破防）",
-        "batu_sonic_pierce": "音波伤害彻底无视敌人元素抗性与常规免疫",
-        "batu_shockwave": "「震波碎防」音波法术命中即降敌方 2 点强韧豁免与 6 点专注检定（即使豁免成功）",
-        "batu_sonic_stun_50": "单次造成 ≥50 点音波伤害或重击附带声波震慑（免疫震慑者改陷入失衡 -4 AC 1 轮）",
-        "nether_ray_no_save_2": "施放《衰弱射线》时命中必附加 2 点无豁免力量与敏捷惩罚",
-        "sandro_vamp_shield": "《吸血鬼之触》与死灵伤害的溢出吸血转化为 1 分钟临时生命护盾",
-        "soulreaver_shock": "「灵魂震撼」：施放死灵、幻术或惑控法术命中（或遭免疫/豁免）均降低目标 2 点全豁免与 AC 持续 2 轮",
-        "nameless_illusion_backlash": "幻术即死法术遭敌方豁免时仍对其追加 %s 点精神反噬直伤" % DICE("4d6"),
-        "nameless_dispel_dyn_dc": "成功解除敌方增益时触发原生《幻象冲击》（动态 DC，失败造成 8d6 灵能伤与目盲）",
-        "cleansing_break_wide": "本杖施放《破除魔咒》解除上限全面放宽至所有环位且改用高固定 CL",
-        "cleansing_aura_sr": "守护灵光根据穿戴者等级实时赋予 15 + 等级/2 法术抗力",
-        "sar_double_duration": "施放有益增益与防护法术持续时间自动延长并配合长效引擎翻倍",
-        "sar_team_shield_15": "每施放增益法术顺便为 30 尺内全队附加 15 点崇圣临时生命护盾",
-        "oblivion_fail_ac_2": "若施放解除检定未成功全数剥离，则强震敌方使其天生护甲 -2 持续 3 轮",
-        "titan_lightning_2d6_bounce": "近战命中附带 %s 无视常规电抗雷伤并跳电弹射 1 名邻近敌人" % DICE("2d6"),
-        "sandro_cloak_undead_mind": "保留心智影响法术可作用免疫心智的不死生物，并强化心智类法穿",
-        "sandro_cloak_drain": "【吸魂屏障】施放死灵或心智法术伤害/击杀敌人汲取「4 × 环位」临时生命护盾（持续 1 分钟）",
-        "dwarven_ignore_armor_5": "常驻无视目标 5 点护甲与盾牌防御等级",
-        "dwarven_touch_sniper": "获得「破甲狙击」（每场 1 次迅捷开启 2 轮，完全按目标接触防御等级结算射击）",
-        "shadow_axe_crit_invis_touch": "常驻 25% 虚体隐蔽，确认重击或击杀敌人获得 1 轮《高等隐形术》并使下次攻击按接触 AC 结算",
-        "celestial_save_ally": "每场 1 次当 30 尺内友军首次生命降至 0 以下时自动触发《神佑救主》代抵致死伤并回复 50% 最大 HP",
-        "summon_aura_1": "我方全体召唤生物额外获得 +1 攻防加值",
-        "dragonbone_spell_save_2": "对敌方%s的豁免检定获得 +2 洞察%s" % (SPELL, BONUS),
-        "summon_aura_3": "「巨龙骸骨光环」：召唤物额外 +4 力量/体质、+4 天生护甲与寒铁穿透",
-        "summon_aura_4": "召唤物伤害减免提升至 10/— 并获得 +6 攻防加成",
-        "summon_max_3": "每场前 3 次召唤法术生物数量与持久极大化",
-        "undead_bloodline_range": "亡灵血承%s的施法距离提高一倍" % SPELL,
-        "cast_no_interrupt": "施法时不会因受到伤害而被打断（免疫伤害引发的专注失败）",
-        "lich_cloak_enemy_save_aura": "30 尺内敌人在所有豁免检定上承受 -2 减值",
-        "hourglass_enemy_fort_will_aura": "30 尺内敌人在强韧与意志豁免检定上承受 -2 减值",
-        "unrepentant_necro_die_profane_2": "所有死灵系伤害法术的每个伤害骰额外造成 2 点污邪伤害",
-        "amulet_necro_summon_undead": "我方全体召唤不死生物与亡龙获得额外生命值（30 + 召唤者等级 × 2）及命中与伤害 +4 污邪加值",
-        "neg_energy_absorb_50": "承受的负能量伤害减半并将吸收部分转化为自身生命值（50% 负能量吸收）",
-        "blood_scarf_temp_hp_20": "造成的死灵系法术与近战/接触攻击伤害的 20% 转化为临时生命护盾（持续 1 分钟）",
-        "bone_spaulders_thorns": "遭近战攻击命中时自动向攻击者反刺 4d6 点污邪伤害，并使其强韧豁免 -2（持续 2 轮）",
-        "cloak_darkness_flatfooted": "处于隐身、隐蔽状态或每场战斗第 1 轮时，武器攻击直接击打目标的措手不及 AC",
-        "melee_miss_sunder_3": "【兵刃破势】近战攻击即便未命中，余威也会令目标防御等级 -2（持续 2 轮）",
-        "melee_miss_sunder_4": "【兵刃破势】近战攻击即便未命中，余威也会令目标防御等级 -3（持续 2 轮）",
-        "melee_miss_sunder_5": "【兵刃破势】近战攻击即便未命中，余威也会令目标防御等级 -4（持续 2 轮）",
-        "staff_overcharge_3": "【亚山秘能过载】（每次休息 1 次，全王朝法杖共用，迅捷动作）展开固定 5 分钟 30 尺团队爆发光环：友军攻击 +3、全法术通用 DC +3、全法术 CL +2、法穿 +20、全六维 +4；光环结束后所有曾享受过此增益的友军陷入 10 分钟「力竭」并承受 2 个临时负向等级（10 分钟）",
-        "staff_overcharge_4": "【亚山秘能过载】（每次休息 1 次，全王朝法杖共用，迅捷动作）展开固定 5 分钟 30 尺团队爆发光环：友军攻击 +4、全法术通用 DC +4、全法术 CL +3、法穿 +25、全六维 +4；光环结束后反噬大幅减轻，曾受惠友军仅陷入 5 分钟「疲劳」",
-        "staff_overcharge_5": "【亚山秘能过载】（每次休息 1 次，全王朝法杖共用，迅捷动作）展开固定 5 分钟 30 尺团队爆发光环：友军攻击 +5、全法术通用 DC +5、全法术 CL +4、法穿 +30、全六维 +6；已完全驾驭秘能，光环结束后无任何反噬",
-        "angelic_hearth_1": "每次休息 1 次，以标准动作布下 30 尺、持续 10 分钟的「守护炉台」：区域内全队攻击 +4 表现加值、全豁免 +4 抗力加值（不依赖感知，可与崇圣灵光叠加）",
-        "angelic_hearth_2": "每次休息 1 次，以标准动作布下 30 尺、持续 10 分钟的「守护炉台」：区域内全队攻击 +5 表现加值、全豁免 +5 抗力加值（不依赖感知，可与崇圣灵光叠加）",
-        "angelic_hearth_3": "每次休息 1 次，以标准动作布下 30 尺、持续 10 分钟的「守护炉台」：区域内全队攻击 +6 表现加值、全豁免 +6 抗力加值（不依赖感知，可与崇圣灵光叠加）",
-        "angelic_hearth_4": "每次休息 1 次，以标准动作布下 30 尺、持续 10 分钟的「守护炉台」：区域内全队攻击 +8 表现加值、全豁免 +8 抗力加值（不依赖感知，可与崇圣灵光叠加）",
-        "angelic_hearth_5": "每次休息 1 次，以标准动作布下 30 尺、持续 10 分钟的「守护炉台」：区域内全队攻击 +10 表现加值、全豁免 +10 抗力加值（不依赖感知，可与崇圣灵光叠加）",
+        "wolf_flank_3": "夹击命中 +2、降目标 AC -4；重击以总 AB 免费绊摔",
+        "wolf_flank_5": "被夹击目标承受全队额外 %s 伤害；重击追咬 1 刀" % DICE("2d6"),
+        "dirge_hymn_t1": "施放增益或治疗法术使 30 尺友军全豁免 +1 崇圣、敌军攻击 -1",
+        "dirge_hymn_t2": "圣咏升至友军全豁免 +2 崇圣与 5 临时生命；支援列表时长 +50%",
+        "dirge_guard_t3": "每战 3 次在 30 尺友军濒死时赋予 15 点护盾并解除恐惧与恍惚",
+        "dirge_hymn_t4": "圣咏升至友军全豁免 +3 崇圣、15 临时生命，敌军全豁免 -2",
+        "dirge_hymn_t5": "圣咏光环维持最高阶庇佑",
+        "rose_res_t1": "施放防护/变化/治疗/幻术充盈「玫瑰共鸣」（下发法术法穿 +1、DC +1）",
+        "rose_res_t3": "高阶玫瑰共鸣令下发法术法穿 +6 并免费强效，且反震 15 尺敌 4d6 力场伤",
+        "rose_death_ward_t5": "每战 1 次致死锁 1 HP 并本轮免伤，对 15 尺敌爆发 10d6 力场伤",
+        "thunder_dual_stack": "电击与音波双系 CL / DC / 每骰加值独立叠加",
+        "thunder_pierce_res": "电击伤害无视常规电抗",
+        "thunder_arc_bounce": "电击命中弹射 1 名邻近敌人造成 4d6 破免电伤",
+        "urgash_scorch_10": "法术与武器命中降目标火抗 -10",
+        "urgash_fire_meta_cost": "火焰法术《强效》《极效》超魔环位消耗 -1",
+        "urgash_fire_pierce_res": "火焰伤害无视常规火抗",
+        "urgash_scorch_vuln25": "命中同时施加 +25% 火焰易伤",
+        "tides_pierce_cold_50": "寒冷伤害无视常规寒抗，对寒免目标仍造成 50% 伤害",
+        "tides_pierce_cold_100": "寒冷伤害无视抗性与免疫",
+        "tides_ice_brittle": "寒冷伤害降目标 AC -3（2 轮）",
+        "batu_sonic_pierce": "音波伤害无视抗性与常规免疫",
+        "batu_shockwave": "音波法术命中降目标强韧 -2、专注 -6",
+        "batu_sonic_stun_50": "单次 ≥50 音波伤或重击附震慑（免疫者改为失衡 AC -4，1 轮）",
+        "nether_ray_no_save_2": "《衰弱射线》命中必附 2 点无豁免力敏惩罚",
+        "sandro_vamp_shield": "《吸血鬼之触》与死灵吸血溢出转 1 分钟临时生命",
+        "soulreaver_shock": "死灵、幻术或惑控法术命中降目标全豁免与 AC -2（2 轮）",
+        "nameless_illusion_backlash": "幻术即死遭豁免仍造成 %s 精神反噬" % DICE("4d6"),
+        "nameless_dispel_dyn_dc": "成功解除敌方增益触发《幻象冲击》（动态 DC，8d6 灵能伤与目盲）",
+        "cleansing_break_wide": "《破除魔咒》解除上限放宽至全环位",
+        "cleansing_aura_sr": "守护灵光赋予 15 + 等级/2 法术抗力",
+        "sar_double_duration": "增益与防护法术持续时间翻倍",
+        "sar_team_shield_15": "施放增益法术为 30 尺全队附 15 点崇圣临时生命",
+        "oblivion_fail_ac_2": "解除检定未全剥时降目标天生 AC -2（3 轮）",
+        "titan_lightning_2d6_bounce": "近战命中附 %s 破抗电伤并弹射 1 邻敌" % DICE("2d6"),
+        "sandro_cloak_undead_mind": "心智法术可作用于免疫心智的不死生物，并强化心智法穿",
+        "sandro_cloak_drain": "死灵或心智法术伤害/击杀敌人汲取「4 × 环位」临时生命（1 分钟）",
+        "dwarven_ignore_armor_5": "无视目标 5 点护甲与盾牌 AC",
+        "dwarven_touch_sniper": "「破甲狙击」（每战 1 次，迅捷，2 轮内按接触 AC 结算）",
+        "shadow_axe_crit_invis_touch": "常驻 25% 虚体隐蔽；重击或击杀获 1 轮《高等隐形术》且下击打接触 AC",
+        "celestial_save_ally": "每战 1 次 30 尺友军致死时自动代抵并回复 50% 最大 HP",
+        "summon_aura_1": "我方召唤生物攻防 +1",
+        "dragonbone_spell_save_2": "对敌方%s豁免 +2 洞察" % SPELL,
+        "summon_aura_3": "召唤生物力/体 +4、天生 AC +4、寒铁穿透",
+        "summon_aura_4": "召唤生物 DR 10/—、攻防 +6",
+        "summon_max_3": "每战前 3 次召唤法术数量与时长极大化",
+        "undead_bloodline_range": "亡灵血承%s施法距离翻倍" % SPELL,
+        "cast_no_interrupt": "免疫受伤引发的施法专注打断",
+        "lich_cloak_enemy_save_aura": "30 尺内敌方全豁免 -2",
+        "hourglass_enemy_fort_will_aura": "30 尺内敌方强韧与意志 -2",
+        "unrepentant_necro_die_profane_2": "死灵伤害法术每骰 +2 污邪伤害",
+        "amulet_necro_summon_undead": "我方召唤不死与亡龙 HP +(30 + 等级 × 2)、攻伤 +4 污邪",
+        "neg_energy_absorb_50": "50% 负能量伤害吸收为生命",
+        "blood_scarf_temp_hp_20": "死灵法术与近战/接触伤的 20% 转为 1 分钟临时生命",
+        "bone_spaulders_thorns": "遭近战命中反刺 4d6 污邪伤并降强韧 -2（2 轮）",
+        "cloak_darkness_flatfooted": "隐身、隐蔽或首轮攻击按措手不及 AC 结算",
+        "melee_miss_sunder_3": "近战未命中仍降目标 AC -2（2 轮）",
+        "melee_miss_sunder_4": "近战未命中仍降目标 AC -3（2 轮）",
+        "melee_miss_sunder_5": "近战未命中仍降目标 AC -4（2 轮）",
+        "staff_overcharge_3": "「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +3、全 DC +3、CL +2、法穿 +20、六维 +4；结束后受惠者 10 分钟力竭与 2 临时负向等级",
+        "staff_overcharge_4": "「亚山秘能过载」（1 次/休，共用，迅捷，30 尺友军 5 分钟）：攻击 +4、全 DC +4、CL +3、法穿 +25、六维 +4；结束后受惠者 5 分钟疲劳",
+        "staff_overcharge_5": "「亚山秘能过载」（1 次/休，共用，迅捷，30 尺友军 5 分钟）：攻击 +5、全 DC +5、CL +4、法穿 +30、六维 +6（无反噬）",
+        "angelic_hearth_1": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +4 表现、全豁免 +4 抗力",
+        "angelic_hearth_2": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +5 表现、全豁免 +5 抗力",
+        "angelic_hearth_3": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +6 表现、全豁免 +6 抗力",
+        "angelic_hearth_4": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +8 表现、全豁免 +8 抗力",
+        "angelic_hearth_5": "「守护炉台」（1 次/休，标准动作，30 尺 10 分钟）：友军攻击 +10 表现、全豁免 +10 抗力",
     }
     return table.get(tag)
 
@@ -612,47 +601,44 @@ def ability_card_desc(name, uses, cl, dc, shared_pool=False, is_no_save=False, o
     act = opts.get("action")
     act_cn = {"Swift": "，迅捷动作", "Free": "，%s" % FREE}.get(act, "")
     per_combat = bool(opts.get("per_combat"))
-    freq = ("每场战斗可用 %d 次" % uses) if per_combat else ("每次%s可用 %d 次" % (REST, uses))
+    freq = ("每场战斗 %d 次" % uses) if per_combat else ("每天 %d 次" % uses)
 
     if name == "KiExtraAttack":
-        footer = "装备主动（%s，效果持续 1 小时）：%s，每次消耗 1 点本装备充能。" % (FREE, freq)
+        footer = "装备主动（%s，持续 1 小时）：%s。" % (FREE, freq)
     else:
-        cl_txt = ("动态%s（人物等级%+d）" % (CL, int(opts.get("cl_bonus", 0))) if opts.get("cl_bonus")
-                  else "动态%s（随人物等级成长）" % CL) if cl == "dyn" else ("固定%s %s" % (CL, cl))
+        cl_txt = ("动态%s（等级%+d）" % (CL, int(opts.get("cl_bonus", 0))) if opts.get("cl_bonus")
+                  else "动态%s" % CL) if cl == "dyn" else ("%s %s" % (CL, cl))
         parts = [cl_txt + act_cn]
         if not is_no_save:
             if dc == "dyn":
-                parts.append("动态%s（随等级与最高精神属性成长）" % DC)
+                parts.append("动态%s" % DC)
             elif dc:
                 parts.append("%s %s" % (DC, dc))
-        pool_note = ("同阶共享充能池，%s" % freq) if shared_pool else freq
-        footer = "装备主动（%s）：%s，每次消耗 1 点本装备充能。" % ("，".join(parts), pool_note)
+        pool_note = ("同阶共用充能，%s" % freq) if shared_pool else freq
+        footer = "装备主动（%s）：%s。" % ("，".join(parts), pool_note)
     return (body + "\n\n" + footer) if body else footer
 
 
 def resonance_card_desc(name, path_cn, uses):
     """T2 rule for mythic resonance abilities: full native zhCN body + resonance footer."""
     body = vanilla_spell_desc(name)
-    footer = "道途共鸣（仅限%s道途，13 级且神话 6 阶后可用，以%s施放）：每次%s可用 %d 次，每次消耗 1 次共鸣充能。" % (
-        path_cn, FREE, REST, uses
-    )
+    footer = "道途共鸣（%s，13 级且神话 6 阶，%s）：每天 %d 次。" % (path_cn, FREE, uses)
     return (body + "\n\n" + footer) if body else footer
 
 
 def ability_line(name, uses, cl, dc, opts=None):
     opts = dict(opts or {})
-    act_cn = {"Swift": "以迅捷动作", "Free": "以%s" % FREE}.get(opts.get("action"), "")
-    freq = ("每场战斗 %d 次" % uses) if opts.get("per_combat") else ("每次%s %d 次" % (REST, uses))
+    act_cn = {"Swift": "迅捷", "Free": FREE}.get(opts.get("action"), "")
+    freq = ("每战 %d 次" % uses) if opts.get("per_combat") else ("每天 %d 次" % uses)
     if name == "LichSummonAbilityTier9":
-        return "持用者%s可使用「召唤掠劫亡龙」，以标准动作召唤亡龙持续 1 分钟（保留超自然属性）" % freq
-    cl_s = ("随人物等级动态计算" + ("%+d" % opts["cl_bonus"] if opts.get("cl_bonus") else "")) \
-        if cl == "dyn" else ("固定 %s" % cl)
-    txt = "持用者%s可%s施放「%s」（%s %s" % (freq, act_cn, name_cn(name), CL, cl_s)
+        return "%s「召唤掠劫亡龙」（1 分钟）" % freq
+    cl_s = ("动态" + ("%+d" % opts["cl_bonus"] if opts.get("cl_bonus") else "")) if cl == "dyn" else str(cl)
+    meta = [x for x in (act_cn, "%s %s" % (CL, cl_s)) if x]
     if dc == "dyn" and name not in vanilla_text.NO_SAVE_SPELLS:
-        txt += "，%s随人物属性动态计算" % DC
+        meta.append("动态%s" % DC)
     elif dc and name not in vanilla_text.NO_SAVE_SPELLS:
-        txt += "，%s %s" % (DC, dc)
-    return txt + "）"
+        meta.append("%s %s" % (DC, dc))
+    return "%s「%s」（%s）" % (freq, name_cn(name), "，".join(meta))
 
 
 # ---------------------------------------------------------------- 差分
@@ -722,12 +708,13 @@ def tier_clauses(it, tier, prev, stage):
                 groups.append(((descr, d, prev_val, value), [stat]))
     for (descr, d, prev_val, value), stats in groups:
         names = [SAVE_STATS[s] for s in save_order if s in stats]
-        joined = "、".join(names)
+        joined = "所有" if len(names) == 3 else "、".join(names)
         descr_cn = DESCRIPTOR_CN.get(descr, descr or "")
+        suf = (" " + descr_cn) if descr_cn else ""
         if len(names) > 1 and prev_val:
-            out.append("使持用者在%s豁免检定上的%s%s提升为 +%d" % (joined, descr_cn, BONUS, value))
+            out.append("%s豁免升至 +%d%s" % (joined, value, suf))
         elif len(names) > 1:
-            out.append("使持用者在%s豁免检定上各获得 +%d %s%s" % (joined, d, descr_cn, BONUS))
+            out.append("%s豁免 +%d%s" % (joined, d, suf))
         elif prev_val:
             out.append(_up(stat_line(stats[0], value, descr)))
         else:
@@ -746,13 +733,13 @@ def tier_clauses(it, tier, prev, stage):
                 non_save_grouped.setdefault((descr, value, prev_val, d), []).append(stat)
     for (descr, value, prev_val, d), stats in non_save_grouped.items():
         descr_cn = DESCRIPTOR_CN.get(descr, descr or "")
-        kind_suf = (descr_cn + BONUS) if descr_cn else "（无类型）"
+        kind_suf = (" " + descr_cn) if descr_cn else "（无类型）"
         if len(stats) > 1 and all(s in STAT_TAGS for s in stats):
             names = "、".join((g(STAT_TAGS[s][0], STAT_TAGS[s][1]) if STAT_TAGS[s][0] else STAT_TAGS[s][1]) for s in stats)
             if prev_val:
-                out.append("使持用者的%s%s提升为 +%d" % (names, kind_suf, value))
+                out.append("%s升至 +%d%s" % (names, value, kind_suf))
             else:
-                out.append("使持用者的%s各获得 +%d %s" % (names, d, kind_suf))
+                out.append("%s +%d%s" % (names, d, kind_suf))
         else:
             for st_name in stats:
                 if prev_val:
@@ -768,19 +755,15 @@ def tier_clauses(it, tier, prev, stage):
     d_alldc = _delta(_alldc_val(tier.get("alldc")), _alldc_val(prev.get("alldc")))
     if d_alldc:
         before = _alldc_val(prev.get("alldc"))
-        head = "使持用者所有%s的%s" % (SPELL, DC)
-        out.append(head + ("提高至 %d" % _alldc_val(tier.get("alldc")) if before else "提高 %d" % d_alldc))
+        out.append("全%s %s%s" % (SPELL, DC, ("升至 +%d" % _alldc_val(tier.get("alldc"))) if before else ("+%d" % d_alldc)))
 
     for field in ("allcl", "pen"):
         d = _delta(tier.get(field), prev.get(field))
         if not d:
             continue
         before = prev.get(field) or 0
-        if field == "allcl":
-            head = "使持用者施放的所有%s的%s" % (SPELL, CL)
-        else:
-            head = "使持用者的%s穿透" % SPELL
-        out.append(head + ("提高至 %d" % tier.get(field) if before else "提高 %d" % d))
+        head = ("全%s %s" % (SPELL, CL)) if field == "allcl" else ("%s穿透" % SPELL)
+        out.append(head + ("升至 +%d" % tier.get(field) if before else " +%d" % d))
 
     def _sdc_val(v):
         if isinstance(v, tuple):
@@ -801,14 +784,8 @@ def tier_clauses(it, tier, prev, stage):
         for (value, had, d, descr), schools in grouped.items():
             names = [SCHOOL_CN.get(s, s) for s in schools]
             d_txt = ("（%s）" % DESCRIPTOR_CN.get(descr, descr)) if descr and descr != "UntypedStackable" else ""
-            if len(names) == 1:
-                head = "使持用者%s%s的%s" % (names[0], SPELL, label)
-                out.append(head + ("提高至 %d" % value if had else "提高 %d" % d) + d_txt)
-            else:
-                joined = "、".join(names[:-1]) + "与" + names[-1]
-                out.append("使持用者施展%s%s时，%s%s%s" % (
-                    joined, SPELL, label,
-                    ("提高至 %d" % value) if had else ("提高 %d" % d), d_txt))
+            joined = "、".join(names)
+            out.append("%s%s %s %s%s" % (joined, SPELL, label, ("升至 +%d" % value) if had else ("+%d" % d), d_txt))
 
     dgroups = {}
     for key, value in (tier.get("ddc") or {}).items():
@@ -831,51 +808,32 @@ def tier_clauses(it, tier, prev, stage):
         cl_v, cl_b = parts.get("cl", (0, 0))
 
         subs = []
-        if _delta(dc_v, dc_b):
-            subs.append("其%s%s" % (DC, ("提高至 %d" % dc_v) if dc_b else ("提高 %d" % dc_v)))
-        if _delta(die_v, die_b):
-            subs.append("该%s的每个伤害%s额外造成 %d 点伤害" % (SPELL, DICE("骰"), die_v))
-        if _delta(pen_v, pen_b):
-            subs.append("其%s穿透%s" % (SPELL, ("提高至 %d" % pen_v) if pen_b else ("提高 %d" % pen_v)))
-        if subs:
-            out.append("使持用者施展具有%s描述符的%s时，%s" % (desc, SPELL, "，".join(subs)))
-
         if _delta(cl_v, cl_b):
-            head = "使持用者计算具有%s描述符的%s时，其%s" % (desc, SPELL, CL)
-            out.append(head + ("提高至 %d" % cl_v if cl_b else "提高 %d" % cl_v))
+            subs.append("%s %s" % (CL, ("升至 +%d" % cl_v) if cl_b else ("+%d" % cl_v)))
+        if _delta(dc_v, dc_b):
+            subs.append("%s %s" % (DC, ("升至 +%d" % dc_v) if dc_b else ("+%d" % dc_v)))
+        if _delta(die_v, die_b):
+            subs.append("每伤害%s +%d" % (DICE("骰"), die_v))
+        if _delta(pen_v, pen_b):
+            subs.append("法穿 %s" % (("升至 +%d" % pen_v) if pen_b else ("+%d" % pen_v)))
+        if subs:
+            out.append("%s描述符%s：%s" % (desc, SPELL, "、".join(subs)))
 
     dispel = tier.get("dispel_active") or tier.get("dispel")
     prev_dispel = prev.get("dispel_active") or prev.get("dispel")
     d = _delta(dispel, prev_dispel)
     if d:
-        if prev_dispel:
-            out.append("并使持用者施放解除%s时的检定提升为 +%d %s" % (SPELL, dispel, BONUS))
-        else:
-            out.append("使持用者施放解除%s时的检定获得 +%d %s" % (SPELL, dispel, BONUS))
+        out.append("解除%s检定%s +%d" % (SPELL, "升至" if prev_dispel else "", dispel))
 
-    # 伤害减免 / 护命 / 快速治疗 / 抗性 都不叠加：首现"使持用者获得"，重复"并使持用者的…提升为"
     if tier.get("dr") and tier.get("dr") != prev.get("dr"):
-        if prev.get("dr"):
-            out.append("并使持用者的%s提升为 %d/—" % (DR, tier["dr"]))
-        else:
-            out.append("使持用者获得%s %d/—" % (DR, tier["dr"]))
+        out.append("%s%s %d/—" % (DR, "升至" if prev.get("dr") else "", tier["dr"]))
     if tier.get("fort") and tier.get("fort") != prev.get("fort"):
-        tail = "（%s与偷袭有 %d%% 概率降为普通命中）" % (CRIT, tier["fort"])
-        if prev.get("fort"):
-            out.append("并使持用者的护命提升为 %d%%%s" % (tier["fort"], tail))
-        else:
-            out.append("使持用者获得 %d%% 护命%s" % (tier["fort"], tail))
+        out.append("护命%s %d%%" % ("升至" if prev.get("fort") else "", tier["fort"]))
     if tier.get("fastheal") and tier.get("fastheal") != prev.get("fastheal"):
-        if prev.get("fastheal"):
-            out.append("并使持用者的%s提升为 %d 点" % (FASTHEAL, tier["fastheal"]))
-        else:
-            out.append("使持用者获得 %d 点%s" % (tier["fastheal"], FASTHEAL))
+        out.append("%s%s %d" % (FASTHEAL, "升至" if prev.get("fastheal") else "", tier["fastheal"]))
     for element, value in (tier.get("res") or {}).items():
         if value and value != (prev.get("res") or {}).get(element):
-            if (prev.get("res") or {}).get(element):
-                out.append("并使持用者的%s%s提升为 %d" % (element_cn(element), RES, value))
-            else:
-                out.append("使持用者获得%s%s %d" % (element_cn(element), RES, value))
+            out.append("%s%s%s %d" % (element_cn(element), RES, "升至" if (prev.get("res") or {}).get(element) else "", value))
 
     new_cond = [k for k in (tier.get("cond") or []) if k not in (prev.get("cond") or [])]
     if new_cond:
@@ -920,7 +878,7 @@ def tier_clauses(it, tier, prev, stage):
             out.append("获得%s抗力 %d" % (SPELL, sr))
 
     if tier.get("blindsight") and tier.get("blindsight") != prev.get("blindsight"):
-        out.append("获得 %d 尺盲视（Blindsight）" % tier["blindsight"])
+        out.append("盲视 %d 尺" % tier["blindsight"])
 
     if tier.get("sneak_dice") and tier.get("sneak_dice") != prev.get("sneak_dice"):
         out.append("偷袭伤害骰额外提高 %s" % DICE("%dd6" % tier["sneak_dice"]))
@@ -964,7 +922,7 @@ def tier_clauses(it, tier, prev, stage):
 
     new_feats = [f for f in (tier.get("feats") or []) if f not in (prev.get("feats") or [])]
     for feat in new_feats:
-        out.append("使持用者获得「%s」专长" % name_cn(feat))
+        out.append("获得专长「%s」" % name_cn(feat))
 
     prev_abil = {tuple(a[:1])[0] for a in (prev.get("abil") or [])}
     prev_abil_pairs = {(a[0], a[2]) for a in (prev.get("abil") or [])}
@@ -984,19 +942,13 @@ def tier_clauses(it, tier, prev, stage):
     for value, spells in sorted(by_value.items(), reverse=True):
         rose = any(prev_listcl.get(s) for s in spells)
         if stage > 1 and prev_names and set(spells) == prev_names:
-            names = "上述这些"
-            out.append("使持用者对%s法术的%s%s %d"
-                       % (names, CL, "提高至" if rose else "提高", value))
+            out.append("上述法术 %s %s +%d" % (CL, "升至" if rose else "", value))
         else:
             names = "、".join("「%s」" % name_cn(s) for s in spells)
-            out.append("使持用者对%s的%s%s %d"
-                       % (names, CL, "提高至" if rose else "提高", value))
+            out.append("%s %s %s+%d" % (names, CL, "升至 " if rose else "", value))
 
     if _delta(tier.get("aoo"), prev.get("aoo")):
-        if prev.get("aoo"):
-            out.append("使持用者%s的命中提高至 +%d" % (AOO, tier["aoo"]))
-        else:
-            out.append("使持用者%s的命中获得 +%d" % (AOO, tier["aoo"]))
+        out.append("%s命中%s +%d" % (AOO, "升至" if prev.get("aoo") else "", tier["aoo"]))
 
     if tier.get("damage_dice") and tier.get("damage_dice") != prev.get("damage_dice"):
         out.append("武器伤害骰提升为 %s" % DICE("%dd%d" % tuple(tier["damage_dice"])))
@@ -1034,7 +986,7 @@ def tier_clauses(it, tier, prev, stage):
     for buff_name, _cl in (tier.get("buffs") or {}).items():
         if buff_name in (prev.get("buffs") or {}):
             continue
-        out.append("使持用者持续处于%s的%s效果影响下" % (ABILITY_CN.get(buff_name, buff_name), SPELL))
+        out.append("常驻「%s」效果" % ABILITY_CN.get(buff_name, buff_name))
 
     seen, uniq = set(), []
     for line in out:
@@ -1062,166 +1014,148 @@ def group_listcl(tier):
 # ---------------------------------------------------------------- 整阶
 def tier_sentence(it, tier, prev, stage):
     level = TIER_LEVELS[stage - 1]
-    p = pronoun(it)
-    head = "%s次觉醒：%d 级时，" % (AWAKEN_CN[stage - 1], level)
+    head = "%s（%d 级）：" % (["一阶", "二阶", "三阶", "四阶", "五阶"][stage - 1], level)
     clauses = tier_clauses(it, tier, prev, stage)
-    if stage == 1:
-        if it.get("kind") == "staff":
-            body = ("武器增强固定 +5" + ("，" + "，".join(clauses) if clauses else ""))
-        else:
-            awake = "%s初醒" % p
-            body = awake + ("，" + "，".join(clauses) if clauses else "")
-    else:
-        body = "，".join(clauses) if clauses else "%s的形态更加凝实" % p
-    body = body.replace("并使", "使", 1) if body.startswith("并使") else body
+    if stage == 1 and it.get("kind") == "staff":
+        clauses = ["武器增强固定 +5"] + clauses
+    body = "；".join(clauses) if clauses else "随等级成长"
     return head + body + "。"
 
 
 # ---------------------------------------------------------------- 静态死灵防具/饰品精修文本
 _SET_SUMMARY_POLISHED = {
     "LichSet": (
-        "套装·大巫妖（2/4/6 件）：与其余组件（或 1 件死灵兵器/泛用替补）齐穿，"
-        "依次解锁墓园威权、噬魂污邪与「半巫妖真身（《屹立不倒》免死）」。"
+        "套装·大巫妖（2/4/6 件，可由 1 件死灵兵器或泛用替补计件）："
+        "2 件全法术 CL +2、法穿 +4、死灵/咒法 DC +1、50% 负能量吸收；"
+        "4 件全 DC +1，死灵/咒法攻击或控场附 CL d6 污邪伤并获 40+等级×3 临时生命；"
+        "6 件智感魅 +4 污邪、全 DC +2、免流血/毒/病/震慑、每战 1 次锁 1 HP 并回 100 HP。"
+        "（主角共鸣：2 件持久法术，4 件高等持久法术）"
     ),
     "UndeadKingSet_self": (
-        "套装·鬼王斗篷（2/3/4 件）：与其余鬼王斗篷组件（或 1 件死灵兵器/泛用替补）齐穿，"
-        "依次解锁 +7 全豁免抗力、全环额外法术位与强化掠劫亡龙统御。"
+        "套装·鬼王斗篷（2/3/4 件，可由 1 件死灵兵器或泛用替补计件）："
+        "2 件全豁免 +7 抗力、免能量/等级吸取、死灵 DC +2、心智 DC +3；"
+        "3 件全 1–10 环法术位 +1、全 DC +2；"
+        "4 件智感魅 +4 洞察、友方不死全属性 +6 污邪与 DR 10/善良，施放 ≥6 环死灵法术或击杀自动唤起强化掠劫亡龙。"
+        "（主角共鸣：2 件持久法术，3 件高等持久法术）"
     ),
     "UndeadKingSet": (
-        "套装·鬼王斗篷（2/3/4 件）：与《桑德罗的斗篷》等组件（或 1 件死灵兵器/泛用替补）齐穿，"
-        "依次解锁 +7 全豁免抗力、全环额外法术位与强化掠劫亡龙统御。"
+        "套装·鬼王斗篷（2/3/4 件，与《桑德罗的斗篷》等成套）："
+        "2 件全豁免 +7 抗力、免能量/等级吸取、死灵 DC +2、心智 DC +3；"
+        "3 件全 1–10 环法术位 +1、全 DC +2；"
+        "4 件智感魅 +4 洞察、友方不死强化与自动唤起强化掠劫亡龙。"
+        "（主角共鸣：2 件持久法术，3 件高等持久法术）"
     ),
     "CursedArmorSet": (
-        "套装·诅咒铠甲（2/3/4 件）：穿戴 2/3 件依次解锁全豁免、偏斜防御与 30 尺四重灾厄减益灵光；"
-        "齐穿三件重装并持死灵兵器时，按剑或杖激活对应的 4 件共鸣。"
+        "套装·诅咒铠甲（2/3/4 件）："
+        "2 件全豁免 +4 抗力、+5 偏斜 AC、全 CL/DC +1、死灵/咒法 DC +1；"
+        "3 件 30 尺敌方四重灾厄灵光（迟缓、战栗、力敏 -4、攻与全豁免 -2）；"
+        "4 件齐穿重装并持死灵兵器，按剑或杖触发对应共鸣。"
+        "（主角共鸣：2 件持久法术，3 件高等持久法术）"
     ),
     "UniversalNecroWildcard": (
-        "死灵泛用替补：在已穿戴至少 1 件任意死灵套装主件时，可额外计作 +1 件套装数（单角色至多生效 1 件）。"
+        "死灵泛用替补：已穿戴至少 1 件任意死灵套装主件时，额外计作 +1 件（单角色上限 +1）。"
     ),
 }
 
 
 def static_polished_body(it):
-    """返回 15 件静态死灵防具/饰品的精修核心效果正文（不含首句与套装提示），供物品卡、附魔与特性复用。"""
+    """返回 15 件静态死灵防具/饰品的简洁规则正文，供物品卡、附魔与特性复用。"""
     slug = it.get("slug")
     if slug == "cloak-of-sandro":
         return "\n".join([
-            "穿戴者在所有%s上获得 +4 抗力%s，%s穿透提高 4，死灵系%s与心智影响%s的%s各提高 3。"
-            % (SAVE(""), BONUS, SPELL, SPELL, SPELL, DC),
-            "亡灵血承%s的施法距离翻倍；心智影响%s可作用于通常免疫心智的不死生物，并进一步强化心智类法术穿透。"
-            % (SPELL, SPELL),
-            "吸魂屏障：以死灵或心智影响%s伤害或击杀敌人时，获得相当于「4 × 法术环位」点的临时%s，持续 1 分钟。"
-            % (SPELL, HP),
-            "每日额外获得法术位：1–3 环各 +3、4–6 环各 +2、7–10 环各 +1。",
+            "所有%s +4 抗力；%s穿透 +4；死灵与心智%s %s 各 +3。" % (SAVE(""), SPELL, SPELL, DC),
+            "亡灵血承%s施法距离翻倍；心智%s可作用于免疫心智的不死生物，并强化心智法穿。" % (SPELL, SPELL),
+            "吸魂屏障：死灵或心智%s伤害/击杀敌人时，获得「4 × 法术环位」临时%s（1 分钟）。" % (SPELL, HP),
+            "每日额外法术位：1–3 环 +3、4–6 环 +2、7–10 环 +1。",
         ])
     if slug == "amulet-of-necromancy":
         return "\n".join([
-            "穿戴者获得 +7 天生护甲增强%s的%s与%s 5/—。" % (BONUS, AC, DR),
-            "死灵系%s的%s提高 2、%s提高 2（洞察），咒法系%s的%s提高 2。"
-            % (SPELL, CL, DC, SPELL, DC),
-            "友方全部召唤不死生物与亡龙获得额外%s（30 + 召唤者等级 × 2），攻击与伤害检定获得 +4 污邪%s。"
-            % (HP, BONUS),
-            "每次%s可施放 2 次「操纵亡者」（%s随人物等级成长）。" % (REST, CL),
+            "+7 天生护甲增强 %s；%s 5/—。" % (AC, DR),
+            "死灵%s %s +2、%s +2（洞察）；咒法%s %s +2。" % (SPELL, CL, DC, SPELL, DC),
+            "友方召唤不死与亡龙 %s +(30 + 召唤者等级 × 2)，攻伤 +4 污邪。" % HP,
+            "每天可施放 2 次「操纵亡者」（动态%s）。" % CL,
         ])
     if slug == "heart-of-darkness":
         return "\n".join([
-            "穿戴者的%s与%s各获得 +6 污邪%s。"
-            % (g("Charisma", "魅力"), g("Constitution", "体质"), BONUS),
-            "所有%s的%s提高 2，幻术系%s的%s额外提高 2。" % (SPELL, DC, SPELL, DC),
-            "承受负能量伤害时伤害减半，并将吸收的 50%% 转化为自身%s。" % HP,
+            "%s、%s各 +6 污邪。" % (g("Charisma", "魅力"), g("Constitution", "体质")),
+            "全%s %s +2；幻术%s %s 额外 +2。" % (SPELL, DC, SPELL, DC),
+            "承受负能量伤害减半并将 50%% 转化为自身%s。" % HP,
         ])
     if slug == "blood-scarf":
         return "\n".join([
-            "穿戴者获得 +9 护甲%s的%s与 32 点%s抗力。" % (BONUS, AC, SPELL),
-            "变化系%s的%s提高 2，惑控系%s的%s提高 2（洞察）。" % (SPELL, DC, SPELL, DC),
-            "穿戴者造成的死灵系%s与近战或接触攻击伤害中，20%% 会转化为持续 1 分钟的临时%s。"
-            % (SPELL, HP),
+            "+9 护甲 %s；%s抗力 32。" % (AC, SPELL),
+            "变化%s %s +2；惑控%s %s +2（洞察）。" % (SPELL, DC, SPELL, DC),
+            "死灵%s与近战/接触攻击伤害的 20%% 转化为 1 分钟临时%s。" % (SPELL, HP),
         ])
     if slug == "skull-ring":
         return "\n".join([
-            "穿戴者获得 +7 偏斜%s的%s与 50%% 护命（%s与偷袭有 50%% 概率降为普通命中）。"
-            % (BONUS, AC, CRIT),
-            "%s穿透提高 3，死灵系%s与心智影响%s的%s各提高 2。" % (SPELL, SPELL, SPELL, DC),
+            "+7 偏斜 %s；50%% 护命。" % AC,
+            "%s穿透 +3；死灵与心智%s %s 各 +2。" % (SPELL, SPELL, DC),
         ])
     if slug == "cloak-of-the-lich":
         return "\n".join([
-            "穿戴者在所有%s上获得 +7 抗力%s，并获得负能量%s 30。" % (SAVE(""), BONUS, RES),
-            "免疫能量与等级吸取，以及属性伤害与属性吸取。",
-            "死灵系与咒法系%s的%s各提高 2（洞察）。" % (SPELL, DC),
-            "尸巫枯萎灵光：30 尺内敌人在所有%s上承受 -2 减值。" % SAVE(""),
+            "所有%s +7 抗力；负能量%s 30；免疫能量/等级吸取与属性伤害/吸取。" % (SAVE(""), RES),
+            "死灵与咒法%s %s 各 +2（洞察）。" % (SPELL, DC),
+            "尸巫枯萎灵光：30 尺内敌方全%s -2。" % SAVE(""),
         ])
     if slug == "libram-of-last-rites":
         return "\n".join([
-            "穿戴者的%s、%s与%s各获得 +8 增强%s。"
-            % (g("Strength", "力量"), g("Dexterity", "敏捷"), g("Constitution", "体质"), BONUS),
-            "所有%s的%s提高 2，咒法系%s的%s额外提高 2。" % (SPELL, DC, SPELL, DC),
-            "施法时不会因受到伤害而被打断（免疫伤害引发的专注失败）。",
-            "每次%s可开启 3 次「顽强」超魔开关，为 1–8 环法术免费附加顽强效果且不提高环位。" % REST,
+            "%s、%s、%s各 +8 增强。" % (g("Strength", "力量"), g("Dexterity", "敏捷"), g("Constitution", "体质")),
+            "全%s %s +2；咒法%s %s 额外 +2；免疫受伤引发的施法打断。" % (SPELL, DC, SPELL, DC),
+            "每天可施放 3 个顽强法术（不超过 8 环）。",
         ])
     if slug == "boots-of-the-walking-dead":
         return "\n".join([
-            "穿戴者的移动速度提高 15 尺，%s获得 +6 洞察%s，并常驻「行动自如」%s效果。"
-            % (INIT, BONUS, SPELL),
-            "死灵系%s的%s提高 2，变化系与塑能系%s的%s各提高 2。" % (SPELL, CL, SPELL, DC),
+            "移动速度 +15 尺；%s +6 洞察；常驻「行动自如」。" % INIT,
+            "死灵%s %s +2；变化与塑能%s %s 各 +2。" % (SPELL, CL, SPELL, DC),
         ])
     if slug == "hourglass-of-order":
         return "\n".join([
-            "穿戴者在所有%s上获得 +3 洞察%s，获得 +7 天生护甲增强%s的%s与%s 10/—。"
-            % (SAVE(""), BONUS, BONUS, AC, DR),
-            "所有%s的%s提高 1，幻术系%s的%s额外提高 2。" % (SPELL, DC, SPELL, DC),
-            "时序凋零灵光：30 尺内敌人在强韧与意志%s上承受 -2 减值。" % SAVE(""),
+            "所有%s +3 洞察；+7 天生护甲增强 %s；%s 10/—。" % (SAVE(""), AC, DR),
+            "全%s %s +1；幻术%s %s 额外 +2。" % (SPELL, DC, SPELL, DC),
+            "时序凋零灵光：30 尺内敌方强韧与意志%s -2。" % SAVE(""),
         ])
     if slug == "necromancers-chasuble":
         return "\n".join([
-            "穿戴者获得 +10 护甲%s的%s，以及 22 + 角色等级的%s抗力。" % (BONUS, AC, SPELL),
-            "所有%s的%s提高 3、%s提高 1；死灵系%s的%s额外提高 3（污邪）。"
-            % (SPELL, CL, DC, SPELL, DC),
-            "每日额外获得法术位：1–6 环各 +1。",
-            "每次%s可开启 3 次 7 环及以下「极效」超魔开关与 2 次 5 环及以下「瞬发」超魔开关（均不提高环位）。" % REST,
+            "+10 护甲 %s；%s抗力 22 + 角色等级。" % (AC, SPELL),
+            "全%s %s +3、%s +1；死灵%s %s 额外 +3（污邪）；每日 1–6 环法术位各 +1。" % (SPELL, CL, DC, SPELL, DC),
+            "每天可施放 3 个极效法术（不超过 7 环）与 2 个瞬发法术（不超过 5 环）。",
         ])
     if slug == "ring-of-the-unrepentant":
         return "\n".join([
-            "穿戴者获得 +7 偏斜%s的%s与 50%% 护命（%s与偷袭有 50%% 概率降为普通命中）。"
-            % (BONUS, AC, CRIT),
-            "死灵系%s的%s提高 3，咒法系%s的%s提高 2（污邪）；死灵系伤害%s的每个伤害%s额外造成 2 点污邪伤害。"
-            % (SPELL, DC, SPELL, DC, SPELL, DICE("骰")),
-            "每次%s可以迅捷动作施放 3 次「单体任意门」（固定%s 15）。" % (REST, CL),
+            "+7 偏斜 %s；50%% 护命。" % AC,
+            "死灵%s %s +3；咒法%s %s +2（污邪）；死灵伤害%s每%s额外 +2 污邪伤。" % (SPELL, DC, SPELL, DC, SPELL, DICE("骰")),
+            "每天可迅捷施放 3 次「单体任意门」（%s 15）。" % CL,
         ])
     if slug == "bone-spaulders":
         return "\n".join([
-            "穿戴者的%s、%s与%s各获得 +6 污邪%s，并获得 50%% 护命（%s与偷袭有 50%% 概率降为普通命中）。"
-            % (g("Strength", "力量"), g("Dexterity", "敏捷"), g("Constitution", "体质"), BONUS, CRIT),
-            "死灵系%s的%s提高 2（洞察），变化系%s的%s提高 2。" % (SPELL, DC, SPELL, DC),
-            "白骨反刺：遭到近战攻击命中时，自动向攻击者反刺 %s 点污邪伤害，并使其强韧%s承受 -2 减值，持续 2 %s。"
-            % (DICE("4d6"), SAVE(""), ROUND),
+            "%s、%s、%s各 +6 污邪；50%% 护命。" % (g("Strength", "力量"), g("Dexterity", "敏捷"), g("Constitution", "体质")),
+            "死灵%s %s +2（洞察）；变化%s %s +2。" % (SPELL, DC, SPELL, DC),
+            "白骨反刺：遭近战命中反刺 %s 污邪伤并降强韧 -2（2 %s）。" % (DICE("4d6"), ROUND),
         ])
     if slug == "spiders-helm":
         return "\n".join([
-            "穿戴者的%s、%s与%s各获得 +8 增强%s。"
-            % (g("Intelligence", "智力"), g("Wisdom", "感知"), g("Charisma", "魅力"), BONUS),
-            "咒法系与塑能系%s的%s各提高 2。" % (SPELL, DC),
-            "获得 60 尺盲视，并免疫%s、心智影响与毒素效应。" % c("Paralyzed", "麻痹"),
+            "%s、%s、%s各 +8 增强。" % (g("Intelligence", "智力"), g("Wisdom", "感知"), g("Charisma", "魅力")),
+            "咒法与塑能%s %s 各 +2。" % (SPELL, DC),
+            "盲视 60 尺；免疫%s、心智影响与毒素。" % c("Paralyzed", "麻痹"),
         ])
     if slug == "shadowsteel-armor":
         wear_line = (
-            "穿戴特性（方案二）：免除重甲熟练度要求，除龙类外所有人形生物均可穿戴。"
+            "无重甲熟练要求（龙类除外）。"
             if it.get("ignore_armor_group")
-            else "穿戴特性：巫妖道途或拥有可与巫妖合书的奥术法术书者，无需重甲熟练亦可穿戴（变龙形态除外）。"
+            else "巫妖或可合书奥术施法者无需重甲熟练亦可穿戴（变龙除外）。"
         )
         return "\n".join([
-            "此全板甲提供 +2 护甲增强%s（连同底甲共提供 +11 护甲%s），并赋予%s 10/—、34 点%s抗力与常驻 20%% 隐蔽失手率。"
-            % (BONUS, AC, DR, SPELL),
-            "所有%s的%s提高 2、%s提高 2；死灵系%s的%s额外提高 2（污邪）。"
-            % (SPELL, CL, DC, SPELL, DC),
-            "重甲改制：最大敏捷加值上限提高 8 点，消除护甲检定减值，奥术施法失败率降至 0%。",
+            "+2 护甲增强（共 +11 护甲 %s）；%s 10/—；%s抗力 34；20%% 隐蔽。" % (AC, DR, SPELL),
+            "全%s %s +2、%s +2；死灵%s %s 额外 +2（污邪）。" % (SPELL, CL, DC, SPELL, DC),
+            "最大敏捷上限 +8、护甲检定减值 0、奥术失败率 0%。",
             wear_line,
         ])
     if slug == "cloak-of-darkness":
         return "\n".join([
-            "穿戴者在所有%s上获得 +7 抗力%s，常驻 25%% 隐蔽失手率，并免疫能量与等级吸取、属性伤害与属性吸取。"
-            % (SAVE(""), BONUS),
-            "灵巧、诡计与隐匿检定各获得 +10 表现%s，偷袭伤害额外增加 %s。" % (BONUS, DICE("3d6")),
-            "处于隐身、隐蔽状态或每场战斗第 1 %s时，武器攻击直接针对目标的措手不及%s结算。" % (ROUND, AC),
+            "所有%s +7 抗力；25%% 隐蔽；免疫能量/等级吸取与属性伤害/吸取。" % SAVE(""),
+            "灵巧、诡计与隐匿 +10 表现；偷袭 +%s。" % DICE("3d6"),
+            "隐身、隐蔽或战斗首%s攻击按措手不及 %s 结算。" % (ROUND, AC),
         ])
     return None
 
@@ -1229,8 +1163,7 @@ def static_polished_body(it):
 def item_desc(it):
     polished = static_polished_body(it)
     if polished:
-        p = pronoun(it)
-        lines = ["%s是一件遗落自亚山世界的圣物。" % p, polished]
+        lines = [polished]
         for st_tag in (it.get("set_tags") or []):
             key = "UndeadKingSet_self" if (st_tag == "UndeadKingSet" and it.get("slug") == "cloak-of-sandro") else st_tag
             if key in _SET_SUMMARY_POLISHED:
@@ -1239,14 +1172,10 @@ def item_desc(it):
     lines = []
     if it.get("static"):
         s = it["static"]
-        p = pronoun(it)
-        head = "%s是一件遗落自亚山世界的圣物。" % p
         clauses = tier_clauses(it, s, None, 1)
-        lines.append(head)
         for clause in clauses:
             lines.append(clause + "。")
     else:
-        lines.append("这件圣物遗落自亚山世界，会随着持用者等级逐级觉醒；后一阶包含前一阶的益处。")
         prev = None
         for stage, tier in enumerate(it["tiers"], start=1):
             lines.append(tier_sentence(it, tier, prev, stage))
@@ -1255,11 +1184,11 @@ def item_desc(it):
         lines.append(resonance_sentence(it))
     if it.get("set_tags"):
         _set_names = {
-            "LichSet": "【大巫妖套装（2/4/6 件）】与同伴件（或 1 件死灵兵器/泛用替补）成套解锁墓园威权、噬魂污邪与「半巫妖真身（《屹立不倒》免死）」",
-            "UndeadKingSet": "【鬼王斗篷套装（2/3/4 件）】与《桑德罗的斗篷》等成套补足 +7 抗力豁免、4/3/2 环法术位与强化掠劫亡龙统御",
-            "CursedArmorSet": "【诅咒铠甲（2/3/4 件）】2/3 件激活全豁免/偏斜与 30 尺四合一诅咒减益光环；齐穿防具并持死灵兵器激活 4 件剑/杖分化共鸣",
-            "UniversalNecroWildcard": "【死灵泛用替补】未成套主件下可替补任意死灵套装 +1 件计数（单角色最多替补 1 件且不可从 0 件激活）",
-            "NecroWeaponToken": "【死灵兵器池】可作为《大巫妖》《鬼王》《诅咒铠甲》通用死灵兵器替补 +1 件（单角色封顶 +1，不可从 0 激活），亦用于触发《诅咒铠甲》4 件剑/杖分化",
+            "LichSet": _SET_SUMMARY_POLISHED["LichSet"],
+            "UndeadKingSet": _SET_SUMMARY_POLISHED["UndeadKingSet"],
+            "CursedArmorSet": _SET_SUMMARY_POLISHED["CursedArmorSet"],
+            "UniversalNecroWildcard": _SET_SUMMARY_POLISHED["UniversalNecroWildcard"],
+            "NecroWeaponToken": "死灵兵器池：可计入三大死灵套装 +1 件（上限 +1，不可从 0 激活），亦用于触发《诅咒铠甲》4 件剑/杖分化。",
         }
         for st_tag in it["set_tags"]:
             if st_tag in _set_names:
@@ -1268,8 +1197,8 @@ def item_desc(it):
 
 
 PASSIVE_RESO_DESC = {
-    "AngelSwordEffectBuff": "常驻获得「天堂之剑」状态（武器攻击附加神圣伤害、破敌穿透并联动已习得的天堂之剑强化，无需开启且不消耗次数）",
-    "DemonRageBuff": "常驻获得「恶魔狂怒」状态（攻击、伤害、法术豁免难度与施法者等级随恶魔神话阶提升并联动已激活的恶魔面貌，无需开启且不消耗次数）",
+    "AngelSwordEffectBuff": "常驻「天堂之剑」（联动已习得强化）",
+    "DemonRageBuff": "常驻「恶魔狂怒」（联动已激活恶魔面貌）",
 }
 
 
@@ -1280,33 +1209,25 @@ def resonance_sentence(it):
         if r.get("per_path"):
             b = r["base_bonus"]
             parts.append(
-                "道途共鸣：持用者达到 13 级且神话 6 阶后，当前道途的一项原生资源上限在神话 6/8/10 阶分别提高 +%d/+%d/+%d（覆盖天使、恶魔、御衡者、灵使、巫妖、诡计大师与魔鬼）。"
+                "道途共鸣（13 级且神话 6 阶）：当前道途原生资源上限在神话 6/8/10 阶 +%d/+%d/+%d（覆盖七大道途）。"
                 % (b + 3, b + 4, b + 5)
             )
             continue
         p_cn = PATH_CN.get(r["path"], r["path"])
         if r.get("rage_plus"):
-            parts.append(
-                "道途共鸣（%s）：13 级且神话 6 阶后，恶魔狂怒每日可用次数上限 +%d。"
-                % (p_cn, r["rage_plus"])
-            )
+            parts.append("道途共鸣（%s，13 级且神话 6 阶）：恶魔狂怒每日次数 +%d。" % (p_cn, r["rage_plus"]))
             continue
         ab_key = r.get("ability") or ""
         if r.get("passive"):
-            eff = PASSIVE_RESO_DESC.get(ab_key) or ("常驻获得「%s」状态（无需开启且不消耗次数）" % name_cn(ab_key))
-            parts.append("道途共鸣（%s）：13 级且神话 6 阶后，%s。" % (p_cn, eff))
+            eff = PASSIVE_RESO_DESC.get(ab_key) or ("常驻「%s」" % name_cn(ab_key))
+            parts.append("道途共鸣（%s，13 级且神话 6 阶）：%s。" % (p_cn, eff))
             continue
         ab_cn = name_cn(ab_key) if ab_key else ""
-        if idx == 0:
-            parts.append(
-                "道途共鸣（%s）：13 级且神话 6 阶后，获得独立自由动作主动「%s」（不消耗法术位，神话 6/8/10 阶每次休息可用 3/4/5 次）。"
-                % (p_cn, ab_cn)
-            )
-        else:
-            parts.append(
-                "兼容共鸣（%s）：13 级且神话 6 阶后，亦可获得独立自由动作主动「%s」（神话 6/8/10 阶每次休息可用 3/4/5 次）。"
-                % (p_cn, ab_cn)
-            )
+        prefix = "道途共鸣" if idx == 0 else "兼容共鸣"
+        parts.append(
+            "%s（%s，13 级且神话 6 阶）：%s「%s」（神话 6/8/10 阶，每天 3/4/5 次）。"
+            % (prefix, p_cn, FREE, ab_cn)
+        )
     return "\n".join(parts)
 
 

@@ -308,6 +308,8 @@ namespace HeroesEquipmentMod
         public BlueprintGuid Cursed3;
         public BlueprintGuid Cursed4Staff;
         public BlueprintGuid Cursed4Sword;
+        public BlueprintGuid CommanderEnduringT1;
+        public BlueprintGuid CommanderEnduringT2;
     }
 
     internal sealed class LocEntry
@@ -421,6 +423,11 @@ namespace HeroesEquipmentMod
                     TryParseGuid((string)co["f4_staff"], out data.Sets.Cursed4Staff);
                     TryParseGuid((string)co["f4_sword"], out data.Sets.Cursed4Sword);
                 }
+            }
+            if (manifest["commander_enduring"] is JObject ceObj)
+            {
+                TryParseGuid((string)ceObj["t1"], out data.Sets.CommanderEnduringT1);
+                TryParseGuid((string)ceObj["t2"], out data.Sets.CommanderEnduringT2);
             }
             var pathResourceSet = new HashSet<BlueprintGuid>();
             foreach (var token in (JArray)manifest["items"])

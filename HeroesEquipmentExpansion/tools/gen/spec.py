@@ -476,7 +476,7 @@ ITEMS = [
         "stock": 1,
         "set_tags": ["MagisterSet"],
         "flavor": "银塔大法师们亲手锻造的秘法臂铠，指节间流转着稳定的魔网细丝。即便对手的魔抗弹回了你的奥火，护手也会立即将余波转化为更猛烈的奥术反击。",
-        "desc_zh": "智力、感知与魅力各获得 +4 幸运加值；远程接触攻击命中检定 +4；「法抗反哺」：每轮限 1 次，当敌方施法者的法术被你的法术抗力挡下时，你的下一次法术免费附加「强效」超魔；迅捷主动「魔力导流」（每场战斗 1 次，持续 2 轮）：法术伤害提高 35%。",
+        "desc_zh": "智/感/魅 +4 幸运；远程接触命中 +4；法抗反哺（每轮 1 次）：敌方法术被自身 SR 挡下时，下发法术附加「法术强效」；迅捷主动「魔力导流」（每战 1 次，2 轮）：法术伤害 +35%。",
         "desc_en": "Int/Wis/Cha +4 Luck; Ranged Touch attack +4; SR Feedback (1/round, enemy caster only): next spell is Empowered for free; Swift active (1/combat, 2 rounds): +35% spell damage.",
         "static": {
             "st_desc": {
@@ -500,7 +500,7 @@ ITEMS = [
         "stock": 1,
         "set_tags": ["MagisterSet"],
         "flavor": "这卷以龙皮装帧的秘传手抄法典凝结了七城邦历代大法师的心血。翻动书页时，原始魔网的精华随言灵倾泻而出，连最坚固的魔法免疫也会在真理面前瓦解。",
-        "desc_zh": "常驻全法术施法者等级 +2（洞察）、豁免难度等级 +2（洞察）；「宗师秘法」开关（每次休息 3 次）：使 1 至 10 环法术附加「强效＋极效」且无视法术抗力与魔法免疫，原环位不变；「瞬发秘法」开关（每次休息 3 次，击杀回充 1 次且每战上限 2 次）：使 1 至 10 环法术变为迅捷瞬发，原环位不变；迅捷主动「魔力回溯」（每次休息 3 次）：立即恢复 1 个最高 9 环的已消耗法术位。",
+        "desc_zh": "全法术 CL +2、DC +2（洞察）；每天可施放 3 个强效且极效法术并无视法术抗力与魔法免疫；每天可施放 3 个瞬发法术（击杀敌人回充 1 次，每战至多 2 次）；迅捷主动「魔力回溯」（每天 3 次）：恢复 1 个最高 9 环已消耗法术位。",
         "desc_en": "Permanent All Spells CL +2 and DC +2 (Insight); Grandmaster Toggle (3/rest, lvl 1-10 Empower+Maximize+Ignore SR+PrimalMagicEssence); Quicken Toggle (3/rest, lvl 1-10 Quicken, +1 charge on kill up to 2/combat); Swift active Mana Recall (3/rest, restores 1 spent spell slot up to 9th).",
         "static": {
             "st_desc": {"BonusCasterLevel": ("Insight", 2)},
@@ -1117,7 +1117,7 @@ ITEMS = [
         "stock": 1,
         "set_tags": [],
         "flavor": "创世秩序龙神亚莎在创世之初落下的神圣晶泪，独立于世间一切派系之外，平等垂怜并护佑一切对抗深渊的英雄阵营。",
-        "desc_zh": "【全阵营独立至尊圣物】常驻全六维属性 +4（无类型可叠加）、全豁免 +4 幸运加值、全法术施法者等级 +2、武器攻击与伤害 +4 幸运加值；展开 30 尺「亚莎神恩灵光」（全队全属性 +2 崇圣、全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每次休息 3 次）：为 30 尺内全队净化全部减益与负向等级、回复 150 点生命值并赋予 120 点临时生命值，同时为施法者恢复 1 个最高 8 环已消耗法术位。",
+        "desc_zh": "全六维 +4（无类型）、全豁免 +4 幸运、全法术 CL +2、武器攻伤 +4 幸运；30 尺「亚莎神恩灵光」（全队全属性/全豁免 +2 崇圣、快速治疗 5）；迅捷主动「亚莎圣佑」（每天 3 次）：30 尺全队净化全减益与负向等级、回复 150 HP 与 120 临时 HP，并为自身恢复 1 个最高 8 环已消耗法术位。",
         "desc_en": "Independent Supreme Relic: All stats +4 (untyped), All saves +4 Luck, All CL +2, Weapon attack/damage +4 Luck; 30-ft aura grants party +2 Sacred all stats/saves and Fast Healing 5; Swift active (3/rest): 30-ft party cleanse, heal 150 HP + 120 temp HP, and restore 1 spent spell slot up to 8th level.",
         "static": {
             "st": {
@@ -1144,7 +1144,7 @@ ITEMS = [
         "stock": 1,
         "set_tags": ["UniversalNecroWildcard"],
         "flavor": "一条太古幽冥亡龙死后留下的微型圣骸颅骨，空洞的眼窝中跳动着幽蓝冥火，随时准备随死灵法师的咒言一同喷吐毁灭。",
-        "desc_zh": "【死灵泛用替补】常驻死灵系与咒法系法术施法者等级提高 2、豁免难度等级提高 2（无类型可叠加）；施放死灵法术造成伤害或击杀敌人时，在目标周围 20 尺爆发「亡龙哀啸」（每轮限 1 次）：造成 6d6 点污邪伤害并使敌人强韧与意志豁免承受 -2 减值，持续 2 轮；迅捷主动「冥龙吐息」（每次休息 3 次，动态 CL/DC）：释放 40 尺锥形 20d6 点负能量与污邪吐息，豁免失败附加 2 个负向等级。",
+        "desc_zh": "死灵与咒法 CL +2、DC +2（无类型）；死灵法术造成伤害或击杀时在目标周围 20 尺爆发「亡龙哀啸」（每轮 1 次）：6d6 污邪伤并降强韧与意志 -2（2 轮）；迅捷主动「冥龙吐息」（每天 3 次，动态 CL/DC）：40 尺锥形 20d6 负能量与污邪吐息，豁免失败附加 2 个负向等级。",
         "desc_en": "Universal Necro Wildcard: Necromancy/Conjuration CL +2, DC +2 (untyped); 1/round on Necromancy spell damage or kill triggers 20-ft 6d6 Unholy burst and -2 Fort/Will for 2 rounds; Swift active (3/rest, dynamic CL/DC): 40-ft cone 20d6 Negative/Unholy breath + 2 negative levels on failed save.",
         "static": {
             "scl": {"Necromancy": 2, "Conjuration": 2},
@@ -1164,7 +1164,7 @@ ITEMS = [
         "stock": 1,
         "set_tags": ["UniversalNecroWildcard"],
         "flavor": "暗精灵初代女王图德哈娜化为幽影飞灰后留下的圣遗灰瓮，灰烬之中依然回荡着她与无面者立下的古老盟誓。",
-        "desc_zh": "【死灵泛用替补】常驻全法术豁免难度等级获得 +2 洞察加值、法术穿透提高 4、免疫即死与能量吸取；当敌人因你的死灵或心智控制法术豁免失败或死亡时（每轮限 1 次），获得 30 点临时生命值并使下一次法术无视法术抗力；迅捷主动「亡魂灰烬」（每场战斗 1 次，持续 3 轮）：30 尺内所有敌人破除隐蔽与镜像、全豁免 -3，且每轮承受 8d6 点污邪直伤。",
+        "desc_zh": "全法术 DC +2（洞察）、法穿 +4、免疫即死与能量吸取；敌人因死灵或心智控制法术受控或死亡时（每轮 1 次），获 30 临时生命并令下发法术无视法抗；迅捷主动「亡魂灰烬」（每战 1 次，3 轮）：30 尺敌人破除隐蔽与镜像、全豁免 -3、每轮受 8d6 污邪直伤。",
         "desc_en": "Universal Necro Wildcard: All spells DC +2 (Insight), Spell Pen +4, immunity to Death/Energy Drain; 1/round on enemy failed save vs Necro/Mind or kill gain 30 temp HP and next spell ignores SR; Swift active (1/combat, 3 rds): 30-ft enemies lose concealment/mirror image, take -3 saves and 8d6 Unholy direct damage per round.",
         "static": {
             "alldc": ("Insight", 2),
@@ -1208,7 +1208,7 @@ ITEMS = [
         "stock": 1,
         "set_tags": ["UniversalNecroWildcard"],
         "flavor": "无面者一族用以隐匿真容的苍白瓷面，似笑非笑的眼孔后方流动着虚实难辨的阴影结界。",
-        "desc_zh": "【死灵泛用替补】常驻《识破隐形》、50% 护命防护与 20% 隐蔽失手率；魅力与感知各获得 +4 洞察加值；所有法术的豁免难度等级提高 2（无类型可叠加）。",
+        "desc_zh": "常驻《识破隐形》、50% 护命、20% 隐蔽；魅/感 +4 洞察；全法术 DC +2（无类型）。",
         "desc_en": "Universal Necro Wildcard: Permanent See Invisibility, 50% Fortification, 20% concealment; Cha/Wis +4 Insight; all spells DC +2 (untyped).",
         "static": {
             "buffs": {"SeeInvisibility": 0},

@@ -417,7 +417,7 @@ def main():
         "Info.json 独立扩展 Mod 身份字段正确",
         info.get("Id") == "HeroesEquipmentExpansion"
         and info.get("DisplayName") == "英雄无敌装备扩展 Mod"
-        and info.get("Version") == "0.2.0"
+        and info.get("Version") == "0.2.1"
         and info.get("AssemblyName") == "HeroesEquipmentExpansion.dll"
         and info.get("EntryMethod") == "HeroesEquipmentExpansion.Main.Load",
         json.dumps(info, ensure_ascii=False),
@@ -538,12 +538,12 @@ def main():
         p1_loc_list = p1_loc_doc["LocalizedStrings"] if isinstance(p1_loc_doc, dict) else p1_loc_doc
         p1_loc_keys = {norm_key(e.get("Key")) for e in p1_loc_list if e.get("Key")}
 
-    check("一期基线扫描完整（1191 蓝图与本地化表）", p1_bp_count == 1191 and len(p1_loc_keys) > 0,
+    check("一期基线扫描完整（蓝图与本地化表）", p1_bp_count >= 1191 and len(p1_loc_keys) > 0,
           f"phase1_bps={p1_bp_count} phase1_loc={len(p1_loc_keys)}")
 
     exp_guids = {g.lower() for g in bps}
     guid_collisions = sorted(exp_guids & p1_guids)
-    check("跨 Mod 零碰撞：与一期 1191 个蓝图 GUID 0 冲突", not guid_collisions,
+    check("跨 Mod 零碰撞：与一期全部蓝图 GUID 0 冲突", not guid_collisions,
           f"collisions={guid_collisions[:5]}")
 
     exp_loc_keys = [norm_key(e.get("Key")) for e in loc if e.get("Key")]

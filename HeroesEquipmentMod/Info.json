@@ -2,7 +2,7 @@
   "Id": "HeroesEquipmentMod",
   "DisplayName": "英雄无敌装备 Mod",
   "Author": "YG",
-  "Version": "0.1.14h",
+  "Version": "0.1.14i",
   "ManagerVersion": "0.23.0",
   "AssemblyName": "HeroesEquipmentMod.dll",
   "EntryMethod": "HeroesEquipmentMod.Main.Load"

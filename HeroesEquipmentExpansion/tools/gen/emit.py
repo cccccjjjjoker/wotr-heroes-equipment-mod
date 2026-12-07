@@ -431,6 +431,7 @@ def main():
         })
 
     sets_out = specials.build_sets(CTX, item_guid_by_slug, v1_by_slug, mechanics)
+    commander_enduring_out = specials.build_commander_enduring(CTX)
 
     necro_wildcards = [
         {"slug": slug, "guid": item_guid_by_slug[slug]}
@@ -449,10 +450,11 @@ def main():
 
     manifest_doc = {
         "mod_id": "HeroesEquipmentExpansion",
-        "version": "0.2.0",
+        "version": "0.2.1",
         "items_count": len(manifest_items),
         "items": manifest_items,
         "sets": sets_out,
+        "commander_enduring": commander_enduring_out,
         "necro_wildcards": necro_wildcards,
         "codex_rods": codex_rods,
         "weapon_ranges": weapon_ranges,

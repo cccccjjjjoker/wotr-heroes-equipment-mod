@@ -140,7 +140,7 @@ def find_native_index():
 
 def default_zip_path():
     info_path = os.path.join(ROOT, "Info.json")
-    ver = "0.2.0"
+    ver = "0.2.1"
     if os.path.isfile(info_path):
         with open(info_path, encoding="utf-8-sig") as fh:
             ver = json.load(fh).get("Version") or ver
@@ -182,7 +182,7 @@ def main():
             "Info.json 独立扩展 Mod 元数据正确",
             info.get("Id") == "HeroesEquipmentExpansion"
             and info.get("DisplayName") == "英雄无敌装备扩展 Mod"
-            and info.get("Version") == "0.2.0"
+            and info.get("Version") == "0.2.1"
             and info.get("AssemblyName") == "HeroesEquipmentExpansion.dll"
             and info.get("EntryMethod") == "HeroesEquipmentExpansion.Main.Load",
             json.dumps(info, ensure_ascii=False),
@@ -275,8 +275,8 @@ def main():
 
         guid_col = sorted({g.lower() for g in bps} & p1_guids)
         loc_col = sorted({norm_key(e.get("Key")) for e in loc_entries if e.get("Key")} & p1_loc_keys)
-        check("跨 Mod 零碰撞（包内 GUID 与一期 1191 蓝图 0 冲突）",
-              len(p1_guids) == 1191 and not guid_col, str(guid_col[:5]))
+        check("跨 Mod 零碰撞（包内 GUID 与一期全部蓝图 0 冲突）",
+              len(p1_guids) >= 1191 and not guid_col, str(guid_col[:5]))
         check("跨 Mod 零碰撞（包内本地化 Key 与一期 0 冲突）",
               len(p1_loc_keys) > 0 and not loc_col, str(loc_col[:5]))
 

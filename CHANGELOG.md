@@ -4,6 +4,38 @@
 
 ---
 
+## [二期扩展] HeroesEquipmentExpansion 0.2.1（2026-12-07）
+
+> **主角全套装双持久共鸣 + 文案全面精简对齐原版**（与 `0.2.0` 存档 100% 无缝兼容，仅新增 2 份主角共鸣 Feature 蓝图、精简描述文本与扩展套装运行时）。
+
+- **主角专属「指挥官套装共鸣·神话双持久」（覆盖全 5 大新套装）**：
+  - 仅主角（`unit.IsMainCharacter`）生效，队友不触发；不挑神话道途，第 1–2 章未选道途或传奇洗神话后亦精准生效。
+  - 激活任意本 Mod 套装 **2 件档** → 授予原版 **「持久法术」**（`EnduringSpells`）；激活 **4 件档** → 升级授予原版 **「高等持久法术」**（`EnduringSpellsGreater`）。
+  - 蓝图通过 `AddFeatureIfHasFact(Not: true)` 挂载，100% 兼容 BubbleBuffs 等外部 Mod，且绝不误删主角自身已点选的原生神话能力；内置 `ReconcileCommanderEnduringSync` 兜底消除与一期双 Mod 交替穿脱时的短暂竞态。
+- **装备、套装与超魔文案全面精简**：
+  - 精简《大法师法典》《大法师护手》《亚莎之泪》《亡龙颅骨》《图德哈娜之灰》《假面面具》及 5 大套装摘要文案，去除冗余口语与重复括号说明；
+  - 《大法师法典》宗师/瞬发开关描述严格对齐原版超魔权杖风格：不写「不升环 / 免升环 / 原环位不变」，不限环位不写「1–10 环 / 最高 10 环」；
+  - 5 大套装摘要统一附注「（主角共鸣：2 件持久法术，4 件高等持久法术）」。
+- **终验门禁全绿**：`dotnet build -c Release --no-restore` **0 警告 0 错误**（`HeroesEquipmentExpansion.dll` `134,656 B`）、`validate.py` **37/37 PASS**（185 蓝图 / 349 本地化 / 35 图标 / 跨 Mod 0 冲突 / 0 禁词）、`verify_package.py` **25/25 PASS**（`HeroesEquipmentExpansion-0.2.1.zip` `1,035,305 B`，228 条目，SHA-256 `313D53A05B973368B91B8CE88DC38C47B00679B4C4962F5D92D6FD4576C34344`）。
+
+---
+
+## [一期主 Mod] HeroesEquipmentMod 0.1.14i（2026-12-07）
+
+> **主角全套装双持久共鸣 + 全库 51 件武器与装备文案全面精简对齐原版**（保留 `EvaluateSets(UnitBody)` 原始方法签名与全部既有蓝图 GUID，与 `0.1.13m`～`0.1.14h` 存档及二期 `0.2.1` 100% 无缝兼容）。
+
+- **主角专属「指挥官套装共鸣·神话双持久」（覆盖全 3 组死灵套装）**：
+  - 仅主角（`unit.IsMainCharacter`）生效，激活任意死灵套装 **2 件档** 授予原版 **「持久法术」**，激活 **3 件/4 件档** 升级授予原版 **「高等持久法术」**；
+  - 经 `AddFeatureIfHasFact(Not: true)` 授予（兼容 BubbleBuffs 且不误删原生能力），保留 `Driver.EvaluateSets(UnitBody)` 原始签名供二期 Harmony 钩子稳定接入，新增独立 `EvaluateCommanderEnduring` 与双 Mod 交替穿脱兜底同步。
+- **全库 51 件装备文案全面精简与原版对齐**：
+  - 效果介绍正文彻底移除背景/剧情开场白（如「这件圣物遗落自亚山世界，会随着持用者等级逐级觉醒…」「此杖是一件遗落自亚山世界的圣物」），背景故事全部归位斜体小传 `m_FlavorText`；
+  - 消除机械「使持用者」排比、重复括号展开及「每次消耗 1 点本装备充能」冗余表述；
+  - **超魔开关与装备描述严格对齐原版超魔权杖口吻**：不写「不升环 / 免升环 / 原环位不变」，不限环位（1–10 环）不写环位上限，仅限环超魔（如 ≤8 / ≤7 / ≤5 环）注明「仅适用于不超过 X 环的法术」；
+  - 3 组死灵套装摘要统一附注主角双持久共鸣阶位（鬼王斗篷与诅咒铠甲为 2 件/3 件，大巫妖为 2 件/4 件）。
+- **终验门禁全绿**：`dotnet build -c Release --no-restore` **0 警告 0 错误**（`HeroesEquipmentMod.dll` `172,544 B`）、`validate.py` 与 `validate_fields.py`（3,859 组件 0 问题）全项 PASS（1,193 蓝图 / 1,768 本地化 / 47 图标 / 0 禁词）、`verify_package.py` 全项 PASS（`HeroesEquipmentMod-0.1.14i.zip` `18,692,196 B`，1,250 条目，SHA-256 `121A507051D78CF85978FCD13A6159DD6D0720C7FC336EFC0121A57024C6041F`）。
+
+---
+
 ## [二期扩展] HeroesEquipmentExpansion 0.2.0（2026-12-06）
 
 > **多阵营大扩展首版独立发布**：以独立 Mod 形态（`Id="HeroesEquipmentExpansion"`，全新 UUID5 命名空间 `heroes-equipment-expansion/...`）交付 **35 件新装备**（全库合并达 **86 件**）、**5 大新套装（12 个可见套装 Feature）**、独立至尊圣物《亚莎之泪》与 **3 件跨 Mod 死灵泛用替补**；与一期 `0.1.14h` 零 GUID / 本地化冲突共存，支持 UMM 任意加载顺序与自动跨 Mod 联动。

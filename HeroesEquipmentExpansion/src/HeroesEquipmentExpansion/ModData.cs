@@ -373,6 +373,8 @@ namespace HeroesEquipmentExpansion
         public readonly List<CodexRodDef> CodexRods = new List<CodexRodDef>();
         public readonly List<LocEntry> Loc = new List<LocEntry>();
         public readonly List<VendorEntry> Vendors = new List<VendorEntry>();
+        public BlueprintGuid CommanderEnduringT1;
+        public BlueprintGuid CommanderEnduringT2;
 
         internal static bool TryParseGuid(string value, out BlueprintGuid guid)
         {
@@ -548,6 +550,12 @@ namespace HeroesEquipmentExpansion
             }
 
             ParseNecroWildcards(manifest["necro_wildcards"], manifest["v1_sets"], data);
+
+            if (manifest["commander_enduring"] is JObject ceObj)
+            {
+                TryParseGuid(ReadString(ceObj["t1"]), out data.CommanderEnduringT1);
+                TryParseGuid(ReadString(ceObj["t2"]), out data.CommanderEnduringT2);
+            }
 
             // Generic sets: support both JObject (keyed by set id) and JArray
             if (manifest["sets"] is JObject setsObj)

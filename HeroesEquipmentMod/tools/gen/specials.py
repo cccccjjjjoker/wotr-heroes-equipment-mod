@@ -2132,3 +2132,34 @@ def build_sets(ctx, mechanics_out):
         "undead_king": {"f2": uk_2, "f3": uk_3, "f4": uk_4},
         "cursed_armor": {"f2": cu_2, "f3": cu_3, "f4_staff": cu_4_staff, "f4_sword": cu_4_sword},
     }
+
+
+ENDURING_SPELLS_GUID = "2f206e6d292bdfb4d981e99dcf08153f"
+ENDURING_SPELLS_GREATER_GUID = "13f9269b3b48ae94c896f0371ce5e23c"
+
+
+def build_commander_enduring(ctx):
+    """Build protagonist-only staged Mythic Enduring Spells set resonance features (2pc -> Enduring, 3/4pc -> Greater)."""
+    slug = "set-commander-enduring"
+    t1 = _set_feature_bp(
+        ctx, slug, "t1", "CommanderSetEnduring_T1_Feature",
+        "指挥官套装共鸣·持久法术", "Commander Set Resonance: Enduring Spells",
+        "仅主角生效：激活任意 2 件及以上本 Mod 套装时，获得「持久法术」（持续 1 小时及以上的法术延长至 24 小时）。",
+        "Main character only: activating any 2-piece set grants Enduring Spells.",
+        ICONS["sacred_1"],
+        [
+            dsl.add_feature_if_has_fact(ENDURING_SPELLS_GUID, ENDURING_SPELLS_GUID, not_flag=True),
+        ],
+    )
+    t2 = _set_feature_bp(
+        ctx, slug, "t2", "CommanderSetEnduring_T2_Feature",
+        "指挥官套装共鸣·高等持久法术", "Commander Set Resonance: Greater Enduring Spells",
+        "仅主角生效：激活任意 3 件及以上本 Mod 套装时，获得「高等持久法术」（持续 5 分钟及以上的法术延长至 24 小时）。",
+        "Main character only: activating any 3+ piece set grants Greater Enduring Spells.",
+        ICONS["sacred_3"],
+        [
+            dsl.add_feature_if_has_fact(ENDURING_SPELLS_GUID, ENDURING_SPELLS_GUID, not_flag=True),
+            dsl.add_feature_if_has_fact(ENDURING_SPELLS_GREATER_GUID, ENDURING_SPELLS_GREATER_GUID, not_flag=True),
+        ],
+    )
+    return {"t1": t1, "t2": t2}

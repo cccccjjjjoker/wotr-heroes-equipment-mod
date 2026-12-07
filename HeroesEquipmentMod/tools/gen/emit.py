@@ -1050,7 +1050,7 @@ def build_ability(it, stage, native_name, uses, fixed_cl, dc, res_guid, special=
     add_loc(it["slug"], loc_field + ".name", disp_cn, native_name)
     if mode == "prepared":
         add_loc(it["slug"], loc_field + ".desc",
-                "持用者以自身法书的施法者等级与%s施放「%s」，每次消耗 1 点本装备充能。"
+                "以自身法书的施法者等级与%s施放「%s」。"
                 % (txt.DC, txt.name_cn(native_name)),
                 "Cast %s using your own prepared spellbook caster level and DC." % native_name)
     else:
@@ -1164,9 +1164,9 @@ def build_disjunction_manifest(it, stage, tier, res_guid):
                        "法师裂解术",
                        "Mage's Disjunction")
     body = vanilla_text.VANILLA_SPELLS.get("MagesDisjunction", {}).get("desc_zh", "").strip()
-    footer = ("装备主动（固定施法者等级 35，手选 40 英尺落点，取消选点不扣次，范围内法术效果直接解除、敌方召唤物消灭，"
-              "魔法物品逐件意志检定 DC 38 失败压制 35 分钟）：同阶共享 %d 次充能池，每次消耗 1 点本装备充能。"
-              "（引用 TabletopTweaks-Base，该 Mod 缺席时不可用。）" % (tier.get("pool") or 0))
+    footer = ("装备主动（固定施法者等级 35，手选 40 英尺落点，范围内法术效果直接解除、敌方召唤物消灭，"
+              "魔法物品逐件意志检定 DC 38 失败压制 35 分钟）：每天 %d 次（共用充能；引用 TabletopTweaks-Base，缺席时不可用）。"
+              % (tier.get("pool") or 0))
     desc_zh = (body + "\n\n" + footer) if body else (
         "固定施法者等级 35。手选 40 英尺落点，取消选点不扣次；范围内源自法术的效果直接解除，"
         "敌方召唤物消灭；范围内魔法物品逐件意志检定（DC 38），失败则附魔被压制 35 分钟。"
@@ -1267,7 +1267,7 @@ def build_dispel_ability(it, stage, tag, bonus, res_guid, shown=None, shared=Tru
     vkey = "DispelMagicGreater" if "Greater" in native_name else "DispelMagic"
     vbody = vanilla_text.VANILLA_SPELLS.get(vkey, {}).get("desc_zh", "").strip()
     extra = "手选 40 英尺半径落点，仅作用于敌人，取消选点不消耗次数；意志 DC 38。" if radius else ""
-    pool_txt = "同阶共享充能池，每次消耗 1 点本装备充能。" if shared else ("每次休息可用 %d 次，每次消耗 1 点本装备充能。" % uses)
+    pool_txt = "共用本阶充能。" if shared else ("每天 %d 次。" % uses)
     footer = ("装备主动（固定施法者等级 35，解除检定 +%d，最多解除 %d 项法术）：%s%s"
               % (shown, count, extra, pool_txt))
     add_loc(it["slug"], key + ".desc",
@@ -1545,6 +1545,7 @@ def main():
                             cost=it["cost"], name=it["slug"]))
 
     sets_cfg = specials.build_sets(CTX, MECHANICS)
+    commander_enduring_cfg = specials.build_commander_enduring(CTX)
 
     # Emit 0.1.13m save-compatibility stubs (zero-side-effect shells so old saves load cleanly)
     legacy_stub_guids = []
@@ -1571,6 +1572,7 @@ def main():
             items_count=len(manifest),
             shadowsteel_scheme2=bool(spec.SHADOWSTEEL_USE_FALLBACK_SCHEME2),
             sets=sets_cfg,
+            commander_enduring=commander_enduring_cfg,
             mechanics=MECHANICS,
             dynamic_abilities=DYNAMIC_ABILITIES,
             legacy_stub_guids=legacy_stub_guids,

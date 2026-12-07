@@ -40,6 +40,8 @@ namespace HeroesEquipmentMod
         private const float FallbackInterval = 5.0f;
         private const int ResonantLevel = 13;   // design sheet: character level 13
         private const int ResonantMythic = 6;   // design sheet: same-path mythic rank 6
+        private static readonly BlueprintGuid NativeEnduringSpellsGuid = BlueprintGuid.Parse("2f206e6d292bdfb4d981e99dcf08153f");
+        private static readonly BlueprintGuid NativeEnduringSpellsGreaterGuid = BlueprintGuid.Parse("13f9269b3b48ae94c896f0371ce5e23c");
 
         private sealed class UnitSnapshot
         {
@@ -485,9 +487,40 @@ namespace HeroesEquipmentMod
                     Warn("grant", "AddFact returned null for " + pair.Value.name);
             }
 
+            ReconcileCommanderEnduringSync(unit, desired, applied);
             ReconcileEnchantments(unit);
             SweepOrphanModAbilities(unit, desired, applied);
             EquipmentMechanics.SyncUnit(unit);
+        }
+
+        private void ReconcileCommanderEnduringSync(
+            UnitEntityData unit,
+            Dictionary<BlueprintGuid, BlueprintUnitFact> desired,
+            Dictionary<BlueprintGuid, EntityFact> applied)
+        {
+            var sets = _data?.Sets;
+            if (sets == null || unit == null || !unit.IsMainCharacter)
+                return;
+
+            EnsureNativeFactBacked(unit, desired, applied, sets.CommanderEnduringT1, NativeEnduringSpellsGuid);
+            EnsureNativeFactBacked(unit, desired, applied, sets.CommanderEnduringT2, NativeEnduringSpellsGreaterGuid);
+        }
+
+        private void EnsureNativeFactBacked(
+            UnitEntityData unit,
+            Dictionary<BlueprintGuid, BlueprintUnitFact> desired,
+            Dictionary<BlueprintGuid, EntityFact> applied,
+            BlueprintGuid carrierGuid,
+            BlueprintGuid nativeGuid)
+        {
+            if (carrierGuid == BlueprintGuid.Empty || !desired.TryGetValue(carrierGuid, out var carrierBp))
+                return;
+            var nativeBp = Fact(nativeGuid);
+            if (nativeBp == null || unit.HasFact(nativeBp))
+                return;
+            if (applied.TryGetValue(carrierGuid, out var existing) && existing != null)
+                unit.Descriptor.RemoveFact(existing);
+            applied[carrierGuid] = unit.Descriptor.AddFact(carrierBp);
         }
 
         /// <summary>
@@ -706,7 +739,34 @@ namespace HeroesEquipmentMod
             }
 
             EvaluateSets(body);
+            EvaluateCommanderEnduring(unit);
             return _desiredBuffer;
+        }
+
+        private void EvaluateCommanderEnduring(UnitEntityData unit)
+        {
+            var sets = _data?.Sets;
+            if (sets == null || unit == null || !unit.IsMainCharacter)
+                return;
+
+            bool hasTier2 =
+                (sets.Lich2 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.Lich2))
+                || (sets.UndeadKing2 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.UndeadKing2))
+                || (sets.Cursed2 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.Cursed2));
+
+            bool hasTier3Plus =
+                (sets.Lich4 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.Lich4))
+                || (sets.Lich6 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.Lich6))
+                || (sets.UndeadKing3 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.UndeadKing3))
+                || (sets.UndeadKing4 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.UndeadKing4))
+                || (sets.Cursed3 != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.Cursed3))
+                || (sets.Cursed4Staff != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.Cursed4Staff))
+                || (sets.Cursed4Sword != BlueprintGuid.Empty && _desiredBuffer.ContainsKey(sets.Cursed4Sword));
+
+            if (hasTier2 || hasTier3Plus)
+                Add(_desiredBuffer, sets.CommanderEnduringT1, null);
+            if (hasTier3Plus)
+                Add(_desiredBuffer, sets.CommanderEnduringT2, null);
         }
 
         private void EvaluateSets(UnitBody body)

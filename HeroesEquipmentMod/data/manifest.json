@@ -6378,6 +6378,10 @@
    "f4_sword": "02e65fdd5b9a5fc09975df4207a4eb37"
   }
  },
+ "commander_enduring": {
+  "t1": "20ced403140256659dc131ac22ac4c12",
+  "t2": "32391293c2a85828ae41e01e4040f314"
+ },
  "mechanics": [
   {
    "feature": "4e93a220f7b55647a8c344743aa9ff39",

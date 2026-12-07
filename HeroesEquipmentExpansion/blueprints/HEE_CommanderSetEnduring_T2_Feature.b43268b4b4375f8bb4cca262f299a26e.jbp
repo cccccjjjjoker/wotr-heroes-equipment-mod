@@ -1,0 +1,65 @@
+{
+ "AssetId": "b43268b4b4375f8bb4cca262f299a26e",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_2f206e6d292bdfb4d981e99dcf08153f",
+    "m_Feature": "!bp_2f206e6d292bdfb4d981e99dcf08153f",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$419dd89b-535f-5f77-8121-de3c2806d4eb"
+   },
+   {
+    "$type": "0235a93dc6eb6864a839fcc72bb44c36, AddFeatureIfHasFact",
+    "m_Flags": 0,
+    "m_CheckedFact": "!bp_13f9269b3b48ae94c896f0371ce5e23c",
+    "m_Feature": "!bp_13f9269b3b48ae94c896f0371ce5e23c",
+    "Not": true,
+    "name": "$AddFeatureIfHasFact$1f11c348-f901-55a7-a057-2a575073aa63"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "8eaae77c-e6b8-5992-b38b-8eb0caee49ba",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "578f06f5-5a2c-5be2-8597-85a6e0b1619a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "109e63c1855cf67419097c0cbca68adc",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "HEE_CommanderSetEnduring_T2_Feature"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

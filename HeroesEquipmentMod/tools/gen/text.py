@@ -1199,7 +1199,7 @@ def item_desc(it):
     if not it.get("static"):
         # 成长型王朝武器：本体只保留极简成长说明与 [死灵兵器] 标识，不剧透未激活档位与未触发共鸣
         prefix = "[死灵兵器] " if "NecroWeaponToken" in (it.get("set_tags") or []) else ""
-        return prefix + "随持用者等级成长觉醒（1/5/9/13/17 级进阶）。"
+        return prefix + "亚山王朝武器，随使用者等级觉醒。"
     lines = []
     s = it["static"]
     clauses = tier_clauses(it, s, None, 1)

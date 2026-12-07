@@ -6932,30 +6932,30 @@
    "weapon": "db4e4651df0e56508b3c7670d3abbcbf",
    "slug": "staff-of-crystal-roses",
    "stage": 1,
-   "kind": "rose_resonance",
-   "buff": "a234e18f2ff757d89c1f1304973417d3",
-   "high": false,
-   "thorn_dice": 0
+   "kind": "rose_school_pen",
+   "pen": 1,
+   "empower": false,
+   "cleanse": false
   },
   {
    "feature": "aa41df41ccb4551992ad8095f0c8fdde",
    "weapon": "db4e4651df0e56508b3c7670d3abbcbf",
    "slug": "staff-of-crystal-roses",
    "stage": 2,
-   "kind": "rose_resonance",
-   "buff": "9d392872028057f4ad9a31bb9b0e7cd5",
-   "high": false,
-   "thorn_dice": 0
+   "kind": "rose_school_pen",
+   "pen": 1,
+   "empower": false,
+   "cleanse": false
   },
   {
    "feature": "6878d84bf3da5702a368f6b648cc9d6b",
    "weapon": "db4e4651df0e56508b3c7670d3abbcbf",
    "slug": "staff-of-crystal-roses",
    "stage": 3,
-   "kind": "rose_resonance",
-   "buff": "799f125bb96158d988303c484b9be898",
-   "high": true,
-   "thorn_dice": 4
+   "kind": "rose_school_pen",
+   "pen": 6,
+   "empower": true,
+   "cleanse": true
   },
   {
    "feature": "6878d84bf3da5702a368f6b648cc9d6b",
@@ -6975,10 +6975,10 @@
    "weapon": "db4e4651df0e56508b3c7670d3abbcbf",
    "slug": "staff-of-crystal-roses",
    "stage": 4,
-   "kind": "rose_resonance",
-   "buff": "1533a7f35a7d50be9dfe25f4e2c3bfb0",
-   "high": true,
-   "thorn_dice": 4
+   "kind": "rose_school_pen",
+   "pen": 6,
+   "empower": true,
+   "cleanse": true
   },
   {
    "feature": "11c5002936b95efbae391f56d4a6ed5e",
@@ -6998,10 +6998,10 @@
    "weapon": "db4e4651df0e56508b3c7670d3abbcbf",
    "slug": "staff-of-crystal-roses",
    "stage": 5,
-   "kind": "rose_resonance",
-   "buff": "e908f97a435a534bb596d837999c5824",
-   "high": true,
-   "thorn_dice": 4
+   "kind": "rose_school_pen",
+   "pen": 6,
+   "empower": true,
+   "cleanse": true
   },
   {
    "feature": "690555b80c8b5d1d939d47199368ba06",

@@ -33,6 +33,30 @@
     "name": "$AddStatBonus$acaa6e87-d19c-5549-b4a0-daa4a89e704c"
    },
    {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Transmutation",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$74c7ffc0-b3dd-5fc0-8ca7-9447d1cc8245"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Abjuration",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$52e4368f-3f8c-5053-8bf3-72004d297c2b"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Illusion",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$60302620-418b-5952-96c4-a1c92f7ed42f"
+   },
+   {
     "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
     "BypassedByMaterial": false,
     "Material": "Adamantite",
@@ -53,7 +77,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistancePhysical$a904466c-5b55-5d34-8bff-510abb00b778"
+    "name": "$AddDamageResistancePhysical$87bcfe86-3c6c-5a55-aa66-26c9699650a2"
    },
    {
     "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
@@ -68,7 +92,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddFortification$c23d5b99-bc68-530b-ad28-8f31c7dcf258"
+    "name": "$AddFortification$f15fd314-a958-5a63-81d5-22fe702e044a"
    },
    {
     "$type": "c710f226e81f95242bff17f7ac9783fe, AddConcealment",
@@ -82,7 +106,7 @@
     "OnlyForAttacks": false,
     "RangeType": "Melee",
     "m_Flags": 0,
-    "name": "$AddConcealment$c242890f-9b1b-503e-9cea-850ac6fbdf3e"
+    "name": "$AddConcealment$736897c6-a884-57bf-906f-341199a6ed88"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -95,7 +119,7 @@
     "m_Facts": [
      "!bp_dd3ad347240624d46a11a092b4dd4674"
     ],
-    "name": "$AddFacts$75cdf91a-660d-5d4c-bd16-06e4298a7d33"
+    "name": "$AddFacts$50d77531-6c75-5cea-876c-2d1d855441c9"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -108,7 +132,7 @@
     "m_Facts": [
      "!bp_3749c8ac1a99a5f488f5782f74807eec"
     ],
-    "name": "$AddFacts$914e0dee-a421-5cd6-913f-cebc6434af09"
+    "name": "$AddFacts$32f8b65e-9ba0-59b8-8877-dc293931e19c"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -121,7 +145,7 @@
     "m_Facts": [
      "!bp_312e2e8f3ac35f8295a8049249ec2f03"
     ],
-    "name": "$AddFacts$ecb4a042-1523-5cc5-9036-7e4439822695"
+    "name": "$AddFacts$ca65c3c2-450e-5800-8404-168f586d5a28"
    },
    {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
@@ -130,7 +154,7 @@
     "RestoreOnLevelUp": false,
     "UseThisAsResource": false,
     "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
-    "name": "$AddAbilityResources$8f4f8cf1-65a7-55eb-83dd-66381423cf2a"
+    "name": "$AddAbilityResources$751d7882-d27b-5db2-9a7b-1419433206b9"
    }
   ],
   "Comment": "",

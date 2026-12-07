@@ -16,7 +16,11 @@
 - **道途共鸣按条件动态显示（原生展示附魔机制）**：
   - 为 20 把带共鸣武器生成 78 个纯展示型 `BlueprintWeaponEnchantment`（`Components = []`、`Cost = 0`，标题 `共鸣`，正文直述当前档位生效效果）；
   - `Driver.cs` 仅在持用者同时满足 `13 级 + 神话 6 阶 + 对应道途` 时挂载匹配档位的共鸣附魔，切换武器组、换人或脱手放回背包时立即剥离不残留。
-- **终验门禁全绿**：`dotnet build -c Release --no-restore` **0 警告 0 错误**（`HeroesEquipmentMod.dll` `175,104 B`）、`validate.py` 与 `validate_fields.py`（3,859 组件 0 问题）全项 PASS（1,271 蓝图 / 1,924 本地化 / 47 图标 / 与二期 `0.2.1` 0 冲突 / 0 禁词）、`verify_package.py` 全项 PASS（`HeroesEquipmentMod-0.1.14j.zip` `18,752,210 B`，1,328 条目，SHA-256 `5854EEE9E6400D330065AC185E64A4BB5CCF97E8E79E73352794F09E8B91B0AA`）。
+- **《水晶玫瑰法杖》辅助定位重构（废除两段式蓄能 Buff 与 4d6 力场反震）**：
+  - 废除原先需要“先放一发蓄能、下一发不同学派才消耗”的 `rose_stack` Buff 与 15 尺 4d6 反震；
+  - 改为直接作用于防护、变化、幻术学派的顺滑常驻/直效曲线：I–III 阶原生三学派 DC +1（IV–V 阶 +2、CL +3），I–II 阶三学派法穿 +1，III–V 阶三学派法穿 +6；
+  - III–V 阶同步提供防护、变化、幻术与治疗法术自动强效（原生 `Metamagic.Empower`），并在施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚状态（每目标每轮至多 1 次）。
+- **终验门禁全绿**：`dotnet build -c Release --no-restore` **0 警告 0 错误**（`HeroesEquipmentMod.dll` `176,128 B`）、`validate.py` 与 `validate_fields.py`（3,868 组件 0 问题）全项 PASS（1,266 蓝图 / 1,914 本地化 / 47 图标 / 与二期 `0.2.1` 0 冲突 / 0 禁词）、`verify_package.py` 全项 PASS（`HeroesEquipmentMod-0.1.14j.zip` `18,748,952 B`，1,323 条目，SHA-256 `AADFF68F5F7B85A1973A9AE5B3EF86207D1B81C8DC3858406121A5DEF7388F1B`）。
 
 ---
 

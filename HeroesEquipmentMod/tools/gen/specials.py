@@ -974,16 +974,10 @@ def _build_aux_buffs_and_mechanics(ctx, it, stage, tier, weapon_guid, tags, mech
         elif tag == "dirge_guard_t3":
             reg("dirge_guard_t3", max_per_combat=3, shield=15, radius=30)
 
-        # #19 水晶玫瑰法杖
+        # #19 水晶玫瑰法杖（直效学派法穿 / III 阶起自动强效 + 治疗/增益驱散减益）
         elif tag in ("rose_res_t1", "rose_res_t3"):
             high = (tag == "rose_res_t3")
-            b = make_clean_buff(
-                ctx, it, "rose_stack%d" % stage, "玫瑰共鸣", "Crystal Rose Resonance",
-                "下一次攻击或控制法术获得 %s。" % ("+6 法穿或免费强效" if high else "+1 法穿与 +1 DC"),
-                "Empowers your next spell cast.",
-                ICONS["rose_res"], stacking="Stack", ranks=3,
-            )
-            reg("rose_resonance", buff=b, high=high, thorn_dice=4 if high else 0)
+            reg("rose_school_pen", pen=6 if high else 1, empower=high, cleanse=high)
         elif tag == "rose_death_ward_t5":
             b_cd = make_clean_buff(ctx, it, "rose_cd%d" % stage, "玫瑰绝壁冷却", "Rose Ward Cooldown",
                                    "本场战斗玫瑰绝壁保命已触发。", "Triggered this combat.", ICONS["rose_res"], flags="HiddenInUi")

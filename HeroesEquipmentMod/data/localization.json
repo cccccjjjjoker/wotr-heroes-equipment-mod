@@ -1807,18 +1807,6 @@
    "zhCN": "为阻止父亲携白崖城叛离帝国，利安德率大军兵临城下。黎明决战前夕，妹妹艾丽丝独自走上桥头，鲜血染红了他的靴前石板；特尔瑟林就此不战而降。此后每年白衣少女之月的第八日，一丛水晶玫瑰都会在她血落之处悄然绽放，仅盛开一日。"
   },
   {
-   "Key": "b8261d10-81eb-5239-9bae-3106160a9c06",
-   "SimpleName": "staff-of-crystal-roses.rose_stack1.name",
-   "enGB": "Crystal Rose Resonance",
-   "zhCN": "玫瑰共鸣"
-  },
-  {
-   "Key": "603f3ab3-eb45-57c0-9db7-72cf54a27b2d",
-   "SimpleName": "staff-of-crystal-roses.rose_stack1.desc",
-   "enGB": "Empowers your next spell cast.",
-   "zhCN": "下一次攻击或控制法术获得 +1 法穿与 +1 DC。"
-  },
-  {
    "Key": "6f5a449a-88f6-542e-ad58-b5ae7d17f01d",
    "SimpleName": "staff-of-crystal-roses.tier1.name",
    "enGB": "Staff of Crystal Roses (I)",
@@ -1828,7 +1816,7 @@
    "Key": "e9ba62e1-596f-5f98-832d-a802a6294a54",
    "SimpleName": "staff-of-crystal-roses.tier1.desc",
    "enGB": "I (level 1); enhancement +5",
-   "zhCN": "武器增强 +5；施放防护/变化/治疗/幻术充盈「玫瑰共鸣」（下发法术法穿 +1、DC +1）；常驻「朦胧术」效果。"
+   "zhCN": "武器增强 +5；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；防护、变化与幻术法术穿透 +1；常驻「朦胧术」效果。"
   },
   {
    "Key": "d6a60c88-1035-57db-b809-05c86c25823c",
@@ -1840,19 +1828,7 @@
    "Key": "ab54298c-2617-5d19-8890-e0a9f02a1369",
    "SimpleName": "staff-of-crystal-roses.enchantT1.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；施放防护/变化/治疗/幻术充盈「玫瑰共鸣」（下发法术法穿 +1、DC +1）；常驻「朦胧术」效果。"
-  },
-  {
-   "Key": "44d6b891-33df-5566-abaf-1e954c65d5b5",
-   "SimpleName": "staff-of-crystal-roses.rose_stack2.name",
-   "enGB": "Crystal Rose Resonance",
-   "zhCN": "玫瑰共鸣"
-  },
-  {
-   "Key": "96fa06a8-eef5-5ed9-a26d-1d10a2bfc914",
-   "SimpleName": "staff-of-crystal-roses.rose_stack2.desc",
-   "enGB": "Empowers your next spell cast.",
-   "zhCN": "下一次攻击或控制法术获得 +1 法穿与 +1 DC。"
+   "zhCN": "武器增强 +5；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；防护、变化与幻术法术穿透 +1；常驻「朦胧术」效果。"
   },
   {
    "Key": "28059a2f-9057-5fdf-ac5d-add28d82ca47",
@@ -1864,7 +1840,7 @@
    "Key": "6fb0055e-7488-5c63-b750-54fd174d2978",
    "SimpleName": "staff-of-crystal-roses.tier2.desc",
    "enGB": "II (level 5); enhancement +5",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +2 洞察；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；施放防护/变化/治疗/幻术充盈「玫瑰共鸣」（下发法术法穿 +1、DC +1）；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +2 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；防护、变化与幻术法术穿透 +1；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
   },
   {
    "Key": "d1842f9d-9ff8-5857-aeec-49b3259f105c",
@@ -1876,19 +1852,7 @@
    "Key": "35af2944-859f-530e-b78e-e5b71d360185",
    "SimpleName": "staff-of-crystal-roses.enchantT2.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +2 洞察；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；施放防护/变化/治疗/幻术充盈「玫瑰共鸣」（下发法术法穿 +1、DC +1）；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
-  },
-  {
-   "Key": "d3b2a275-665e-5ebc-9ff2-c136e8994a0d",
-   "SimpleName": "staff-of-crystal-roses.rose_stack3.name",
-   "enGB": "Crystal Rose Resonance",
-   "zhCN": "玫瑰共鸣"
-  },
-  {
-   "Key": "b872f5cf-2fab-5853-a52e-19499465299d",
-   "SimpleName": "staff-of-crystal-roses.rose_stack3.desc",
-   "enGB": "Empowers your next spell cast.",
-   "zhCN": "下一次攻击或控制法术获得 +6 法穿或免费强效。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +2 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；防护、变化与幻术法术穿透 +1；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
   },
   {
    "Key": "07900efc-5fec-5254-8ffa-8bea52ed6abe",
@@ -1900,7 +1864,7 @@
    "Key": "8e108d26-ad20-51dc-af3c-c3da155525de",
    "SimpleName": "staff-of-crystal-roses.tier3.desc",
    "enGB": "III (level 9); enhancement +5",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 洞察；{g|Encyclopedia:Constitution}体质{/g} +2 洞察；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；护命 35%；常驻 20% 隐蔽失手率；施放防护/变化/治疗/幻术充盈高阶「玫瑰共鸣」（下发法术法穿 +6 并免费强效，反震 15 尺敌 4d6 力场伤）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +3、全 DC +3、CL +2、法穿 +20、六维 +4；结束后受惠者 10 分钟力竭与 2 临时负向等级；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 洞察；{g|Encyclopedia:Constitution}体质{/g} +2 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；护命 35%；常驻 20% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +3、全 DC +3、CL +2、法穿 +20、六维 +4；结束后受惠者 10 分钟力竭与 2 临时负向等级；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
   },
   {
    "Key": "86178089-3be8-5d2b-afea-878643c94e05",
@@ -1912,19 +1876,7 @@
    "Key": "79fc916b-9d9a-5dd4-9823-09b235be1b68",
    "SimpleName": "staff-of-crystal-roses.enchantT3.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 洞察；{g|Encyclopedia:Constitution}体质{/g} +2 洞察；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；护命 35%；常驻 20% 隐蔽失手率；施放防护/变化/治疗/幻术充盈高阶「玫瑰共鸣」（下发法术法穿 +6 并免费强效，反震 15 尺敌 4d6 力场伤）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +3、全 DC +3、CL +2、法穿 +20、六维 +4；结束后受惠者 10 分钟力竭与 2 临时负向等级；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
-  },
-  {
-   "Key": "f5a2b394-37fc-52a7-b3b6-f03cd15713cf",
-   "SimpleName": "staff-of-crystal-roses.rose_stack4.name",
-   "enGB": "Crystal Rose Resonance",
-   "zhCN": "玫瑰共鸣"
-  },
-  {
-   "Key": "5d9b9d48-de3a-5d3b-baea-6c6780848297",
-   "SimpleName": "staff-of-crystal-roses.rose_stack4.desc",
-   "enGB": "Empowers your next spell cast.",
-   "zhCN": "下一次攻击或控制法术获得 +6 法穿或免费强效。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 洞察；{g|Encyclopedia:Constitution}体质{/g} +2 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 3/—；护命 35%；常驻 20% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +3、全 DC +3、CL +2、法穿 +20、六维 +4；结束后受惠者 10 分钟力竭与 2 临时负向等级；常驻「朦胧术」效果；常驻「荆棘之躯」效果。"
   },
   {
    "Key": "670f7700-95b4-5375-abb8-d1439de036eb",
@@ -1936,7 +1888,7 @@
    "Key": "cd4d90e7-aa22-5042-80c1-be0de1bb9a97",
    "SimpleName": "staff-of-crystal-roses.tier4.desc",
    "enGB": "IV (level 13); enhancement +5",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +5 洞察；{g|Encyclopedia:Constitution}体质{/g} +4 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 6/—；护命 50%；常驻 50% 隐蔽失手率；施放防护/变化/治疗/幻术充盈高阶「玫瑰共鸣」（下发法术法穿 +6 并免费强效，反震 15 尺敌 4d6 力场伤）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +4、全 DC +4、CL +3、法穿 +25、六维 +4；结束后受惠者 5 分钟疲劳；常驻「移位术」效果；常驻「荆棘之躯」效果。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +5 洞察；{g|Encyclopedia:Constitution}体质{/g} +4 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 6/—；护命 50%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +4、全 DC +4、CL +3、法穿 +25、六维 +4；结束后受惠者 5 分钟疲劳；常驻「移位术」效果；常驻「荆棘之躯」效果。"
   },
   {
    "Key": "81c324af-4700-504d-b019-c3b7de8d1c03",
@@ -1948,19 +1900,7 @@
    "Key": "000586bb-b5e6-59e5-be84-a2d44e98289a",
    "SimpleName": "staff-of-crystal-roses.enchantT4.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +5 洞察；{g|Encyclopedia:Constitution}体质{/g} +4 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 6/—；护命 50%；常驻 50% 隐蔽失手率；施放防护/变化/治疗/幻术充盈高阶「玫瑰共鸣」（下发法术法穿 +6 并免费强效，反震 15 尺敌 4d6 力场伤）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +4、全 DC +4、CL +3、法穿 +25、六维 +4；结束后受惠者 5 分钟疲劳；常驻「移位术」效果；常驻「荆棘之躯」效果。"
-  },
-  {
-   "Key": "a643c93a-3145-597a-b681-83fae726dd72",
-   "SimpleName": "staff-of-crystal-roses.rose_stack5.name",
-   "enGB": "Crystal Rose Resonance",
-   "zhCN": "玫瑰共鸣"
-  },
-  {
-   "Key": "097cf492-611c-59e2-9214-5794e2554993",
-   "SimpleName": "staff-of-crystal-roses.rose_stack5.desc",
-   "enGB": "Empowers your next spell cast.",
-   "zhCN": "下一次攻击或控制法术获得 +6 法穿或免费强效。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +5 洞察；{g|Encyclopedia:Constitution}体质{/g} +4 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 6/—；护命 50%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +4、全 DC +4、CL +3、法穿 +25、六维 +4；结束后受惠者 5 分钟疲劳；常驻「移位术」效果；常驻「荆棘之躯」效果。"
   },
   {
    "Key": "a182e3f6-0f7c-50a3-892d-c2df656ae24c",
@@ -1984,7 +1924,7 @@
    "Key": "9fde5058-f99c-5ca3-a8eb-d88466126984",
    "SimpleName": "staff-of-crystal-roses.tier5.desc",
    "enGB": "V (level 17); enhancement +5",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；施放防护/变化/治疗/幻术充盈高阶「玫瑰共鸣」（下发法术法穿 +6 并免费强效，反震 15 尺敌 4d6 力场伤）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +5、全 DC +5、CL +4、法穿 +30、六维 +6（无反噬）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，对 15 尺敌爆发 10d6 力场伤。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +5、全 DC +5、CL +4、法穿 +30、六维 +6（无反噬）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，对 15 尺敌爆发 10d6 力场伤。"
   },
   {
    "Key": "9502ba2a-249a-5cc9-87f6-9ba4bcfd5c75",
@@ -1996,7 +1936,7 @@
    "Key": "b63668c8-4f68-52cd-bade-5e5e8efd44f6",
    "SimpleName": "staff-of-crystal-roses.enchantT5.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；施放防护/变化/治疗/幻术充盈高阶「玫瑰共鸣」（下发法术法穿 +6 并免费强效，反震 15 尺敌 4d6 力场伤）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +5、全 DC +5、CL +4、法穿 +30、六维 +6（无反噬）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，对 15 尺敌爆发 10d6 力场伤。"
+   "zhCN": "武器增强 +5；{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；「亚山秘能过载」（1 次/休，全王朝法杖共用，迅捷，30 尺友军 5 分钟）：攻击 +5、全 DC +5、CL +4、法穿 +30、六维 +6（无反噬）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，对 15 尺敌爆发 10d6 力场伤。"
   },
   {
    "Key": "9bf4caa9-1a5e-517d-9e58-efcde222d2e7",

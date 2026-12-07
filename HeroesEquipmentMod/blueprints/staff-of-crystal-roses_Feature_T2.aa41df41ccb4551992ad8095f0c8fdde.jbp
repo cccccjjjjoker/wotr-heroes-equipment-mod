@@ -33,6 +33,30 @@
     "name": "$AddStatBonus$b98d06cd-c58d-53e7-9b38-c21584081e8f"
    },
    {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Transmutation",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$ce7f440c-f5be-57c8-ad65-75d8c14f474a"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Abjuration",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$6bdcb5d0-35e4-50af-a01c-ebde2af4aeaa"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Illusion",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$382d1525-2a14-5fc7-8d28-ad1bd38d0055"
+   },
+   {
     "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
     "BypassedByMaterial": false,
     "Material": "Adamantite",
@@ -53,7 +77,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistancePhysical$1a6ac054-0755-54b0-92d4-4b16d40c458c"
+    "name": "$AddDamageResistancePhysical$4477f104-91b1-5d97-9737-d7abfc8cf8c4"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -66,7 +90,7 @@
     "m_Facts": [
      "!bp_dd3ad347240624d46a11a092b4dd4674"
     ],
-    "name": "$AddFacts$52368e6e-b337-5463-9301-66c94447f789"
+    "name": "$AddFacts$024b4dd4-ba70-51f0-b56b-90cf7f6c7b78"
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
@@ -79,7 +103,7 @@
     "m_Facts": [
      "!bp_3749c8ac1a99a5f488f5782f74807eec"
     ],
-    "name": "$AddFacts$cd505957-428f-5773-946e-10ad1b12c1c8"
+    "name": "$AddFacts$8eb91010-1850-52db-812e-fdce4bbf91f2"
    }
   ],
   "Comment": "",

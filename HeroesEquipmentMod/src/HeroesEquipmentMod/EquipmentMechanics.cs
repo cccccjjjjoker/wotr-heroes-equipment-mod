@@ -226,7 +226,8 @@ namespace HeroesEquipmentMod
         private static readonly Dictionary<RuleDealDamage, (string kind, MechanicDef mech, UnitEntityData saviour)> PendingLethalAction =
             new Dictionary<RuleDealDamage, (string, MechanicDef, UnitEntityData)>();
         private static readonly HashSet<Buff> ExtendedBuffsGuard = new HashSet<Buff>();
-        private static readonly Dictionary<UnitEntityData, MechanicDef> ConsumedRoseThisCast = new Dictionary<UnitEntityData, MechanicDef>();
+        private static readonly Dictionary<UnitEntityData, double> RoseCleanseLastTime = new Dictionary<UnitEntityData, double>();
+        private static readonly List<Buff> RoseCleanseBuffer = new List<Buff>();
         private static readonly Dictionary<UnitEntityData, int> SummonMaxRemaining = new Dictionary<UnitEntityData, int>();
         private static readonly Dictionary<MechanicsContext, bool> SummonMaximizeContexts = new Dictionary<MechanicsContext, bool>();
         private static readonly Dictionary<UnitEntityData, int> UnitPreHealDamage = new Dictionary<UnitEntityData, int>();
@@ -373,7 +374,7 @@ namespace HeroesEquipmentMod
             PendingLethalSaveRules.Clear();
             PendingLethalAction.Clear();
             ExtendedBuffsGuard.Clear();
-            ConsumedRoseThisCast.Clear();
+            RoseCleanseLastTime.Clear();
             SummonMaxRemaining.Clear();
             SummonMaximizeContexts.Clear();
             UnitPreHealDamage.Clear();
@@ -1016,7 +1017,7 @@ namespace HeroesEquipmentMod
             PendingLethalSaveRules.Clear();
             PendingLethalAction.Clear();
             PendingHalfColdImmunity.Clear();
-            ConsumedRoseThisCast.Clear();
+            RoseCleanseLastTime.Clear();
             SummonMaxRemaining.Clear();
             SummonMaximizeContexts.Clear();
             UnitPreHealDamage.Clear();
@@ -1355,21 +1356,16 @@ namespace HeroesEquipmentMod
                 }
             }
 
-            // #29 Rose Resonance: non-high (+1 DC); consume buff for next offensive spell
+            // #29 Crystal Rose Staff (T3-T5): direct auto-Empower on Abjuration/Transmutation/Illusion/Healing spells
             var caster = evt.Initiator;
-            if (evt.Spell != null && evt.Spell.Type == AbilityType.Spell)
+            if (evt.Spell != null && evt.Spell.Type == AbilityType.Spell
+                && (evt.Spell.AvailableMetamagic & Metamagic.Empower) != 0
+                && !evt.HasMetamagic(Metamagic.Empower)
+                && IsRoseEmpowerSpell(evt.Spell))
             {
-                var rose = GetBestActiveMech(caster, "rose_resonance");
-                if (rose != null && !IsRoseTriggerSpell(evt.Spell))
-                {
-                    var roseBuff = GetBuffBp(rose.BuffGuid);
-                    if (roseBuff != null && caster.Buffs.GetBuff(roseBuff) != null)
-                    {
-                        if (!rose.Bool("high"))
-                            evt.AddBonusDC(1);
-                        ConsumedRoseThisCast[caster] = rose;
-                    }
-                }
+                var rose = GetBestActiveMech(caster, "rose_school_pen");
+                if (rose != null && rose.Bool("empower"))
+                    evt.AddMetamagic(Metamagic.Empower);
             }
 
             // #27 Dragonbone T5: first 3 summoning casts per combat maximize count and duration
@@ -1418,14 +1414,103 @@ namespace HeroesEquipmentMod
                 || n.IndexOf("AnimateDead", StringComparison.OrdinalIgnoreCase) >= 0;
         }
 
-        private static bool IsRoseTriggerSpell(BlueprintAbility abil)
+        private static bool IsRoseSchoolSpell(BlueprintAbility abil)
         {
             if (abil == null) return false;
             var school = abil.School;
-            if (school == SpellSchool.Abjuration || school == SpellSchool.Transmutation || school == SpellSchool.Illusion)
-                return true;
-            return SupportWhitelistSpellGuids.Contains(abil.AssetGuid)
-                || (abil.Parent != null && SupportWhitelistSpellGuids.Contains(abil.Parent.AssetGuid));
+            return school == SpellSchool.Abjuration
+                || school == SpellSchool.Transmutation
+                || school == SpellSchool.Illusion;
+        }
+
+        private static bool IsRoseEmpowerSpell(BlueprintAbility abil)
+        {
+            if (abil == null) return false;
+            if (IsRoseSchoolSpell(abil)) return true;
+            return (abil.SpellDescriptor & (SpellDescriptor.Cure | SpellDescriptor.RestoreHP)) != 0;
+        }
+
+        private static bool IsRoseCleanseCondition(UnitCondition cond)
+        {
+            return cond == UnitCondition.Frightened
+                || cond == UnitCondition.Shaken
+                || cond == UnitCondition.Cowering
+                || cond == UnitCondition.Fatigued
+                || cond == UnitCondition.Exhausted
+                || cond == UnitCondition.Sickened
+                || cond == UnitCondition.Nauseated
+                || cond == UnitCondition.Dazed;
+        }
+
+        private static void TryCleanseRoseConditions(UnitEntityData target)
+        {
+            if (target == null || target.Descriptor == null || target.Descriptor.State.IsDead || !target.IsPlayerFaction)
+                return;
+            var now = Game.Instance?.TimeController?.GameTime.TotalSeconds ?? 0.0;
+            if (RoseCleanseLastTime.TryGetValue(target, out var last) && now - last < 6.0 && now >= last)
+                return;
+
+            const SpellDescriptor CleanseDescriptors =
+                SpellDescriptor.Fear | SpellDescriptor.Frightened | SpellDescriptor.Shaken
+                | SpellDescriptor.Fatigue | SpellDescriptor.Exhausted
+                | SpellDescriptor.Sickened | SpellDescriptor.Nauseated
+                | SpellDescriptor.Daze;
+
+            RoseCleanseBuffer.Clear();
+            var buffs = target.Buffs?.RawFacts;
+            if (buffs != null)
+            {
+                for (int i = 0; i < buffs.Count; i++)
+                {
+                    var b = buffs[i];
+                    if (b == null || !b.Active || b.Blueprint == null)
+                        continue;
+                    bool match = ((b.Context?.SpellDescriptor ?? SpellDescriptor.None) & CleanseDescriptors) != 0
+                        || (b.Blueprint.SpellDescriptor & CleanseDescriptors) != 0;
+                    if (!match)
+                    {
+                        var comps = b.Blueprint.ComponentsArray;
+                        if (comps != null)
+                        {
+                            for (int j = 0; j < comps.Length; j++)
+                            {
+                                if (comps[j] is AddCondition ac && IsRoseCleanseCondition(ac.Condition))
+                                {
+                                    match = true;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                    if (match)
+                        RoseCleanseBuffer.Add(b);
+                }
+            }
+
+            bool removedAny = RoseCleanseBuffer.Count > 0;
+            for (int i = 0; i < RoseCleanseBuffer.Count; i++)
+                RoseCleanseBuffer[i].Remove();
+            RoseCleanseBuffer.Clear();
+
+            var st = target.Descriptor.State;
+            if (st.HasCondition(UnitCondition.Frightened) || st.HasCondition(UnitCondition.Shaken)
+                || st.HasCondition(UnitCondition.Cowering) || st.HasCondition(UnitCondition.Fatigued)
+                || st.HasCondition(UnitCondition.Exhausted) || st.HasCondition(UnitCondition.Sickened)
+                || st.HasCondition(UnitCondition.Nauseated) || st.HasCondition(UnitCondition.Dazed))
+            {
+                st.RemoveConditionAll(UnitCondition.Frightened);
+                st.RemoveConditionAll(UnitCondition.Shaken);
+                st.RemoveConditionAll(UnitCondition.Cowering);
+                st.RemoveConditionAll(UnitCondition.Fatigued);
+                st.RemoveConditionAll(UnitCondition.Exhausted);
+                st.RemoveConditionAll(UnitCondition.Sickened);
+                st.RemoveConditionAll(UnitCondition.Nauseated);
+                st.RemoveConditionAll(UnitCondition.Dazed);
+                removedAny = true;
+            }
+
+            if (removedAny)
+                RoseCleanseLastTime[target] = now;
         }
 
         public void OnEventAboutToTrigger(RuleApplyMetamagic evt)
@@ -1459,20 +1544,11 @@ namespace HeroesEquipmentMod
                 return;
 
             var caster = evt.Initiator;
-            if (ConsumedRoseThisCast.TryGetValue(caster, out var rose) && rose != null)
+            if (evt.Ability != null && evt.Ability.Type == AbilityType.Spell && IsRoseSchoolSpell(evt.Ability))
             {
-                int pen = rose.Bool("high") ? 6 : 1;
-                evt.AddSpellPenetration(pen, ModifierDescriptor.UntypedStackable);
-            }
-            else if (evt.Ability != null && evt.Ability.Type == AbilityType.Spell)
-            {
-                var activeRose = GetBestActiveMech(caster, "rose_resonance");
-                if (activeRose != null && !IsRoseTriggerSpell(evt.Ability))
-                {
-                    var roseBuff = GetBuffBp(activeRose.BuffGuid);
-                    if (roseBuff != null && caster.Buffs.GetBuff(roseBuff) != null)
-                        evt.AddSpellPenetration(activeRose.Bool("high") ? 6 : 1, ModifierDescriptor.UntypedStackable);
-                }
+                var activeRose = GetBestActiveMech(caster, "rose_school_pen");
+                if (activeRose != null)
+                    evt.AddSpellPenetration(activeRose.Int("pen", 1), ModifierDescriptor.UntypedStackable);
             }
 
             // Cursed Armor 4pc Sword debuff: effective -4 Spell Resistance on target (+4 spell pen against it)
@@ -1680,31 +1756,22 @@ namespace HeroesEquipmentMod
             if (_inAutoSpell)
                 return;
 
-            // #29 Rose Resonance: trigger buff OR consume + rebound 4d6 force
-            var rose = GetBestActiveMech(caster, "rose_resonance");
-            if (rose != null && bp.Type == AbilityType.Spell)
+            // #29 Crystal Rose Staff (T3-T5): casting beneficial buff spells cleanses fear/fatigue/exhaustion/sickened/daze
+            var rose = GetBestActiveMech(caster, "rose_school_pen");
+            if (rose != null && rose.Bool("cleanse") && bp.Type == AbilityType.Spell && IsHelpfulBuffSpell(bp))
             {
-                if (IsRoseTriggerSpell(bp))
+                var singleTarget = evt.SpellTarget?.Unit;
+                if (singleTarget != null && singleTarget.IsPlayerFaction)
                 {
-                    ApplyTimedBuff(caster, caster, rose.BuffGuid, 3);
+                    TryCleanseRoseConditions(singleTarget);
                 }
                 else
                 {
-                    bool consumed = false;
-                    if (ConsumedRoseThisCast.TryGetValue(caster, out _))
+                    float rMeters = 30.Feet().Meters;
+                    foreach (var u in GameHelper.GetTargetsAround(caster.Position, rMeters, false, false))
                     {
-                        ConsumedRoseThisCast.Remove(caster);
-                        consumed = true;
-                    }
-                    var roseBuff = GetBuffBp(rose.BuffGuid);
-                    if (roseBuff != null && caster.Buffs.GetBuff(roseBuff) != null)
-                    {
-                        GameHelper.RemoveBuff(caster, roseBuff);
-                        consumed = true;
-                    }
-                    if (consumed && rose.Int("thorn_dice") > 0)
-                    {
-                        DealForceAoe(caster, caster.Position, 15, rose.Int("thorn_dice"));
+                        if (u != null && u.IsPlayerFaction && !u.Descriptor.State.IsDead)
+                            TryCleanseRoseConditions(u);
                     }
                 }
             }
@@ -2852,13 +2919,6 @@ namespace HeroesEquipmentMod
                 var rr = GetBestActiveMech(atk, "reroll_damage_take_best");
                 if (rr != null && (wpn == null || WeaponMatches(wpn, rr)))
                     evt.RerollAndTakeBest = true;
-
-                // #29 Rose Resonance: High resonance empowers next offensive spell's damage
-                if (ConsumedRoseThisCast.TryGetValue(atk, out var rose) && rose.Bool("high") && evt.ParentRule?.SourceAbility != null)
-                {
-                    foreach (var d in evt.DamageBundle)
-                        d.EmpowerBonus.Set(1.5f, GetUnitFact(atk, rose.FeatureGuid));
-                }
             }
 
             // Element penetration / Flame Mark / Urgash Scorch / Summon DR
@@ -3668,12 +3728,12 @@ namespace HeroesEquipmentMod
             var target = evt.Target;
             var abil = evt.Reason?.Ability?.Blueprint ?? evt.Reason?.Context?.SourceAbility;
 
-            // #29 Rose Resonance: healing spell also charges rose resonance
-            if (caster != null && abil != null && abil.Type == AbilityType.Spell)
+            // #29 Crystal Rose Staff (T3-T5): healing spell cleanses fear/fatigue/exhaustion/sickened/daze on target
+            if (caster != null && abil != null && abil.Type == AbilityType.Spell && target.IsPlayerFaction)
             {
-                var rose = GetBestActiveMech(caster, "rose_resonance");
-                if (rose != null && !IsRoseTriggerSpell(abil))
-                    ApplyTimedBuff(caster, caster, rose.BuffGuid, 3);
+                var rose = GetBestActiveMech(caster, "rose_school_pen");
+                if (rose != null && rose.Bool("cleanse"))
+                    TryCleanseRoseConditions(target);
             }
 
             // #24 Sandro Staff T3-T5: Vampiric Touch overflow -> 1-min temp HP shield

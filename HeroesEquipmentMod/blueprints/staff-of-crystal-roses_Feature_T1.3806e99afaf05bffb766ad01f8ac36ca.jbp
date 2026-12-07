@@ -6,6 +6,30 @@
   "m_Overrides": [],
   "Components": [
    {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Transmutation",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$170d58ea-d581-5154-9eeb-be52382d6abf"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Abjuration",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$acf6435a-5399-5fa8-818e-f8b6f0c2bcec"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Illusion",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$810582e4-849b-52d0-b897-f53ca5eaa4c0"
+   },
+   {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
     "CasterLevel": 1,
     "DoNotRestoreMissingFacts": false,
@@ -16,7 +40,7 @@
     "m_Facts": [
      "!bp_dd3ad347240624d46a11a092b4dd4674"
     ],
-    "name": "$AddFacts$1a1e6707-c734-5adb-aba4-2ba3a1bafd10"
+    "name": "$AddFacts$64e59fec-c06b-5c63-b447-141bf78070b4"
    }
   ],
   "Comment": "",

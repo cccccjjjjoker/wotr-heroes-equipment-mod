@@ -1,0 +1,126 @@
+{
+ "AssetId": "895faa2bed645dcd98eae84842cdfd9b",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveFortitude",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$4fe55d4b-91c5-5e73-91ba-7c6c92190e0b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveReflex",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0f76f717-6b91-53b3-bff4-98ddcc25ad43"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "SaveWill",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d0a2c2a7-5231-58f1-b582-116621d45250"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "AC",
+    "Value": 5,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d2de280e-2dd8-5b6e-b9e4-ce2f5c3ffed2"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "BonusCasterLevel",
+    "Value": 1,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e14d5a01-28ce-59c3-8e85-44fe5a922d8c"
+   },
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "Descriptor": "UntypedStackable",
+    "SpellsOnly": false,
+    "Value": {
+     "Property": "None",
+     "Value": 1,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level"
+    },
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$25183323-5974-565b-a69d-152c588909f4"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Necromancy",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$3c9858fc-0d72-5ee2-aea0-ee4295691282"
+   },
+   {
+    "$type": "c0d322d6ab7a6c64fafcbe1bd3db9d7d, IncreaseSpellSchoolDC",
+    "BonusDC": 1,
+    "Descriptor": "UntypedStackable",
+    "School": "Conjuration",
+    "m_Flags": 0,
+    "name": "$IncreaseSpellSchoolDC$7c9c3566-c133-5b6b-98e6-329ca262cc3a"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3f7c546e-b963-5b47-92b1-d63e151bc30b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ed7b7289-300f-5a70-ba01-7d73168fce4f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "11e18dc33de41764e879365344869f8f",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": false,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "Resonance1_2"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

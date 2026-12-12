@@ -1,0 +1,48 @@
+{
+ "AssetId": "ddbb1883b97351e6829ba160535efaba",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "a6c869a4-cafe-5706-be00-e873e660aea6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f4e2e22e-46c8-5839-b404-45ddc994a4d5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "244b5685402b2ee4cb91afcac69b5ca5",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": false,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "Resonance1_6"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

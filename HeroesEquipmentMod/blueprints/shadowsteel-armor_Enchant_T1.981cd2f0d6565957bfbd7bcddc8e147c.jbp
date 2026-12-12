@@ -6,37 +6,31 @@
   "m_Overrides": [],
   "Components": [
    {
-    "$type": "6326cffe61d6bd14981eb6a0736f0aee, ArmorEnhancementBonus",
-    "EnhancementValue": 2,
-    "m_Flags": 0,
-    "name": "$ArmorEnhancementBonus$2b885404-a8a3-5f4b-975e-273f40ff9b1f"
-   },
-   {
     "$type": "306292a5a570d7d4bb9a3858bcd26869, AdvanceArmorStats",
-    "ArcaneSpellFailureShift": -35,
-    "ArmorCheckPenaltyShift": 6,
-    "MaxDexBonusShift": 8,
+    "ArcaneSpellFailureShift": -25,
+    "ArmorCheckPenaltyShift": 2,
+    "MaxDexBonusShift": 13,
     "m_Flags": 0,
-    "name": "$AdvanceArmorStats$405728b3-2da4-5e4b-95fd-a142c1ca4c78"
+    "name": "$AdvanceArmorStats$d898cc91-10bf-5cbb-9339-cf6591643b99"
    },
    {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_ee04a044cc9b54d9bf68823d7d29bd9d",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$eba0aeb8-c079-533d-a8ee-f3562f831682"
+    "name": "$AddUnitFeatureEquipment$512d8dec-89a4-5d63-9c3e-1ec3d787e0d6"
    }
   ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_EnchantName": {
-   "m_Key": "262e4482-4101-5e0f-8ca1-d4da02e790e3",
+   "m_Key": "",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_Description": {
-   "m_Key": "b492db16-c39d-55c1-98b0-10efdc7301cb",
+   "m_Key": "",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",

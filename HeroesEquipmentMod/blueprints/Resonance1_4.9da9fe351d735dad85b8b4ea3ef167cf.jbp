@@ -1,0 +1,55 @@
+{
+ "AssetId": "9da9fe351d735dad85b8b4ea3ef167cf",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
+    "m_Overrides": [],
+    "m_Buff": "!bp_40f77fc9abb15a3abc3d63f35617feac",
+    "name": "$AuraFeatureComponent$d1ff3e83-346d-5a81-b4a2-e1cf9706d3c3"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "1709a006-ccc8-5003-885c-4701dd49b312",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "276cbeb5-91fe-5528-af11-4bd8c97be9a4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "f8028cb96b0a31841a936417e6d3198b",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": false,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "Resonance1_4"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

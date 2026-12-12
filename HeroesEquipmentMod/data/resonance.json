@@ -1,0 +1,1627 @@
+{
+ "sets": [
+  "鬼王",
+  "诅咒铠甲",
+  "魔导师与先知",
+  "圣堂守护与天使联盟",
+  "军阀战神",
+  "暗影刺客与精灵射手",
+  "龙之祝福"
+ ],
+ "items": [
+  {
+   "id": "9963b70ce3a057a7b8d147e3f2c2ca50",
+   "name": "冥界手杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "d96dc5f42ebe5d2b9e76c07ed544fc13",
+   "name": "桑德罗法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "08413993c4bf5dd7952bce7761e1f160",
+   "name": "雷鸣法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "c6e1f260f4a15ee881632c4e32ee788c",
+   "name": "悲歌法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "db4e4651df0e56508b3c7670d3abbcbf",
+   "name": "水晶玫瑰法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "0f218e5482e65ade96fdf8b53aa4ea30",
+   "name": "鄂加斯的意愿",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "498aa40e17195aa2bdf2877df9589ff4",
+   "name": "灵魂掠夺法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "0bcefa933f20511bb4173284cc28aa2a",
+   "name": "龙骨法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "09c667e0838b52b8bbf9244add52d837",
+   "name": "拔都的图腾",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b2cfbc25d7e656db9501372edb350ce8",
+   "name": "潮汐法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "f474705c381b5c149cc6cf193204c171",
+   "name": "无名法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "f94f8254e7b850748d6a0258f3ae41be",
+   "name": "湮灭法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "85639cfb746756c2ae1ea3dc12a37a97",
+   "name": "狮鹫之剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "3a0913fb6e785bc49b58ee204da6a559",
+   "name": "恶狼之剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "97823967b2df5e8caacade5e594f4937",
+   "name": "铁羽宝剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "39f6414c886c57c48c249f3746da0055",
+   "name": "天使联盟",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "65df8a5df9015c2cbaa122e92f899eab",
+   "name": "摄魂者",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8409366de9325d89ab494f7de5ded4c0",
+   "name": "束缚之刃",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8bf121dad7435190ab0142f54fb1b418",
+   "name": "混沌利刃",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "33e0182edbb058a2849af7bb3cd06aef",
+   "name": "阿拉克尼宝剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "9e88be5801ce579798fcf99c15d9a598",
+   "name": "惠索朋之剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "5ec26e0f4fe153dc8814c065defb1ab5",
+   "name": "马拉苏阿切肉刀",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "6fb9c16c5614537eb7c697fd7a46312e",
+   "name": "海盗王之宝剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "5ffcee527b595371adcc42df09b5981b",
+   "name": "麒麟软剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "ed5257c5600150888e57c55fc98c9a02",
+   "name": "完美软剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "de8b4c90bc205ee7b603e23da1ac6bba",
+   "name": "刺客之刃",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "24107428f9d85593b43746ef377a50d2",
+   "name": "平衡利刃",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "3712f5d43a885ccb81e415a1dc21d157",
+   "name": "复仇之刃",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2fab2f3bb089590582f4056fecc8676b",
+   "name": "炎龙火舌",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "0031acc2eb4e5ad29e1f7bb64098a180",
+   "name": "泰坦三叉戟",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1493644d77cb52bd9e31e8d12b5444ea",
+   "name": "矮人弩",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "8db148b598e6590dad7bf695a386956c",
+   "name": "暗影斧头",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "913de4119a935f96b52d816a6d6e916b",
+   "name": "萨-艾格里忒法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "e3599597ee705ca5b2acbbfd69646572",
+   "name": "亚莎八蛇杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "70627866e1d553618b046fa42b49dea9",
+   "name": "净化法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "860038fabb3c5be6baa88e92c2fc94a6",
+   "name": "天界法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8a8c8694ba605b51931099a16db665a8",
+   "name": "桑德罗的斗篷",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "855720d1b83156918e3f560ed940e69e",
+   "name": "尸巫斗篷",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "6d07a81f1aad57b9baddff682dcd28d7",
+   "name": "临终祈祷圣契",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "3f64cfa872265d9a806793ed9bd15c74",
+   "name": "僵尸靴",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "9b7ba629a7f65b4b82198d2c0cd4d3fa",
+   "name": "命令砂漏",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "49c4d02f305955b28de3cfe59a648074",
+   "name": "死灵法师十字褡",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ebef14596fff50999ff9fcc6213dedd4",
+   "name": "无悔之戒",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "9abd495d54575d2da423ec39613f0770",
+   "name": "巫术护符",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ca27cdd3e01552f8b9a56b7f520c88d3",
+   "name": "黑暗之心",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fcef928f79ce5346a78146590dcbf6b0",
+   "name": "鲜血围巾",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "683e61db85a658369cad795c2029727a",
+   "name": "骷髅头戒指",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "1c783155b67a531f845a165b1b19c41d",
+   "name": "白骨肩甲",
+   "core": 1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "d9c2788a8fc4594b80571a63934fb3e4",
+   "name": "蜘蛛头盔",
+   "core": 1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ec15818295fe5149b8826824e39d30b3",
+   "name": "影钢护甲",
+   "core": 1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "2b9ab85e5dbe536b922befde72cffbde",
+   "name": "黑暗斗篷",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "1b88ddc3bec15d7aaba769a0a52e1475",
+   "name": "水晶目镜",
+   "core": 2,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "52f4364ec4815c0a9526f47a76b00034",
+   "name": "先知便鞋",
+   "core": 2,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "name": "大法师护手",
+   "core": 2,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "baa4177aa555582fb856163f550a53ce",
+   "name": "大法师法典",
+   "core": 2,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "0708278278fc5283928971ee9c14fe00",
+   "name": "至高魔导师王冠",
+   "core": 2,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "0d72cd79f1ae564396d24b32210e8479",
+   "name": "萨-伊苏斯法袍",
+   "core": 2,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "f2330b9091d65b3ca3617fb42757016a",
+   "name": "勇气徽章",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "name": "雄狮盾",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "name": "守护者头盔",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "d77190ce4f365807b32b2d7d47a7586f",
+   "name": "艾尔拉思披风",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "name": "天界壁垒",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "5afdc7efdcb75edea1024b5e28082ec4",
+   "name": "守护者胸甲",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b655cc280bc25b4a814cc87589c21281",
+   "name": "太阳十字",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8cc6cc5b493651529230a54c9fda6803",
+   "name": "美洲豹护符",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "0e396b4029775910b7b4ba4a01c1b379",
+   "name": "军团战旗",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "1c9941ee972e5143bd7e7b8d21975c2c",
+   "name": "克拉格·哈克之盔",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "10a0ccfc65e35f0d8c9da24f83872265",
+   "name": "原始狂怒腰链",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "5f02ace2b5c856219a1903322dfe6ee1",
+   "name": "独眼巨人护手",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "6555c82fe3e0564989a805e3d11931ba",
+   "name": "复仇者护腕",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "f78da19c83cb5008a0468e22a98a0591",
+   "name": "毒液瓶",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "35f5c981fd405a7ebdc1e430b61adfef",
+   "name": "刺客手套",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "2c365df3bf985a1395a6402510f651ee",
+   "name": "刺客战靴",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "ded46df357375bae824336e610494300",
+   "name": "刺客面具",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "f03fd2dc44635fec8f2ed533c39394c0",
+   "name": "独角兽角弓",
+   "core": 5,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "3e3f4614bcfb567ab9f1cc986c360c27",
+   "name": "迅捷之戒",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "af8934e6efc25aeb9aca610b46ab451b",
+   "name": "龙眼坠饰",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "f73eaf01105b5e6996d905f12a432a54",
+   "name": "龙鳞甲",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "2107d2e61d13566b9afc1cfe59c441c1",
+   "name": "水龙披风",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "name": "元素龙戒",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "13abbafed6da5b5995ba6c244309f1be",
+   "name": "雷霆圣杯",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "88f3f0e1cd0f58ab8a806c20ae931381",
+   "name": "亚莎之泪",
+   "core": -1,
+   "weapon": false,
+   "universal": true,
+   "p": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "13190942d47d5162a73633699446efd5",
+   "name": "亡龙颅骨",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "e611992fe940566ba8121877758e6d4b",
+   "name": "图德哈娜之灰",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "ad0926ae95bb578ca23591fdeb5f2171",
+   "name": "疯子面具",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fde2c403ef805606a57f23bff522950d",
+   "name": "假面面具",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiers": [
+  {
+   "id": "0a55e7cce50c5e6585548f27caa9ed94",
+   "s": 0,
+   "need": 2,
+   "title": "死灵秘法",
+   "desc": "所有法术的施法者等级+2，法术穿透检定+4，死灵系与咒法系法术的豁免难度等级+1。"
+  },
+  {
+   "id": "5079340977ba5770bc5b8bb9ad484eef",
+   "s": 0,
+   "need": 4,
+   "title": "不死之躯",
+   "desc": "豁免 +7，免疫能量与等级吸取，吸收 50% 负能量伤害。"
+  },
+  {
+   "id": "797841eaecaf5bc88c5231e8068e06a3",
+   "s": 0,
+   "need": 6,
+   "title": "灵魂收割",
+   "desc": "死灵或咒法攻击与控场附加每施法者等级 1d6 污邪伤害，获得 40 + 角色等级 ×3 临时生命，持续24小时。每次施法至多获得一次临时生命值。"
+  },
+  {
+   "id": "4d9340136b3a5e10840d90ae968f2898",
+   "s": 0,
+   "need": 8,
+   "title": "亡灵统御",
+   "desc": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。"
+  },
+  {
+   "id": "da00a60a835a5de299e16e8829f1191e",
+   "s": 0,
+   "need": 10,
+   "title": "大巫妖",
+   "desc": "智力、感知与魅力各+4，所有法术豁免难度等级+3，每日已掌握的1至10环法术位各增加1个。免疫流血、毒素、疾病与震慑。"
+  },
+  {
+   "id": "1545eee697df5e01a6289412c8fafade",
+   "s": 0,
+   "need": 12,
+   "title": "鬼王降临",
+   "desc": "智力、感知与魅力额外各+4，所有法术豁免难度等级额外+2。每场战斗一次，受到致命伤害时，生命值至少维持在1点，持续1轮，并立即回复100点生命值。"
+  },
+  {
+   "id": "7e39bc5bfe2b56ed826802c4c61eb9cd",
+   "s": 0,
+   "need": 14,
+   "title": "永恒不朽",
+   "desc": "所有法术施法者等级+1，咒法系法术豁免难度等级+1。每场战斗首次击杀非召唤敌人时，恢复一个已消耗的最高9环法术位，并为30尺内友方不死生物恢复80点生命。"
+  },
+  {
+   "id": "895faa2bed645dcd98eae84842cdfd9b",
+   "s": 1,
+   "need": 2,
+   "title": "诅咒防护",
+   "desc": "防御等级+5，所有豁免检定+4，近战攻击检定+2。所有法术施法者等级与豁免难度等级+1，死灵和咒法系法术豁免难度等级额外+1。"
+  },
+  {
+   "id": "9da9fe351d735dad85b8b4ea3ef167cf",
+   "s": 1,
+   "need": 4,
+   "title": "四重灾厄",
+   "desc": "30尺内敌人陷入迟缓与战栗，力量和敏捷−4，攻击和豁免检定−2。自身近战伤害+6。"
+  },
+  {
+   "id": "ddbb1883b97351e6829ba160535efaba",
+   "s": 1,
+   "need": 6,
+   "title": "摄魂魔刃",
+   "desc": "近战攻击检定+4，近战命中额外造成4d6点污邪伤害，并使目标防御等级和法术抗力降低4点，持续2轮。"
+  },
+  {
+   "id": "b5e8b6a7990b58a3adb097b3cd045432",
+   "s": 1,
+   "need": 8,
+   "title": "死亡骑士",
+   "desc": "近战重击威胁范围扩大1，重击额外造成8d6点污邪伤害。每轮首次近战命中30尺内存活敌人时，以全额攻击加值追加一次攻击。"
+  },
+  {
+   "id": "ad01659321665d33ad141c20183c430e",
+   "s": 1,
+   "need": 10,
+   "title": "恐怖君王",
+   "desc": "力量、敏捷与体质各+6，近战攻击无视20点物理伤害减免。每轮首次近战重击或击杀时，恢复40点生命，并对15尺内敌人造成8d6点负能量伤害。"
+  },
+  {
+   "id": "2743ae9f16e75f75a6a4f7ac0016deaa",
+   "s": 2,
+   "need": 2,
+   "title": "奥术洞察",
+   "desc": "法术穿透检定获得+4加值，所有法术的施法者等级获得+2加值、豁免难度等级获得+1加值。"
+  },
+  {
+   "id": "65a80bb589db51b1883e623aa85ca745",
+   "s": 2,
+   "need": 4,
+   "title": "魔力涌动",
+   "desc": "所有法术的每个伤害骰额外造成 2 点力场伤害；免疫心智影响效应与麻痹状态；每场战斗首次施放 6 环及以上法术时，目标在该次法术的豁免检定承受 -3 减值。"
+  },
+  {
+   "id": "8d1db70e083c5422a780034e55900029",
+   "s": 2,
+   "need": 6,
+   "title": "大法师真传",
+   "desc": "智力、感知与魅力属性值各获得+4加值，每日6至9环法术位各增加1个。每轮限1次，施放单体伤害或控制法术时自动向30英尺内另一名敌人弹射一次。"
+  },
+  {
+   "id": "6096dd920df356fd8bf6150697609391",
+   "s": 2,
+   "need": 8,
+   "title": "先知预演",
+   "desc": "每场战斗首次弹射法术使目标进行豁免检定时，掷两次并取较低结果。"
+  },
+  {
+   "id": "c5a588703e965c24a24af2366d1e39c0",
+   "s": 3,
+   "need": 2,
+   "title": "坚守",
+   "desc": "防御等级获得+4加值，获得伤害减免15/—，并免疫能量吸取与属性吸取。"
+  },
+  {
+   "id": "7efa21fc39fa536ea41ebda50681faae",
+   "s": 3,
+   "need": 4,
+   "title": "圣堂光辉",
+   "desc": "展开30英尺圣堂光辉灵光，使范围内友军的攻击检定与所有豁免检定获得+3加值、武器视同善良阵营与寒铁材质，并使范围内邪恶敌人的攻击检定承受-2减值。"
+  },
+  {
+   "id": "d6556a722ed350edbb18f6cc383b2542",
+   "s": 3,
+   "need": 6,
+   "title": "天使降临",
+   "desc": "每回合首次命中（近战或伤害神术）触发 15 尺圣光震荡，对敌方造成 6d6 点神圣伤害并为友方回复 30 点生命值；每场战斗 1 次，任一友方濒死时自动为其触发满效《生命之息》。"
+  },
+  {
+   "id": "04e65dd03bd557ebb5cff11935a3b87d",
+   "s": 3,
+   "need": 8,
+   "title": "不落圣城",
+   "desc": "圣堂救援触发时，自身及30尺内友军获得「天命所归」，持续10分钟，每战一次。不消耗原有使用次数。"
+  },
+  {
+   "id": "fb7c5f5ded725917986acc5c1a783a9e",
+   "s": 4,
+   "need": 2,
+   "title": "军势",
+   "desc": "力量与体质属性值各获得+4加值，移动与冲锋无视困难地形，武器攻击视同精金与寒铁材质。"
+  },
+  {
+   "id": "ea26ede5d8eb5d8c9ebd92702286af1a",
+   "s": 4,
+   "need": 4,
+   "title": "战神无双",
+   "desc": "确认重击时立即回复 40 点生命值，并使本轮下一次攻击无视护甲与盾牌按接触防御等级结算，且物理伤害提高 35%。"
+  },
+  {
+   "id": "14fef421733e5547b29eb2f1ef9c14a9",
+   "s": 4,
+   "need": 6,
+   "title": "破阵",
+   "desc": "冲锋首击使目标防御 −4，持续 2 轮。每轮一次。"
+  },
+  {
+   "id": "2605aef8c84c54c6867348121235be4f",
+   "s": 4,
+   "need": 8,
+   "title": "军团践踏",
+   "desc": "击杀敌人后，30尺内友军下一次武器命中附加6d6点物理伤害，持续1轮，每轮一次。"
+  },
+  {
+   "id": "477082997a2458caa344011e1480c495",
+   "s": 5,
+   "need": 2,
+   "title": "潜袭",
+   "desc": "敏捷属性值获得+4加值，隐匿检定获得+10加值，偷袭伤害增加3d6，武器攻击无视敌方普通隐蔽失手率；在隐匿或隐形状态下发动的每次攻击额外造成6点力场伤害。"
+  },
+  {
+   "id": "d1903bc19caa581fbcbe9dba44c5430f",
+   "s": 5,
+   "need": 4,
+   "title": "暗影猎手",
+   "desc": "先攻检定双骰取高；每场战斗第 1 轮全部攻击自动按目标措手不及防御等级结算；对生命值低于 50% 的敌人武器伤害提高 30%。"
+  },
+  {
+   "id": "f5126f9305f75bfc8a871e5df0c3b0b6",
+   "s": 5,
+   "need": 6,
+   "title": "致命标记",
+   "desc": "每轮首次命中措手不及的敌人时，其防御等级降低3点，持续2轮。"
+  },
+  {
+   "id": "136f3c6e895c532fb8cb228b58039f86",
+   "s": 5,
+   "need": 8,
+   "title": "终结",
+   "desc": "命中被标记的半血以下目标附加 10d6 力场。每轮一次。"
+  },
+  {
+   "id": "9207d995869d514681b09f0c1d0724bd",
+   "s": 6,
+   "need": 2,
+   "title": "龙血",
+   "desc": "最大生命值提高角色等级×5，所有豁免检定获得+3加值，并免疫眩晕与恐惧效应。"
+  },
+  {
+   "id": "63d39d14bfed5076b6f3bd0478323423",
+   "s": 6,
+   "need": 4,
+   "title": "龙神降福",
+   "desc": "全六维属性各获得+4加值，攻击与施法无视常规元素抗性。每场战斗1次，承受致命伤害时保留1点生命值持续1轮并回复120点生命值。"
+  },
+  {
+   "id": "ede2e556f3b652b481357f24ba79fc51",
+   "s": 6,
+   "need": 6,
+   "title": "龙息回响",
+   "desc": "首次元素伤害在目标周围 10 尺对敌方附加同属性 6d6 伤害。每轮一次。"
+  },
+  {
+   "id": "8074238e54f152939a0e33fedf7de308",
+   "s": 6,
+   "need": 8,
+   "title": "群龙觉醒",
+   "desc": "每场战斗首次使用雷霆龙息或冥龙吐息后3轮内，每轮首次以武器或法术伤害敌人时额外造成10d6点对应属性伤害。"
+  }
+ ],
+ "legacy": [
+  "e03425714a9357ecb40a10fbae467132",
+  "99540a78675a548bbffa58f87f93c24a",
+  "353a15fa8f4b5c6783bf8d90e3729973",
+  "7481182d395a517bb8dcc1ec2a94172c",
+  "f7b68fca8f705503893af89361d1a619",
+  "2732b39fdc035b8cbb1b965b78123cb2",
+  "af8a0e39dd1a528e80aa9333406f781c",
+  "a528bdee5ca6568eacde2ef67694f86f",
+  "bcea395867295deb94f853116791bb8f",
+  "02e65fdd5b9a5fc09975df4207a4eb37"
+ ]
+}

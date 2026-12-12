@@ -8,84 +8,16 @@
   ],
   "Components": [
    {
-    "$type": "d30deccddd1137e4f82b2c12189867ba, WeaponEnhancementBonus",
-    "EnhancementBonus": 5,
-    "Stack": false,
-    "name": "$WeaponEnhancementBonus$758d8afa-280e-5476-aa25-0d5fb552db35"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "name": "$WeaponMaterial$ce7e2254-e6b0-492e-8e8a-b9a96ab0f4b7",
-    "m_Overrides": [],
-    "Material": "ColdIron"
-   },
-   {
-    "$type": "8baeffae4f764fe499ac3dceafb4d1bf, WeaponMaterial",
-    "m_Flags": 0,
-    "name": "$WeaponMaterial$182da583-94a5-4c12-9837-d81e2d2859a0",
-    "PrototypeLink": {
-     "guid": "",
-     "name": ""
-    },
-    "m_Overrides": [],
-    "Material": "Adamantite"
-   },
-   {
-    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
-    "name": "$WeaponAlignment$eba7092b-1bde-43b5-8cf4-6d0359ceb46d",
-    "m_Overrides": [],
-    "Alignment": "Good"
-   },
-   {
-    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
-    "name": "$WeaponAlignment$5d3e7808-1b1f-53e4-88cd-38f44ebb2cfc",
-    "m_Overrides": [],
-    "Alignment": "Chaotic"
-   },
-   {
-    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
-    "name": "$WeaponAlignment$1570a876-4705-5ba7-b683-6639dd0f249f",
-    "m_Overrides": [],
-    "Alignment": "Lawful"
-   },
-   {
-    "$type": "a715b93a6e5af6c4796c3882cb5ffe00, WeaponAlignment",
-    "name": "$WeaponAlignment$729fdc67-ce3b-5478-b6c0-d5939ebb75a0",
-    "m_Overrides": [],
-    "Alignment": "Evil"
-   },
-   {
-    "$type": "271fc6f7786c7bf4087c196cc8556738, WeaponReality",
-    "m_Flags": 0,
-    "name": "$WeaponReality$7e3ed999-10f0-4de4-a256-40e79a586e63",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": [],
-    "Reality": "Ghost"
-   },
-   {
-    "$type": "afc2c445e2bcf4646b1002728c5f1cd7, WeaponCriticalEdgeIncrease",
-    "m_Flags": 0,
-    "name": "$WeaponCriticalEdgeIncrease$7b9ff2fb-26d6-438e-bb56-ce32ba91c212",
-    "PrototypeLink": {
-     "guid": null,
-     "name": null
-    },
-    "m_Overrides": []
-   },
-   {
     "$type": "55a6dad31a2ba79488f7695531b5662b, WeaponCriticalMultiplierIncrease",
     "AdditionalMultiplier": 1,
     "m_Flags": 0,
-    "name": "$WeaponCriticalMultiplierIncrease$9308de52-8f3e-54fd-bc4b-f720234369aa"
+    "name": "$WeaponCriticalMultiplierIncrease$afb0dba8-bb85-5fc5-8542-4d0631abd422"
    },
    {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_74e6726f5bab55c9acf369f6da558ed1",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$bf561920-54f3-5b76-bb5c-475c178bb372"
+    "name": "$AddUnitFeatureEquipment$6966bee4-bd1f-55cf-833f-f28b16ad6427"
    }
   ],
   "Comment": "",

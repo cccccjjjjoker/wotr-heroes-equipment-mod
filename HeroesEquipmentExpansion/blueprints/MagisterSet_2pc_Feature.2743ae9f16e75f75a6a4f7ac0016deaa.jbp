@@ -51,14 +51,14 @@
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {
-   "m_Key": "108c0622-3f63-56ad-93e7-dbac6d9d9e15",
+   "m_Key": "b1a5f89c-04ce-525e-805b-ca66cbd49e54",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_Description": {
-   "m_Key": "bcb06a37-099e-5c2e-a96e-67d41714cdf3",
+   "m_Key": "95ec2eab-919c-5833-b001-9c8a327158fc",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
@@ -76,7 +76,7 @@
    "fileid": 21300000
   },
   "HideInUI": false,
-  "HideInCharacterSheetAndLevelUp": true,
+  "HideInCharacterSheetAndLevelUp": false,
   "HideNotAvailibleInUI": false,
   "Groups": [],
   "Ranks": 1,

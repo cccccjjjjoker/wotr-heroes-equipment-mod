@@ -30,7 +30,7 @@
        "Permanent": false,
        "UseDurationSeconds": false,
        "DurationValue": {
-        "Rate": "Rounds",
+        "Rate": "Hours",
         "DiceType": "Zero",
         "DiceCountValue": {
          "Property": "None",
@@ -45,7 +45,7 @@
         "BonusValue": {
          "Property": "None",
          "PropertyName": "Value1",
-         "Value": 10,
+         "Value": 1,
          "ValueRank": "Default",
          "ValueShared": "Damage",
          "ValueType": "Simple",

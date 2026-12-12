@@ -7,7 +7,7 @@
   "Components": [
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Insight",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "Intelligence",
     "Value": 4,
@@ -16,7 +16,7 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Insight",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "Wisdom",
     "Value": 4,
@@ -25,7 +25,7 @@
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Insight",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "Charisma",
     "Value": 4,

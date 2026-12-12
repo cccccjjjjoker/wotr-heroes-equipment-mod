@@ -7,7 +7,7 @@
   "Components": [
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Sacred",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "AC",
     "Value": 4,
@@ -62,14 +62,14 @@
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {
-   "m_Key": "57162d6d-a1a2-56ab-9119-0e8d08b4d007",
+   "m_Key": "d72692c2-131d-56a0-8746-3639bebbe5dc",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_Description": {
-   "m_Key": "26f88669-9ddd-5cd0-afdf-2d31662d3aaa",
+   "m_Key": "2c7aef62-aa67-5e88-b703-f5b22e29d582",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
@@ -87,7 +87,7 @@
    "fileid": 21300000
   },
   "HideInUI": false,
-  "HideInCharacterSheetAndLevelUp": true,
+  "HideInCharacterSheetAndLevelUp": false,
   "HideNotAvailibleInUI": false,
   "Groups": [],
   "Ranks": 1,

@@ -7,12 +7,39 @@
   "Components": [
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Speed",
+    "Value": 40,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$b661e017-97dc-5cd7-8d16-d4e3d0dc642e"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Armor",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$1c9a96cb-3025-5fda-abe5-5b3af9f35e9f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Insight",
     "ScaleByBasicAttackBonus": false,
     "Stat": "Strength",
     "Value": 6,
     "m_Flags": 0,
-    "name": "$AddStatBonus$b661e017-97dc-5cd7-8d16-d4e3d0dc642e"
+    "name": "$AddStatBonus$822799a7-bbdf-56d1-b326-36b7e413567d"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Armor",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$33d673ea-c827-5c07-ad7d-afbccbc1ff67"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -21,7 +48,25 @@
     "Stat": "Dexterity",
     "Value": 6,
     "m_Flags": 0,
-    "name": "$AddStatBonus$1c9a96cb-3025-5fda-abe5-5b3af9f35e9f"
+    "name": "$AddStatBonus$5fabe706-336b-5a48-99b4-1bef7c2c1e28"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$348d0922-611f-5a97-ba15-2583a521d5ed"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Armor",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$542e4360-cb4f-5c8a-9f4e-4517a3560201"
    },
    {
     "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
@@ -53,7 +98,7 @@
     },
     "UsePool": false,
     "m_Flags": 0,
-    "name": "$AddDamageResistancePhysical$9b9c3f38-04fe-5834-aba2-851ae3d3fd4e"
+    "name": "$AddDamageResistancePhysical$a729659c-aed1-56c4-9267-bf12cb9f0444"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -85,7 +130,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$2462faba-3497-5cae-8d7b-f682089d90ff"
+    "name": "$AddDamageResistanceEnergy$052ef135-adfc-54db-b254-a786388ddc03"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -117,7 +162,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$29e4884b-d226-5f34-9dc2-0bdb62030742"
+    "name": "$AddDamageResistanceEnergy$4b759bb8-74c4-5008-a7a0-554b086bfa57"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -149,7 +194,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$2dc00b9a-8d60-5dac-b799-a9f5ec36975a"
+    "name": "$AddDamageResistanceEnergy$0948a91a-e913-5734-a2d5-8f02f6fe619f"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -181,7 +226,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$8b35a975-6f1b-5ad2-a75e-2d27f6b46702"
+    "name": "$AddDamageResistanceEnergy$05ca91f5-c973-525d-b7cc-2758a76d861f"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -213,7 +258,69 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$c619b024-26ad-56b6-87b2-332b109c7654"
+    "name": "$AddDamageResistanceEnergy$df43a3b0-3833-514b-97f5-755a2812dcb6"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "Condition": "Stunned",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$92e0dc7b-f5da-5989-99bf-5f0a6059739c"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "Condition": "Prone",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$759cd4dc-1b87-5f62-9b55-f7f757eb5293"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "m_Feature": "ImmunityToArmorSpeedPenalty",
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddMechanicsFeature$3d4f367d-174f-5534-881f-9e8a1d42121a"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_f93deb8fb11e06743b6941626cd6f2e0"
+    ],
+    "name": "$AddFacts$84ddc2e8-213f-5aa0-b206-ecfa2812c1e7"
+   },
+   {
+    "$type": "affe7e2f9f61c4044b1c5102a4dfc5e0, AddStatBonusIfHasFact",
+    "Descriptor": "UntypedStackable",
+    "InvertCondition": false,
+    "RequireAllFacts": false,
+    "Stat": "AC",
+    "Value": {
+     "Property": "None",
+     "Value": 3,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_CheckedFacts": [
+     "!bp_1b0f68188dcc435429fb87a022239681"
+    ],
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddStatBonusIfHasFact$ada97a12-4ba0-59dd-8712-2a3143f3b16d"
+   },
+   {
+    "$type": "4cc225b5566d5c34583ecba62d752412, RecalculateOnFactsChange",
+    "m_CheckedFacts": [
+     "!bp_1b0f68188dcc435429fb87a022239681"
+    ],
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$RecalculateOnFactsChange$a3ac588f-4628-5b6a-ab24-efa7e0fb6982"
    }
   ],
   "Comment": "",

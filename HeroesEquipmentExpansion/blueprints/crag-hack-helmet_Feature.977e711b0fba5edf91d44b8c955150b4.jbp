@@ -7,7 +7,7 @@
   "Components": [
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "Enhancement",
+    "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
     "Stat": "Strength",
     "Value": 8,

@@ -66,9 +66,9 @@
   "SpellLevel": 1,
   "DC": 11,
   "IsNonRemovable": false,
-  "m_EquipmentEntity": "!bp_4152032ec9144e7d81b26ed9df06b8fb",
+  "m_EquipmentEntity": "!bp_c0419270de3d4c129dc00c4ad22c8948",
   "m_EquipmentEntityAlternatives": [],
-  "m_ForcedRampColorPresetIndex": 16,
+  "m_ForcedRampColorPresetIndex": 0,
   "m_Enchantments": [
    "!bp_cc8ec7ad61ab5214a471d7dad1b93e68"
   ],

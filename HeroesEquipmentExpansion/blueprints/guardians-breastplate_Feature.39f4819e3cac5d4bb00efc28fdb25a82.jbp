@@ -7,12 +7,48 @@
   "Components": [
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Speed",
+    "Value": 40,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$511fbf46-6ee0-50de-a3b5-5d6650458ff5"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Profane",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d8198499-f7cb-55b7-869b-34c9de447590"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Armor",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$475c7de5-8b2d-5867-a0c3-bd8e47d3e122"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "Sacred",
     "ScaleByBasicAttackBonus": false,
     "Stat": "Strength",
     "Value": 6,
     "m_Flags": 0,
-    "name": "$AddStatBonus$511fbf46-6ee0-50de-a3b5-5d6650458ff5"
+    "name": "$AddStatBonus$00276176-d39c-5ebc-ab2b-b4916af80eb6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Armor",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$1303aa81-b2c0-55d5-9f4b-05b613e45634"
    },
    {
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
@@ -21,12 +57,12 @@
     "Stat": "Constitution",
     "Value": 6,
     "m_Flags": 0,
-    "name": "$AddStatBonus$d8198499-f7cb-55b7-869b-34c9de447590"
+    "name": "$AddStatBonus$4fc18fb0-7d86-53d2-adac-89d1d7115001"
    },
    {
     "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
-    "Alignment": "Evil",
-    "BypassedByAlignment": true,
+    "Alignment": 0,
+    "BypassedByAlignment": false,
     "BypassedByEpic": false,
     "BypassedByForm": false,
     "BypassedByMagic": false,
@@ -37,7 +73,7 @@
     "Material": "Adamantite",
     "Value": {
      "Property": "None",
-     "Value": 12,
+     "Value": 15,
      "ValueRank": "Default",
      "ValueShared": "Damage",
      "ValueType": "Simple",
@@ -53,7 +89,7 @@
     },
     "UsePool": false,
     "m_Flags": 0,
-    "name": "$AddDamageResistancePhysical$61a66b3c-fd97-5ae1-abfe-ce4621208af3"
+    "name": "$AddDamageResistancePhysical$0fd07834-76e2-507d-a6ca-68be2ab088ca"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -85,7 +121,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$b6ea123a-84db-5461-aef1-7cadb297b5a3"
+    "name": "$AddDamageResistanceEnergy$5a2f098d-8102-55ed-8dd8-f723940248c9"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -117,7 +153,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$b2d126f9-c8dd-5cc0-939e-770a3dfa2fe6"
+    "name": "$AddDamageResistanceEnergy$f8c48161-8c1f-5587-b9e4-5e611657be43"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -149,7 +185,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$8b26f7dc-8045-55d7-99e4-b7ec0c5f2a8f"
+    "name": "$AddDamageResistanceEnergy$c1a02c11-28d9-5914-9fc7-6af175c69bc4"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -181,7 +217,7 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$ea1ea774-b7f8-578c-90bf-f19ef68da66a"
+    "name": "$AddDamageResistanceEnergy$5efcdfec-e3a9-591d-959b-3cd9dc3c8a28"
    },
    {
     "$type": "28c478c0c3f715e43bef94a3a6f8b8bc, AddDamageResistanceEnergy",
@@ -213,7 +249,22 @@
      "m_CustomProperty": null
     },
     "m_Flags": 0,
-    "name": "$AddDamageResistanceEnergy$5a2f098d-8102-55ed-8dd8-f723940248c9"
+    "name": "$AddDamageResistanceEnergy$200246a2-9634-58a0-b351-3384bc48a265"
+   },
+   {
+    "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
+    "Bonus": 50,
+    "UseContextValue": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddFortification$c85bdb22-876f-5024-b835-60b3e2317826"
    },
    {
     "$type": "9d4672af30f00454283d77f755545363, AddEffectFastHealing",
@@ -227,14 +278,57 @@
     },
     "Heal": 5,
     "m_Flags": 0,
-    "name": "$AddEffectFastHealing$4794f6c9-8680-55d4-89fa-ad32693c0f5f"
+    "name": "$AddEffectFastHealing$9553ff4a-7d48-577d-9e29-67ae7bf4e063"
    },
    {
     "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
     "m_Feature": "ImmunityToArmorSpeedPenalty",
     "m_Flags": 0,
     "m_Overrides": [],
-    "name": "$AddMechanicsFeature$0bc73d33-7715-50e1-ac73-b08cd15f5f14"
+    "name": "$AddMechanicsFeature$0f095e54-b05f-583e-9e25-fc359be35235"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_f93deb8fb11e06743b6941626cd6f2e0"
+    ],
+    "name": "$AddFacts$eeb32b92-2547-5f3a-9069-8c52ef87976e"
+   },
+   {
+    "$type": "affe7e2f9f61c4044b1c5102a4dfc5e0, AddStatBonusIfHasFact",
+    "Descriptor": "UntypedStackable",
+    "InvertCondition": false,
+    "RequireAllFacts": false,
+    "Stat": "AC",
+    "Value": {
+     "Property": "None",
+     "Value": 3,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_CheckedFacts": [
+     "!bp_1b0f68188dcc435429fb87a022239681"
+    ],
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddStatBonusIfHasFact$fccdddc1-5645-51e5-8c72-6020cef1ba89"
+   },
+   {
+    "$type": "4cc225b5566d5c34583ecba62d752412, RecalculateOnFactsChange",
+    "m_CheckedFacts": [
+     "!bp_1b0f68188dcc435429fb87a022239681"
+    ],
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$RecalculateOnFactsChange$fed8e8f9-0e7a-5dd5-ad68-46f12cdc7eb3"
    }
   ],
   "Comment": "",

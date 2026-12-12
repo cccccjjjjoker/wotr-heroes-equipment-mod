@@ -4,7 +4,12 @@
   "$type": "579ddce9e6b6d8e44b05e0715cc66741, BlueprintItemArmor",
   "PrototypeLink": "",
   "m_Overrides": [],
-  "Components": [],
+  "Components": [
+   {
+    "$type": "39f8da9e950724e4eb7ce8ee54e82934, IgnoreArmorGroupComponent",
+    "name": "$IgnoreArmorGroupComponent$636cd1f5-4dd0-57b6-ad77-47ed557549e3"
+   }
+  ],
   "Comment": "",
   "m_DisplayNameText": {
    "m_Key": "e0b7a602-2d6c-52c7-87f7-62d5df0fa1a7",
@@ -66,9 +71,9 @@
   "SpellLevel": 1,
   "DC": 11,
   "IsNonRemovable": false,
-  "m_EquipmentEntity": "!bp_33035ffa19cd48845945f95565612b54",
+  "m_EquipmentEntity": "!bp_d93a37b75f404b258aa9b8ddece649c2",
   "m_EquipmentEntityAlternatives": [],
-  "m_ForcedRampColorPresetIndex": 3,
+  "m_ForcedRampColorPresetIndex": 0,
   "m_Type": "!bp_afd9065539b3ac5499eddca923654c4b",
   "m_Size": "Medium",
   "m_VisualParameters": {
@@ -80,7 +85,9 @@
    "m_OverrideMissEffect": null
   },
   "m_Enchantments": [
-   "!bp_1492494d377e5e01af6dbe6318a64437"
+   "!bp_1492494d377e5e01af6dbe6318a64437",
+   "!bp_de15272d1f4eb7244aa3af47dbb754ef",
+   "!bp_7b95a819181574a4799d93939aa99aff"
   ],
   "m_OverrideShardItem": false,
   "m_OverrideDestructible": false,

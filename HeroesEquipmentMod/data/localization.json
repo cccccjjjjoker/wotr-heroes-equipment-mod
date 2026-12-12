@@ -1,16 +1,16 @@
 {
  "LocalizedStrings": [
   {
-   "Key": "96b89c3a-816e-54e7-a611-c156cf899936",
-   "SimpleName": "netherworld-staff.name",
-   "enGB": "Staff of the Netherworld",
-   "zhCN": "冥界手杖"
-  },
-  {
    "Key": "3486ca80-f06c-5b48-b633-5b2c68b4fd91",
    "SimpleName": "netherworld-staff.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "[死灵兵器] 亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "96b89c3a-816e-54e7-a611-c156cf899936",
+   "SimpleName": "netherworld-staff.name",
+   "enGB": "Staff of the Netherworld",
+   "zhCN": "冥界手杖"
   },
   {
    "Key": "87dc1322-3546-577a-af8e-6c5d7ed1f47f",
@@ -505,16 +505,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「腐化之血」（每天 5 次）。"
   },
   {
-   "Key": "8dc40e86-52cf-5265-aa86-b14021d6f978",
-   "SimpleName": "sandro-staff.name",
-   "enGB": "Staff of Sandro",
-   "zhCN": "桑德罗法杖"
-  },
-  {
    "Key": "57c77d9c-17a3-5736-8697-ecfcaa0e6d61",
    "SimpleName": "sandro-staff.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "[死灵兵器] 亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "8dc40e86-52cf-5265-aa86-b14021d6f978",
+   "SimpleName": "sandro-staff.name",
+   "enGB": "Staff of Sandro",
+   "zhCN": "桑德罗法杖"
   },
   {
    "Key": "f5f15977-33f8-5f6b-bdc2-b9a79d026b4c",
@@ -627,8 +627,8 @@
   {
    "Key": "23ba7390-cb09-5b71-8f5d-34e574e7cebb",
    "SimpleName": "sandro-staff.tier3.desc",
-   "enGB": "III (level 9); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Spell}法术{/g}穿透 +6；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；《吸血鬼之触》与死灵吸血溢出转 1 分钟临时生命；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "III (level 9); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Spell}法术{/g}穿透 +6；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；《吸血鬼之触》的溢出治疗转为临时生命值，持续1小时；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "a4526cf0-309b-5857-9e3f-7f3629dd66a7",
@@ -639,8 +639,8 @@
   {
    "Key": "12746065-08f0-5c09-81dc-8aa209feef1b",
    "SimpleName": "sandro-staff.enchantT3.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Spell}法术{/g}穿透 +6；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；《吸血鬼之触》与死灵吸血溢出转 1 分钟临时生命；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Spell}法术{/g}穿透 +6；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；《吸血鬼之触》的溢出治疗转为临时生命值，持续1小时；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "05e863fa-c64c-5da4-bd0f-327f5d8d54b9",
@@ -669,8 +669,8 @@
   {
    "Key": "e6830045-5fda-55cd-84f8-832e597914c4",
    "SimpleName": "sandro-staff.tier4.desc",
-   "enGB": "IV (level 13); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +5；{g|Encyclopedia:Wisdom}感知{/g} +5；{g|Encyclopedia:Charisma}魅力{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +4；《吸血鬼之触》与死灵吸血溢出转 1 分钟临时生命；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "IV (level 13); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +5；{g|Encyclopedia:Wisdom}感知{/g} +5；{g|Encyclopedia:Charisma}魅力{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +4；死灵系法术所造成伤害的25%（至少2点）和《吸血鬼之触》的溢出治疗转为临时生命值，持续1小时；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "06b227c3-1b65-5387-abc3-30e2d130c4b4",
@@ -681,8 +681,8 @@
   {
    "Key": "e09856e7-e691-5ab9-89eb-e3ece0028bbf",
    "SimpleName": "sandro-staff.enchantT4.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +5；{g|Encyclopedia:Wisdom}感知{/g} +5；{g|Encyclopedia:Charisma}魅力{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +4；《吸血鬼之触》与死灵吸血溢出转 1 分钟临时生命；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +5；{g|Encyclopedia:Wisdom}感知{/g} +5；{g|Encyclopedia:Charisma}魅力{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +4；死灵系法术所造成伤害的25%（至少2点）和《吸血鬼之触》的溢出治疗转为临时生命值，持续1小时；每天 3 次「吸血鬼之触」；每天可施放 1 个极效或瞬发法术（共用充能）；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "f4f052e2-1376-551e-a452-12f62b39a8c8",
@@ -765,8 +765,8 @@
   {
    "Key": "ce7d5395-4297-5494-9b25-1efecf884b78",
    "SimpleName": "sandro-staff.tier5.desc",
-   "enGB": "V (level 17); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；{g|Encyclopedia:Spell}法术{/g}穿透 +8；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +4；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；《吸血鬼之触》与死灵吸血溢出转 1 分钟临时生命；每天 3 次「吸血鬼之触」；每天可施放 3 个极效且瞬发法术与 3 个顽强且瞬发法术；每天可施放 3 个强效且极效法术，并无视目标法术抗力；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "V (level 17); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；{g|Encyclopedia:Spell}法术{/g}穿透 +8；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +4；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；死灵系法术所造成伤害的25%（至少2点）和《吸血鬼之触》的溢出治疗转为临时生命值，持续1小时；每天 3 次「吸血鬼之触」；每天可施放 3 个极效且瞬发法术与 3 个顽强且瞬发法术；每天可施放 3 个强效且极效法术，并无视目标法术抗力；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "e224cec1-cf0a-5c4d-983a-faa3219548e3",
@@ -777,8 +777,8 @@
   {
    "Key": "e7aa9934-3da9-52bf-af80-33f2d41ea003",
    "SimpleName": "sandro-staff.enchantT5.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；{g|Encyclopedia:Spell}法术{/g}穿透 +8；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +4；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；《吸血鬼之触》与死灵吸血溢出转 1 分钟临时生命；每天 3 次「吸血鬼之触」；每天可施放 3 个极效且瞬发法术与 3 个顽强且瞬发法术；每天可施放 3 个强效且极效法术，并无视目标法术抗力；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；{g|Encyclopedia:Spell}法术{/g}穿透 +8；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +4；死灵系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；死灵系法术所造成伤害的25%（至少2点）和《吸血鬼之触》的溢出治疗转为临时生命值，持续1小时；每天 3 次「吸血鬼之触」；每天可施放 3 个极效且瞬发法术与 3 个顽强且瞬发法术；每天可施放 3 个强效且极效法术，并无视目标法术抗力；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "17f58e77-5f54-5b0f-a028-f04516bde0f0",
@@ -871,16 +871,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「汲取生命」（每天 5 次）。"
   },
   {
-   "Key": "53766f0e-2e58-5785-af88-e058a9436406",
-   "SimpleName": "thunder-staff.name",
-   "enGB": "Thunder Staff",
-   "zhCN": "雷鸣法杖"
-  },
-  {
    "Key": "ac062622-981d-5381-85c6-c6ccb4c04469",
    "SimpleName": "thunder-staff.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "53766f0e-2e58-5785-af88-e058a9436406",
+   "SimpleName": "thunder-staff.name",
+   "enGB": "Thunder Staff",
+   "zhCN": "雷鸣法杖"
   },
   {
    "Key": "a9e87b16-1ee0-52f8-bae1-60bdf95a339b",
@@ -1261,16 +1261,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「虹彩箭」（每天 5 次）。"
   },
   {
-   "Key": "82738512-a40e-5dcd-bd5a-bca24561c4c3",
-   "SimpleName": "heartrending-song.name",
-   "enGB": "Heartrending Song",
-   "zhCN": "悲歌法杖"
-  },
-  {
    "Key": "d5551559-5223-55c1-b3f2-c62ab7b4b601",
    "SimpleName": "heartrending-song.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "82738512-a40e-5dcd-bd5a-bca24561c4c3",
+   "SimpleName": "heartrending-song.name",
+   "enGB": "Heartrending Song",
+   "zhCN": "悲歌法杖"
   },
   {
    "Key": "03b1c05d-846f-5e5c-84c8-8eb5c23ad703",
@@ -1335,8 +1335,8 @@
   {
    "Key": "15a75801-17ab-5a8d-a691-978bc2bcb6ca",
    "SimpleName": "heartrending-song.dirge_ally2.desc",
-   "enGB": "+2 sacred bonus to all saves.",
-   "zhCN": "全豁免获得 +2 崇圣加值与 5 点临时生命。"
+   "enGB": "+2 sacred bonus to all saves. Temporary hit points last 1 hour.",
+   "zhCN": "全豁免获得 +2 崇圣加值与 5 点临时生命，临时生命持续1小时。"
   },
   {
    "Key": "7248a47c-c369-5aa1-8533-dda323471b3f",
@@ -1359,8 +1359,8 @@
   {
    "Key": "00e08662-f091-546d-87a7-1e35bce57474",
    "SimpleName": "heartrending-song.tier2.desc",
-   "enGB": "II (level 5); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +2；{g|Encyclopedia:Charisma}魅力{/g} +2；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命、敌军攻击 -1；支援列表时长 +50%。"
+   "enGB": "II (level 5); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +2；{g|Encyclopedia:Charisma}魅力{/g} +2；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命（持续1小时）、敌军攻击 -1；支援列表时长 +50%。"
   },
   {
    "Key": "a3d79fda-55a5-557e-9009-f4a18afc0477",
@@ -1371,8 +1371,8 @@
   {
    "Key": "05e6b6d3-aaef-5506-b85a-5c800e14de51",
    "SimpleName": "heartrending-song.enchantT2.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +2；{g|Encyclopedia:Charisma}魅力{/g} +2；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命、敌军攻击 -1；支援列表时长 +50%。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +2；{g|Encyclopedia:Charisma}魅力{/g} +2；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命（持续1小时）、敌军攻击 -1；支援列表时长 +50%。"
   },
   {
    "Key": "9eb28a3b-63ab-5d60-baad-a4fbbab7d2b6",
@@ -1437,8 +1437,8 @@
   {
    "Key": "601aeb05-fffb-5a8e-99d0-21c41312c1c8",
    "SimpleName": "heartrending-song.dirge_ally3.desc",
-   "enGB": "+2 sacred bonus to all saves.",
-   "zhCN": "全豁免获得 +2 崇圣加值与 5 点临时生命。"
+   "enGB": "+2 sacred bonus to all saves. Temporary hit points last 1 hour.",
+   "zhCN": "全豁免获得 +2 崇圣加值与 5 点临时生命，临时生命持续1小时。"
   },
   {
    "Key": "2919b1dd-fb16-5518-8d43-cd609e61bf34",
@@ -1461,8 +1461,8 @@
   {
    "Key": "f2381ff7-a98c-59e2-a2bd-94fb7b3e1cf0",
    "SimpleName": "heartrending-song.tier3.desc",
-   "enGB": "III (level 9); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +3；{g|Encyclopedia:Charisma}魅力{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命、敌军攻击 -1；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点护盾并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "III (level 9); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +3；{g|Encyclopedia:Charisma}魅力{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命（持续1小时）、敌军攻击 -1；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点临时生命值（持续1小时）并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "dbf5beb0-f415-5660-8899-4c455590f60b",
@@ -1473,8 +1473,8 @@
   {
    "Key": "75175207-0bf7-5976-acb1-2fee1033b537",
    "SimpleName": "heartrending-song.enchantT3.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +3；{g|Encyclopedia:Charisma}魅力{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命、敌军攻击 -1；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点护盾并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g} +3；{g|Encyclopedia:Charisma}魅力{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +2 崇圣与 5 临时生命（持续1小时）、敌军攻击 -1；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点临时生命值（持续1小时）并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "370af84e-cd9e-5964-bae6-c7b37e0f22dd",
@@ -1539,8 +1539,8 @@
   {
    "Key": "1d2098a5-3468-5efd-ba2e-fbd786cc625d",
    "SimpleName": "heartrending-song.dirge_ally4.desc",
-   "enGB": "+3 sacred bonus to all saves.",
-   "zhCN": "全豁免获得 +3 崇圣加值与 15 点临时生命。"
+   "enGB": "+3 sacred bonus to all saves. Temporary hit points last 1 hour.",
+   "zhCN": "全豁免获得 +3 崇圣加值与 15 点临时生命，临时生命持续1小时。"
   },
   {
    "Key": "8583e8a8-b35c-593b-aa2a-a6298dd16c20",
@@ -1563,8 +1563,8 @@
   {
    "Key": "9a5e7987-1223-5e82-ab64-60cdde0a0b18",
    "SimpleName": "heartrending-song.tier4.desc",
-   "enGB": "IV (level 13); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点护盾并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "IV (level 13); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命（持续1小时）、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点临时生命值（持续1小时）并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "7020186b-6948-55c2-bfcf-10b9da547d49",
@@ -1575,8 +1575,8 @@
   {
    "Key": "e148fe88-6af4-51c6-833f-c6f8ae554ed5",
    "SimpleName": "heartrending-song.enchantT4.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点护盾并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命（持续1小时）、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点临时生命值（持续1小时）并解除恐惧与恍惚；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "bee95e14-d9ee-56d6-ae97-e4bb7721c549",
@@ -1659,8 +1659,8 @@
   {
    "Key": "3e37e4bf-07b6-55da-9c3f-99088b76e2f9",
    "SimpleName": "heartrending-song.dirge_ally5.desc",
-   "enGB": "+3 sacred bonus to all saves.",
-   "zhCN": "全豁免获得 +3 崇圣加值与 15 点临时生命。"
+   "enGB": "+3 sacred bonus to all saves. Temporary hit points last 1 hour.",
+   "zhCN": "全豁免获得 +3 崇圣加值与 15 点临时生命，临时生命持续1小时。"
   },
   {
    "Key": "3c3f191c-7b72-55f2-ac13-585c9339fc3e",
@@ -1683,8 +1683,8 @@
   {
    "Key": "031f710b-c9e1-53a4-a8a6-318c5f4fa3cd",
    "SimpleName": "heartrending-song.tier5.desc",
-   "enGB": "V (level 17); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点护盾并解除恐惧与恍惚；每天可施放 4 个延时且极效支援或治疗法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "V (level 17); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命（持续1小时）、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点临时生命值（持续1小时）并解除恐惧与恍惚；每天可施放 4 个延时且极效支援或治疗法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "cf70d41b-ac19-5d9e-9706-86f50748d8f4",
@@ -1695,8 +1695,8 @@
   {
    "Key": "a852179a-3b88-5f6a-ab88-ed7db7ca3da4",
    "SimpleName": "heartrending-song.enchantT5.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点护盾并解除恐惧与恍惚；每天可施放 4 个延时且极效支援或治疗法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +6；{g|Encyclopedia:Wisdom}感知{/g} +6；{g|Encyclopedia:Charisma}魅力{/g} +6；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；「祈祷术」、「防死结界」、「行动自如」、「高等英雄气概」 {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；施放增益或治疗法术使 30 尺友军全豁免 +3 崇圣与 15 临时生命（持续1小时）、敌军全豁免 -2；支援列表时长 +50%；每天 2 次「行动自如」；每天 2 次「防死结界」；每天 2 次「高等英雄气概」；每战 3 次在 30 尺友军濒死时赋予 15 点临时生命值（持续1小时）并解除恐惧与恍惚；每天可施放 4 个延时且极效支援或治疗法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "d64eb072-efab-5dc6-ad31-eb6730aacc65",
@@ -1789,16 +1789,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「信仰堡垒」（每天 5 次）。"
   },
   {
-   "Key": "31171af9-b1f9-575e-a0cc-1b4375864774",
-   "SimpleName": "staff-of-crystal-roses.name",
-   "enGB": "Staff of Crystal Roses",
-   "zhCN": "水晶玫瑰法杖"
-  },
-  {
    "Key": "a6c52e53-9eac-5d3c-b0bc-46365cbd6f5f",
    "SimpleName": "staff-of-crystal-roses.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "31171af9-b1f9-575e-a0cc-1b4375864774",
+   "SimpleName": "staff-of-crystal-roses.name",
+   "enGB": "Staff of Crystal Roses",
+   "zhCN": "水晶玫瑰法杖"
   },
   {
    "Key": "9d4b10ba-3697-5dea-9a90-01e37006e0a6",
@@ -1923,8 +1923,8 @@
   {
    "Key": "9fde5058-f99c-5ca3-a8eb-d88466126984",
    "SimpleName": "staff-of-crystal-roses.tier5.desc",
-   "enGB": "V (level 17); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，对 15 尺敌爆发 10d6 力场伤；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "V (level 17); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，另获得等于生命值上限一半的临时生命值（至少50点），持续1小时，对 15 尺敌爆发 10d6 力场伤；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "9502ba2a-249a-5cc9-87f6-9ba4bcfd5c75",
@@ -1935,8 +1935,8 @@
   {
    "Key": "b63668c8-4f68-52cd-bade-5e5e8efd44f6",
    "SimpleName": "staff-of-crystal-roses.enchantT5.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，对 15 尺敌爆发 10d6 力场伤；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g} +6 洞察；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；变化系、防护系、幻术系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；护命 75%；常驻 50% 隐蔽失手率；防护、变化与幻术法术穿透 +6；防护、变化、幻术与治疗法术自动强效；施放治疗或增益法术时清除目标恐惧、疲惫、力竭、恶心与恍惚（每目标每轮 1 次）；常驻「移位术」效果；常驻「荆棘之躯」效果；每战 1 次致死锁 1 HP 并本轮免伤，另获得等于生命值上限一半的临时生命值（至少50点），持续1小时，对 15 尺敌爆发 10d6 力场伤；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "9bf4caa9-1a5e-517d-9e58-efcde222d2e7",
@@ -2029,16 +2029,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「繁花原野」（每天 5 次）。"
   },
   {
-   "Key": "01bd8e49-deb9-5e01-93d1-85f443f4681b",
-   "SimpleName": "will-of-urgash.name",
-   "enGB": "Will of Urgash",
-   "zhCN": "鄂加斯的意愿"
-  },
-  {
    "Key": "0c942fc4-7479-5787-86a7-f06afa7d4a5e",
    "SimpleName": "will-of-urgash.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "01bd8e49-deb9-5e01-93d1-85f443f4681b",
+   "SimpleName": "will-of-urgash.name",
+   "enGB": "Will of Urgash",
+   "zhCN": "鄂加斯的意愿"
   },
   {
    "Key": "a1d6599e-c966-5bbe-9ee4-79bc846b609d",
@@ -2413,16 +2413,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「深渊风暴」（每天 5 次）。"
   },
   {
-   "Key": "e1eb261c-6030-56aa-a6a1-c2fb980689d3",
-   "SimpleName": "soulreaver-staff.name",
-   "enGB": "Soulreaver Staff",
-   "zhCN": "灵魂掠夺法杖"
-  },
-  {
    "Key": "66ce4277-960c-50ed-b27f-a23e1a409040",
    "SimpleName": "soulreaver-staff.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "[死灵兵器] 亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "e1eb261c-6030-56aa-a6a1-c2fb980689d3",
+   "SimpleName": "soulreaver-staff.name",
+   "enGB": "Soulreaver Staff",
+   "zhCN": "灵魂掠夺法杖"
   },
   {
    "Key": "42b68ce7-7b75-5306-91b2-ef036faab500",
@@ -2785,16 +2785,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「预定之域」（每天 5 次）。"
   },
   {
-   "Key": "61e191cd-afbc-537a-ae13-f510a404343c",
-   "SimpleName": "dragonbone-staff.name",
-   "enGB": "Dragonbone Staff",
-   "zhCN": "龙骨法杖"
-  },
-  {
    "Key": "3081c81f-add3-590a-a053-4e9f35b70c08",
    "SimpleName": "dragonbone-staff.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "[死灵兵器] 亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "61e191cd-afbc-537a-ae13-f510a404343c",
+   "SimpleName": "dragonbone-staff.name",
+   "enGB": "Dragonbone Staff",
+   "zhCN": "龙骨法杖"
   },
   {
    "Key": "438e06d4-5b6b-5f6d-bc3f-5c368ccf6cb7",
@@ -3175,16 +3175,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「金龙吐息」（每天 5 次）。"
   },
   {
-   "Key": "e6e1cdd4-39f8-5851-86f6-4d4015bfd6b6",
-   "SimpleName": "batu-totem.name",
-   "enGB": "Batu's Totem",
-   "zhCN": "拔都的图腾"
-  },
-  {
    "Key": "73b3ff23-0b84-5d6e-8f12-b968c5e65793",
    "SimpleName": "batu-totem.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "e6e1cdd4-39f8-5851-86f6-4d4015bfd6b6",
+   "SimpleName": "batu-totem.name",
+   "enGB": "Batu's Totem",
+   "zhCN": "拔都的图腾"
   },
   {
    "Key": "14c859af-f784-5ac1-9eea-c4a2b2a663c0",
@@ -3541,16 +3541,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「绝对指令（倒）」（每天 5 次）。"
   },
   {
-   "Key": "f347ab23-7543-5cd6-aabf-4077cd0810c0",
-   "SimpleName": "staff-of-the-tides.name",
-   "enGB": "Staff of the Tides",
-   "zhCN": "潮汐法杖"
-  },
-  {
    "Key": "61813bfd-6837-5a57-bb98-e3928cace6b0",
    "SimpleName": "staff-of-the-tides.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "f347ab23-7543-5cd6-aabf-4077cd0810c0",
+   "SimpleName": "staff-of-the-tides.name",
+   "enGB": "Staff of the Tides",
+   "zhCN": "潮汐法杖"
   },
   {
    "Key": "3c89bffb-8f0c-5844-8727-4dc6f5bbb532",
@@ -3871,16 +3871,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「低温瀑布」（每天 5 次）。"
   },
   {
-   "Key": "57024970-80e2-5271-b34d-2ebed30a2289",
-   "SimpleName": "nameless-staff.name",
-   "enGB": "Nameless Staff",
-   "zhCN": "无名法杖"
-  },
-  {
    "Key": "6266f0b6-194e-5684-9c7b-cbe0b8ba9ed0",
    "SimpleName": "nameless-staff.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "57024970-80e2-5271-b34d-2ebed30a2289",
+   "SimpleName": "nameless-staff.name",
+   "enGB": "Nameless Staff",
+   "zhCN": "无名法杖"
   },
   {
    "Key": "e61712e2-e591-55be-b2ea-a6f0c2e49270",
@@ -4243,16 +4243,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「魅影医师」（每天 5 次）。"
   },
   {
-   "Key": "e16ff112-b441-5a1f-858b-5994cc78cd5b",
-   "SimpleName": "the-oblivion.name",
-   "enGB": "The Oblivion",
-   "zhCN": "湮灭法杖"
-  },
-  {
    "Key": "5736f4ee-94fb-55fb-b06a-6cd2f0102c32",
    "SimpleName": "the-oblivion.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "e16ff112-b441-5a1f-858b-5994cc78cd5b",
+   "SimpleName": "the-oblivion.name",
+   "enGB": "The Oblivion",
+   "zhCN": "湮灭法杖"
   },
   {
    "Key": "6012e68b-c0d9-5946-93be-56efd8184207",
@@ -4993,16 +4993,16 @@
    "zhCN": "魔鬼道途的地狱封印资源上限 +7。"
   },
   {
-   "Key": "e0f6350f-375c-56d0-bb2b-9ca57aa01cee",
-   "SimpleName": "sword-of-the-griffin.name",
-   "enGB": "Sword of the Griffin",
-   "zhCN": "狮鹫之剑"
-  },
-  {
    "Key": "350e912a-6be9-54f6-85d1-2a3ebec077cd",
    "SimpleName": "sword-of-the-griffin.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "e0f6350f-375c-56d0-bb2b-9ca57aa01cee",
+   "SimpleName": "sword-of-the-griffin.name",
+   "enGB": "Sword of the Griffin",
+   "zhCN": "狮鹫之剑"
   },
   {
    "Key": "c79f8a10-2ed2-5e1d-bd83-fc122c2abf55",
@@ -5275,16 +5275,16 @@
    "zhCN": "常驻「天堂之剑」（联动已习得强化）。"
   },
   {
-   "Key": "34c58583-2e6b-5232-9bc0-fdbf3b88868b",
-   "SimpleName": "sword-of-the-wolf.name",
-   "enGB": "Sword of the Wolf",
-   "zhCN": "恶狼之剑"
-  },
-  {
    "Key": "dc4ac1f0-c405-5ba8-839c-7756b4c679b6",
    "SimpleName": "sword-of-the-wolf.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "34c58583-2e6b-5232-9bc0-fdbf3b88868b",
+   "SimpleName": "sword-of-the-wolf.name",
+   "enGB": "Sword of the Wolf",
+   "zhCN": "恶狼之剑"
   },
   {
    "Key": "16284937-697c-54b3-a4f8-a0a7e064483a",
@@ -5461,16 +5461,16 @@
    "zhCN": "常驻「恶魔狂怒」（联动已激活恶魔面貌）。"
   },
   {
-   "Key": "d647ab3d-ca7f-5fb5-8363-7c785f17d091",
-   "SimpleName": "iron-feather.name",
-   "enGB": "Iron Feather",
-   "zhCN": "铁羽宝剑"
-  },
-  {
    "Key": "f97eafd7-64bd-5120-a538-fc0c0115a774",
    "SimpleName": "iron-feather.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "d647ab3d-ca7f-5fb5-8363-7c785f17d091",
+   "SimpleName": "iron-feather.name",
+   "enGB": "Iron Feather",
+   "zhCN": "铁羽宝剑"
   },
   {
    "Key": "0a23a0e0-9c3b-5d35-912c-097ee5fda3b0",
@@ -5659,16 +5659,16 @@
    "zhCN": "{g|Encyclopedia:Saving_Throw}强韧豁免检定{/g} +1；{g|Encyclopedia:Saving_Throw}反射豁免检定{/g} +1；{g|Encyclopedia:Saving_Throw}意志豁免检定{/g} +1；{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；所有豁免 +3 崇圣；{g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 15/—；护命 100%；免疫精准伤害；受击令攻击者攻击 -2、AC -2（1 轮）；强化受击格挡反击；近战未命中仍降目标 AC -4（2 轮）；每战 2 次将震慑/麻痹/晕眩等强控降级为 1 轮《恍惚》；每战 1 次免疫致死能量/法术伤害并反弹一半。"
   },
   {
-   "Key": "4f137853-cd43-5912-8b7b-1e92550b0abf",
-   "SimpleName": "angelic-alliance.name",
-   "enGB": "Angelic Alliance",
-   "zhCN": "天使联盟"
-  },
-  {
    "Key": "de62c21e-fcd6-5e68-bc59-e99b1fa17122",
    "SimpleName": "angelic-alliance.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "4f137853-cd43-5912-8b7b-1e92550b0abf",
+   "SimpleName": "angelic-alliance.name",
+   "enGB": "Angelic Alliance",
+   "zhCN": "天使联盟"
   },
   {
    "Key": "55dad9c2-a701-5a0a-a38e-5287590b5791",
@@ -6145,16 +6145,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「太阳印记」（每天 5 次）。"
   },
   {
-   "Key": "1722807d-7b5c-558c-8a09-d0c1426b473c",
-   "SimpleName": "souldrinker.name",
-   "enGB": "Souldrinker",
-   "zhCN": "摄魂者"
-  },
-  {
    "Key": "a3929acd-44c6-50f5-b343-8492c7c9ba00",
    "SimpleName": "souldrinker.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "[死灵兵器] 亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "1722807d-7b5c-558c-8a09-d0c1426b473c",
+   "SimpleName": "souldrinker.name",
+   "enGB": "Souldrinker",
+   "zhCN": "摄魂者"
   },
   {
    "Key": "5bd35fec-e3e3-5dfc-927e-2d26ad3fcaf3",
@@ -6195,8 +6195,8 @@
   {
    "Key": "9bedd86f-fac0-5ae4-8ae5-4ed30e80ae54",
    "SimpleName": "souldrinker.tier2.desc",
-   "enGB": "II (level 5); enhancement +3",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +1；武器伤害 +2；溢出吸血转 1 分钟临时生命；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害。"
+   "enGB": "II (level 5); enhancement +3 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +1；武器伤害 +2；溢出吸血转 1 小时临时生命；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害。"
   },
   {
    "Key": "1ededfcf-228d-523b-8365-8f290e80692d",
@@ -6207,8 +6207,8 @@
   {
    "Key": "40af06bc-e6d7-5165-9e50-968a48fcb3a9",
    "SimpleName": "souldrinker.enchantT2.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +1；武器伤害 +2；溢出吸血转 1 分钟临时生命；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +1；武器伤害 +2；溢出吸血转 1 小时临时生命；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害。"
   },
   {
    "Key": "16787718-2868-5298-bbda-0bf3246f2359",
@@ -6243,8 +6243,8 @@
   {
    "Key": "8b45fbee-9e4b-566a-a352-d5f2daf33165",
    "SimpleName": "souldrinker.tier3.desc",
-   "enGB": "III (level 9); enhancement +4",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +3；武器伤害 +4；溢出吸血转 1 分钟临时生命；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
+   "enGB": "III (level 9); enhancement +4 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +3；武器伤害 +4；溢出吸血转 1 小时临时生命；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
   },
   {
    "Key": "55370bd3-4dd0-5b67-9809-5fdfe2a15ac7",
@@ -6255,8 +6255,8 @@
   {
    "Key": "80d8a65d-3e75-542e-b2d7-542778cbcb26",
    "SimpleName": "souldrinker.enchantT3.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +3；武器伤害 +4；溢出吸血转 1 分钟临时生命；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +3；武器伤害 +4；溢出吸血转 1 小时临时生命；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}1d6{/g} 点负能量伤害；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
   },
   {
    "Key": "c6a4e6c2-e353-5026-9e38-7ef3b9efabde",
@@ -6291,8 +6291,8 @@
   {
    "Key": "046448c7-e2a9-5948-b3a0-b23dca434531",
    "SimpleName": "souldrinker.tier4.desc",
-   "enGB": "IV (level 13); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +4；武器伤害 +6；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}2d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 分钟临时生命；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
+   "enGB": "IV (level 13); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +4；武器伤害 +6；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}2d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 小时临时生命；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
   },
   {
    "Key": "31fdd2d2-de04-5e7d-9746-56e3bf2e8100",
@@ -6303,8 +6303,8 @@
   {
    "Key": "521797fc-82b6-5fbc-bce8-649d45169b6c",
    "SimpleName": "souldrinker.enchantT4.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +4；武器伤害 +6；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}2d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 分钟临时生命；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +4；武器伤害 +6；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；每次命中额外造成 {g|Encyclopedia:Dice}2d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 小时临时生命；每轮首击或重击施加 1 层临时负向等级（至多 3 层）。"
   },
   {
    "Key": "23123b26-6cff-5a4b-94b8-def9130bd56b",
@@ -6339,8 +6339,8 @@
   {
    "Key": "cc501838-4ef0-53f2-b9a5-42e39485df46",
    "SimpleName": "souldrinker.tier5.desc",
-   "enGB": "V (level 17); enhancement +6",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；命中窃取目标护盾/抗性化为 {g|Encyclopedia:Dice}4d6{/g} 临时生命；每次命中额外造成 {g|Encyclopedia:Dice}3d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 分钟临时生命；每轮首击或重击施加 1 层临时负向等级（至多 5 层）。"
+   "enGB": "V (level 17); enhancement +6 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；命中窃取目标护盾/抗性化为 {g|Encyclopedia:Dice}4d6{/g} 临时生命；每次命中额外造成 {g|Encyclopedia:Dice}3d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 小时临时生命；每轮首击或重击施加 1 层临时负向等级（至多 5 层）。"
   },
   {
    "Key": "b9559fd4-804e-5e80-9fae-00c2be3f91cc",
@@ -6351,8 +6351,8 @@
   {
    "Key": "143a0858-89d0-5839-b003-720bd3f58479",
    "SimpleName": "souldrinker.enchantT5.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；命中窃取目标护盾/抗性化为 {g|Encyclopedia:Dice}4d6{/g} 临时生命；每次命中额外造成 {g|Encyclopedia:Dice}3d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 分钟临时生命；每轮首击或重击施加 1 层临时负向等级（至多 5 层）。"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；击杀后获快速治疗 8（3 {g|Encyclopedia:Combat_Round}轮{/g}）；命中窃取目标护盾/抗性化为 {g|Encyclopedia:Dice}4d6{/g} 临时生命；每次命中额外造成 {g|Encyclopedia:Dice}3d6{/g} 点负能量伤害；每轮首击回复 3d6 生命；溢出吸血转 1 小时临时生命；每轮首击或重击施加 1 层临时负向等级（至多 5 层）。"
   },
   {
    "Key": "cb6d7d8e-3a53-5f94-b6a2-b06755eda0fe",
@@ -6445,16 +6445,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「吸血鬼之刃」（每天 5 次）。"
   },
   {
-   "Key": "ecb0786a-51a2-5288-a1c2-56d6a4231079",
-   "SimpleName": "blade-of-binding.name",
-   "enGB": "Blade of Binding",
-   "zhCN": "束缚之刃"
-  },
-  {
    "Key": "c7b2386a-ec8c-5712-bef3-cdbabc5ce381",
    "SimpleName": "blade-of-binding.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "ecb0786a-51a2-5288-a1c2-56d6a4231079",
+   "SimpleName": "blade-of-binding.name",
+   "enGB": "Blade of Binding",
+   "zhCN": "束缚之刃"
   },
   {
    "Key": "260e1441-85c2-5836-8fca-2048dcc1ff73",
@@ -6667,16 +6667,16 @@
    "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；攻击距离 +5 尺；命中施加《次元锚》并降 AC -2（2 轮）；冲锋后额外获得 1 次全 BAB 攻击；命中挂「锁链共鸣」，下次盟友命中额外引爆 {g|Encyclopedia:Dice}2d6{/g} 力场伤；每天 2 次「召唤怪物 VII」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 18）。"
   },
   {
-   "Key": "a04f7f7c-17b8-5f76-b689-7da317d7d906",
-   "SimpleName": "edge-of-chaos.name",
-   "enGB": "Edge of Chaos",
-   "zhCN": "混沌利刃"
-  },
-  {
    "Key": "bdedb594-05a6-5ea8-97a8-4a9870d614b3",
    "SimpleName": "edge-of-chaos.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "a04f7f7c-17b8-5f76-b689-7da317d7d906",
+   "SimpleName": "edge-of-chaos.name",
+   "enGB": "Edge of Chaos",
+   "zhCN": "混沌利刃"
   },
   {
    "Key": "aeb45ff7-a77a-5492-8d24-38b8db84ecae",
@@ -6853,16 +6853,16 @@
    "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +10；所有豁免 +4 幸运；命中令目标失敏且全豁免 -2（1 轮）；重击触发《混乱之锤》（CL 20 / DC 30）并窃取 1 项增益化为 +3d6 全伤（3 轮）。"
   },
   {
-   "Key": "5f741997-8ed4-5ce0-9eb0-8e61220e217d",
-   "SimpleName": "arachne.name",
-   "enGB": "Arachne",
-   "zhCN": "阿拉克尼宝剑"
-  },
-  {
    "Key": "4541b0f0-f20f-5720-81b8-849b289d7ab7",
    "SimpleName": "arachne.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "5f741997-8ed4-5ce0-9eb0-8e61220e217d",
+   "SimpleName": "arachne.name",
+   "enGB": "Arachne",
+   "zhCN": "阿拉克尼宝剑"
   },
   {
    "Key": "b11c9919-bbd7-5163-ba3a-b8aee6b5e047",
@@ -7141,16 +7141,16 @@
    "zhCN": "{g|Encyclopedia:Armor_Class}防御等级{/g} +1；{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；命中施加「蛛毒丝络」（移速 -10 尺、敏捷 -4、闪避 AC -2，无视毒素免疫）；对减速、纠缠或属性减损目标命中 +2；迅捷主动「黏网束缚」（DC 26，3 次/休）；重击亦自动喷射黏网；重击附加《缓慢术》（CL 18 / DC 28）与 2d4 力敏减损；重击令非免疫强敌麻痹 1 轮（免疫者陷入 3 轮蹒跚）。"
   },
   {
-   "Key": "805a7538-eaef-5498-a812-21c9af52868a",
-   "SimpleName": "sword-of-whistlebone.name",
-   "enGB": "Sword of Whistlebone",
-   "zhCN": "惠索朋之剑"
-  },
-  {
    "Key": "4efd8da3-7ac6-581c-817f-c3b9abe7b294",
    "SimpleName": "sword-of-whistlebone.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "805a7538-eaef-5498-a812-21c9af52868a",
+   "SimpleName": "sword-of-whistlebone.name",
+   "enGB": "Sword of Whistlebone",
+   "zhCN": "惠索朋之剑"
   },
   {
    "Key": "ea36220c-9ba2-5f3c-a37a-831b4b5beaf2",
@@ -7375,16 +7375,16 @@
    "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；所有豁免 +4 洞察；命中施加「深渊骨蚀」（每{g|Encyclopedia:Combat_Round}轮{/g} {g|Encyclopedia:Dice}5d6{/g} 直伤）；骨蚀目标的快速治疗与再生减半；骨蚀每跳降目标强韧 -1、天生 AC -2（至多 2 层）；重击立即引爆目标残留流血造成直伤。"
   },
   {
-   "Key": "ba37934c-d51f-58f1-b9dd-6f5aeff7e05d",
-   "SimpleName": "malathua-cleaver.name",
-   "enGB": "Malathua's Cleaver",
-   "zhCN": "马拉苏阿切肉刀"
-  },
-  {
    "Key": "83056aa8-ae81-5475-a90e-fd5d74c3b2bb",
    "SimpleName": "malathua-cleaver.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "ba37934c-d51f-58f1-b9dd-6f5aeff7e05d",
+   "SimpleName": "malathua-cleaver.name",
+   "enGB": "Malathua's Cleaver",
+   "zhCN": "马拉苏阿切肉刀"
   },
   {
    "Key": "41280f59-60d0-542c-a032-a384e64ce9ff",
@@ -7699,16 +7699,16 @@
    "zhCN": "武器伤害 +10；{g|Encyclopedia:Attack}攻击{/g} +6；命中附流血与「碎甲」（天生 AC -1，至多 8 层）；「狂斩沸腾」（每战 2 次，自由动作，5 轮内主手额外 +1 次全 BAB 攻击）；主动「战斗鼓舞」（每{g|Encyclopedia:Rest}休息{/g} 3 次，{g|Encyclopedia:Free_Action}自由动作{/g}，1 小时内额外 +1 次攻击）；确认重击触发《噬敌》（物理伤 ×2）；{g|Encyclopedia:Critical}重击{/g}倍率 +1；每天 3 次「战斗鼓舞」（{g|Encyclopedia:Caster_Level}施法者等级{/g} 20）；每战 2 次（迅捷动作）开启《噬敌》（下次物理伤 ×2）。"
   },
   {
-   "Key": "0ca502fa-3ec2-589a-8162-b525e67d4a67",
-   "SimpleName": "sword-of-the-pirate-king.name",
-   "enGB": "Sword of the Pirate King",
-   "zhCN": "海盗王之宝剑"
-  },
-  {
    "Key": "407466f0-9254-513e-a11a-aa3e18f3c77e",
    "SimpleName": "sword-of-the-pirate-king.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "0ca502fa-3ec2-589a-8162-b525e67d4a67",
+   "SimpleName": "sword-of-the-pirate-king.name",
+   "enGB": "Sword of the Pirate King",
+   "zhCN": "海盗王之宝剑"
   },
   {
    "Key": "8202c901-5a05-562e-8212-e3757c6eaa17",
@@ -7903,16 +7903,16 @@
    "zhCN": "移动速度 +20 尺；{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +8；{g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避；{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；加速或先手时攻击 +2 并剥除目标 2 点闪避/敏捷 AC；战斗首轮额外 +1 次全 BAB 攻击（与加速叠加）；重击使 30 尺友军攻伤 +2 士气（1 轮）；每天 3 次「加速术」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
   },
   {
-   "Key": "3277ee85-e1a3-5201-bddb-a70ba6d6a77f",
-   "SimpleName": "silksword-of-the-kirin.name",
-   "enGB": "Silksword of the Kirin",
-   "zhCN": "麒麟软剑"
-  },
-  {
    "Key": "92927bba-a225-54fe-8c88-611de90268dc",
    "SimpleName": "silksword-of-the-kirin.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "3277ee85-e1a3-5201-bddb-a70ba6d6a77f",
+   "SimpleName": "silksword-of-the-kirin.name",
+   "enGB": "Silksword of the Kirin",
+   "zhCN": "麒麟软剑"
   },
   {
    "Key": "35588c98-e326-5bca-a881-2f299148a197",
@@ -8167,16 +8167,16 @@
    "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；武器伤害 +10；移动速度 +15 尺；寒冷{g|Encyclopedia:Energy_Resistance}抗性{/g} 25；命中施加「麒麟冰缓」（移速减半、反射 -2）；寒冷武器伤害无视{g|Encyclopedia:Energy_Resistance}抗性{/g}与{g|Encyclopedia:Energy_Immunity}免疫{/g}；常驻{g|Encyclopedia:Evasion}反射闪避{/g}；每天 2 次「群体次元门」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）；每战首击或重击触发 15 尺「冰狱震爆」（强韧 DC 32 僵直，成功仍降全 AC 与属性 2 点）。"
   },
   {
-   "Key": "48e4b20f-6aea-5a36-8776-44353646318e",
-   "SimpleName": "perfect-silksword.name",
-   "enGB": "Perfect Silksword",
-   "zhCN": "完美软剑"
-  },
-  {
    "Key": "d51a38b5-9912-54c7-a091-be048b43fca4",
    "SimpleName": "perfect-silksword.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "48e4b20f-6aea-5a36-8776-44353646318e",
+   "SimpleName": "perfect-silksword.name",
+   "enGB": "Perfect Silksword",
+   "zhCN": "完美软剑"
   },
   {
    "Key": "e8ff6c56-2715-5dd3-9c51-8b854a5bb16f",
@@ -8467,16 +8467,16 @@
    "zhCN": "武器伤害 +10；{g|Encyclopedia:Attack}攻击{/g} +6；{g|Encyclopedia:Attack}攻击{/g} +2 环境；命中叠「无瑕破绽」（AC -2，至多 3 层，全队共享）；「见隙刺击」（每战 2 次，迅捷，3 轮内按接触 AC 结算，重击续延 3 轮）；常驻《弱点感知》（伤害骰双骰取高）；每{g|Encyclopedia:Combat_Round}轮{/g}首次命中标记「大破绽」：下名盟友命中额外造成 {g|Encyclopedia:Dice}6d6{/g} 无视 DR 真伤。"
   },
   {
-   "Key": "9910ebb0-29bc-5f9d-86a2-be4e11566a97",
-   "SimpleName": "assassins-blade.name",
-   "enGB": "Assassin's Blade",
-   "zhCN": "刺客之刃"
-  },
-  {
    "Key": "b580957b-acf9-525d-b884-78f3308545fa",
    "SimpleName": "assassins-blade.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "9910ebb0-29bc-5f9d-86a2-be4e11566a97",
+   "SimpleName": "assassins-blade.name",
+   "enGB": "Assassin's Blade",
+   "zhCN": "刺客之刃"
   },
   {
    "Key": "83e81b6f-58e1-5b39-acf6-b983d263199b",
@@ -8659,16 +8659,16 @@
    "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +6；隐匿 +4；武器伤害 +8；获得专长「武器娴熟」；弯刀攻击以敏捷调整值计算伤害；夹击或异常目标强行偷袭并穿透 50% 重击/偷袭免疫；每轮首次偷袭按接触 AC 结算；偷袭额外造成 {g|Encyclopedia:Dice}5d6{/g} 无视 DR 力场伤；战斗首轮或脱隐首击自动确认重击；每天 3 次「高等隐形术」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
   },
   {
-   "Key": "acc2acf8-aa11-5b7d-88b7-26678e1db91c",
-   "SimpleName": "edge-of-balance.name",
-   "enGB": "Edge of Balance",
-   "zhCN": "平衡利刃"
-  },
-  {
    "Key": "1e940252-3e4b-57ec-bc4d-8a6f802b6009",
    "SimpleName": "edge-of-balance.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "acc2acf8-aa11-5b7d-88b7-26678e1db91c",
+   "SimpleName": "edge-of-balance.name",
+   "enGB": "Edge of Balance",
+   "zhCN": "平衡利刃"
   },
   {
    "Key": "2a3d610c-74fc-5713-b237-e1505835eb29",
@@ -8935,16 +8935,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「绝对指令（停）」（每天 5 次）。"
   },
   {
-   "Key": "c7dc9d07-94b0-5784-9f23-7262462591cd",
-   "SimpleName": "sword-of-nemesis.name",
-   "enGB": "Sword of Nemesis",
-   "zhCN": "复仇之刃"
-  },
-  {
    "Key": "a7796a6a-44e2-5a88-a38e-9784397839ec",
    "SimpleName": "sword-of-nemesis.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "c7dc9d07-94b0-5784-9f23-7262462591cd",
+   "SimpleName": "sword-of-nemesis.name",
+   "enGB": "Sword of Nemesis",
+   "zhCN": "复仇之刃"
   },
   {
    "Key": "729b6acd-ac3b-5177-a4cb-58c2c05d5d2e",
@@ -9145,16 +9145,16 @@
    "zhCN": "恶魔狂怒每日次数 +2。"
   },
   {
-   "Key": "f97f7f2b-23f1-5a85-aa2f-ad4ec277eedb",
-   "SimpleName": "dragon-flame-tongue.name",
-   "enGB": "Dragon Flame Tongue",
-   "zhCN": "炎龙火舌"
-  },
-  {
    "Key": "df6aaf24-2e80-5d78-b0a7-050983e87672",
    "SimpleName": "dragon-flame-tongue.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "f97f7f2b-23f1-5a85-aa2f-ad4ec277eedb",
+   "SimpleName": "dragon-flame-tongue.name",
+   "enGB": "Dragon Flame Tongue",
+   "zhCN": "炎龙火舌"
   },
   {
    "Key": "14321e5c-a346-59ab-b362-90851ce5464a",
@@ -9391,12 +9391,6 @@
    "zhCN": "泰坦三叉戟"
   },
   {
-   "Key": "4dd0c4eb-ce15-511d-a318-548eb3bd3571",
-   "SimpleName": "titan-trident.desc",
-   "enGB": "Static item. Enhancement +4.",
-   "zhCN": "塑能系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2。\n电描述符{g|Encyclopedia:Spell}法术{/g}：{g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +2、每伤害{g|Encyclopedia:Dice}骰{/g} +2。\n电击{g|Encyclopedia:Energy_Resistance}抗性{/g} 30。\n免疫{g|ConditionStunned}眩晕{/g}、{g|ConditionParalyzed}麻痹{/g}。\n此戟攻击视为带有寒铁穿透。\n近战命中附 {g|Encyclopedia:Dice}2d6{/g} 破抗电伤并弹射 1 邻敌。\n每次命中额外造成 {g|Encyclopedia:Dice}2d6{/g} 点电击伤害。\n每天 3 次「闪电束」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 18，{g|Encyclopedia:DC}豁免难度等级{/g} 28）。"
-  },
-  {
    "Key": "9155cb84-113a-5413-ab50-735dfcbed1e8",
    "SimpleName": "titan-trident.flavor",
    "enGB": "",
@@ -9430,7 +9424,7 @@
    "Key": "6f31d21c-6c7a-573f-b0d2-f3a10acccf56",
    "SimpleName": "titan-trident.tier1.desc",
    "enGB": "I (level 1); enhancement +4",
-   "zhCN": "武器增强 +4；塑能系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；电描述符{g|Encyclopedia:Spell}法术{/g}：{g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +2、每伤害{g|Encyclopedia:Dice}骰{/g} +2；电击{g|Encyclopedia:Energy_Resistance}抗性{/g} 30；免疫{g|ConditionStunned}眩晕{/g}、{g|ConditionParalyzed}麻痹{/g}；此戟攻击视为带有寒铁穿透；近战命中附 {g|Encyclopedia:Dice}2d6{/g} 破抗电伤并弹射 1 邻敌；每次命中额外造成 {g|Encyclopedia:Dice}2d6{/g} 点电击伤害；每天 3 次「闪电束」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 18，{g|Encyclopedia:DC}豁免难度等级{/g} 28）。"
+   "zhCN": "塑能系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；电描述符{g|Encyclopedia:Spell}法术{/g}：{g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +2、每伤害{g|Encyclopedia:Dice}骰{/g} +2；电击{g|Encyclopedia:Energy_Resistance}抗性{/g} 30；免疫{g|ConditionStunned}眩晕{/g}、{g|ConditionParalyzed}麻痹{/g}；近战命中附 {g|Encyclopedia:Dice}2d6{/g} 破抗电伤并弹射 1 邻敌；每天 3 次「闪电束」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 18，{g|Encyclopedia:DC}豁免难度等级{/g} 28）。"
   },
   {
    "Key": "075a89e4-b390-5d6e-a329-d8137275b83e",
@@ -9442,19 +9436,13 @@
    "Key": "75d6bfe2-f240-56a2-8d99-fe6c890eb5e1",
    "SimpleName": "titan-trident.enchantT1.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +4；塑能系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；电描述符{g|Encyclopedia:Spell}法术{/g}：{g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +2、每伤害{g|Encyclopedia:Dice}骰{/g} +2；电击{g|Encyclopedia:Energy_Resistance}抗性{/g} 30；免疫{g|ConditionStunned}眩晕{/g}、{g|ConditionParalyzed}麻痹{/g}；此戟攻击视为带有寒铁穿透；近战命中附 {g|Encyclopedia:Dice}2d6{/g} 破抗电伤并弹射 1 邻敌；每次命中额外造成 {g|Encyclopedia:Dice}2d6{/g} 点电击伤害；每天 3 次「闪电束」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 18，{g|Encyclopedia:DC}豁免难度等级{/g} 28）。"
+   "zhCN": "塑能系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；电描述符{g|Encyclopedia:Spell}法术{/g}：{g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +2、每伤害{g|Encyclopedia:Dice}骰{/g} +2；电击{g|Encyclopedia:Energy_Resistance}抗性{/g} 30；免疫{g|ConditionStunned}眩晕{/g}、{g|ConditionParalyzed}麻痹{/g}；近战命中附 {g|Encyclopedia:Dice}2d6{/g} 破抗电伤并弹射 1 邻敌；每天 3 次「闪电束」（迅捷，{g|Encyclopedia:Caster_Level}施法者等级{/g} 18，{g|Encyclopedia:DC}豁免难度等级{/g} 28）。"
   },
   {
    "Key": "3c520342-c330-5b57-9a52-eda14ad72212",
    "SimpleName": "dwarven-crossbow.name",
    "enGB": "Dwarven Crossbow",
    "zhCN": "矮人弩"
-  },
-  {
-   "Key": "8398965d-ae33-561e-b207-acd3e8b23ad4",
-   "SimpleName": "dwarven-crossbow.desc",
-   "enGB": "Static item. Enhancement +5.",
-   "zhCN": "{g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n此弩攻击视为带有寒铁、精金穿透。\n此弩附带锐锋附魔。\n武器伤害骰提升为 {g|Encyclopedia:Dice}2d10{/g}。\n射程提高至 70 尺。\n{g|Encyclopedia:Critical}重击{/g}倍率 +1。\n无视目标 5 点护甲与盾牌 AC。\n「破甲狙击」（每战 1 次，迅捷，2 轮内按接触 AC 结算）。\n每轮首次射击射出两支弩矢。"
   },
   {
    "Key": "5ea4b0f8-7f32-5001-8935-dbeb5a3e513f",
@@ -9502,7 +9490,7 @@
    "Key": "be23f663-b05a-56aa-bd15-5ab590bcfc38",
    "SimpleName": "dwarven-crossbow.tier1.desc",
    "enGB": "I (level 1); enhancement +5",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；此弩攻击视为带有寒铁、精金穿透；此弩附带锐锋附魔；武器伤害骰提升为 {g|Encyclopedia:Dice}2d10{/g}；射程提高至 70 尺；{g|Encyclopedia:Critical}重击{/g}倍率 +1；无视目标 5 点护甲与盾牌 AC；「破甲狙击」（每战 1 次，迅捷，2 轮内按接触 AC 结算）；每轮首次射击射出两支弩矢。"
+   "zhCN": "{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；武器伤害骰提升为 {g|Encyclopedia:Dice}2d10{/g}；射程提高至 70 尺；{g|Encyclopedia:Critical}重击{/g}倍率 +1；无视目标 5 点护甲与盾牌 AC；「破甲狙击」（每战 1 次，迅捷，2 轮内按接触 AC 结算）；每轮首次射击射出两支弩矢。"
   },
   {
    "Key": "d37ef235-256c-5004-b9d3-07be092cb49c",
@@ -9514,19 +9502,13 @@
    "Key": "2dfef9ec-e192-5a02-93fa-9e1b5c909a9c",
    "SimpleName": "dwarven-crossbow.enchantT1.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；此弩攻击视为带有寒铁、精金穿透；此弩附带锐锋附魔；武器伤害骰提升为 {g|Encyclopedia:Dice}2d10{/g}；射程提高至 70 尺；{g|Encyclopedia:Critical}重击{/g}倍率 +1；无视目标 5 点护甲与盾牌 AC；「破甲狙击」（每战 1 次，迅捷，2 轮内按接触 AC 结算）；每轮首次射击射出两支弩矢。"
+   "zhCN": "{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；武器伤害骰提升为 {g|Encyclopedia:Dice}2d10{/g}；射程提高至 70 尺；{g|Encyclopedia:Critical}重击{/g}倍率 +1；无视目标 5 点护甲与盾牌 AC；「破甲狙击」（每战 1 次，迅捷，2 轮内按接触 AC 结算）；每轮首次射击射出两支弩矢。"
   },
   {
    "Key": "6013fe1c-76dd-5e3e-8e15-17aa63e27b01",
    "SimpleName": "shadow-axe.name",
    "enGB": "Shadow Axe",
    "zhCN": "暗影斧头"
-  },
-  {
-   "Key": "50c06147-f1d5-51cd-bfe7-c95cf6f0e297",
-   "SimpleName": "shadow-axe.desc",
-   "enGB": "Static item. Enhancement +5.",
-   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +4 洞察。\n此斧攻击视为带有寒铁、精金、善良阵营、混乱阵营、守序阵营、邪恶阵营穿透。\n常驻 20% 隐蔽失手率。\n此斧附带幽冥、锐锋附魔。\n命中额外造成 {g|Encyclopedia:Dice}4d6{/g} 无视 DR 力场伤害。\n{g|Encyclopedia:Critical}重击{/g}倍率 +1。\n常驻 25% 虚体隐蔽；重击或击杀获 1 轮《高等隐形术》且下击打接触 AC。"
   },
   {
    "Key": "92b5c686-c88d-588b-a03d-3421ccbbb2c6",
@@ -9556,7 +9538,7 @@
    "Key": "b9f452ab-005d-5ab3-8922-4e0a638a8967",
    "SimpleName": "shadow-axe.tier1.desc",
    "enGB": "I (level 1); enhancement +5",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Attack}攻击{/g} +4 洞察；此斧攻击视为带有寒铁、精金、善良阵营、混乱阵营、守序阵营、邪恶阵营穿透；常驻 20% 隐蔽失手率；此斧附带幽冥、锐锋附魔；命中额外造成 {g|Encyclopedia:Dice}4d6{/g} 无视 DR 力场伤害；{g|Encyclopedia:Critical}重击{/g}倍率 +1；常驻 25% 虚体隐蔽；重击或击杀获 1 轮《高等隐形术》且下击打接触 AC。"
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +4 洞察；常驻 20% 隐蔽失手率；命中额外造成 {g|Encyclopedia:Dice}4d6{/g} 无视 DR 力场伤害；{g|Encyclopedia:Critical}重击{/g}倍率 +1；常驻 25% 虚体隐蔽；重击或击杀获 1 轮《高等隐形术》且下击打接触 AC。"
   },
   {
    "Key": "034b8ab0-7863-582e-9e2c-ccb27e582d1a",
@@ -9568,19 +9550,19 @@
    "Key": "29fd6851-b862-590a-9348-42011bbe1677",
    "SimpleName": "shadow-axe.enchantT1.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Attack}攻击{/g} +4 洞察；此斧攻击视为带有寒铁、精金、善良阵营、混乱阵营、守序阵营、邪恶阵营穿透；常驻 20% 隐蔽失手率；此斧附带幽冥、锐锋附魔；命中额外造成 {g|Encyclopedia:Dice}4d6{/g} 无视 DR 力场伤害；{g|Encyclopedia:Critical}重击{/g}倍率 +1；常驻 25% 虚体隐蔽；重击或击杀获 1 轮《高等隐形术》且下击打接触 AC。"
-  },
-  {
-   "Key": "c625be89-119e-5a5a-b0a3-637da9a161a1",
-   "SimpleName": "staff-of-sar-aggreth.name",
-   "enGB": "Staff of Sar-Aggreth",
-   "zhCN": "萨-艾格里忒法杖"
+   "zhCN": "{g|Encyclopedia:Attack}攻击{/g} +4 洞察；常驻 20% 隐蔽失手率；命中额外造成 {g|Encyclopedia:Dice}4d6{/g} 无视 DR 力场伤害；{g|Encyclopedia:Critical}重击{/g}倍率 +1；常驻 25% 虚体隐蔽；重击或击杀获 1 轮《高等隐形术》且下击打接触 AC。"
   },
   {
    "Key": "f54e8805-cbdb-5e6f-a1d2-bb444f4f69e2",
    "SimpleName": "staff-of-sar-aggreth.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "c625be89-119e-5a5a-b0a3-637da9a161a1",
+   "SimpleName": "staff-of-sar-aggreth.name",
+   "enGB": "Staff of Sar-Aggreth",
+   "zhCN": "萨-艾格里忒法杖"
   },
   {
    "Key": "f374f4cb-a309-5372-b632-b11294509711",
@@ -9765,8 +9747,8 @@
   {
    "Key": "ee21966d-46b4-50bf-9aac-8b128b216354",
    "SimpleName": "staff-of-sar-aggreth.tier5.desc",
-   "enGB": "V (level 17); enhancement +5",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+4；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；增益与防护法术持续时间翻倍；施放增益法术为 30 尺全队附 15 点崇圣临时生命；每天 1 次「英雄祈神」；每天可施放 5 个延时法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
+   "enGB": "V (level 17); enhancement +5 Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+4；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；增益与防护法术持续时间翻倍；施放增益法术为 30 尺全队附 15 点崇圣临时生命（持续1小时）；每天 1 次「英雄祈神」；每天可施放 5 个延时法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "dd13b5aa-071d-5837-9fdd-f26a8050a0d4",
@@ -9777,20 +9759,20 @@
   {
    "Key": "86967067-a78e-5505-93e8-ca4742be01e2",
    "SimpleName": "staff-of-sar-aggreth.enchantT5.desc",
-   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+4；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；增益与防护法术持续时间翻倍；施放增益法术为 30 尺全队附 15 点崇圣临时生命；每天 1 次「英雄祈神」；每天可施放 5 个延时法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
-  },
-  {
-   "Key": "3d41c417-bc9d-5b34-9fcd-8d6ab87f8573",
-   "SimpleName": "staff-of-ashas-eightfold.name",
-   "enGB": "Staff of Asha's Eightfold",
-   "zhCN": "亚莎八蛇杖"
+   "enGB": "Full effects of this tier: enhancement, resident bonuses and actives. Temporary hit points last 1 hour.",
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g} +4；{g|Encyclopedia:Wisdom}感知{/g} +4；{g|Encyclopedia:Charisma}魅力{/g} +4；{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+4；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +5；{g|Encyclopedia:Spell}法术{/g}穿透 +7；增益与防护法术持续时间翻倍；施放增益法术为 30 尺全队附 15 点崇圣临时生命（持续1小时）；每天 1 次「英雄祈神」；每天可施放 5 个延时法术；每天 1 次「亚山秘能过载」（全王朝法杖共用）。"
   },
   {
    "Key": "8c26a889-22ca-5273-8bab-8cd816944b1e",
    "SimpleName": "staff-of-ashas-eightfold.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "3d41c417-bc9d-5b34-9fcd-8d6ab87f8573",
+   "SimpleName": "staff-of-ashas-eightfold.name",
+   "enGB": "Staff of Asha's Eightfold",
+   "zhCN": "亚莎八蛇杖"
   },
   {
    "Key": "00e960e1-13c3-52a6-983e-1681923c56a1",
@@ -10045,16 +10027,16 @@
    "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}「回归原形」（每天 5 次）。"
   },
   {
-   "Key": "54519b1b-9b3a-5ca1-947c-e9c5e478570e",
-   "SimpleName": "staff-of-cleansing.name",
-   "enGB": "Staff of Cleansing",
-   "zhCN": "净化法杖"
-  },
-  {
    "Key": "c3aee22a-d674-5c0d-b6e6-e8e95d1d7d61",
    "SimpleName": "staff-of-cleansing.desc",
    "enGB": "Tiers I-V at character level 1/5/9/13/17.",
    "zhCN": "亚山王朝武器，随使用者等级觉醒。"
+  },
+  {
+   "Key": "54519b1b-9b3a-5ca1-947c-e9c5e478570e",
+   "SimpleName": "staff-of-cleansing.name",
+   "enGB": "Staff of Cleansing",
+   "zhCN": "净化法杖"
   },
   {
    "Key": "b3753bb6-2636-55e5-82a0-5118ede1bc5a",
@@ -10417,12 +10399,6 @@
    "zhCN": "天界法杖"
   },
   {
-   "Key": "c8050e45-6103-5e9b-92a1-e236d9198f61",
-   "SimpleName": "staff-of-heaven.desc",
-   "enGB": "Static item. Enhancement +5.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+2。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3。\n防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3。\n30 尺友军{g|Encyclopedia:Armor_Class}防御等级{/g}与全豁免 +4 崇圣、全五系抗性 20，免疫恐惧与支配。\n每战 1 次 30 尺友军致死时自动代抵并回复 50% 最大 HP。"
-  },
-  {
    "Key": "dec7820f-0277-51ef-a3c0-9445d0961763",
    "SimpleName": "staff-of-heaven.flavor",
    "enGB": "",
@@ -10462,7 +10438,7 @@
    "Key": "6f5f0ca9-7beb-5e52-925c-7a31e0784e4d",
    "SimpleName": "staff-of-heaven.tier1.desc",
    "enGB": "I (level 1); enhancement +5",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+2；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；30 尺友军{g|Encyclopedia:Armor_Class}防御等级{/g}与全豁免 +4 崇圣、全五系抗性 20，免疫恐惧与支配；每战 1 次 30 尺友军致死时自动代抵并回复 50% 最大 HP。"
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+2；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；30 尺友军{g|Encyclopedia:Armor_Class}防御等级{/g}与全豁免 +4 崇圣、全五系抗性 20，免疫恐惧与支配；每战 1 次 30 尺友军致死时自动代抵并回复 50% 最大 HP。"
   },
   {
    "Key": "cba2dfb2-19dd-5213-8a46-14f7afa51c94",
@@ -10474,19 +10450,19 @@
    "Key": "d2e5a77d-3741-5f10-ab43-2c25a94c0d70",
    "SimpleName": "staff-of-heaven.enchantT1.desc",
    "enGB": "Full effects of this tier: enhancement, resident bonuses and actives.",
-   "zhCN": "武器增强 +5；{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+2；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；30 尺友军{g|Encyclopedia:Armor_Class}防御等级{/g}与全豁免 +4 崇圣、全五系抗性 20，免疫恐惧与支配；每战 1 次 30 尺友军致死时自动代抵并回复 50% 最大 HP。"
+   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g} +4 崇圣；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g}+2；全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；防护系、咒法系{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3；30 尺友军{g|Encyclopedia:Armor_Class}防御等级{/g}与全豁免 +4 崇圣、全五系抗性 20，免疫恐惧与支配；每战 1 次 30 尺友军致死时自动代抵并回复 50% 最大 HP。"
+  },
+  {
+   "Key": "8b08a470-de47-5615-9859-53b35e78db3f",
+   "SimpleName": "cloak-of-sandro.desc",
+   "enGB": "Static item. Enhancement +0. Temporary hit points last 1 hour.",
+   "zhCN": "这件斗篷使穿戴者的所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+4抗力加值，{g|Encyclopedia:Spell}法术{/g}穿透检定获得+4加值，死灵系与心智影响{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+3加值。\n穿戴者的亡灵血承{g|Encyclopedia:Spell}法术{/g}施法距离翻倍，心智影响{g|Encyclopedia:Spell}法术{/g}可作用于免疫心智影响的不死生物并强化心智法术穿透。每当以死灵系或心智影响{g|Encyclopedia:Spell}法术{/g}伤害或击杀敌人时，获得相当于4倍法术环位的临时{g|Encyclopedia:HP}生命值{/g}，持续1小时。\n穿戴者每日额外获得1至3环法术位各3个、4至6环各2个、7至10环各1个。\n每轮一次，30尺内最近的另一名友方不死生物也获得等量临时生命值，持续1小时。"
   },
   {
    "Key": "3b5f82ff-0232-5fc7-a476-de208291a1ba",
    "SimpleName": "cloak-of-sandro.name",
    "enGB": "Cloak of Sandro",
    "zhCN": "桑德罗的斗篷"
-  },
-  {
-   "Key": "8b08a470-de47-5615-9859-53b35e78db3f",
-   "SimpleName": "cloak-of-sandro.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +4 抗力；{g|Encyclopedia:Spell}法术{/g}穿透 +4；死灵与心智{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +3。\n亡灵血承{g|Encyclopedia:Spell}法术{/g}施法距离翻倍；心智{g|Encyclopedia:Spell}法术{/g}可作用于免疫心智的不死生物，并强化心智法穿。\n吸魂屏障：死灵或心智{g|Encyclopedia:Spell}法术{/g}伤害/击杀敌人时，获得「4 × 法术环位」临时{g|Encyclopedia:HP}生命值{/g}（1 分钟）。\n每日额外法术位：1–3 环 +3、4–6 环 +2、7–10 环 +1。\n套装·鬼王斗篷（2/3/4 件，可由 1 件死灵兵器或泛用替补计件）：2 件全豁免 +7 抗力、免能量/等级吸取、死灵 DC +2、心智 DC +3；3 件全 1–10 环法术位 +1、全 DC +2；4 件智感魅 +4 洞察、友方不死全属性 +6 污邪与 DR 10/善良，施放 ≥6 环死灵法术或击杀自动唤起强化掠劫亡龙。（主角共鸣：2 件持久法术，3 件高等持久法术）"
   },
   {
    "Key": "f69a5ef8-0d9f-5c18-97bd-2c7f717fd335",
@@ -10503,32 +10479,20 @@
   {
    "Key": "629388e3-c7b5-5043-b341-afb276ad4325",
    "SimpleName": "cloak-of-sandro.tier1.desc",
-   "enGB": "I (level 1); enhancement +0",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +4 抗力；{g|Encyclopedia:Spell}法术{/g}穿透 +4；死灵与心智{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +3。\n亡灵血承{g|Encyclopedia:Spell}法术{/g}施法距离翻倍；心智{g|Encyclopedia:Spell}法术{/g}可作用于免疫心智的不死生物，并强化心智法穿。\n吸魂屏障：死灵或心智{g|Encyclopedia:Spell}法术{/g}伤害/击杀敌人时，获得「4 × 法术环位」临时{g|Encyclopedia:HP}生命值{/g}（1 分钟）。\n每日额外法术位：1–3 环 +3、4–6 环 +2、7–10 环 +1。"
+   "enGB": "I (level 1); enhancement +0 Temporary hit points last 1 hour.",
+   "zhCN": "这件斗篷使穿戴者的所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+4抗力加值，{g|Encyclopedia:Spell}法术{/g}穿透检定获得+4加值，死灵系与心智影响{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+3加值。\n穿戴者的亡灵血承{g|Encyclopedia:Spell}法术{/g}施法距离翻倍，心智影响{g|Encyclopedia:Spell}法术{/g}可作用于免疫心智影响的不死生物并强化心智法术穿透。每当以死灵系或心智影响{g|Encyclopedia:Spell}法术{/g}伤害或击杀敌人时，获得相当于4倍法术环位的临时{g|Encyclopedia:HP}生命值{/g}，持续1小时。\n穿戴者每日额外获得1至3环法术位各3个、4至6环各2个、7至10环各1个。\n每轮一次，30尺内最近的另一名友方不死生物也获得等量临时生命值，持续1小时。"
   },
   {
-   "Key": "1b4157ec-7bfc-517c-bd1b-b51add477073",
-   "SimpleName": "cloak-of-sandro.enchantT1.name",
-   "enGB": "Cloak of Sandro enchantment",
-   "zhCN": "桑德罗的斗篷 附魔"
-  },
-  {
-   "Key": "458f0b5c-c58f-5f9e-9a96-ef819ab0f088",
-   "SimpleName": "cloak-of-sandro.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +4 抗力；{g|Encyclopedia:Spell}法术{/g}穿透 +4；死灵与心智{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +3。\n亡灵血承{g|Encyclopedia:Spell}法术{/g}施法距离翻倍；心智{g|Encyclopedia:Spell}法术{/g}可作用于免疫心智的不死生物，并强化心智法穿。\n吸魂屏障：死灵或心智{g|Encyclopedia:Spell}法术{/g}伤害/击杀敌人时，获得「4 × 法术环位」临时{g|Encyclopedia:HP}生命值{/g}（1 分钟）。\n每日额外法术位：1–3 环 +3、4–6 环 +2、7–10 环 +1。"
+   "Key": "63fa4448-216d-5ea2-b7a8-91016f4baf23",
+   "SimpleName": "cloak-of-the-lich.desc",
+   "enGB": "Static item. Enhancement +0. The Lich four-piece temporary hit points last 1 hour.",
+   "zhCN": "这件斗篷使穿戴者的所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+7抗力加值，获得30点负能量{g|Encyclopedia:Energy_Resistance}抗性{/g}，并免疫能量吸取、等级吸取以及属性伤害与属性吸取。死灵系与咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2洞察加值。\n30英尺内的敌对生物在所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}上承受-2减值。"
   },
   {
    "Key": "f7dcfdcd-0bd4-5734-bab3-4827b391f964",
    "SimpleName": "cloak-of-the-lich.name",
    "enGB": "Cloak of the Lich",
    "zhCN": "尸巫斗篷"
-  },
-  {
-   "Key": "63fa4448-216d-5ea2-b7a8-91016f4baf23",
-   "SimpleName": "cloak-of-the-lich.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +7 抗力；负能量{g|Encyclopedia:Energy_Resistance}抗性{/g} 30；免疫能量/等级吸取与属性伤害/吸取。\n死灵与咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2（洞察）。\n尸巫枯萎灵光：30 尺内敌方全{g|Encyclopedia:Saving_Throw}豁免检定{/g} -2。\n套装·大巫妖（2/4/6 件，可由 1 件死灵兵器或泛用替补计件）：2 件全法术 CL +2、法穿 +4、死灵/咒法 DC +1、50% 负能量吸收；4 件全 DC +1，死灵/咒法攻击或控场附 CL d6 污邪伤并获 40+等级×3 临时生命；6 件智感魅 +4 污邪、全 DC +2、免流血/毒/病/震慑、每战 1 次锁 1 HP 并回 100 HP。（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "0145e51a-75c1-5726-bae5-a5bff3b29909",
@@ -10558,31 +10522,19 @@
    "Key": "3981f64c-775c-5465-a6c7-613fcf89c144",
    "SimpleName": "cloak-of-the-lich.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +7 抗力；负能量{g|Encyclopedia:Energy_Resistance}抗性{/g} 30；免疫能量/等级吸取与属性伤害/吸取。\n死灵与咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2（洞察）。\n尸巫枯萎灵光：30 尺内敌方全{g|Encyclopedia:Saving_Throw}豁免检定{/g} -2。"
+   "zhCN": "这件斗篷使穿戴者的所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+7抗力加值，获得30点负能量{g|Encyclopedia:Energy_Resistance}抗性{/g}，并免疫能量吸取、等级吸取以及属性伤害与属性吸取。死灵系与咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2洞察加值。\n30英尺内的敌对生物在所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}上承受-2减值。"
   },
   {
-   "Key": "344a0331-e327-5307-82ce-dd504897ab4f",
-   "SimpleName": "cloak-of-the-lich.enchantT1.name",
-   "enGB": "Cloak of the Lich enchantment",
-   "zhCN": "尸巫斗篷 附魔"
-  },
-  {
-   "Key": "420430f0-1825-54d7-9621-c8233cb71e0d",
-   "SimpleName": "cloak-of-the-lich.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +7 抗力；负能量{g|Encyclopedia:Energy_Resistance}抗性{/g} 30；免疫能量/等级吸取与属性伤害/吸取。\n死灵与咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2（洞察）。\n尸巫枯萎灵光：30 尺内敌方全{g|Encyclopedia:Saving_Throw}豁免检定{/g} -2。"
+   "Key": "2e3c027d-d737-51d4-aa3a-d0cb6a1bc894",
+   "SimpleName": "libram-of-last-rites.desc",
+   "enGB": "Static item. Enhancement +0. The Lich four-piece temporary hit points last 1 hour.",
+   "zhCN": "这卷圣契使穿戴者的{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}与{g|Encyclopedia:Constitution}体质{/g}属性值各获得+8加值，所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值，咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2加值，且穿戴者施法时不会因受伤而被打断。\n每天可令3个不超过8环的{g|Encyclopedia:Spell}法术{/g}附带法术顽强效果。"
   },
   {
    "Key": "d8820448-7dde-5b80-b7d6-889af3c4dec9",
    "SimpleName": "libram-of-last-rites.name",
    "enGB": "Libram of Last Rites",
    "zhCN": "临终祈祷圣契"
-  },
-  {
-   "Key": "2e3c027d-d737-51d4-aa3a-d0cb6a1bc894",
-   "SimpleName": "libram-of-last-rites.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +8 增强。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2；免疫受伤引发的施法打断。\n每天可施放 3 个顽强法术（不超过 8 环）。\n套装·大巫妖（2/4/6 件，可由 1 件死灵兵器或泛用替补计件）：2 件全法术 CL +2、法穿 +4、死灵/咒法 DC +1、50% 负能量吸收；4 件全 DC +1，死灵/咒法攻击或控场附 CL d6 污邪伤并获 40+等级×3 临时生命；6 件智感魅 +4 污邪、全 DC +2、免流血/毒/病/震慑、每战 1 次锁 1 HP 并回 100 HP。（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "759c24db-2f57-5268-ba81-d44ec7aaddca",
@@ -10618,31 +10570,19 @@
    "Key": "d2ff7fb5-3258-592b-bb8c-b316cd24373e",
    "SimpleName": "libram-of-last-rites.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +8 增强。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2；免疫受伤引发的施法打断。\n每天可施放 3 个顽强法术（不超过 8 环）。"
+   "zhCN": "这卷圣契使穿戴者的{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}与{g|Encyclopedia:Constitution}体质{/g}属性值各获得+8加值，所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值，咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2加值，且穿戴者施法时不会因受伤而被打断。\n每天可令3个不超过8环的{g|Encyclopedia:Spell}法术{/g}附带法术顽强效果。"
   },
   {
-   "Key": "c7150d51-7b31-57c9-a0ab-d3127aac496f",
-   "SimpleName": "libram-of-last-rites.enchantT1.name",
-   "enGB": "Libram of Last Rites enchantment",
-   "zhCN": "临终祈祷圣契 附魔"
-  },
-  {
-   "Key": "3115f1b8-dcce-59d0-9751-f31d73424388",
-   "SimpleName": "libram-of-last-rites.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +8 增强。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2；免疫受伤引发的施法打断。\n每天可施放 3 个顽强法术（不超过 8 环）。"
+   "Key": "2f01c832-edb7-5200-9973-f3f159ef9b59",
+   "SimpleName": "boots-of-the-walking-dead.desc",
+   "enGB": "Static item. Enhancement +0. The Lich four-piece temporary hit points last 1 hour.",
+   "zhCN": "这双靴子使穿戴者的移动速度提高15英尺，{g|Encyclopedia:Initiative}先攻{/g}检定获得+6洞察加值，并常驻「行动自如」效果。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}获得+2加值，变化系与塑能系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2加值。"
   },
   {
    "Key": "827b05b1-c39f-5ffb-9f49-4fcd5cc30d9c",
    "SimpleName": "boots-of-the-walking-dead.name",
    "enGB": "Boots of the Walking Dead",
    "zhCN": "僵尸靴"
-  },
-  {
-   "Key": "2f01c832-edb7-5200-9973-f3f159ef9b59",
-   "SimpleName": "boots-of-the-walking-dead.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "移动速度 +15 尺；{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；常驻「行动自如」。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；变化与塑能{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。\n套装·大巫妖（2/4/6 件，可由 1 件死灵兵器或泛用替补计件）：2 件全法术 CL +2、法穿 +4、死灵/咒法 DC +1、50% 负能量吸收；4 件全 DC +1，死灵/咒法攻击或控场附 CL d6 污邪伤并获 40+等级×3 临时生命；6 件智感魅 +4 污邪、全 DC +2、免流血/毒/病/震慑、每战 1 次锁 1 HP 并回 100 HP。（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "d7f8ae32-9fd1-53c9-abcb-158fd006a216",
@@ -10660,31 +10600,19 @@
    "Key": "e01d294e-83e1-5221-906c-3702755a16fd",
    "SimpleName": "boots-of-the-walking-dead.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "移动速度 +15 尺；{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；常驻「行动自如」。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；变化与塑能{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。"
+   "zhCN": "这双靴子使穿戴者的移动速度提高15英尺，{g|Encyclopedia:Initiative}先攻{/g}检定获得+6洞察加值，并常驻「行动自如」效果。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}获得+2加值，变化系与塑能系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2加值。"
   },
   {
-   "Key": "1653cf8e-5243-58a6-9da6-52896732458c",
-   "SimpleName": "boots-of-the-walking-dead.enchantT1.name",
-   "enGB": "Boots of the Walking Dead enchantment",
-   "zhCN": "僵尸靴 附魔"
-  },
-  {
-   "Key": "29b59318-c88c-5de0-a980-bd958605aea0",
-   "SimpleName": "boots-of-the-walking-dead.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "移动速度 +15 尺；{g|Encyclopedia:Initiative}先攻{/g} +6 洞察；常驻「行动自如」。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2；变化与塑能{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。"
+   "Key": "cc2c644c-1378-55f3-a13e-08f197d1b8e0",
+   "SimpleName": "hourglass-of-order.desc",
+   "enGB": "Static item. Enhancement +0. The Lich four-piece temporary hit points last 1 hour.",
+   "zhCN": "这枚砂漏使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7天生护甲增强加值，所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+3洞察加值，并获得{g|Encyclopedia:Damage_Reduction}伤害减免{/g}10/—。所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+1加值，幻术系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2加值。\n30英尺内的敌对生物在强韧与意志{g|Encyclopedia:Saving_Throw}豁免检定{/g}上承受-2减值。"
   },
   {
    "Key": "f5528ea4-97bf-5985-b095-8ee16978936e",
    "SimpleName": "hourglass-of-order.name",
    "enGB": "Hourglass of Order",
    "zhCN": "命令砂漏"
-  },
-  {
-   "Key": "cc2c644c-1378-55f3-a13e-08f197d1b8e0",
-   "SimpleName": "hourglass-of-order.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +3 洞察；+7 天生护甲增强 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；幻术{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2。\n时序凋零灵光：30 尺内敌方强韧与意志{g|Encyclopedia:Saving_Throw}豁免检定{/g} -2。\n套装·大巫妖（2/4/6 件，可由 1 件死灵兵器或泛用替补计件）：2 件全法术 CL +2、法穿 +4、死灵/咒法 DC +1、50% 负能量吸收；4 件全 DC +1，死灵/咒法攻击或控场附 CL d6 污邪伤并获 40+等级×3 临时生命；6 件智感魅 +4 污邪、全 DC +2、免流血/毒/病/震慑、每战 1 次锁 1 HP 并回 100 HP。（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "8a1a9e5b-2a6e-5d88-94f9-df8fc5d55270",
@@ -10714,31 +10642,19 @@
    "Key": "f78d7b38-5976-5e55-9b9d-6d1109fc45f8",
    "SimpleName": "hourglass-of-order.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +3 洞察；+7 天生护甲增强 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；幻术{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2。\n时序凋零灵光：30 尺内敌方强韧与意志{g|Encyclopedia:Saving_Throw}豁免检定{/g} -2。"
+   "zhCN": "这枚砂漏使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7天生护甲增强加值，所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+3洞察加值，并获得{g|Encyclopedia:Damage_Reduction}伤害减免{/g}10/—。所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+1加值，幻术系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2加值。\n30英尺内的敌对生物在强韧与意志{g|Encyclopedia:Saving_Throw}豁免检定{/g}上承受-2减值。"
   },
   {
-   "Key": "0346e83b-e3fe-5b1b-bfd2-fc309974c5f5",
-   "SimpleName": "hourglass-of-order.enchantT1.name",
-   "enGB": "Hourglass of Order enchantment",
-   "zhCN": "命令砂漏 附魔"
-  },
-  {
-   "Key": "4f205888-9217-50f8-9358-f45acc9a02f5",
-   "SimpleName": "hourglass-of-order.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +3 洞察；+7 天生护甲增强 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +1；幻术{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2。\n时序凋零灵光：30 尺内敌方强韧与意志{g|Encyclopedia:Saving_Throw}豁免检定{/g} -2。"
+   "Key": "0a05716d-0e3d-5d70-b192-a65a9150e4ed",
+   "SimpleName": "necromancers-chasuble.desc",
+   "enGB": "Static item. Enhancement +0. The Lich four-piece temporary hit points last 1 hour.",
+   "zhCN": "这件祭袍使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+10护甲加值，并获得相当于22+角色等级的{g|Encyclopedia:Spell}法术{/g}抗力。所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}获得+3加值、{g|Encyclopedia:DC}豁免难度等级{/g}获得+1加值，死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+3污邪加值，每日1至6环法术位各增加1个。\n每天可令3个不超过7环的{g|Encyclopedia:Spell}法术{/g}附带法术极效效果，并令2个不超过5环的{g|Encyclopedia:Spell}法术{/g}附带法术瞬发效果。"
   },
   {
    "Key": "f048ebfc-88b5-552a-a107-cdf3a5294d3d",
    "SimpleName": "necromancers-chasuble.name",
    "enGB": "Necromancer's Chasuble",
    "zhCN": "死灵法师十字褡"
-  },
-  {
-   "Key": "0a05716d-0e3d-5d70-b192-a65a9150e4ed",
-   "SimpleName": "necromancers-chasuble.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "+10 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Spell}法术{/g}抗力 22 + 角色等级。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +1；死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +3（污邪）；每日 1–6 环法术位各 +1。\n每天可施放 3 个极效法术（不超过 7 环）与 2 个瞬发法术（不超过 5 环）。\n套装·大巫妖（2/4/6 件，可由 1 件死灵兵器或泛用替补计件）：2 件全法术 CL +2、法穿 +4、死灵/咒法 DC +1、50% 负能量吸收；4 件全 DC +1，死灵/咒法攻击或控场附 CL d6 污邪伤并获 40+等级×3 临时生命；6 件智感魅 +4 污邪、全 DC +2、免流血/毒/病/震慑、每战 1 次锁 1 HP 并回 100 HP。（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "a0076ccf-e130-59a0-8dcf-ac4c8cacb6c9",
@@ -10792,31 +10708,19 @@
    "Key": "a3b3af69-c3bd-54c9-a626-27eb0ae24e7f",
    "SimpleName": "necromancers-chasuble.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "+10 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Spell}法术{/g}抗力 22 + 角色等级。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +1；死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +3（污邪）；每日 1–6 环法术位各 +1。\n每天可施放 3 个极效法术（不超过 7 环）与 2 个瞬发法术（不超过 5 环）。"
+   "zhCN": "这件祭袍使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+10护甲加值，并获得相当于22+角色等级的{g|Encyclopedia:Spell}法术{/g}抗力。所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}获得+3加值、{g|Encyclopedia:DC}豁免难度等级{/g}获得+1加值，死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+3污邪加值，每日1至6环法术位各增加1个。\n每天可令3个不超过7环的{g|Encyclopedia:Spell}法术{/g}附带法术极效效果，并令2个不超过5环的{g|Encyclopedia:Spell}法术{/g}附带法术瞬发效果。"
   },
   {
-   "Key": "096ec8b5-0f27-5695-8c32-9b8f67014e0d",
-   "SimpleName": "necromancers-chasuble.enchantT1.name",
-   "enGB": "Necromancer's Chasuble enchantment",
-   "zhCN": "死灵法师十字褡 附魔"
-  },
-  {
-   "Key": "31199b83-1608-5296-8734-759070d58f48",
-   "SimpleName": "necromancers-chasuble.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "+10 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Spell}法术{/g}抗力 22 + 角色等级。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +3、{g|Encyclopedia:DC}豁免难度等级{/g} +1；死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +3（污邪）；每日 1–6 环法术位各 +1。\n每天可施放 3 个极效法术（不超过 7 环）与 2 个瞬发法术（不超过 5 环）。"
+   "Key": "be4be476-3e28-5bc1-8df4-8a26ec5ec8b5",
+   "SimpleName": "ring-of-the-unrepentant.desc",
+   "enGB": "Static item. Enhancement +0. The Lich four-piece temporary hit points last 1 hour.",
+   "zhCN": "这枚戒指使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7偏斜加值，并提供50%护命防护。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+3加值，咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2污邪加值；穿戴者的死灵系伤害{g|Encyclopedia:Spell}法术{/g}每个伤害{g|Encyclopedia:Dice}骰{/g}额外造成2点污邪伤害。\n每天可以迅捷动作施放3次「单体任意门」（{g|Encyclopedia:Caster_Level}施法者等级{/g}15）。"
   },
   {
    "Key": "74c76ae1-d99d-5f85-99a7-065cd65a2fda",
    "SimpleName": "ring-of-the-unrepentant.name",
    "enGB": "Ring of the Unrepentant",
    "zhCN": "无悔之戒"
-  },
-  {
-   "Key": "be4be476-3e28-5bc1-8df4-8a26ec5ec8b5",
-   "SimpleName": "ring-of-the-unrepentant.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "+7 偏斜 {g|Encyclopedia:Armor_Class}防御等级{/g}；50% 护命。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（污邪）；死灵伤害{g|Encyclopedia:Spell}法术{/g}每{g|Encyclopedia:Dice}骰{/g}额外 +2 污邪伤。\n每天可迅捷施放 3 次「单体任意门」（{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n套装·大巫妖（2/4/6 件，可由 1 件死灵兵器或泛用替补计件）：2 件全法术 CL +2、法穿 +4、死灵/咒法 DC +1、50% 负能量吸收；4 件全 DC +1，死灵/咒法攻击或控场附 CL d6 污邪伤并获 40+等级×3 临时生命；6 件智感魅 +4 污邪、全 DC +2、免流血/毒/病/震慑、每战 1 次锁 1 HP 并回 100 HP。（主角共鸣：2 件持久法术，4 件高等持久法术）"
   },
   {
    "Key": "d3e65b0f-75fc-5445-b5f6-07d3337d259f",
@@ -10852,31 +10756,19 @@
    "Key": "6ca58704-7fae-501d-affe-2ca1b692cf25",
    "SimpleName": "ring-of-the-unrepentant.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "+7 偏斜 {g|Encyclopedia:Armor_Class}防御等级{/g}；50% 护命。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（污邪）；死灵伤害{g|Encyclopedia:Spell}法术{/g}每{g|Encyclopedia:Dice}骰{/g}额外 +2 污邪伤。\n每天可迅捷施放 3 次「单体任意门」（{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "zhCN": "这枚戒指使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7偏斜加值，并提供50%护命防护。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+3加值，咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2污邪加值；穿戴者的死灵系伤害{g|Encyclopedia:Spell}法术{/g}每个伤害{g|Encyclopedia:Dice}骰{/g}额外造成2点污邪伤害。\n每天可以迅捷动作施放3次「单体任意门」（{g|Encyclopedia:Caster_Level}施法者等级{/g}15）。"
   },
   {
-   "Key": "dfc5ecd3-1d45-5c5f-99d3-dc7a5aeb3ac7",
-   "SimpleName": "ring-of-the-unrepentant.enchantT1.name",
-   "enGB": "Ring of the Unrepentant enchantment",
-   "zhCN": "无悔之戒 附魔"
-  },
-  {
-   "Key": "aea649f3-2724-5a97-a548-3e585cb8ea1c",
-   "SimpleName": "ring-of-the-unrepentant.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "+7 偏斜 {g|Encyclopedia:Armor_Class}防御等级{/g}；50% 护命。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +3；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（污邪）；死灵伤害{g|Encyclopedia:Spell}法术{/g}每{g|Encyclopedia:Dice}骰{/g}额外 +2 污邪伤。\n每天可迅捷施放 3 次「单体任意门」（{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "Key": "82f83f69-3ba0-5748-9977-a90c41c866a3",
+   "SimpleName": "amulet-of-necromancy.desc",
+   "enGB": "Static item. Enhancement +0.",
+   "zhCN": "这枚护符使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7天生护甲增强加值，并获得{g|Encyclopedia:Damage_Reduction}伤害减免{/g}5/—。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}获得+2加值、{g|Encyclopedia:DC}豁免难度等级{/g}获得+2洞察加值，咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值。\n穿戴者召唤的友方不死生物与亡龙最大{g|Encyclopedia:HP}生命值{/g}提高30+召唤者等级×2，攻击与伤害检定获得+4污邪加值。每天可施放2次「操纵亡者」。"
   },
   {
    "Key": "7e69140e-dd22-51b5-b985-a54497cd2e32",
    "SimpleName": "amulet-of-necromancy.name",
    "enGB": "Amulet of Necromancy",
    "zhCN": "巫术护符"
-  },
-  {
-   "Key": "82f83f69-3ba0-5748-9977-a90c41c866a3",
-   "SimpleName": "amulet-of-necromancy.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "+7 天生护甲增强 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 5/—。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2、{g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2。\n友方召唤不死与亡龙 {g|Encyclopedia:HP}生命值{/g} +(30 + 召唤者等级 × 2)，攻伤 +4 污邪。\n每天可施放 2 次「操纵亡者」（动态{g|Encyclopedia:Caster_Level}施法者等级{/g}）。\n套装·鬼王斗篷（2/3/4 件，与《桑德罗的斗篷》等成套）：2 件全豁免 +7 抗力、免能量/等级吸取、死灵 DC +2、心智 DC +3；3 件全 1–10 环法术位 +1、全 DC +2；4 件智感魅 +4 洞察、友方不死强化与自动唤起强化掠劫亡龙。（主角共鸣：2 件持久法术，3 件高等持久法术）"
   },
   {
    "Key": "d37a4c1e-1a6e-5de6-9085-0f50b6ea6c79",
@@ -10912,31 +10804,19 @@
    "Key": "aedaf4e5-13e7-58fd-8a82-d7b7d30756fa",
    "SimpleName": "amulet-of-necromancy.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "+7 天生护甲增强 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 5/—。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2、{g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2。\n友方召唤不死与亡龙 {g|Encyclopedia:HP}生命值{/g} +(30 + 召唤者等级 × 2)，攻伤 +4 污邪。\n每天可施放 2 次「操纵亡者」（动态{g|Encyclopedia:Caster_Level}施法者等级{/g}）。"
+   "zhCN": "这枚护符使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7天生护甲增强加值，并获得{g|Encyclopedia:Damage_Reduction}伤害减免{/g}5/—。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}获得+2加值、{g|Encyclopedia:DC}豁免难度等级{/g}获得+2洞察加值，咒法系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值。\n穿戴者召唤的友方不死生物与亡龙最大{g|Encyclopedia:HP}生命值{/g}提高30+召唤者等级×2，攻击与伤害检定获得+4污邪加值。每天可施放2次「操纵亡者」。"
   },
   {
-   "Key": "04399e85-20a2-5e3d-a4e5-ad11a23a6c3d",
-   "SimpleName": "amulet-of-necromancy.enchantT1.name",
-   "enGB": "Amulet of Necromancy enchantment",
-   "zhCN": "巫术护符 附魔"
-  },
-  {
-   "Key": "83b7afc3-e304-5063-8c9a-37a5c4979521",
-   "SimpleName": "amulet-of-necromancy.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "+7 天生护甲增强 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 5/—。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2、{g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）；咒法{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2。\n友方召唤不死与亡龙 {g|Encyclopedia:HP}生命值{/g} +(30 + 召唤者等级 × 2)，攻伤 +4 污邪。\n每天可施放 2 次「操纵亡者」（动态{g|Encyclopedia:Caster_Level}施法者等级{/g}）。"
+   "Key": "ca3c975b-6f78-5ed6-8732-1279e008a7e2",
+   "SimpleName": "heart-of-darkness.desc",
+   "enGB": "Static item. Enhancement +0.",
+   "zhCN": "这件衬袍使穿戴者的{g|Encyclopedia:Charisma}魅力{/g}与{g|Encyclopedia:Constitution}体质{/g}属性值各获得+6污邪加值，所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值，幻术系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2加值。\n穿戴者承受负能量伤害时仅受一半伤害，并将其中50%转化为自身{g|Encyclopedia:HP}生命值{/g}。"
   },
   {
    "Key": "5c56557a-582f-5f4d-87eb-ed13393f980e",
    "SimpleName": "heart-of-darkness.name",
    "enGB": "Heart of Darkness",
    "zhCN": "黑暗之心"
-  },
-  {
-   "Key": "ca3c975b-6f78-5ed6-8732-1279e008a7e2",
-   "SimpleName": "heart-of-darkness.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +6 污邪。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；幻术{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2。\n承受负能量伤害减半并将 50% 转化为自身{g|Encyclopedia:HP}生命值{/g}。\n套装·鬼王斗篷（2/3/4 件，与《桑德罗的斗篷》等成套）：2 件全豁免 +7 抗力、免能量/等级吸取、死灵 DC +2、心智 DC +3；3 件全 1–10 环法术位 +1、全 DC +2；4 件智感魅 +4 洞察、友方不死强化与自动唤起强化掠劫亡龙。（主角共鸣：2 件持久法术，3 件高等持久法术）"
   },
   {
    "Key": "ed50fc7f-85e1-5223-aab2-808d658f68d4",
@@ -10954,31 +10834,19 @@
    "Key": "746b7fd7-34b5-50db-8409-ab262a270618",
    "SimpleName": "heart-of-darkness.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +6 污邪。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；幻术{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2。\n承受负能量伤害减半并将 50% 转化为自身{g|Encyclopedia:HP}生命值{/g}。"
+   "zhCN": "这件衬袍使穿戴者的{g|Encyclopedia:Charisma}魅力{/g}与{g|Encyclopedia:Constitution}体质{/g}属性值各获得+6污邪加值，所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值，幻术系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2加值。\n穿戴者承受负能量伤害时仅受一半伤害，并将其中50%转化为自身{g|Encyclopedia:HP}生命值{/g}。"
   },
   {
-   "Key": "84354eb7-8880-5ecc-8ee3-0a7ffb704310",
-   "SimpleName": "heart-of-darkness.enchantT1.name",
-   "enGB": "Heart of Darkness enchantment",
-   "zhCN": "黑暗之心 附魔"
-  },
-  {
-   "Key": "dbd558dc-2e67-54bc-986b-005e10e575df",
-   "SimpleName": "heart-of-darkness.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "{g|Encyclopedia:Charisma}魅力{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +6 污邪。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；幻术{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2。\n承受负能量伤害减半并将 50% 转化为自身{g|Encyclopedia:HP}生命值{/g}。"
+   "Key": "069797fa-453a-5e39-adf0-328b199c06de",
+   "SimpleName": "blood-scarf.desc",
+   "enGB": "Static item. Enhancement +0. Temporary hit points last 1 hour.",
+   "zhCN": "这条围巾使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+9护甲加值，并获得32点{g|Encyclopedia:Spell}法术{/g}抗力。变化系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值，惑控系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2洞察加值。\n穿戴者以死灵系{g|Encyclopedia:Spell}法术{/g}或近战与接触攻击造成伤害时，将所造成伤害的20%转化为临时{g|Encyclopedia:HP}生命值{/g}，持续1小时。\n每轮首次以死灵系法术伤害敌人后，下一次近战命中额外造成3d6点污邪伤害，此效果不可累积。"
   },
   {
    "Key": "444cb85e-62d5-5d86-bef8-e45729d394b2",
    "SimpleName": "blood-scarf.name",
    "enGB": "Blood Scarf",
    "zhCN": "鲜血围巾"
-  },
-  {
-   "Key": "069797fa-453a-5e39-adf0-328b199c06de",
-   "SimpleName": "blood-scarf.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "+9 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Spell}法术{/g}抗力 32。\n变化{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；惑控{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）。\n死灵{g|Encyclopedia:Spell}法术{/g}与近战/接触攻击伤害的 20% 转化为 1 分钟临时{g|Encyclopedia:HP}生命值{/g}。\n套装·鬼王斗篷（2/3/4 件，与《桑德罗的斗篷》等成套）：2 件全豁免 +7 抗力、免能量/等级吸取、死灵 DC +2、心智 DC +3；3 件全 1–10 环法术位 +1、全 DC +2；4 件智感魅 +4 洞察、友方不死强化与自动唤起强化掠劫亡龙。（主角共鸣：2 件持久法术，3 件高等持久法术）"
   },
   {
    "Key": "3c8289f2-1ff2-5e92-b654-c51eb2154a36",
@@ -10995,32 +10863,20 @@
   {
    "Key": "d8cf1d40-94f7-5f21-a6d6-7f9e6a94cf90",
    "SimpleName": "blood-scarf.tier1.desc",
-   "enGB": "I (level 1); enhancement +0",
-   "zhCN": "+9 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Spell}法术{/g}抗力 32。\n变化{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；惑控{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）。\n死灵{g|Encyclopedia:Spell}法术{/g}与近战/接触攻击伤害的 20% 转化为 1 分钟临时{g|Encyclopedia:HP}生命值{/g}。"
+   "enGB": "I (level 1); enhancement +0 Temporary hit points last 1 hour.",
+   "zhCN": "这条围巾使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+9护甲加值，并获得32点{g|Encyclopedia:Spell}法术{/g}抗力。变化系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值，惑控系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2洞察加值。\n穿戴者以死灵系{g|Encyclopedia:Spell}法术{/g}或近战与接触攻击造成伤害时，将所造成伤害的20%转化为临时{g|Encyclopedia:HP}生命值{/g}，持续1小时。\n每轮首次以死灵系法术伤害敌人后，下一次近战命中额外造成3d6点污邪伤害，此效果不可累积。"
   },
   {
-   "Key": "d024410a-3eec-5336-9688-c7e745959ef4",
-   "SimpleName": "blood-scarf.enchantT1.name",
-   "enGB": "Blood Scarf enchantment",
-   "zhCN": "鲜血围巾 附魔"
-  },
-  {
-   "Key": "e94e8684-5950-5d47-8948-d53953c60c2c",
-   "SimpleName": "blood-scarf.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "+9 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}；{g|Encyclopedia:Spell}法术{/g}抗力 32。\n变化{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2；惑控{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）。\n死灵{g|Encyclopedia:Spell}法术{/g}与近战/接触攻击伤害的 20% 转化为 1 分钟临时{g|Encyclopedia:HP}生命值{/g}。"
+   "Key": "baebf882-2319-591d-8ea7-4874a8b15117",
+   "SimpleName": "skull-ring.desc",
+   "enGB": "Static item. Enhancement +0.",
+   "zhCN": "这枚戒指使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7偏斜加值，并提供50%护命防护。穿戴者的{g|Encyclopedia:Spell}法术{/g}穿透检定获得+3加值，死灵系与心智影响{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2加值。\n每轮一次，敌人对你的法术意志豁免失败时，其意志豁免承受−2减值，持续2轮。"
   },
   {
    "Key": "d2dec8f6-84d8-520b-8f87-645772adfb06",
    "SimpleName": "skull-ring.name",
    "enGB": "Skull Ring",
    "zhCN": "骷髅头戒指"
-  },
-  {
-   "Key": "baebf882-2319-591d-8ea7-4874a8b15117",
-   "SimpleName": "skull-ring.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "+7 偏斜 {g|Encyclopedia:Armor_Class}防御等级{/g}；50% 护命。\n{g|Encyclopedia:Spell}法术{/g}穿透 +3；死灵与心智{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。\n套装·鬼王斗篷（2/3/4 件，与《桑德罗的斗篷》等成套）：2 件全豁免 +7 抗力、免能量/等级吸取、死灵 DC +2、心智 DC +3；3 件全 1–10 环法术位 +1、全 DC +2；4 件智感魅 +4 洞察、友方不死强化与自动唤起强化掠劫亡龙。（主角共鸣：2 件持久法术，3 件高等持久法术）\n死灵泛用替补：已穿戴至少 1 件任意死灵套装主件时，额外计作 +1 件（单角色上限 +1）。"
   },
   {
    "Key": "543e0fe5-bf5d-59b9-afaa-4922c3fea89d",
@@ -11038,31 +10894,19 @@
    "Key": "ba62a611-e989-5b91-8924-37dc964ba3d5",
    "SimpleName": "skull-ring.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "+7 偏斜 {g|Encyclopedia:Armor_Class}防御等级{/g}；50% 护命。\n{g|Encyclopedia:Spell}法术{/g}穿透 +3；死灵与心智{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。"
+   "zhCN": "这枚戒指使穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得+7偏斜加值，并提供50%护命防护。穿戴者的{g|Encyclopedia:Spell}法术{/g}穿透检定获得+3加值，死灵系与心智影响{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2加值。\n每轮一次，敌人对你的法术意志豁免失败时，其意志豁免承受−2减值，持续2轮。"
   },
   {
-   "Key": "d6522caf-0ee6-53a9-bce1-9ee89dba5e49",
-   "SimpleName": "skull-ring.enchantT1.name",
-   "enGB": "Skull Ring enchantment",
-   "zhCN": "骷髅头戒指 附魔"
-  },
-  {
-   "Key": "201771d0-d523-51c3-854c-f408e4a9bf73",
-   "SimpleName": "skull-ring.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "+7 偏斜 {g|Encyclopedia:Armor_Class}防御等级{/g}；50% 护命。\n{g|Encyclopedia:Spell}法术{/g}穿透 +3；死灵与心智{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。"
+   "Key": "17c21eb7-25ca-517b-ac33-deb76d49077e",
+   "SimpleName": "bone-spaulders.desc",
+   "enGB": "Static item. Enhancement +0.",
+   "zhCN": "这副臂甲使穿戴者的{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}与{g|Encyclopedia:Constitution}体质{/g}属性值各获得+6污邪加值，并提供50%护命防护。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2洞察加值，变化系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值。\n每当穿戴者被近战攻击命中时，向攻击者反刺{g|Encyclopedia:Dice}4d6{/g}点污邪伤害，并使其强韧豁免承受-2减值，持续2{g|Encyclopedia:Combat_Round}轮{/g}。"
   },
   {
    "Key": "e634b564-f302-5690-94e7-c1688d757e6c",
    "SimpleName": "bone-spaulders.name",
    "enGB": "Bone Spaulders",
    "zhCN": "白骨肩甲"
-  },
-  {
-   "Key": "17c21eb7-25ca-517b-ac33-deb76d49077e",
-   "SimpleName": "bone-spaulders.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +6 污邪；50% 护命。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）；变化{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2。\n白骨反刺：遭近战命中反刺 {g|Encyclopedia:Dice}4d6{/g} 污邪伤并降强韧 -2（2 {g|Encyclopedia:Combat_Round}轮{/g}）。\n套装·诅咒铠甲（2/3/4 件）：2 件全豁免 +4 抗力、+5 偏斜 AC、全 CL/DC +1、死灵/咒法 DC +1；3 件 30 尺敌方四重灾厄灵光（迟缓、战栗、力敏 -4、攻与全豁免 -2）；4 件齐穿重装并持死灵兵器，按剑或杖触发对应共鸣。（主角共鸣：2 件持久法术，3 件高等持久法术）"
   },
   {
    "Key": "918c3ace-1c6a-5c8c-a847-cf578b14f9a8",
@@ -11092,31 +10936,19 @@
    "Key": "e0cbc84f-30d9-5a21-a684-322472465435",
    "SimpleName": "bone-spaulders.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +6 污邪；50% 护命。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）；变化{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2。\n白骨反刺：遭近战命中反刺 {g|Encyclopedia:Dice}4d6{/g} 污邪伤并降强韧 -2（2 {g|Encyclopedia:Combat_Round}轮{/g}）。"
+   "zhCN": "这副臂甲使穿戴者的{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}与{g|Encyclopedia:Constitution}体质{/g}属性值各获得+6污邪加值，并提供50%护命防护。死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2洞察加值，变化系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}获得+2加值。\n每当穿戴者被近战攻击命中时，向攻击者反刺{g|Encyclopedia:Dice}4d6{/g}点污邪伤害，并使其强韧豁免承受-2减值，持续2{g|Encyclopedia:Combat_Round}轮{/g}。"
   },
   {
-   "Key": "4e092350-15fc-5503-b446-2db47f5152b8",
-   "SimpleName": "bone-spaulders.enchantT1.name",
-   "enGB": "Bone Spaulders enchantment",
-   "zhCN": "白骨肩甲 附魔"
-  },
-  {
-   "Key": "ac672906-145c-5c1b-9e11-fbc44e18d30f",
-   "SimpleName": "bone-spaulders.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "{g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}、{g|Encyclopedia:Constitution}体质{/g}各 +6 污邪；50% 护命。\n死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2（洞察）；变化{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} +2。\n白骨反刺：遭近战命中反刺 {g|Encyclopedia:Dice}4d6{/g} 污邪伤并降强韧 -2（2 {g|Encyclopedia:Combat_Round}轮{/g}）。"
+   "Key": "a9f4ee5c-16c5-515c-93ac-6ac0b89d55e7",
+   "SimpleName": "spiders-helm.desc",
+   "enGB": "Static item. Enhancement +0.",
+   "zhCN": "这顶头盔使穿戴者的{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}与{g|Encyclopedia:Charisma}魅力{/g}属性值各获得+8加值，咒法系与塑能系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2加值。\n穿戴者获得60英尺盲视，并免疫{g|ConditionParalyzed}麻痹{/g}、心智影响效应与毒素。"
   },
   {
    "Key": "bb3c652a-3888-53cb-9c8b-7fe3bb71915f",
    "SimpleName": "spiders-helm.name",
    "enGB": "Spiders Helm",
    "zhCN": "蜘蛛头盔"
-  },
-  {
-   "Key": "a9f4ee5c-16c5-515c-93ac-6ac0b89d55e7",
-   "SimpleName": "spiders-helm.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}各 +8 增强。\n咒法与塑能{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。\n盲视 60 尺；免疫{g|ConditionParalyzed}麻痹{/g}、心智影响与毒素。\n套装·诅咒铠甲（2/3/4 件）：2 件全豁免 +4 抗力、+5 偏斜 AC、全 CL/DC +1、死灵/咒法 DC +1；3 件 30 尺敌方四重灾厄灵光（迟缓、战栗、力敏 -4、攻与全豁免 -2）；4 件齐穿重装并持死灵兵器，按剑或杖触发对应共鸣。（主角共鸣：2 件持久法术，3 件高等持久法术）"
   },
   {
    "Key": "503e3a98-f012-578b-802f-c6cef29b98cd",
@@ -11134,19 +10966,13 @@
    "Key": "383aac4d-4a1f-5e8b-a539-923cf2f1e1f8",
    "SimpleName": "spiders-helm.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}各 +8 增强。\n咒法与塑能{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。\n盲视 60 尺；免疫{g|ConditionParalyzed}麻痹{/g}、心智影响与毒素。"
+   "zhCN": "这顶头盔使穿戴者的{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}与{g|Encyclopedia:Charisma}魅力{/g}属性值各获得+8加值，咒法系与塑能系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}各获得+2加值。\n穿戴者获得60英尺盲视，并免疫{g|ConditionParalyzed}麻痹{/g}、心智影响效应与毒素。"
   },
   {
-   "Key": "0b299a34-51dc-5527-8212-b3b430cb14b7",
-   "SimpleName": "spiders-helm.enchantT1.name",
-   "enGB": "Spiders Helm enchantment",
-   "zhCN": "蜘蛛头盔 附魔"
-  },
-  {
-   "Key": "0e17709a-9613-5f3e-b191-c9152caf213e",
-   "SimpleName": "spiders-helm.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}、{g|Encyclopedia:Charisma}魅力{/g}各 +8 增强。\n咒法与塑能{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 各 +2。\n盲视 60 尺；免疫{g|ConditionParalyzed}麻痹{/g}、心智影响与毒素。"
+   "Key": "d3545394-b423-535a-b371-b81a54ae9684",
+   "SimpleName": "shadowsteel-armor.desc",
+   "enGB": "Static item. Enhancement +0.",
+   "zhCN": "这件秘银全板甲无需重甲熟练即可穿戴（龙类除外），具备重甲熟练的穿戴者额外获得+3{g|Encyclopedia:Armor_Class}防御等级{/g}。穿戴时不会降低移动速度，且移动速度提高40英尺；双手或双持武器作战时，将所持武器的最高增强加值计为盾牌{g|Encyclopedia:Armor_Class}防御等级{/g}。\n穿戴者的{g|Encyclopedia:Dexterity}敏捷{/g}属性值获得+4污邪加值，{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}与{g|Encyclopedia:Charisma}魅力{/g}属性值各获得+6盔甲加值，获得{g|Encyclopedia:Damage_Reduction}伤害减免{/g}10/—、34点{g|Encyclopedia:Spell}法术{/g}抗力、20%隐蔽与50%护命防护，并免疫{g|ConditionParalyzed}麻痹{/g}。所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}、{g|Encyclopedia:DC}豁免难度等级{/g}与法术穿透检定各获得+2加值，死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2污邪加值。"
   },
   {
    "Key": "e55daf96-b96f-50a1-b8d7-0788ca46a954",
@@ -11155,16 +10981,10 @@
    "zhCN": "影钢护甲"
   },
   {
-   "Key": "d3545394-b423-535a-b371-b81a54ae9684",
-   "SimpleName": "shadowsteel-armor.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "+2 护甲增强（共 +11 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}）；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；{g|Encyclopedia:Spell}法术{/g}抗力 34；20% 隐蔽。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2、{g|Encyclopedia:DC}豁免难度等级{/g} +2；死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2（污邪）。\n最大敏捷上限 +8、护甲检定减值 0、奥术失败率 0%。\n巫妖或可合书奥术施法者无需重甲熟练亦可穿戴（变龙除外）。\n套装·诅咒铠甲（2/3/4 件）：2 件全豁免 +4 抗力、+5 偏斜 AC、全 CL/DC +1、死灵/咒法 DC +1；3 件 30 尺敌方四重灾厄灵光（迟缓、战栗、力敏 -4、攻与全豁免 -2）；4 件齐穿重装并持死灵兵器，按剑或杖触发对应共鸣。（主角共鸣：2 件持久法术，3 件高等持久法术）"
-  },
-  {
    "Key": "59ff0a4d-4cab-5ae6-ab7b-f9483e4ae046",
    "SimpleName": "shadowsteel-armor.flavor",
    "enGB": "",
-   "zhCN": "传说中的禁忌铠甲核心胸甲，以融合了冥界暗影精粹的重钢反复锻打而成。虽然保有着全套板甲的厚重防御与专精潜能，但在死灵秘法的卸力流转下，受过冥界契约或深研奥法合书的巫妖与法师也能毫不费力地身披重甲施展万法。"
+   "zhCN": "传说中的禁忌铠甲核心胸甲，以秘银精炼工艺融合冥界暗影重钢反复锻打而成。它既保有全套板甲的厚重威仪，又轻盈无声、毫不滞碍施法与身法；即便未习重甲者亦可轻易披挂，而精研重甲之道的战士更能发挥其深层防护。"
   },
   {
    "Key": "c123b958-6603-5f15-b7f1-d0618680c4a2",
@@ -11176,31 +10996,19 @@
    "Key": "1b3c41e7-2fbe-5bd3-b0a4-51ab4329bbeb",
    "SimpleName": "shadowsteel-armor.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "+2 护甲增强（共 +11 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}）；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；{g|Encyclopedia:Spell}法术{/g}抗力 34；20% 隐蔽。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2、{g|Encyclopedia:DC}豁免难度等级{/g} +2；死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2（污邪）。\n最大敏捷上限 +8、护甲检定减值 0、奥术失败率 0%。\n巫妖或可合书奥术施法者无需重甲熟练亦可穿戴（变龙除外）。"
+   "zhCN": "这件秘银全板甲无需重甲熟练即可穿戴（龙类除外），具备重甲熟练的穿戴者额外获得+3{g|Encyclopedia:Armor_Class}防御等级{/g}。穿戴时不会降低移动速度，且移动速度提高40英尺；双手或双持武器作战时，将所持武器的最高增强加值计为盾牌{g|Encyclopedia:Armor_Class}防御等级{/g}。\n穿戴者的{g|Encyclopedia:Dexterity}敏捷{/g}属性值获得+4污邪加值，{g|Encyclopedia:Intelligence}智力{/g}、{g|Encyclopedia:Wisdom}感知{/g}与{g|Encyclopedia:Charisma}魅力{/g}属性值各获得+6盔甲加值，获得{g|Encyclopedia:Damage_Reduction}伤害减免{/g}10/—、34点{g|Encyclopedia:Spell}法术{/g}抗力、20%隐蔽与50%护命防护，并免疫{g|ConditionParalyzed}麻痹{/g}。所有{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:Caster_Level}施法者等级{/g}、{g|Encyclopedia:DC}豁免难度等级{/g}与法术穿透检定各获得+2加值，死灵系{g|Encyclopedia:Spell}法术{/g}的{g|Encyclopedia:DC}豁免难度等级{/g}额外获得+2污邪加值。"
   },
   {
-   "Key": "262e4482-4101-5e0f-8ca1-d4da02e790e3",
-   "SimpleName": "shadowsteel-armor.enchantT1.name",
-   "enGB": "Shadowsteel Armor enchantment",
-   "zhCN": "影钢护甲 附魔"
-  },
-  {
-   "Key": "b492db16-c39d-55c1-98b0-10efdc7301cb",
-   "SimpleName": "shadowsteel-armor.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "+2 护甲增强（共 +11 护甲 {g|Encyclopedia:Armor_Class}防御等级{/g}）；{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/—；{g|Encyclopedia:Spell}法术{/g}抗力 34；20% 隐蔽。\n全{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:Caster_Level}施法者等级{/g} +2、{g|Encyclopedia:DC}豁免难度等级{/g} +2；死灵{g|Encyclopedia:Spell}法术{/g} {g|Encyclopedia:DC}豁免难度等级{/g} 额外 +2（污邪）。\n最大敏捷上限 +8、护甲检定减值 0、奥术失败率 0%。\n巫妖或可合书奥术施法者无需重甲熟练亦可穿戴（变龙除外）。"
+   "Key": "294c7dc6-e077-5d8c-be8c-98fa62fe819b",
+   "SimpleName": "cloak-of-darkness.desc",
+   "enGB": "Static item. Enhancement +0.",
+   "zhCN": "这件斗篷使穿戴者的所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+7抗力加值，提供25%隐蔽，并免疫能量吸取、等级吸取以及属性伤害与属性吸取。灵巧、诡计与隐匿检定各获得+10表现加值，偷袭伤害增加{g|Encyclopedia:Dice}3d6{/g}。\n穿戴者在隐身、处于隐蔽状态或战斗首{g|Encyclopedia:Combat_Round}轮{/g}发起的攻击均按目标措手不及{g|Encyclopedia:Armor_Class}防御等级{/g}结算。"
   },
   {
    "Key": "2668b1de-9a72-55bb-9a80-45330b675eb1",
    "SimpleName": "cloak-of-darkness.name",
    "enGB": "Cloak of Darkness",
    "zhCN": "黑暗斗篷"
-  },
-  {
-   "Key": "294c7dc6-e077-5d8c-be8c-98fa62fe819b",
-   "SimpleName": "cloak-of-darkness.desc",
-   "enGB": "Static item. Enhancement +0.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +7 抗力；25% 隐蔽；免疫能量/等级吸取与属性伤害/吸取。\n灵巧、诡计与隐匿 +10 表现；偷袭 +{g|Encyclopedia:Dice}3d6{/g}。\n隐身、隐蔽或战斗首{g|Encyclopedia:Combat_Round}轮{/g}攻击按措手不及 {g|Encyclopedia:Armor_Class}防御等级{/g} 结算。\n死灵泛用替补：已穿戴至少 1 件任意死灵套装主件时，额外计作 +1 件（单角色上限 +1）。"
   },
   {
    "Key": "bb2d6f2a-40c1-5e83-a047-2a7a2096a4ba",
@@ -11218,19 +11026,7 @@
    "Key": "79447de2-cf51-5eed-801e-f5af41a5b8b8",
    "SimpleName": "cloak-of-darkness.tier1.desc",
    "enGB": "I (level 1); enhancement +0",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +7 抗力；25% 隐蔽；免疫能量/等级吸取与属性伤害/吸取。\n灵巧、诡计与隐匿 +10 表现；偷袭 +{g|Encyclopedia:Dice}3d6{/g}。\n隐身、隐蔽或战斗首{g|Encyclopedia:Combat_Round}轮{/g}攻击按措手不及 {g|Encyclopedia:Armor_Class}防御等级{/g} 结算。"
-  },
-  {
-   "Key": "97ce5048-9d39-5ffa-acae-5abab7e2a1dc",
-   "SimpleName": "cloak-of-darkness.enchantT1.name",
-   "enGB": "Cloak of Darkness enchantment",
-   "zhCN": "黑暗斗篷 附魔"
-  },
-  {
-   "Key": "4d32fe06-7fdc-5853-ae27-904e7bff26ff",
-   "SimpleName": "cloak-of-darkness.enchantT1.desc",
-   "enGB": "Permanent equipment bonuses and resident triggers.",
-   "zhCN": "所有{g|Encyclopedia:Saving_Throw}豁免检定{/g} +7 抗力；25% 隐蔽；免疫能量/等级吸取与属性伤害/吸取。\n灵巧、诡计与隐匿 +10 表现；偷袭 +{g|Encyclopedia:Dice}3d6{/g}。\n隐身、隐蔽或战斗首{g|Encyclopedia:Combat_Round}轮{/g}攻击按措手不及 {g|Encyclopedia:Armor_Class}防御等级{/g} 结算。"
+   "zhCN": "这件斗篷使穿戴者的所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}获得+7抗力加值，提供25%隐蔽，并免疫能量吸取、等级吸取以及属性伤害与属性吸取。灵巧、诡计与隐匿检定各获得+10表现加值，偷袭伤害增加{g|Encyclopedia:Dice}3d6{/g}。\n穿戴者在隐身、处于隐蔽状态或战斗首{g|Encyclopedia:Combat_Round}轮{/g}发起的攻击均按目标措手不及{g|Encyclopedia:Armor_Class}防御等级{/g}结算。"
   },
   {
    "Key": "fb048433-6d69-545d-9750-e32d19be2b13",
@@ -11242,7 +11038,7 @@
    "Key": "c71110e4-13d4-59fd-8bfe-8222adb0d8a0",
    "SimpleName": "set-lich.2pc.desc",
    "enGB": "All spells CL +2, Spell Penetration +4, Necromancy/Conjuration DC +1, 50% Negative Energy absorption.",
-   "zhCN": "所有法术的施法者等级提高 2、法术穿透提高 4；死灵系与咒法系法术的豁免难度等级各提高 1（无类型可叠加）；承受负能量伤害时吸收 50%。"
+   "zhCN": "所有法术的施法者等级获得+2加值，法术穿透检定获得+4加值，死灵系与咒法系法术的豁免难度等级各获得+1加值。承受负能量伤害时吸收50%。"
   },
   {
    "Key": "0c8e9bba-5306-5373-a3b3-eb241ded37bf",
@@ -11253,8 +11049,8 @@
   {
    "Key": "c2a35d65-6a46-5dba-a8d4-54fc2b47f943",
    "SimpleName": "set-lich.4pc.desc",
-   "enGB": "All spells DC +1; Necromancy/Conjuration offensive or control spells deal 1d6 Unholy damage per caster level (uncapped) and grant 40 + 3*Level temp HP.",
-   "zhCN": "所有法术的豁免难度等级提高 1（无类型可叠加）；施放死灵系或咒法系攻击/控场法术时，附加每施法者等级 1d6 点污邪伤害（无上限），并获得 40 + 角色等级 × 3 点临时生命值。"
+   "enGB": "All spells DC +1; Necromancy/Conjuration offensive or control spells deal 1d6 Unholy damage per caster level (uncapped) and grant 40 + 3*Level temp HP. The Lich four-piece temporary hit points last 1 hour.",
+   "zhCN": "所有法术的豁免难度等级获得+1加值。施放死灵系或咒法系攻击与控场法术时，附加每施法者等级1d6点污邪伤害，并获得40+角色等级×3点临时生命值，持续1小时。"
   },
   {
    "Key": "910d7e39-39c4-5743-9a88-cf82d7ea78fd",
@@ -11289,8 +11085,8 @@
   {
    "Key": "98399c86-bdf0-555e-8cf5-19366770fb03",
    "SimpleName": "set-lich.6pc.desc",
-   "enGB": "Int/Wis/Cha +4 Profane, All spells DC +2, immunity to Bleed/Poison/Disease/Stun, and once per combat Last Stand guard (1 HP floor for 1 round + 100 HP heal).",
-   "zhCN": "智力、感知与魅力各获得 +4 污邪加值，所有法术的豁免难度等级提高 2（无类型可叠加），并免疫流血、毒素、疾病与震慑。\n半巫妖真身（《屹立不倒》免死）：每场战斗 1 次，承受致命伤害时锁定生命值至少为 1 点持续 1 轮，并立即回复 100 点生命值。"
+   "enGB": "Int/Wis/Cha +4, All spells DC +2, immunity to Bleed/Poison/Disease/Stun, and once per combat Last Stand guard (1 HP floor for 1 round + 100 HP heal).",
+   "zhCN": "智力、感知与魅力属性值各获得+4加值，所有法术的豁免难度等级获得+2加值，并免疫流血、毒素、疾病与震慑。\n半巫妖真身：每场战斗1次，承受致命伤害时使生命值至少维持在1点持续1轮，并立即回复100点生命值。"
   },
   {
    "Key": "442fc9a0-2605-5abc-906f-33d1fd047856",
@@ -11301,8 +11097,8 @@
   {
    "Key": "683dad05-07c8-5db6-8e50-2f7068f5fc4c",
    "SimpleName": "set-undead-king.2pc.desc",
-   "enGB": "All saves +7 Resistance, Energy/Level Drain immunity, Necromancy DC +2, Mind-Affecting DC +3.",
-   "zhCN": "所有豁免检定获得 +7 抗力加值，并免疫能量与等级吸取；死灵系法术的豁免难度等级提高 2，心智影响法术的豁免难度等级提高 3（均为无类型可叠加）。"
+   "enGB": "All saves +7, Energy/Level Drain immunity, Necromancy DC +2, Mind-Affecting DC +3.",
+   "zhCN": "所有豁免检定获得+7加值，并免疫能量吸取与等级吸取。死灵系法术的豁免难度等级获得+2加值，心智影响法术的豁免难度等级获得+3加值。"
   },
   {
    "Key": "b26bcb48-c133-5c4b-9996-12a1a8ebbc79",
@@ -11325,8 +11121,8 @@
   {
    "Key": "464ea120-8276-5965-ad39-b4ef6a02694c",
    "SimpleName": "set-undead-king.4pc.desc",
-   "enGB": "Int/Wis/Cha +4 Insight; all allied undead gain +6 Profane to all ability scores and DR 10/Good; casting 6th+ Necromancy or killing enemies summons an empowered Ravener.",
-   "zhCN": "智力、感知与魅力各获得 +4 洞察加值；友方全部不死生物（含召唤不死、不死队友与亡龙）全属性获得 +6 污邪加值并获得伤害减免 10/善良；施放 6 环及以上死灵系法术或击杀敌人时，自动唤起一条强化掠劫亡龙助战。"
+   "enGB": "Int/Wis/Cha +4; all allied undead gain +6 Profane to all ability scores and DR 10/Good.",
+   "zhCN": "智力、感知与魅力属性值各获得+4加值。友方不死生物的全属性获得+6污邪加值并获得伤害减免10/善良。"
   },
   {
    "Key": "83fb79de-058d-5f9b-9314-71daa870e014",
@@ -11337,8 +11133,8 @@
   {
    "Key": "dc1adf42-ae18-5a4d-a283-cc8fbc4681c8",
    "SimpleName": "set-cursed.2pc.desc",
-   "enGB": "All saves +4 Resistance, +5 Deflection AC, All CL +1, All DC +1, Necromancy/Conjuration DC +1.",
-   "zhCN": "所有豁免检定获得 +4 抗力加值，防御等级获得 +5 偏斜加值；所有法术的施法者等级与豁免难度等级各提高 1，死灵系与咒法系法术的豁免难度等级额外各提高 1（无类型可叠加）。"
+   "enGB": "All saves +4, +5 AC, All CL +1, All DC +1, Necromancy/Conjuration DC +1.",
+   "zhCN": "所有豁免检定获得+4加值，防御等级获得+5加值。所有法术的施法者等级与豁免难度等级各获得+1加值，死灵系与咒法系法术的豁免难度等级额外各获得+1加值。"
   },
   {
    "Key": "23b5d15d-8493-5651-9096-7b1917a4faf1",
@@ -11397,8 +11193,8 @@
   {
    "Key": "1eb4b0a7-2456-539b-ae28-d3fb624fa345",
    "SimpleName": "set-cursed.4pc_sword.desc",
-   "enGB": "Necromancy DC +2; +4 Profane attack; +1 crit range; melee hits deal +4d6 Unholy damage and inflict -4 AC and -4 SR for 2 rounds.",
-   "zhCN": "齐穿三件重装并手持死灵魔剑时触发：死灵系法术的豁免难度等级提高 2；武器攻击检定获得 +4 污邪加值，重击威胁范围扩大 1；近战命中附加 4d6 点污邪伤害，并削弱目标 4 点防御等级与 4 点法术抗力，持续 2 轮。"
+   "enGB": "Necromancy DC +2; +4 attack; +1 crit range; melee hits deal +4d6 Unholy damage and inflict -4 AC and -4 SR for 2 rounds.",
+   "zhCN": "齐穿三件重装并手持死灵魔剑时生效：死灵系法术的豁免难度等级获得+2加值，武器攻击检定获得+4加值且重击威胁范围扩大1。近战命中时附加4d6点污邪伤害，并使目标防御等级与法术抗力各降低4点，持续2轮。"
   },
   {
    "Key": "c0981973-583a-5a8b-9354-9e75f52d8519",
@@ -11410,7 +11206,7 @@
    "Key": "5c69b5c0-443d-5c5c-9280-77b21bb47460",
    "SimpleName": "set-commander-enduring.t1.desc",
    "enGB": "Main character only: activating any 2-piece set grants Enduring Spells.",
-   "zhCN": "仅主角生效：激活任意 2 件及以上本 Mod 套装时，获得「持久法术」（持续 1 小时及以上的法术延长至 24 小时）。"
+   "zhCN": "仅主角生效：任一套装达到2点共鸣时，获得「持久法术」（持续 1 小时及以上的法术延长至 24 小时）。"
   },
   {
    "Key": "7c963775-ad01-53e1-b736-5813699c1fe1",
@@ -11422,7 +11218,151 @@
    "Key": "2007b8cb-821d-52dc-9a12-4fad750219ed",
    "SimpleName": "set-commander-enduring.t2.desc",
    "enGB": "Main character only: activating any 3+ piece set grants Greater Enduring Spells.",
-   "zhCN": "仅主角生效：激活任意 3 件及以上本 Mod 套装时，获得「高等持久法术」（持续 5 分钟及以上的法术延长至 24 小时）。"
+   "zhCN": "仅主角生效：任一套装达到4点共鸣时，获得「高等持久法术」（持续 5 分钟及以上的法术延长至 24 小时）。"
+  },
+  {
+   "Key": "d4eb4217-13ee-5c5d-b346-f8ecc9f0b0e9",
+   "SimpleName": "Resonance0_2m_DisplayName",
+   "zhCN": "鬼王 · 死灵秘法（2点）",
+   "enGB": "鬼王 · 死灵秘法（2点）"
+  },
+  {
+   "Key": "a30d67a3-3d56-579f-aa41-6214f884f469",
+   "SimpleName": "Resonance0_2m_Description",
+   "zhCN": "所有法术的施法者等级+2，法术穿透检定+4，死灵系与咒法系法术的豁免难度等级+1。",
+   "enGB": "所有法术的施法者等级+2，法术穿透检定+4，死灵系与咒法系法术的豁免难度等级+1。"
+  },
+  {
+   "Key": "63e67baf-8b44-59e5-a0db-0abf3731b15b",
+   "SimpleName": "Resonance0_4m_DisplayName",
+   "zhCN": "鬼王 · 不死之躯（4点）",
+   "enGB": "鬼王 · 不死之躯（4点）"
+  },
+  {
+   "Key": "3b4c8a53-c2d2-55b7-b981-3b9554d72fb2",
+   "SimpleName": "Resonance0_4m_Description",
+   "zhCN": "豁免 +7，免疫能量与等级吸取，吸收 50% 负能量伤害。",
+   "enGB": "豁免 +7，免疫能量与等级吸取，吸收 50% 负能量伤害。"
+  },
+  {
+   "Key": "3833b83c-d3bb-5d85-8a88-16fe4cba99b6",
+   "SimpleName": "Resonance0_6m_DisplayName",
+   "zhCN": "鬼王 · 灵魂收割（6点）",
+   "enGB": "鬼王 · 灵魂收割（6点）"
+  },
+  {
+   "Key": "90592317-816e-51e6-b65a-d5a3037c28a8",
+   "SimpleName": "Resonance0_6m_Description",
+   "zhCN": "死灵或咒法攻击与控场附加每施法者等级 1d6 污邪伤害，获得 40 + 角色等级 ×3 临时生命，持续24小时。每次施法至多获得一次临时生命值。",
+   "enGB": "死灵或咒法攻击与控场附加每施法者等级 1d6 污邪伤害，获得 40 + 角色等级 ×3 临时生命，持续24小时。每次施法至多获得一次临时生命值。"
+  },
+  {
+   "Key": "75f567a3-a794-521c-8219-d24f250d0547",
+   "SimpleName": "Resonance0_8m_DisplayName",
+   "zhCN": "鬼王 · 亡灵统御（8点）",
+   "enGB": "鬼王 · 亡灵统御（8点）"
+  },
+  {
+   "Key": "8bd66c97-b3de-52e5-aa1e-6a684e33dbd3",
+   "SimpleName": "Resonance0_8m_Description",
+   "zhCN": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。",
+   "enGB": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。"
+  },
+  {
+   "Key": "9b5da210-d6fa-5866-93af-60ffb56b4abe",
+   "SimpleName": "Resonance0_10m_DisplayName",
+   "zhCN": "鬼王 · 大巫妖（10点）",
+   "enGB": "鬼王 · 大巫妖（10点）"
+  },
+  {
+   "Key": "0a5464ca-6825-59a3-bfcc-2fccf02fd30e",
+   "SimpleName": "Resonance0_10m_Description",
+   "zhCN": "智力、感知与魅力各+4，所有法术豁免难度等级+3，每日已掌握的1至10环法术位各增加1个。免疫流血、毒素、疾病与震慑。",
+   "enGB": "智力、感知与魅力各+4，所有法术豁免难度等级+3，每日已掌握的1至10环法术位各增加1个。免疫流血、毒素、疾病与震慑。"
+  },
+  {
+   "Key": "b7680f7b-be77-5d21-b511-cd2a82ea5078",
+   "SimpleName": "Resonance0_12m_DisplayName",
+   "zhCN": "鬼王 · 鬼王降临（12点）",
+   "enGB": "鬼王 · 鬼王降临（12点）"
+  },
+  {
+   "Key": "ab6c70dd-e06d-5661-bcc6-7e31798c6745",
+   "SimpleName": "Resonance0_12m_Description",
+   "zhCN": "智力、感知与魅力额外各+4，所有法术豁免难度等级额外+2。每场战斗一次，受到致命伤害时，生命值至少维持在1点，持续1轮，并立即回复100点生命值。",
+   "enGB": "智力、感知与魅力额外各+4，所有法术豁免难度等级额外+2。每场战斗一次，受到致命伤害时，生命值至少维持在1点，持续1轮，并立即回复100点生命值。"
+  },
+  {
+   "Key": "a6ef84a1-0efe-5183-8925-2d98e010ffd4",
+   "SimpleName": "Resonance0_14m_DisplayName",
+   "zhCN": "鬼王 · 永恒不朽（14点）",
+   "enGB": "鬼王 · 永恒不朽（14点）"
+  },
+  {
+   "Key": "48a9560e-7eb1-5ece-8950-68a6aeda8a15",
+   "SimpleName": "Resonance0_14m_Description",
+   "zhCN": "所有法术施法者等级+1，咒法系法术豁免难度等级+1。每场战斗首次击杀非召唤敌人时，恢复一个已消耗的最高9环法术位，并为30尺内友方不死生物恢复80点生命。",
+   "enGB": "所有法术施法者等级+1，咒法系法术豁免难度等级+1。每场战斗首次击杀非召唤敌人时，恢复一个已消耗的最高9环法术位，并为30尺内友方不死生物恢复80点生命。"
+  },
+  {
+   "Key": "3f7c546e-b963-5b47-92b1-d63e151bc30b",
+   "SimpleName": "Resonance1_2m_DisplayName",
+   "zhCN": "诅咒铠甲 · 诅咒防护（2点）",
+   "enGB": "诅咒铠甲 · 诅咒防护（2点）"
+  },
+  {
+   "Key": "ed7b7289-300f-5a70-ba01-7d73168fce4f",
+   "SimpleName": "Resonance1_2m_Description",
+   "zhCN": "防御等级+5，所有豁免检定+4，近战攻击检定+2。所有法术施法者等级与豁免难度等级+1，死灵和咒法系法术豁免难度等级额外+1。",
+   "enGB": "防御等级+5，所有豁免检定+4，近战攻击检定+2。所有法术施法者等级与豁免难度等级+1，死灵和咒法系法术豁免难度等级额外+1。"
+  },
+  {
+   "Key": "1709a006-ccc8-5003-885c-4701dd49b312",
+   "SimpleName": "Resonance1_4m_DisplayName",
+   "zhCN": "诅咒铠甲 · 四重灾厄（4点）",
+   "enGB": "诅咒铠甲 · 四重灾厄（4点）"
+  },
+  {
+   "Key": "276cbeb5-91fe-5528-af11-4bd8c97be9a4",
+   "SimpleName": "Resonance1_4m_Description",
+   "zhCN": "30尺内敌人陷入迟缓与战栗，力量和敏捷−4，攻击和豁免检定−2。自身近战伤害+6。",
+   "enGB": "30尺内敌人陷入迟缓与战栗，力量和敏捷−4，攻击和豁免检定−2。自身近战伤害+6。"
+  },
+  {
+   "Key": "a6c869a4-cafe-5706-be00-e873e660aea6",
+   "SimpleName": "Resonance1_6m_DisplayName",
+   "zhCN": "诅咒铠甲 · 摄魂魔刃（6点）",
+   "enGB": "诅咒铠甲 · 摄魂魔刃（6点）"
+  },
+  {
+   "Key": "f4e2e22e-46c8-5839-b404-45ddc994a4d5",
+   "SimpleName": "Resonance1_6m_Description",
+   "zhCN": "近战攻击检定+4，近战命中额外造成4d6点污邪伤害，并使目标防御等级和法术抗力降低4点，持续2轮。",
+   "enGB": "近战攻击检定+4，近战命中额外造成4d6点污邪伤害，并使目标防御等级和法术抗力降低4点，持续2轮。"
+  },
+  {
+   "Key": "dc89924b-d8ae-54ca-8604-1dc889a7f11c",
+   "SimpleName": "Resonance1_8m_DisplayName",
+   "zhCN": "诅咒铠甲 · 死亡骑士（8点）",
+   "enGB": "诅咒铠甲 · 死亡骑士（8点）"
+  },
+  {
+   "Key": "f813d309-dcfc-53d7-bcd4-f294bf4c76e9",
+   "SimpleName": "Resonance1_8m_Description",
+   "zhCN": "近战重击威胁范围扩大1，重击额外造成8d6点污邪伤害。每轮首次近战命中30尺内存活敌人时，以全额攻击加值追加一次攻击。",
+   "enGB": "近战重击威胁范围扩大1，重击额外造成8d6点污邪伤害。每轮首次近战命中30尺内存活敌人时，以全额攻击加值追加一次攻击。"
+  },
+  {
+   "Key": "9953705e-3fa1-55d8-8fba-9a7da4620b88",
+   "SimpleName": "Resonance1_10m_DisplayName",
+   "zhCN": "诅咒铠甲 · 恐怖君王（10点）",
+   "enGB": "诅咒铠甲 · 恐怖君王（10点）"
+  },
+  {
+   "Key": "70298476-9b00-5062-971c-267528a981ab",
+   "SimpleName": "Resonance1_10m_Description",
+   "zhCN": "力量、敏捷与体质各+6，近战攻击无视20点物理伤害减免。每轮首次近战重击或击杀时，恢复40点生命，并对15尺内敌人造成8d6点负能量伤害。",
+   "enGB": "力量、敏捷与体质各+6，近战攻击无视20点物理伤害减免。每轮首次近战重击或击杀时，恢复40点生命，并对15尺内敌人造成8d6点负能量伤害。"
   }
  ]
 }

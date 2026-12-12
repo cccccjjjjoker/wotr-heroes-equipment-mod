@@ -7,14 +7,14 @@
   "Components": [],
   "Comment": "",
   "m_DisplayNameText": {
-   "m_Key": "eff1aa60-89e9-5916-b288-96d71ecb93cd",
+   "m_Key": "",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_DescriptionText": {
-   "m_Key": "f40fe49a-7929-5d9b-81f9-419732f0eb18",
+   "m_Key": "",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
@@ -76,7 +76,8 @@
    "m_OverrideMissEffect": null
   },
   "m_Enchantments": [
-   "!bp_36d8e7bb640556ed8ea8954ecfbd47a7"
+   "!bp_36d8e7bb640556ed8ea8954ecfbd47a7",
+   "!bp_a5d27d73859bd19469a6dde3b49750ff"
   ],
   "m_OverrideShardItem": false,
   "m_OverrideDestructible": false,

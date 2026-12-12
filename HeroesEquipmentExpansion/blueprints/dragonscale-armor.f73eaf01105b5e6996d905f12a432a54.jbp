@@ -47,11 +47,11 @@
    "Shared": null
   },
   "m_Icon": {
-   "guid": "2c4fd1ef406c5a140a46dfdb878c92bf",
+   "guid": "f3110cab13891014a848adb447d6246d",
    "fileid": 21300000
   },
   "m_Cost": 165000,
-  "m_Weight": 0.0,
+  "m_Weight": 25.0,
   "m_IsNotable": false,
   "m_ForceStackable": false,
   "m_Destructible": true,
@@ -61,7 +61,7 @@
   "m_InventoryTakeSound": "",
   "NeedSkinningForCollect": false,
   "TrashLootTypes": [],
-  "CR": 16,
+  "CR": 20,
   "m_Ability": null,
   "m_ActivatableAbility": null,
   "SpendCharges": false,
@@ -71,13 +71,13 @@
   "SpellLevel": 1,
   "DC": 11,
   "IsNonRemovable": false,
-  "m_EquipmentEntity": "!bp_f478d201fa2925742bfa8b48c52715fa",
+  "m_EquipmentEntity": "!bp_d24a3a671bfba534e90bcf4e0295f420",
   "m_EquipmentEntityAlternatives": [],
-  "m_ForcedRampColorPresetIndex": 3,
-  "m_Type": "!bp_c850ba40ed3a61b489b438a5ffa71de9",
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Type": "!bp_afd9065539b3ac5499eddca923654c4b",
   "m_Size": "Medium",
   "m_VisualParameters": {
-   "m_SoundType": "None",
+   "m_SoundType": "PlateArmor",
    "m_InventoryEquipSound": "",
    "m_InventoryPutSound": "",
    "m_InventoryTakeSound": "",
@@ -85,7 +85,9 @@
    "m_OverrideMissEffect": null
   },
   "m_Enchantments": [
-   "!bp_19124c73cdc25d858d0c9734533e6660"
+   "!bp_19124c73cdc25d858d0c9734533e6660",
+   "!bp_de15272d1f4eb7244aa3af47dbb754ef",
+   "!bp_7b95a819181574a4799d93939aa99aff"
   ],
   "m_OverrideShardItem": false,
   "m_OverrideDestructible": false,

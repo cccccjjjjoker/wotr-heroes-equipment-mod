@@ -6,12 +6,6 @@
   "m_Overrides": [],
   "Components": [
    {
-    "$type": "6326cffe61d6bd14981eb6a0736f0aee, ArmorEnhancementBonus",
-    "EnhancementValue": 4,
-    "m_Flags": 0,
-    "name": "$ArmorEnhancementBonus$d4a56b64-55a1-5dec-8bf8-007164b7012d"
-   },
-   {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Flags": 0,
     "name": "$AddFactEquipment$f68e9844-d2e9-45b8-a1ce-46e0ee16369a",
@@ -39,20 +33,20 @@
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Feature": "!bp_bfc8a6f413aa58aa9ee6485ce7a4bca6",
     "m_Flags": 0,
-    "name": "$AddUnitFeatureEquipment$852a5fe5-3833-5023-b4f1-4a933934fd4c"
+    "name": "$AddUnitFeatureEquipment$2f6a4903-0ceb-55b8-b3e7-d503125afb09"
    }
   ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_EnchantName": {
-   "m_Key": "c0a722b4-326a-568b-a9d2-0167d3a3c646",
+   "m_Key": "",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_Description": {
-   "m_Key": "a5f488d9-fb07-52b8-942c-e8016203d829",
+   "m_Key": "",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",

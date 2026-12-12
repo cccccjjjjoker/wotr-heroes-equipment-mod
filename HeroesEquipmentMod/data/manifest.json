@@ -7151,7 +7151,7 @@
    "is_static": true,
    "tiers": [],
    "set_tags": [
-    "UniversalNecroWildcard"
+    "ShadowHunterSet"
    ],
    "static": {
     "feature": "9bad96bf39405dffb7c836dc1a0de78c",
@@ -7173,7 +7173,7 @@
   }
  ],
  "items_count": 51,
- "shadowsteel_scheme2": false,
+ "shadowsteel_scheme2": true,
  "sets": {
   "lich": {
    "f2": "e03425714a9357ecb40a10fbae467132",
@@ -10099,7 +10099,7 @@
    "conceal_pct": 25
   },
   {
-   "feature": "e03425714a9357ecb40a10fbae467132",
+   "feature": "5079340977ba5770bc5b8bb9ad484eef",
    "weapon": "",
    "slug": "set-lich",
    "stage": 2,
@@ -10107,7 +10107,7 @@
    "pct": 50
   },
   {
-   "feature": "99540a78675a548bbffa58f87f93c24a",
+   "feature": "797841eaecaf5bc88c5231e8068e06a3",
    "weapon": "",
    "slug": "set-lich",
    "stage": 4,
@@ -10117,7 +10117,7 @@
    "temp_per_lv": 3
   },
   {
-   "feature": "353a15fa8f4b5c6783bf8d90e3729973",
+   "feature": "1545eee697df5e01a6289412c8fafade",
    "weapon": "",
    "slug": "set-lich",
    "stage": 6,
@@ -10128,12 +10128,11 @@
    "rounds": 1
   },
   {
-   "feature": "2732b39fdc035b8cbb1b965b78123cb2",
+   "feature": "4d9340136b3a5e10840d90ae968f2898",
    "weapon": "",
    "slug": "set-undead-king",
    "stage": 4,
    "kind": "undead_king_4pc_lord",
-   "ravener_bp": "4aee3aa342404ad089f73998e02322f9",
    "undead_fact": "734a29b693e9ec346ba2951b27987e33"
   },
   {
@@ -10146,7 +10145,7 @@
    "bonus": 2
   },
   {
-   "feature": "02e65fdd5b9a5fc09975df4207a4eb37",
+   "feature": "ddbb1883b97351e6829ba160535efaba",
    "weapon": "",
    "slug": "set-cursed",
    "stage": 4,
@@ -10154,7 +10153,8 @@
    "dice": 4,
    "sr_penalty": 4,
    "debuff": "ad33019e88695aa280e093dc935b875d",
-   "rounds": 2
+   "rounds": 2,
+   "buff": "ad33019e88695aa280e093dc935b875d"
   }
  ],
  "dynamic_abilities": [

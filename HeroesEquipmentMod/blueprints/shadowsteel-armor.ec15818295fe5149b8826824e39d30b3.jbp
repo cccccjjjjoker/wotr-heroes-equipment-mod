@@ -11,6 +11,11 @@
     "Not": true,
     "m_Flags": 0,
     "name": "$EquipmentRestrictionClass$71436028-3c2b-595d-8510-ea76750e91d7"
+   },
+   {
+    "$type": "39f8da9e950724e4eb7ce8ee54e82934, IgnoreArmorGroupComponent",
+    "m_Flags": 0,
+    "name": "$IgnoreArmorGroupComponent$50b80a83-fe81-52cf-a173-cfa5146d9d02"
    }
   ],
   "Comment": "",
@@ -88,7 +93,9 @@
    "m_OverrideMissEffect": null
   },
   "m_Enchantments": [
-   "!bp_981cd2f0d6565957bfbd7bcddc8e147c"
+   "!bp_981cd2f0d6565957bfbd7bcddc8e147c",
+   "!bp_de15272d1f4eb7244aa3af47dbb754ef",
+   "!bp_7b95a819181574a4799d93939aa99aff"
   ],
   "m_OverrideShardItem": false,
   "m_OverrideDestructible": false,

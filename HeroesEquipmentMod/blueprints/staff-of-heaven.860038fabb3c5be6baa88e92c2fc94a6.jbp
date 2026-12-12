@@ -14,7 +14,7 @@
    "Shared": null
   },
   "m_DescriptionText": {
-   "m_Key": "c8050e45-6103-5e9b-92a1-e236d9198f61",
+   "m_Key": "",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
@@ -94,7 +94,8 @@
   "m_Type": "!bp_629736dabac7f9f4a819dc854eaed2d6",
   "m_Size": "Medium",
   "m_Enchantments": [
-   "!bp_40e6b374e3e7519c95bfb0a27ca19f41"
+   "!bp_40e6b374e3e7519c95bfb0a27ca19f41",
+   "!bp_bdba267e951851449af552aa9f9e3992"
   ],
   "m_OverrideDamageDice": false,
   "m_DamageDice": {

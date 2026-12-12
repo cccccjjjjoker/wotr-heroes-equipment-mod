@@ -18,23 +18,45 @@
     "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
     "Descriptor": "UntypedStackable",
     "ScaleByBasicAttackBonus": false,
+    "Stat": "SkillStealth",
+    "Value": 10,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$a6fb0867-1738-5bb3-8bd1-2a1ede77768f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
     "Stat": "SneakAttack",
     "Value": 3,
     "m_Flags": 0,
-    "name": "$AddStatBonus$a6fb0867-1738-5bb3-8bd1-2a1ede77768f"
+    "name": "$AddStatBonus$bc54956a-2706-5209-a661-0773d7eddea2"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_f61182592cf63ba46a99f56899a19afe"
+    ],
+    "name": "$AddFacts$16021b3c-b639-58e4-b1e9-d66c809a803a"
    }
   ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {
-   "m_Key": "86f884c0-7a64-5542-b655-137e81d29660",
+   "m_Key": "2863392b-da15-564d-b5ab-02dde85730af",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_Description": {
-   "m_Key": "069fe060-c81c-5250-8b83-b9823b79663d",
+   "m_Key": "11eccf4d-bd3d-52bb-96af-f64c46b2a02b",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
@@ -52,7 +74,7 @@
    "fileid": 21300000
   },
   "HideInUI": false,
-  "HideInCharacterSheetAndLevelUp": true,
+  "HideInCharacterSheetAndLevelUp": false,
   "HideNotAvailibleInUI": false,
   "Groups": [],
   "Ranks": 1,

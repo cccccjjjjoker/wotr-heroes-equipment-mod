@@ -1419,9 +1419,9 @@
    "s": 0,
    "need": 8,
    "title": "亡灵统御",
-   "desc": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。\n冥法连咏。每场战斗一次，以标准动作成功施放一道六环及以上的死灵系法术后，本轮内可用自由动作施放下一道四环及以下的死灵系法术。两道法术均须来自法术书，照常消耗法术位和材料。",
+   "desc": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。\n冥法连咏。仅限装备者本人，每场战斗一次。以标准动作成功施放一道五环及以上的死灵系法术，或一道任意环级的巫妖道途专属法术后，本轮内可用自由动作施放下一道四环及以下的任意学派法术。两道法术均须来自法术书，照常消耗法术位和材料。",
    "titleEn": "Undead Mastery",
-   "descEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. Once per combat, after successfully casting a necromancy spell of 6th level or higher as a standard action, you can cast your next necromancy spell of 4th level or lower this round as a free action. Both spells must come from your spellbook and consume spell slots and material components as usual.",
+   "descEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. Once per combat, after successfully casting a necromancy spell of 5th level or higher or an exclusive Lich spell of any level as a standard action, the wearer can cast their next spell of 4th level or lower from any school as a free action this round. Both spells must come from your spellbook and consume spell slots and material components as usual.",
    "baseZh": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。",
    "baseEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3."
   },

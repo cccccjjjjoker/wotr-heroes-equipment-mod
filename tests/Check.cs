@@ -108,10 +108,15 @@ class Check
             !ChainCasting.Allowed(false,true,false), "settings");
         for (int level = 0; level <= 10; level++)
         {
-            Require(ChainCasting.CanPrime(level,true,false) == (level >= 6) &&
-                !ChainCasting.CanPrime(level,false,false) && !ChainCasting.CanPrime(level,true,true) &&
+            Require(ChainCasting.CanPrime(level,true,false,true,false) == (level >= 5) &&
+                !ChainCasting.CanPrime(level,false,false,true,false) &&
+                ChainCasting.CanPrime(level,false,true,true,false) &&
+                !ChainCasting.CanPrime(level,true,true,false,false) &&
+                !ChainCasting.CanPrime(level,true,true,true,true) &&
                 ChainCasting.CanFollow(level) == (level <= 4), "level " + level);
         }
+        Require(ChainCasting.IsLichSpell(BlueprintGuid.Parse("bbbcaa880ac0fa0479ce3ee8ac937d50")) &&
+            !ChainCasting.IsLichSpell(BlueprintGuid.Parse("03944622fbe04824684ec29ff2cec6a7")), "exclusive lich spells");
         var t = Resonance.Tiers.Single(x => x.s == 0 && x.need == 8);
         Require(t.id == ChainCasting.TierId && Resonance.Description(t,true,true).Contains("自由动作") &&
             !Resonance.Description(t,true,false).Contains("冥法连咏") &&

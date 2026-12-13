@@ -98,6 +98,14 @@ def generate(files, game):
     missing = refs - all_bp.keys() - contract['vanilla'].keys()
     check(not missing, ('missing blueprints', sorted(missing)))
     with zipfile.ZipFile(game / 'blueprints.zip') as vanilla:
+        lich = json.loads(vanilla.read("Mythic/Lich/LichMythicSpelllist.jbp"))["Data"]
+        exclusive = {s[4:] for level in lich["SpellsByLevel"] for s in level["m_Spells"]
+                     if s.startswith("!bp_")}
+        # This shared cleric spell is also on the original mythic spell list.
+        exclusive.discard("03944622fbe04824684ec29ff2cec6a7")
+        source = read("src/ChainCasting.cs")
+        check(set(re.findall(r'BlueprintGuid\.Parse\("([a-f0-9]{32})"\)', source)) == exclusive,
+              "exclusive lich spell list changed")
         for uid, name in contract['vanilla'].items():
             check(json.loads(vanilla.read(name))['AssetId'] == uid, name)
     keys = {v['m_Key'] for v in walk(all_bp) if isinstance(v, dict) and v.get('m_Key')}
@@ -141,7 +149,7 @@ def validate_mechanics(root, manifest, contract, bp):
             if isinstance(v, str) and re.fullmatch('[a-f0-9]{32}', v):
                 check(v in bp or v in contract['vanilla'], (kind, v))
         if kind == 'undead_king_4pc_lord':
-            check(row['feature'] == CHAIN and 'ravener_bp' not in row, kind)
+            check(row['feature'] == CHAIN, kind)
         if kind == 'kirin_chill':
             check(row['rounds'] == 2 and any(c.get('Condition') == 'Slowed'
                   for c in bp[row['buff']]['Components']), kind)

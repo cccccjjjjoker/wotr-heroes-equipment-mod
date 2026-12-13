@@ -80,6 +80,7 @@ internal static class Registrar
 
     private static bool _staleSwept;
 
+    private static LocalizationPack lastPack;
     internal static Locale LastLocale;
 
     internal static bool LocInjected;
@@ -253,10 +254,11 @@ internal static class Registrar
     internal static void InjectLocalization(ModData data)
     {
         LocalizationPack currentPack = LocalizationManager.CurrentPack;
-        if (currentPack == null || (LocInjected && currentPack.Locale == LastLocale))
+        if (currentPack == null || (LocInjected && currentPack == lastPack && currentPack.Locale == LastLocale))
         {
             return;
         }
+        lastPack = currentPack;
         LastLocale = currentPack.Locale;
         LocInjected = true;
         bool flag = currentPack.Locale == Locale.zhCN;
@@ -274,12 +276,13 @@ internal static class Registrar
             }
         }
         InjectedStrings = num;
+        Resonance.RefreshChainText();
     }
 
     internal static void EnsureLocalizationUpToDate(ModData data)
     {
         LocalizationPack currentPack = LocalizationManager.CurrentPack;
-        if (currentPack != null && (!LocInjected || currentPack.Locale != LastLocale))
+        if (currentPack != null && (!LocInjected || currentPack != lastPack || currentPack.Locale != LastLocale))
         {
             InjectLocalization(data);
         }

@@ -1,0 +1,921 @@
+{
+ "HeroesEquipmentMod": {
+  "apply_buff_on_cold_spell": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "apply_buff_on_hit": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "apply_buff_on_sonic_spell": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "apply_stack_on_hit": [
+   "buff feature kind max_ranks rounds slug stage weapon"
+  ],
+  "arachne_crit_paralyze": [
+   "feature kind para_buff slug stag_buff stage weapon"
+  ],
+  "arachne_crit_slow_28": [
+   "dc feature kind slow_buff slug stage weapon"
+  ],
+  "arachne_crit_web": [
+   "dc entangle feature kind slug stage weapon"
+  ],
+  "arachne_debuff_atk_2": [
+   "feature kind slug stage weapon"
+  ],
+  "ash_dragon_storm": [
+   "abil blind_buff cl dc feature kind per_combat_res slug stage vuln_buff weapon"
+  ],
+  "assassin_auto_crit_opener": [
+   "feature kind slug stage weapon"
+  ],
+  "assassin_pierce_imm": [
+   "feature kind slug stage weapon"
+  ],
+  "attack_target_flatfooted_conceal": [
+   "conceal_pct feature kind slug stage weapon"
+  ],
+  "balance_dispel": [
+   "cl clone count feature kind only_crit slug stage weapon",
+   "cl count feature kind only_crit slug stage weapon"
+  ],
+  "batu_sonic_stun_50": [
+   "fallback_buff feature kind slug stage stun_buff threshold weapon"
+  ],
+  "binding_shackle": [
+   "anchor feature kind rounds shackle slug stage weapon"
+  ],
+  "binding_team_res_2d6": [
+   "buff dice feature kind slug stage weapon"
+  ],
+  "breath_of_life_rescue": [
+   "cl feature kind slug spell stage weapon"
+  ],
+  "cast_no_interrupt": [
+   "feature kind slug stage weapon"
+  ],
+  "celestial_save_ally": [
+   "cd_buff feature heal_pct kind radius slug stage weapon"
+  ],
+  "chaos_crit_hammer_steal": [
+   "buff cl dc feature kind rounds slug spell stage weapon"
+  ],
+  "chaos_unbalance": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "charge_extra_attack": [
+   "feature kind slug stage weapon"
+  ],
+  "cleansing_aura_sr": [
+   "feature kind slug stage weapon"
+  ],
+  "cleansing_break_cl": [
+   "cl feature kind slug stage weapon"
+  ],
+  "consume_buff_double_phys": [
+   "buff feature kind per_combat_res slug stage weapon"
+  ],
+  "crit_smiting": [
+   "dispel_cl dispel_count feature kind mult slug stage weapon"
+  ],
+  "crit_smiting_phys": [
+   "feature kind mult slug stage weapon"
+  ],
+  "crit_team_buff": [
+   "buff feature kind radius rounds slug stage weapon"
+  ],
+  "cursed_sword_strike": [
+   "buff debuff dice feature kind rounds slug sr_penalty stage"
+  ],
+  "dirge_guard_t3": [
+   "feature kind max_per_combat radius shield slug stage weapon"
+  ],
+  "dirge_hymn": [
+   "ally_buff enemy_buff feature kind radius rounds slug stage temp_hp weapon"
+  ],
+  "dwarven_ignore_armor_5": [
+   "feature ignore_ac kind slug stage weapon"
+  ],
+  "element_pierce_res": [
+   "element feature ignore_imm ignore_res imm_half kind slug stage weapon",
+   "element feature ignore_imm ignore_res kind slug stage weapon"
+  ],
+  "flame_crit_kill_fireball": [
+   "cl dc feature kind slug spell stage weapon"
+  ],
+  "flame_mark_3": [
+   "buff feature kind pierce_base_15 rounds slug stage weapon"
+  ],
+  "flame_pierce_damage": [
+   "burn_dice feature ignore_imm kind slug stage vuln weapon"
+  ],
+  "griffin_aoo_touch_trip": [
+   "extra_aoo feature kind slug stage weapon"
+  ],
+  "griffin_counter": [
+   "ally_aoo_followup feature kind rounds slug stage sunder_buff weapon"
+  ],
+  "griffin_mark": [
+   "bonus_atk bonus_dice buff feature kind rounds slug stage weapon"
+  ],
+  "iron_feather_downgrade": [
+   "feature kind max_per_combat slug stage staggered_buff weapon"
+  ],
+  "iron_feather_parry": [
+   "feature kind slug stage weapon"
+  ],
+  "iron_feather_reflect_lethal": [
+   "cd_buff feature kind slug stage weapon"
+  ],
+  "iron_feather_stun": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "kirin_chill": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "kirin_ice_prison_burst": [
+   "cd_buff dc feature kind para_buff pen_buff slug stage weapon"
+  ],
+  "lich_4pc_spell_surge": [
+   "dice_per_cl feature kind slug stage temp_base temp_per_lv"
+  ],
+  "lich_last_stand": [
+   "cd_buff feature guard_buff heal kind rounds slug stage"
+  ],
+  "melee_miss_sunder": [
+   "ac_pen buff feature kind rounds slug stage weapon"
+  ],
+  "melee_thorns_unholy": [
+   "debuff dice feature kind rounds slug stage weapon"
+  ],
+  "nameless_dispel_dyn_dc": [
+   "feature kind slug stage weapon"
+  ],
+  "nameless_illusion_backlash": [
+   "dice feature kind slug stage weapon"
+  ],
+  "necro_melee_temp_hp_pct": [
+   "feature kind pct slug stage weapon"
+  ],
+  "neg_energy_absorb": [
+   "feature kind pct slug stage",
+   "feature kind pct slug stage weapon"
+  ],
+  "nemesis_ally_mark": [
+   "feature kind slug stage weapon"
+  ],
+  "nemesis_fury": [
+   "buff d4_per_stack feature finish_stun flat_max kind max_ranks retaliate_arc rounds slug stage stun_buff weapon"
+  ],
+  "nether_ray_no_save": [
+   "buff feature kind ray_guid rounds slug stage weapon"
+  ],
+  "oblivion_fail_ac_2": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "per_combat_res_only": [
+   "feature kind per_combat_res slug stage weapon"
+  ],
+  "pirate_haste_strip_2": [
+   "feature kind slug stage weapon"
+  ],
+  "pirate_r1_extra_atk": [
+   "feature kind slug stage weapon"
+  ],
+  "reroll_damage_take_best": [
+   "feature kind slug stage weapon"
+  ],
+  "rose_death_ward": [
+   "cd_buff feature kind radius slug stage thorn_dice weapon"
+  ],
+  "rose_school_pen": [
+   "cleanse empower feature kind pen slug stage weapon"
+  ],
+  "sandro_cloak_drain": [
+   "feature kind mult slug stage weapon"
+  ],
+  "sandro_cloak_undead_mind": [
+   "feature kind mind_pen slug stage weapon"
+  ],
+  "sandro_vamp_shield": [
+   "feature kind necro_shield_pct slug stage vamp_guid weapon"
+  ],
+  "sar_double_duration": [
+   "feature kind slug stage weapon"
+  ],
+  "sar_team_shield_15": [
+   "amount feature kind radius slug stage weapon"
+  ],
+  "school_die_bonus": [
+   "bonus feature kind school slug stage",
+   "bonus feature kind school slug stage weapon"
+  ],
+  "shadow_axe_crit_invis_touch": [
+   "feature invis_buff kind slug stage touch_buff weapon"
+  ],
+  "sneak_force_bonus": [
+   "dice feature kind slug stage weapon"
+  ],
+  "soul_neg_level": [
+   "buff feature kind max_ranks rounds slug stage weapon"
+  ],
+  "soul_shield_drain": [
+   "feature heal_dice kind per_hit slug stage weapon"
+  ],
+  "soul_slot_refund": [
+   "feature kind max_combat_refunds max_level slug stage weapon"
+  ],
+  "soul_steal_shield": [
+   "dice feature kind slug stage weapon"
+  ],
+  "soulreaver_shock": [
+   "buff feature kind rounds slug stage weapon"
+  ],
+  "spell_save_bonus": [
+   "bonus descriptor feature kind slug stage weapon"
+  ],
+  "staff_overcharge": [
+   "carrier_buff effect_buff exhaust_buff fatigue_buff feature kind neg_levels slug stage tier weapon"
+  ],
+  "summon_aura_buff": [
+   "bonus cold_iron dr feature kind slug stage str_con weapon"
+  ],
+  "summon_max_3": [
+   "feature kind max_casts slug stage weapon"
+  ],
+  "thunder_arc_bounce": [
+   "dice feature kind slug stage weapon"
+  ],
+  "thunder_dual_stack": [
+   "cl dice feature kind slug stage weapon"
+  ],
+  "titan_lightning_2d6_bounce": [
+   "dice feature kind slug stage weapon"
+  ],
+  "touch_attack_buff": [
+   "buff extend_on_crit feature kind per_combat_res rounds slug stage weapon",
+   "buff feature kind per_combat_res rounds slug stage weapon"
+  ],
+  "undead_king_4pc_lord": [
+   "feature kind slug stage undead_fact"
+  ],
+  "undead_summon_aura": [
+   "bonus descriptor feature hp_base hp_per_lv kind slug stage weapon"
+  ],
+  "urgash_fire_meta_cost": [
+   "feature kind slug stage weapon"
+  ],
+  "urgash_scorch": [
+   "buff feature kind rounds slug stage vuln weapon"
+  ],
+  "whistle_crit_detonate": [
+   "dice_per_round feature kind slug stage weapon"
+  ],
+  "whistle_fort_ac_drain": [
+   "buff feature kind max_ranks rounds slug stage weapon"
+  ],
+  "whistle_regen_half": [
+   "feature kind slug stage weapon"
+  ],
+  "wolf_flank": [
+   "bonus_atk crit_bite feature first_dice kind slug stage team_dice tear_ac trip weapon",
+   "bonus_atk feature kind rounds slug stage tear_ac tear_buff trip weapon"
+  ],
+  "wolf_flank_5": [
+   "crit_bite feature kind slug stage team_dice weapon"
+  ]
+ },
+ "HeroesEquipmentExpansion": {
+  "all_spell_die_bonus": [
+   "bonus damage_type feature kind slug",
+   "elements feature item kind per_die slug weapon"
+  ],
+  "aoe_burst_trigger": [
+   "ally_buff ally_rounds damage_type dice evil_only feature half_on_save item kind max_per_combat on_crit on_kill per_round prone_on_fail radius save_type slug trigger weapon",
+   "damage_type dc_mode dc_stat debuff_even_on_save dice enemy_buff enemy_rounds evil_only feature half_on_save holy_or_divine_only item kind on_crit per_round radius resource save_type slug spell_min_level trigger weapon",
+   "damage_type debuff_even_on_save dice enemy_buff enemy_rounds feature ignore_imm ignore_res item kind on_crit on_poison_max per_round radius slug trigger weapon",
+   "damage_type debuff_even_on_save dice enemy_buff enemy_rounds feature item kind on_crit per_round radius slug trigger weapon",
+   "damage_type debuff_even_on_save dice enemy_buff enemy_rounds feature item kind on_kill on_necro_damage per_round radius slug trigger weapon",
+   "damage_type dice feature ignore_res item kind max_targets on_crit on_kill per_round radius slug trigger weapon"
+  ],
+  "arcane_echo_bounce": [
+   "feature kind radius slug"
+  ],
+  "aura_holy_vs_evil_undead": [
+   "buff dice feature item kind slug weapon"
+  ],
+  "cast_no_interrupt": [
+   "feature item kind slug weapon"
+  ],
+  "cc_downgrade": [
+   "feature item kind max_per_combat slug staggered_buff weapon"
+  ],
+  "charge_bonus_extra_attack": [
+   "charge_atk charge_dice damage_type feature item kind slug weapon"
+  ],
+  "class_ability_level_bonus": [
+   "bonus feature item kind slug weapon"
+  ],
+  "combat_round1_flatfooted": [
+   "feature kind slug"
+  ],
+  "combat_round1_invis_extra_atk": [
+   "extra_atk feature invis_buff item kind slug weapon"
+  ],
+  "corrosive_poison_stack": [
+   "buff feature hit_dice item kind max_stacks rounds slug weapon"
+  ],
+  "crit_heal_next_touch_surge": [
+   "dmg_pct feature heal kind slug"
+  ],
+  "custom_active_effect": [
+   "ability effect enemy_buff feature item kind slug weapon",
+   "ability effect feature heal item kind max_spell_level radius resource slug temp_hp weapon"
+  ],
+  "element_absorb_temp_hp": [
+   "feature item kind pct slug weapon"
+  ],
+  "execute_damage_bonus": [
+   "dmg_pct feature hp_threshold_pct kind slug"
+  ],
+  "first_high_spell_save_penalty": [
+   "feature kind min_spell_level save_penalty slug"
+  ],
+  "first_hit_holy_shockwave": [
+   "dice feature heal kind radius slug"
+  ],
+  "first_shot_extra_arrow": [
+   "damage_type dice feature item kind slug weapon"
+  ],
+  "flatfooted_atk_crit_bonus": [
+   "atk_bonus crit_range feature item kind slug weapon"
+  ],
+  "ignore_concealment": [
+   "feature item kind slug weapon",
+   "feature kind partial_only slug"
+  ],
+  "ignore_elemental_resistance": [
+   "feature kind slug"
+  ],
+  "ignore_physical_dr": [
+   "amount feature item kind melee_only slug weapon"
+  ],
+  "kill_recharge_resource": [
+   "amount feature item kind max_per_combat resource slug weapon"
+  ],
+  "last_stand_guard": [
+   "buff cd_buff feature heal kind rounds slug"
+  ],
+  "low_hp_heal_wave": [
+   "dice feature flat item kind radius slug threshold_pct weapon"
+  ],
+  "mana_recall": [
+   "ability feature item kind max_level resource slug weapon"
+  ],
+  "melee_hit_free_riposte": [
+   "feature item kind slug weapon"
+  ],
+  "necro_control_kill_temp_hp_pierce": [
+   "feature item kind pierce_sr_buff rounds slug temp_hp weapon"
+  ],
+  "non_fighter_weapon_fallback": [
+   "atk dmg feature item kind slug weapon weapon_training_bonus"
+  ],
+  "on_being_hit_retaliate": [
+   "attacker_buff feature item kind melee_only rounds slug weapon",
+   "damage_type dice evil_only feature item kind radius slug weapon"
+  ],
+  "on_hit_extra_damage": [
+   "damage_type dice feature ignore_res item kind scope slug",
+   "damage_type dice feature item kind scope slug"
+  ],
+  "party_death_breath_of_life": [
+   "feature heal_dice heal_flat kind radius slug"
+  ],
+  "per_combat_resource": [
+   "ability feature item kind per_combat_res resource slug"
+  ],
+  "reflex_evasion_upgrade": [
+   "feature item kind slug weapon"
+  ],
+  "spell_damage_pct_buff": [
+   "buff dmg_pct feature item kind slug weapon"
+  ],
+  "spell_duration_cl_bonus": [
+   "cl_bonus feature item kind slug weapon"
+  ],
+  "spell_heal_holy_pct": [
+   "feature holy_pct item kind pct slug weapon"
+  ],
+  "sr_feedback_empower": [
+   "buff feature item kind per_round rounds slug weapon"
+  ],
+  "weapon_category_bonus": [
+   "atk_bonus descriptor dmg_bonus feature finesse_or_ranged item kind slug weapon"
+  ],
+  "weapon_range": [
+   "feature item kind range_feet slug weapon"
+  ]
+ },
+ "vanilla": {
+  "00402bae4442a854081264e498e7a833": "Spells/Level3/DisplacementBuff.jbp",
+  "01860af42e947ce4a8afbf02fb7d3a1c": "EquipmentEntities/Bracers/KEE_Bracers_BracersArcaneGoldGems.jbp",
+  "018af8005220ac94a9a4f47b3e9c2b4e": "Traits/Races/Common/FeyType.jbp",
+  "01a754e7c1b7c5946ba895a5ff0faffc": "Classes/Monster/Dragon/DragonClass.jbp",
+  "02707231be1d3a74ba7e38a426c8df37": "Classes/Sorcerer/SerpentineBloodline/BloodlineSerpentineArcana.jbp",
+  "03464790f40c3c24aa684b57155f3280": "Spells/Level3/HasteBuff.jbp",
+  "0351c6c95adc48b3b39073167094cd19": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathEnlighting.jbp",
+  "03a9630394d10164a9410882d31572f0": "Spells/Level2/Aid.jbp",
+  "0413915f355a38146bc6ad40cdf27b3f": "Spells/Level4/DeathWard.jbp",
+  "0477936c0f74841498b5c8753a8062a3": "Feats/AugmentSummoning/SuperiorSummoning.jbp",
+  "067b175d3df0d1a408efd7eee2b36b9b": "Classes/Oracle/OracleMysteries/OracleBonesMystery/OracleBonesMysteryFeature.jbp",
+  "08518b2a62446c74b9ae08ee73664047": "Classes/Witch/WitchPatrons/PatronAgility/WitchAgilityPatronProgression.jbp",
+  "09478937695300944a179530664e42ec": "Traits/Races/Common/VerminType.jbp",
+  "09b4b69169304474296484c74aa12027": "Spells/Level6/TrueSeeingBuff.jbp",
+  "09d39b38bb7c6014394b6daced9bacd3": "Buffs/Stunned.jbp",
+  "0aca74909b144441a31866b977572f91": "Buffs/DLC3/DLC3_MODS/DLC3_HasteIslandMod/DLC3_HasteIslandAge1.jbp",
+  "0adecbf63b614e846bfe15c33f34507e": "Spells/Level2/SeeInvisibilitytBuff.jbp",
+  "0b7044e0b3694be19b2308aadeb772d5": "EquipmentEntities/Capes/KEE_CapeArcane1_Colored.jbp",
+  "0bc608c3f2b548b44b7146b7530613ac": "Spells/Level3/SlowBuff.jbp",
+  "0bf6f90fdcb864b4486344100391b478": "Classes/Shaman/ShamanSpirits/ShamanWindSpirit/WindSpiritSpellList.jbp",
+  "0cc6e15e961b4bb9b4328002cbc57388": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathBurning.jbp",
+  "0d170380c070495b9f55f2a2fe559559": "Buffs/DLC3/DLC3_MODS/DLC3_ArcaneMod/DLC3_ArcaneModDescription.jbp",
+  "0dff842f06edace43baf8a2f44207045": "Buffs/SummonedCreatureSpawnMonsterVI-IX.jbp",
+  "0f083f2598b3e6441992ebadbc0325aa": "ArrowCrossBow00.jbp",
+  "0f6afbc991b272f478d78cf5e3b5a395": "Classes/Barbarian/Rage/ResourcelessRageActivateableAbility.jbp",
+  "0f8939ae6f220984e8fb568abbdfba95": "Feats/CombatReflexes.jbp",
+  "102a9c8c9b7a75e4fb5844e79deaf4c0": "Weapons/Enchantments/Keen.jbp",
+  "10c634d2b386d8d41b18a889adb8cd49": "Mythic/Azata/AzataMythicSpellsSpelllist.jbp",
+  "13f9269b3b48ae94c896f0371ce5e23c": "Mythic/MythicAbilities/EnduringSpellsGreater.jbp",
+  "1419d2e2eee432849b0a596e82b9e0a2": "Mythic/Lich/LichSpells/CorruptedBloodBuff.jbp",
+  "143775c49ae6b7446b805d3b2e702298": "Spells/Level3/DispelMagicTarget.jbp",
+  "1533e782fca42b84ea370fc1dcbf4fc1": "Spells/Level4/FreedomOfMovementBuff.jbp",
+  "1694ee72db34ecf49a63005e845e175d": "Spells/Level9/TsunamiBuff.jbp",
+  "169d03bbccdbdc542ae1a57d83673d80": "Feats/AugmentSummoning/AugmentSummoningBuff.jbp",
+  "17aee23103aee674082ff9891c82ae2f": "Spells/Level2/ResistElectricityBuff.jbp",
+  "187f88d96a0ef464280706b63635f2af": "Spells/Level2/BlindnessBuff.jbp",
+  "190ebde2d9d80c94783bcb73b9106d99": "Classes/Shaman/ShamanSpirits/ShamanWavesSpirit/WavesSpiritSpellList.jbp",
+  "1ac79088a7e5dde46966636a3ac71c35": "Weapons/Types/MartialRanged/CompositeLongbow.jbp",
+  "1b0f68188dcc435429fb87a022239681": "Classes/Basic/Proficiencies/HeavyArmorProficiency.jbp",
+  "1d1a2ff4200e4dd088c5a37a077c9584": "Items/DestructibleItemsShards/ClothShardItem.jbp",
+  "1e66cfb4f351466fb05636082bce50d6": "Mythic/GoldenDragon/CorruptedGoldenDragonFeature.jbp",
+  "1ff4dfed4f7eb504fa0447e93d1bcf64": "Mythic/Aeon/AeonSpells/ZoneOfPredeterminationArea.jbp",
+  "208ce0902f20b1e4896a85b2339468ff": "Spells/Level4/DivinePowerBuff.jbp",
+  "21d733c2019c4db780a172680e16198c": "EquipmentEntities/Capes/KEE_CapeRogue.jbp",
+  "235533b62159790499ced35860636bb2": "Spells/Level4/FreedomOfMovementBuffPermanent.jbp",
+  "24067ba8e0e69a14e83ff397826f6c6d": "Mythic/Lich/LichSpells/DoomOfServitude.jbp",
+  "241ee6bd8c8767343994bce5dc1a95e0": "Spells/Level2/ProtectionFromArrowsBuff.jbp",
+  "24353fcf8096ea54684a72bf58dedbc9": "Classes/Barbarian/Rage/RageResourse.jbp",
+  "2479395977cfeeb46b482bc3385f4647": "Classes/Barbarian/Rage/RageFeature.jbp",
+  "24b0c796f723a144e9891b6c4794c595": "Mythic/Aeon/AeonSpellList.jbp",
+  "24cf3deb078d3df4d92ba24b176bda97": "Buffs/Prone.jbp",
+  "24dc5eb552a9e2c4cb9a17c355a80d2e": "Classes/Shaman/ShamanSpirits/ShamanBonesSpirit/BonesSpiritSpellList.jbp",
+  "254b7f7b4d2749dfaf4ea125a91305c4": "Mythic/MythicAbilities/LeadingStrike/LeadingStrikeDamageBuff.jbp",
+  "25a5013493bdcf74bb2424532214d0c8": "Classes/Bard/BardSpellList.jbp",
+  "25ec6cb6ab1845c48a95f9c20b034220": "Buffs/Shaken.jbp",
+  "26dd8af83e2e54844840bcf4e33bf2e7": "Equipment/Amulets/UniquePF2/Chapter3/WardMastersAmuletFeature.jbp",
+  "280882479c3e4e6c8c287237d6269f65": "Units/Monsters/AeonBythos/BythosBrain/BythosAgeBuff2.jbp",
+  "28a9964d81fedae44bae3ca45710c140": "Weapons/Enchantments/Holy.jbp",
+  "291524731e8b8f440b44915be833ae07": "Mythic/Lich/LichSpells/Exsanguinate.jbp",
+  "2bc77aa47f97de348aefcf03ec8fa43b": "Weapons/Types/MartialOneHanded/Battleaxe.jbp",
+  "2c09ae283ea3e41408665c46fcf0303f": "Classes/Cleric/Domains/Trickery/TrickeryDomainSpellList.jbp",
+  "2d81362af43aeac4387a3d4fced489c3": "Spells/Level3/Fireball.jbp",
+  "2e4287ae397558340bd4f0b464960056": "FX/Abilities/Mythics/Dragon/Mythic9lvlDragon_Breath00.jbp",
+  "2f143db824acb844b9a25683d2e5d796": "Mythic/Aeon/AeonSpells/AbsouleOrder/AbsoluteOrderHaltBuff.jbp",
+  "2f206e6d292bdfb4d981e99dcf08153f": "Mythic/MythicAbilities/EnduringSpells.jbp",
+  "2f4ae7e310f104b46bc55a50126eced6": "EquipmentEntities/Gloves/KEE_Gloves_GlovesManticore.jbp",
+  "2ff9831eb262758449287f820108428d": "Classes/Cleric/Domains/Chaos/ChaosDomainSpellList.jbp",
+  "30076fe3d5f4ef845a7bafb0be57fe44": "Classes/Cleric/Domains/Rune/RuneDomainSpellList.jbp",
+  "30493b3bd627435aa6b1cf3011dc762c": "Classes/Sorcerer/Archetypes/Geomancer/Geomancy.jbp",
+  "326da486cd9077242a0e25df7eb7cd78": "Weapons/Enchantments/GoodAligned.jbp",
+  "32e90ae6f8c7656448d9e80173222012": "Spells/Level3/InsideTheStormBuff.jbp",
+  "34b85b2c587545d383804455525c53b2": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathSpellbane.jbp",
+  "35407948549e61f4c80e6b59633d82b0": "Mythic/Angel/AngelSpells/AngelSunMarkedBuff.jbp",
+  "35e15cd1b353e2d47b507c445d2f8c6f": "Classes/Cleric/Domains/Water/WaterDomainSpellList.jbp",
+  "35f3724d4e8877845af488d167cb8a89": "Spells/Level8/MindBlankBuff.jbp",
+  "36d0551b8a28587438a47fcbbf53c083": "Weapons/Types/SimpleRanged/HeavyCrossbow.jbp",
+  "3749c8ac1a99a5f488f5782f74807eec": "Spells/Level4/ThornBodyBuff.jbp",
+  "3877d3dbf608b8f479ec85c853e3f7a5": "EquipmentEntities/Goggles/KEE_Goggles_GogglesEyesOfEagle.jbp",
+  "3b12e2485e793c9489536b71797cf99d": "FX/Spell Level 3/VampiricTouch00.jbp",
+  "3b68909df737cd4458509d7f3a9c3706": "Classes/Oracle/OracleMysteries/OracleFlameMystery/OracleFlameMysteryFeature.jbp",
+  "3bec99efd9a363242a6c8d9957b75e91": "Traits/Races/Common/AberrationType.jbp",
+  "3de1e283971828f4896a4140acd3c84c": "Classes/Cleric/Domains/Nobility/NobilityDomainSpellList.jbp",
+  "406711ebdd8f4f419e95c9b4778b5927": "Classes/Wizard/Archetypes/Cruoromancer/CommandingInfusionBuff.jbp",
+  "40f8cfe98ca4ebd43894267dbd3fc3ae": "Mythic/Trickster/TricksterSpelllist.jbp",
+  "4125f30c999bddc4492bf91d73c4cf64": "FX/Spell Level 4/DimensionDoor00_CasterAppear.jbp",
+  "422dab7309e1ad343935f33a4d6e9f11": "Feats/Teamwork/Outflank.jbp",
+  "4358468cba854a6db8f60909dacf8203": "Mythic/Aeon/AeonGaze/AeonGazeDCProperty.jbp",
+  "4397f91671007c5488e9787f5c0e6541": "Root/SystemMechanics/Conditions/StunnedBuff.jbp",
+  "450af0402422b0b4980d9c2175869612": "Spells/Level1/RayOfEnfeeblement.jbp",
+  "455ac88e22f55804ab87c2467deff1d6": "Traits/Races/Common/DragonType.jbp",
+  "462ef3487d0065248ac3052a96892653": "Mythic/GoldenDragon/GoldenDragonBreathDebuffHalf.jbp",
+  "468877871a8e3ba41813a9697ec4eb4e": "Spells/Level2/ResistFireBuff.jbp",
+  "46d1b9cc3d0fd36469a471b047d773a2": "Buffs/Exhausted.jbp",
+  "46f970a6b9b5d2346b10892673fe6e74": "Feats/ImprovedPreciseShot.jbp",
+  "47857e1a5a3ec1a46adf6491b1423b4f": "Weapons/Enchantments/GhostTouch.jbp",
+  "48d4d2cf3b8944448be5c7bb7576e4ce": "Equipment/Amulets/UniquePF2/Chapter3/WardMastersAmuletBuff.jbp",
+  "4a648b57935a59547b7a2ee86fb4f26a": "Spells/Level4/DimensionDoorBase.jbp",
+  "4aec9ec9d9cd5e24a95da90e56c72e37": "Classes/Bloodrager/BloodragerRage/BloodragerRageResource.jbp",
+  "4aee3aa342404ad089f73998e02322f9": "Units/Monsters/Ravener/SummonedRavener.jbp",
+  "4c349361d720e844e846ad8c19959b1e": "Spells/Level4/FreedomOfMovement.jbp",
+  "4d491cf9631f7e9429444f4aed629791": "Classes/Sorcerer/ArcaneBloodline/BloodlineArcaneProgression.jbp",
+  "4d72e1e7bd6bc4f4caaea7aa43a14639": "Classes/Magus/MagusSpellList.jbp",
+  "4e42460798665fd4cb9173ffa7ada323": "Buffs/Sickened.jbp",
+  "4e9ddf0456c4d65498ad90fe6e621c3b": "Mythic/GoldenDragon/GoldenDragonBreathCooldown.jbp",
+  "4f04734e4ad930e438eec3182dfd95fe": "Units/Monsters/Bogeyman/BogeymanSummoned.jbp",
+  "50d51854cf6a3434d96a87d050e1d09a": "Buffs/SummonedCreatureSpawnMonsterIV-VI.jbp",
+  "5274ddc289f4a7447b7ace68ad8bebb0": "Spells/Level1/ShieldOfFaithBuff.jbp",
+  "5376474a39713514ca2135d6f9584563": "Classes/Cleric/Domains/Repose/ReposeDomainSpellList.jbp",
+  "53e228ba7fe18104c93dc4b7294a1b30": "Units/NPC/Commoners/Skeleton/SummonedSkeletonChampion.jbp",
+  "54a9377a7b01f7d44a56e7713f939db6": "FX/Abilities/Mythics/Azata/Mythic7lvlAzata_RainbowArrows01.jbp",
+  "5578b13626344e6409c56bb024ec9529": "Mythic/Angel/AngelSword/AngelSwordResource.jbp",
+  "55a037e514c0ee14a8e3ed14b47061de": "Spells/Level1/RemoveFear.jbp",
+  "55d5bbf4b5ae1744ab26c71be98067f9": "Classes/Bloodrager/BloodragerBloodlines/BloodragerAbyssalBloodline/BloodragerAbyssalBloodline.jbp",
+  "56d86616f18533e4d87f9a56a85f015d": "Equipment/Armor/Types/ClothType.jbp",
+  "57614b50e8d86b24395931fffc5e409b": "Traits/Races/Common/MonstrousHumanoidType.jbp",
+  "5781c3a3255f5be4a9f94c6faf0ac0c3": "Weapons/Enchantments/ChaoticAligned.jbp",
+  "57b51dd8f352e99409dee709669e164f": "Weapons/Enchantments/ImprovedCriticalMultiplerEnchantment.jbp",
+  "57c894665b7895c499b3dce058c284b3": "Classes/Inquisitor/InquisitorSpellList.jbp",
+  "5b77d7cc65b8ab74688e74a37fc2f553": "Spells/Level2/Barkskin.jbp",
+  "5d3d689392e4ff740a761ef346815074": "Spells/Level5/CureLightWoundsMass.jbp",
+  "5e58fb4ecc13e3149967196c2c06ebbc": "EquipmentEntities/Boots/KEE_Boots_BootsManticore.jbp",
+  "5eb68bfe186d71a438d4f85579ce40c1": "CreatureAbilities/Bleed/Bleed1d4Buff.jbp",
+  "5ef652f325d21414d8565fcfb19d8177": "Classes/Cleric/Domains/Artifice/ArtificeDomainSpellList.jbp",
+  "5f9ecbee67db8364985e9d0500eb25f1": "Classes/Sorcerer/DraconicBloodline/Brass/BloodlineDraconicBrassProgression.jbp",
+  "60baa63bd4acf9f4f898603965ed36bb": "Weapons/Items/Unique/LateChapters_3rdPart/MasteryItem/MasteryTripImmunityFeature.jbp",
+  "621c0d208a6e4ef4b3e2c0e50421082a": "Classes/Alchemist/Archetypes/Reanimator/ReanimatorSimpleReanimationBuff.jbp",
+  "625827490ea69d84d8e599a33929fdc6": "Traits/Races/Common/MagicalBeastType.jbp",
+  "629736dabac7f9f4a819dc854eaed2d6": "Weapons/Types/SimpleTwoHanded/Quarterstaff.jbp",
+  "649d53bad4b29ee42abc06ad28d297c8": "Classes/Cleric/Domains/Liberation/LiberationDomainGreaterEffect.jbp",
+  "659fbc54fc519b44dacacc78e7d46dec": "Classes/Shaman/ShamanSpirits/ShamanFlameSpirit/FlamesSpiritSpellList.jbp",
+  "65ba3abcdc991004aaf32ca5ad7119ca": "Spells/Level5/CallLightningStormBuff.jbp",
+  "67519ff6ba615c045afca2347608bfe3": "Units/Monsters/Linnorm/FreedomOfMovementLinnorm.jbp",
+  "67e85f52b1f020847aaa738d8999d4cd": "Classes/Witch/WitchPatrons/PatronElements/WitchElementsPatronProgression.jbp",
+  "6991ee8175d87c04790067515f6fb322": "Classes/Bloodrager/BloodragerRage/BloodragerRageFeature.jbp",
+  "6c64d8a3503948cf83c0c050e825b87a": "EquipmentEntities/Gloves/KEE_Gloves_GlovesBarbarian.jbp",
+  "6c67ef823db8d7d45bb0ef82f959743d": "Classes/Sorcerer/DraconicBloodline/Gold/BloodlineDraconicGoldProgression.jbp",
+  "6c72207ef86803543b4b13352bcc5cf6": "FX/Spell Level 4/DimensionDoor00_SideAppear.jbp",
+  "6cbb040023868574b992677885390f92": "Spells/Level3/VampiricTouch.jbp",
+  "6d490c80598f1d34bb277735b52d52c1": "Spells/Level6/DispelMagicGreaterTarget.jbp",
+  "6ed8dfef694e4189bbe2fea3e8e70216": "Units/Monsters/AeonBythos/BythosBrain/BythosAgeBuff3.jbp",
+  "6f1dcf6cfa92d1948a740195707c0dbe": "Spells/Level7/FingerOfDeath.jbp",
+  "6f9fe425726026d4f9c28c32d5d03481": "Classes/Cleric/Domains/Destruction/DestructionDomainSpellList.jbp",
+  "6ff66364e0a2c89469c2e52ebb46365e": "Weapons/Types/SimpleTwoHanded/Trident.jbp",
+  "706e61781d692a042b35941f14bc41c5": "Traits/Races/Common/PlantType.jbp",
+  "7181be57d1cc3bc40bc4b552e4e4ce24": "Classes/Sorcerer/DraconicBloodline/Green/BloodlineDraconicGreenProgression.jbp",
+  "73406d3b9f6290e499c5fa3951a24234": "Classes/Cleric/Domains/Liberation/LiberationDomainSpellList.jbp",
+  "734a29b693e9ec346ba2951b27987e33": "Traits/Races/Common/UndeadType.jbp",
+  "75039846c3d85d940aa96c249b97e562": "CreatureAbilities/Bleed/Bleed1d6Buff.jbp",
+  "76c7f6e9f0618a64fa21905687e36133": "Weapons/Enchantments/LawfulAligned.jbp",
+  "7797b8f47b0f44369abef797e472acf0": "Spells/Level4/AnimateDeadProperty.jbp",
+  "783d7d496da6ac44f9511011fc5f1979": "Weapons/Enchantments/Enhancement4.jbp",
+  "7853143d87baea1429bb409b023edb6b": "CreatureAbilities/Immunities/UndeadMindAffection.jbp",
+  "785f58ae4af37d041a6924634b0f238f": "Weapons/Enchantments/EvilAligned.jbp",
+  "78721d556676f264da947bfe263b1da0": "Mythic/Demon/DemonUsualSpelllist.jbp",
+  "79a66a3766ae87146beb6000a73e8213": "FX/Spell Level None/ColdCone50Feet00.jbp",
+  "7a5b5bf845779a941a67251539545762": "Spells/Level2/FalseLife.jbp",
+  "7a5ea54564c7d494794f34d0f5a9abb3": "Mythic/Trickster/TricksterSpelllistMythic.jbp",
+  "7b95a819181574a4799d93939aa99aff": "Equipment/Armor/Enchantments/MithralArmorEnchant.jbp",
+  "7bd143ead2d6c3a409aad6ee22effe34": "Classes/Sorcerer/DraconicBloodline/Black/BloodlineDraconicBlackProgression.jbp",
+  "7c1fdd831af747b47bb2cce0051f309b": "Classes/Oracle/OracleMysteries/OracleWindMystery/OracleWindMysteryFeature.jbp",
+  "7d5987082120bb943ac96cde7b2257ad": "Mythic/Lich/LichWizardSpelllist.jbp",
+  "7dc2c05760ed40a49af10c1ce6ded033": "Spells/Level1/RayOfEnfeeblementBuff.jbp",
+  "7e0f57d8d00464441974e303b84238ac": "Classes/Sorcerer/DraconicBloodline/Bronze/BloodlineDraconicBronzeProgression.jbp",
+  "804b9579f1170c24687e6a18d72f6f2e": "EquipmentEntities/Bracers/KEE_Bracers_BracersArcaneNormalGems.jbp",
+  "83f8a1c45ed205a4a989b7826f5c0687": "Mythic/Azata/AzataAbilities/AzataPerformanceResource.jbp",
+  "8443ce803d2d31347897a3d85cc32f53": "Classes/Cleric/ClericSpellList.jbp",
+  "84d191a748edef84ba30c13b8ab83bd9": "Equipment/Shields/Enchantments/ShieldEnhancementBonus5.jbp",
+  "88f1ab751a9555a40abe9d7743e865fb": "Units/Monsters/Ecorche/EcorcheBrain/Ecorche_Buff_SeizeSkin.jbp",
+  "8927afa172e0fc54484a29fa0c4c40c4": "FX/Spell Level 3/Fireball00.jbp",
+  "8a7f100c02d0b254d8f5f3affc8ef386": "Classes/Sorcerer/DraconicBloodline/Blue/BloodlineDraconicBlueProgression.jbp",
+  "8aa99f8c38c34c4d9d93ed8c05a91c1e": "Items/DestructibleItemsShards/LeatherShardItem.jbp",
+  "8c6e5b3cf12f71e43949f52c41ae70a8": "Classes/Sorcerer/DraconicBloodline/Red/BloodlineDraconicRedProgression.jbp",
+  "8d8f20391422c0e41a1650e7a9b7a21f": "Spells/Level2/ResistAcidBuff.jbp",
+  "9054d3988d491d944ac144e27b6bc318": "Traits/Races/Common/OutsiderType.jbp",
+  "90e54424d682d104ab36436bd527af09": "Feats/WeaponFinesse.jbp",
+  "937e118d436137b4fbf31f5715c505f0": "Mythic/Trickster/TricksterSpells/TricksterPhantasmalHealerArea.jbp",
+  "9678d121f669f864d9da5dabf1ca1ce0": "Classes/Cleric/Domains/Air/AirDomainSpellList.jbp",
+  "98c05aeff6e3d384f8aec6d584973642": "Classes/Bloodrager/BloodragerSpellList.jbp",
+  "9aef64b53406f114cb43f898a3aec01e": "Classes/Bloodrager/BloodragerBloodlines/BloodragerInfernalBloodline/BloodragerInfernalBloodline.jbp",
+  "9af08041580d4ff0b1f577e8243996ea": "EquipmentEntities/Helmet/KEE_Headband_HeadbandHoly.jbp",
+  "9c0fa9b438ada3f43864be8dd8b3e741": "Spells/Level1/MageShieldBuff.jbp",
+  "9c431c6bf3a54bdf86dadb6e983d55ca": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathBurningBuff.jbp",
+  "9cab5a802dfd4e3e86a0623046bf88aa": "Buffs/DLC3/DLC3_MODS/DLC3_HasteIslandMod/DLC3_HasteIslandAge3.jbp",
+  "9dfd6b056c9632d4baa677b60fa44762": "Mythic/Devil/HellsSeal/HellsSealResource.jbp",
+  "9e756552e9b05ce459feac658dd2d8fb": "Classes/Cleric/Domains/Luck/LuckDomainSpellList.jbp",
+  "9f5be2f7ea64fe04eb40878347b147bc": "Classes/Paladin/PaladinSpellList.jbp",
+  "9f6daa93291737c40b8a432c374226a7": "Spells/Level3/DispelMagicPoint.jbp",
+  "a06bcb035c214ad4db605491be9da13d": "Mythic/Lich/LichMythicSpelllist.jbp",
+  "a1a8bf61cadaa4143b2d4966f2d1142e": "Classes/Sorcerer/UndeadBloodline/BloodlineUndeadProgression.jbp",
+  "a1aecb0c003a49b9ae385035875f1b92": "Buffs/DLC3/DLC3_MODS/DLC3_HasteIslandMod/DLC3_HasteIslandStacks.jbp",
+  "a33bf327207a5904d9e38d6a80eb09e2": "Spells/Level8/HolyAuraBuff.jbp",
+  "a3441d150c5fec54bbbc04efdefaf6aa": "Mythic/Lich/LichUniqueAbilities/DeadlyMagic/DeadlyMagicResource.jbp",
+  "a5458a1c316d1f24e8d9770f4fc179fa": "Classes/Oracle/OracleMysteries/OracleLifeMystery/OracleLifeMysteryFeature.jbp",
+  "a5733da8915602049b1ba0020e9f97ac": "Weapons/Items/UniquePF2/TenderTouchFeature.jbp",
+  "a5d27d73859bd19469a6dde3b49750ff": "Equipment/Shields/Enchantments/ShieldEnhancementBonus4.jbp",
+  "a6e8fae8a6d6e374a9af2893840be4ac": "Classes/Bloodrager/BloodragerBloodlines/BloodragerFeyBloodline/BloodragerFeyBloodline.jbp",
+  "a708945b17c56fa4196e8d20f8af1b0d": "Classes/Inquisitor/Bane/InquisitorBaneResource.jbp",
+  "a8baac3173b5d77458e582ee41cc5d9f": "FX/Abilities/Mythics/Azata/Mythic7lvlAzata_RainbowArrows00.jbp",
+  "a95311b3dc996964cbaa30ff9965aaf6": "Traits/Races/Common/AnimalType.jbp",
+  "a995ae02b3e741439b82e5e5d5a2e046": "Classes/Shaman/Archetypes/ProphetOfPestilence/PestilenceSpirit/PestilenceSpiritSpellList.jbp",
+  "a9ce14a6601c4bd1aea5d29d41e9162d": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathBrainwashing.jbp",
+  "aa79c65fa0e11464d9d100b038c50796": "Classes/Sorcerer/CelestialBloodline/BloodlineCelestialProgression.jbp",
+  "ab167fd8203c1314bac6568932f1752f": "Spells/Level7/SummonMonsterVIIBase.jbp",
+  "ab39e7d59dd12f4429ffef5dca88dc7b": "Weapons/Enchantments/AdamantineWeaponEnchantment.jbp",
+  "ab90308db82342f47bf0d636fe941434": "Classes/Cleric/Domains/Travel/TravelDomainSpellList.jbp",
+  "abb1991bf6e996348bb743471ee7e1c1": "Mythic/Demon/DemonSpelllist.jbp",
+  "aeff0a749e20ffe4b9e2846eae29c386": "Classes/Bloodrager/BloodragerBloodlines/BloodragerArcaneBloodline/BloodragerArcaneBloodline.jbp",
+  "afd9065539b3ac5499eddca923654c4b": "Equipment/Armor/Types/FullplateType.jbp",
+  "b0253e57a75b621428c1b89de5a937d1": "Spells/Level4/DeathWardBuff.jbp",
+  "b0f79497a0d1f4f4b8293e82c8f8fa0c": "Classes/Sorcerer/DraconicBloodline/White/BloodlineDraconicWhiteProgression.jbp",
+  "b1723a0239d428243a1be2299696eb85": "Mythic/Aeon/AeonSpells/AbsouleOrder/AbsoluteOrder.jbp",
+  "b1a58056f1fd4ffb8249a61cac9dbb71": "EquipmentEntities/Capes/KEE_CapeDemonicCultistCasterDeskari.jbp",
+  "b1d9b7147de39264dbd5ce54f2257532": "EquipmentEntities/Robe/KEE_Robe_ShirtMagic.jbp",
+  "b1de8528121b80844bd7cf09d9e1cf00": "Weapons/Enchantments/Shock2d6.jbp",
+  "b24583190f36a8442b212e45226c54fc": "Spells/Level9/WailOfBanshee.jbp",
+  "b26c4f0f18ed41db9f78cfda0c7b874b": "Buffs/DLC3/DLC3_MODS/DLC3_HasteIslandMod/DLC3_HasteIslandAge2.jbp",
+  "b29c5db31614ae444a9eda0132b71d5d": "Mythic/GoldenDragon/GoldenDragonBreathDebuff.jbp",
+  "b522759a265897b4f8f7a1a180a692e4": "Classes/Sorcerer/DraconicBloodline/Copper/BloodlineDraconicCopperProgression.jbp",
+  "b5c80d332c8b8ab4e982adf5a276f9fb": "Weapons/Enchantments/ProtectionFromEvil.jbp",
+  "b8da3ec045ec04845a126948e1f4fc1a": "Spells/Level6/HeroismGreaterBuff.jbp",
+  "b9a3f1855ab08bf42a8b119818bcc6dd": "FX/Spell Level 4/DimensionDoor00_CasterDisappear.jbp",
+  "b9b9b1aa0d06417a9d2be838d4d80d97": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathSpellbaneBuff.jbp",
+  "b9be852b03568064b8d2275a6cf9e2de": "Spells/Level6/DispelMagicGreaterArea.jbp",
+  "b9c4e782706099f42a2ebc901acf492d": "Classes/Witch/WitchPatrons/PatronAncestors/WitchAncestorsPatronProgression.jbp",
+  "ba0401fdeb4062f40a7aa95b6f07fe89": "Classes/Wizard/WizardSpellList.jbp",
+  "bad8638d40639d04fa2f80a1cac67d6b": "Classes/Druid/DruidSpellList.jbp",
+  "bb337517547de1a4189518d404ec49d4": "Weapons/Types/Special/TouchItem.jbp",
+  "bdba267e951851449af552aa9f9e3992": "Weapons/Enchantments/Enhancement5.jbp",
+  "be9b6408e6101cb4997a8996484baf19": "Weapons/Types/MartialOneHanded/WeaponHeavyShield.jbp",
+  "c0419270de3d4c129dc00c4ad22c8948": "EquipmentEntities/Helmet/KEE_Helmet_HelmetHellknightOfficer.jbp",
+  "c074062863fbc1e4bab02f9e6e4eb78d": "Mythic/Angel/AngelClericSpelllist.jbp",
+  "c0c40e42f07ff104fa85492da464ac69": "Classes/Shaman/ShamanSpelllist.jbp",
+  "c0f3b16ff3f79b749b121905d659a2d4": "Spells/Level2/ResistSonicBuff.jbp",
+  "c42ac3feb96d1e54e9bc77c84082f05f": "Spells/Level4/ChaosHammer.jbp",
+  "c4bd071ce69682f46aa780cc7118add9": "Spells/Level3/VampiricTouchBuff.jbp",
+  "c606a6897125480ebde14b63bb8fb18e": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathDecaying.jbp",
+  "c66e86905f7606c4eaa5c774f0357b2b": "Spells/Level4/Stoneskin.jbp",
+  "c6afbb8c1a36a704a8041f35498f41a4": "Mythic/Feats/TwoWeaponFightingMythicFeat.jbp",
+  "c7734162c01abdc478418bfb286ed7a5": "FX/Abilities/LightningBolt00.jbp",
+  "c7d2f393e6574874bb3fc728a69cc73a": "Classes/Sorcerer/DraconicBloodline/Silver/BloodlineDraconicSilverProgression.jbp",
+  "c7fd792125b79904881530dbc2ff83de": "FX/Spell Level None/SonicCone30Feet00.jbp",
+  "c86976decf4e439d8f8fae4bb9bbd594": "EquipmentEntities/Boots/KEE_Boots_BootsNecroVillain.jbp",
+  "ca8c6024bd2519f4b97162a3ad286920": "Mythic/Aeon/AeonSpellMythicList.jbp",
+  "cadf8a5c42002494cabfc6c1196b514a": "Classes/Monk/KiPowers/KiExtraAttackBuff.jbp",
+  "caf0011c9757e5e4e9e7614632119c12": "Mythic/Trickster/TricksterFirstAscensionResource.jbp",
+  "cc51242ff01192b49a2e25adf096e2d0": "Mythic/Lich/LichSpells/BoneExplosion.jbp",
+  "cc74245ba989480488925214dd925100": "Mythic/Lich/LichSpells/PitOfDespair.jbp",
+  "cdaff4fd8665656409ddffe42fbc07c1": "FX/Spell Level 4/DimensionDoor00_SideDisappear.jbp",
+  "d07c1c64e5f087e4a919688db7059f0e": "FX/Spell Level None/NecromancyCone50Feet00.jbp",
+  "d090b791bfe381740b98ed4ff909b1cf": "Classes/Hunter/HunterSpelllist.jbp",
+  "d1aea643c260c5e4ea66012876f2b7f5": "Root/SystemMechanics/Conditions/EntangledBuff.jbp",
+  "d1b05b901bab9524388ebfa0435902a6": "Equipment/Shields/Types/HeavyShieldType.jbp",
+  "d22137a4f69738d429a447690eb6f8e0": "Mythic/Aeon/AeonSpells/AbsouleOrder/AbsoluteOrderFallBuff.jbp",
+  "d24a3a671bfba534e90bcf4e0295f420": "EquipmentEntities/Armor/KEE_Armor_FullplateDragonscale.jbp",
+  "d2aeac47450c76347aebbc02e4f463e0": "Spells/Level4/Fear.jbp",
+  "d45a818a74b842f3912adc22419b2760": "Classes/Alchemist/Archetypes/Reanimator/ReanimatorSimpleReanimationFeature.jbp",
+  "d4c507301e47431ca5b992aecfd7b313": "Equipment/Cloaks/PF2/Artifact_MythicCloaks/Artifact_DragonCloakFeature.jbp",
+  "d4e22bb8262009c47a12e1292834cea4": "Mythic/Azata/AzataSpells/WaterfallColdBuff.jbp",
+  "d516765b3c2904e4a939749526a52a9a": "Weapons/Types/ExoticOneHanded/Estoc.jbp",
+  "d56c44bc9eb10204c8b386a02c7eed21": "Weapons/Types/MartialOneHanded/Longsword.jbp",
+  "d5847cad0b0e54c4d82d6c59a3cda6b0": "Spells/Level5/BreathOfLifeCast.jbp",
+  "d8f30625d1b1f9d41a24446cbf7ac52e": "Classes/Cleric/Domains/Fire/FireDomainSpellList.jbp",
+  "d8f51712fce75fe42aa4cc6d3d1cf7d0": "Mythic/Azata/AzataSpells/FieldOfFlowersArea.jbp",
+  "d93a37b75f404b258aa9b8ddece649c2": "EquipmentEntities/Armor/KEE_Armor_FullplateHolyMithral.jbp",
+  "d94c93e7240f10e41ae41db4c83d1cbe": "Spells/CutsceneSpells/SummonMonsterPool.jbp",
+  "d9fbec4637d71bd4ebc977628de3daf3": "Weapons/Types/MartialOneHanded/Scimitar.jbp",
+  "db216faa0ff2b984399e7495755c7111": "Mythic/Azata/AzataMythicSpelllist.jbp",
+  "dbbf704bfcc78854ab149597ef9aae7c": "Equipment/Armor/Enchantments/AdamantineArmorHeavyFeature.jbp",
+  "dbdac8824f516d647816bb2a353ed311": "EquipmentEntities/Helmet/KEE_Helmet_HelmetDragonscale.jbp",
+  "dc6af3b4fd149f841912d8a3ce0983de": "Spells/Level4/FalseLifeGreater.jbp",
+  "dc9ed761b7721c64e98fab507e2a7755": "CreatureAbilities/Bleed/BleedEnchantment1d6Buff.jbp",
+  "dd3ad347240624d46a11a092b4dd4674": "Spells/Level2/BlurBuff.jbp",
+  "dd91a3c3df275984592edcadb8e90749": "Spells/Level3/CallLightningBuff.jbp",
+  "de15272d1f4eb7244aa3af47dbb754ef": "Equipment/Armor/Enchantments/ArmorEnhancementBonus6.jbp",
+  "de24d9e57d7bad24dbada7389eebcd65": "Classes/Sorcerer/Abyssal Bloodline/BloodlineAbyssalAddedSummonings.jbp",
+  "deaffb4218ccf2f419ffd6e41603131a": "Mythic/Angel/AngelMythicSpelllist.jbp",
+  "df3950af5a783bd4d91ab73eb8fa0fd3": "Buffs/Staggered.jbp",
+  "df6a2cce8e3a9bd4592fb1968b83f730": "Classes/Barbarian/Rage/StandartRageActivateableAbility.jbp",
+  "dfaee4096d707fb4eb74512142899d7f": "FX/Spell Level None/EnchantmentCone50Feet00.jbp",
+  "dfedc0bf1d93f024d85546314c42b56a": "Spells/Level2/ResistColdBuff.jbp",
+  "dff1e0b0b0db0f442bb5c93997cf6a43": "Mythic/MythicAbilities/LeadingStrike/LeadingStrike.jbp",
+  "e15e5e7045fda2244b98c8f010adfe31": "Spells/Level6/HeroismGreater.jbp",
+  "e17df9977b879b64e8a8cbb4b3569f19": "Classes/Witch/WitchSpellList.jbp",
+  "e1aca21e1207461195f4f6e7f9d5f413": "EquipmentEntities/Capes/KEE_CapeDemonicCultistCaster_Colored.jbp",
+  "e24e9c0d77144663815c69e969ac4fdb": "Equipment/Boots/PF2/BootsOfFreereinBuff.jbp",
+  "e2f8bd7c45dfb954c8c42b168505c783": "Classes/Oracle/OracleMysteries/OracleWavesMystery/OracleWavesMysteryFeature.jbp",
+  "e3a0056eedac7754ca9a50603ba05177": "Classes/Bloodrager/BloodragerRage/BloodragerStandartRageActivateableAbility.jbp",
+  "e54efb5dc25a48b4494bbe4cf3a9f741": "EquipmentEntities/Armor/KEE_Armor_FullplateHellknight.jbp",
+  "e5990dc76d2a613409916071c898eee8": "Weapons/Enchantments/ColdIronWeaponEnchantment.jbp",
+  "e6820e62423d4c81a2ba20d236251b67": "Items/DestructibleItemsShards/MetalShardItem.jbp",
+  "e68d6527396a4383b4600f56fe7aa201": "Spells/DLC4NewSpells/DimensionalAnchorBuff.jbp",
+  "e6b35473a237a6045969253beb09777c": "Spells/Level4/InvisibilityGreaterBuff.jbp",
+  "e6f2fc5d73d88064583cb828801212f4": "Buffs/Fatigued.jbp",
+  "e7227f04b30d4eba9c186a7be747d5bf": "Units/Monsters/AeonBythos/BythosBrain/BythosAgeBuff1.jbp",
+  "e788846aaf449404db11e51182174be8": "Classes/Shaman/ShamanSpirits/ShamanBattleSpirit/BattleSpiritSpellList.jbp",
+  "e8445256abbdc45488c2d90373f7dae8": "Classes/Sorcerer/FeyBloodline/BloodlineFeyProgression.jbp",
+  "e8b9aad5295c49539f1bbf901d314964": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathAnnihilating.jbp",
+  "ea99fe417bf54b90835c7bd0b8128b95": "Classes/Barbarian/Archetypes/InstinctualWarrior/FocusedRage/FocusedRageResourse.jbp",
+  "eb26e9df19a54ae2a634828f1cb7a708": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathDisrupting.jbp",
+  "eb2faccc4c9487d43b3575d7e77ff3f5": "Weapons/Enchantments/Enhancement2.jbp",
+  "eba577470b8ee8443bb4552433451990": "Classes/Cleric/Domains/Weather/WeatherDomainSpellList.jbp",
+  "eca6f66680d52d543bb6607e6e25729a": "EquipmentEntities/Robe/KEE_Robe_RobeNecromancer.jbp",
+  "ef3690c36872422d9bfadeb276b5c3fe": "Mythic/GoldenDragon/DragonBreathImprovements/GoldDragonBreathRejuvinating.jbp",
+  "ef7d021abb6bbfd4cad4f2f2b70bcf28": "Spells/Level7/FireStormBuff.jbp",
+  "f0f761b808dc4b149b08eaf44b99f633": "Spells/Level6/DispelMagicGreater.jbp",
+  "f3bf174f0f86b4f45a823e9ed6ccc7a5": "Mythic/Demon/DemonRage/DemonRageResource.jbp",
+  "f3ef866a9da642c4b9f7dcd76c3567fe": "Feats/Disruptive/Disruptive.jbp",
+  "f6007b38909c3b248a8a77b316f5bc2d": "Mythic/Lich/LichSpells/VampiricBladeBuff.jbp",
+  "f60d0cd93edc65c42ad31e34a905fb2f": "Classes/Alchemist/AlchemistSpellList.jbp",
+  "f61182592cf63ba46a99f56899a19afe": "Equipment/Armor/Items/Unique/UniquePF2/Chapter4/TribalScoutsHideFeature.jbp",
+  "f66ad4cd6848c6f43a8fd79cfda5c192": "FX/Spell Level 9/Tsunami00.jbp",
+  "f6ef95b1f7bb52b408a5b345a330ffe8": "Weapons/Types/Special/RayItem.jbp",
+  "f7f6eb35c3c615649b94d484df6d1b51": "Mythic/Lich/LichSpells/SiphonLifeBuff.jbp",
+  "f7f98d9112764209b46dd83c08a40889": "Items/DestructibleItemsShards/WoodShardItem.jbp",
+  "f93deb8fb11e06743b6941626cd6f2e0": "Equipment/Armor/Items/Unique/UniquePF2/Chapter4/PerfectStormFeature.jbp",
+  "f997258a28a9e5f4192d973433edec5f": "Classes/Cleric/Domains/Magic/MagicDomainSpellList.jbp",
+  "faabd2cc67efa4646ac58c7bb3e40fcc": "Spells/Level3/Prayer.jbp",
+  "fd323c05f76390749a8555b13156813d": "Spells/Level2/WebArea.jbp",
+  "fd389783027d63343b4a5634bd81645f": "Traits/Races/Common/ConstructType.jbp",
+  "fd8fb2c1d622556468a04bea949eb7da": "Spells/Level9/HeroicInvocationBuff.jbp",
+  "fe47a7660448bc54289823b07547bbe8": "FX/Spell Level 1/RayOfEnfeeblement00.jbp",
+  "ff8f1534f66559c478448723e16b6624": "Spells/Level6/Heal.jbp"
+ },
+ "items": {
+  "netherworld-staff": "9963b70ce3a057a7b8d147e3f2c2ca50",
+  "sandro-staff": "d96dc5f42ebe5d2b9e76c07ed544fc13",
+  "thunder-staff": "08413993c4bf5dd7952bce7761e1f160",
+  "heartrending-song": "c6e1f260f4a15ee881632c4e32ee788c",
+  "staff-of-crystal-roses": "db4e4651df0e56508b3c7670d3abbcbf",
+  "will-of-urgash": "0f218e5482e65ade96fdf8b53aa4ea30",
+  "soulreaver-staff": "498aa40e17195aa2bdf2877df9589ff4",
+  "dragonbone-staff": "0bcefa933f20511bb4173284cc28aa2a",
+  "batu-totem": "09c667e0838b52b8bbf9244add52d837",
+  "staff-of-the-tides": "b2cfbc25d7e656db9501372edb350ce8",
+  "nameless-staff": "f474705c381b5c149cc6cf193204c171",
+  "the-oblivion": "f94f8254e7b850748d6a0258f3ae41be",
+  "sword-of-the-griffin": "85639cfb746756c2ae1ea3dc12a37a97",
+  "sword-of-the-wolf": "3a0913fb6e785bc49b58ee204da6a559",
+  "iron-feather": "97823967b2df5e8caacade5e594f4937",
+  "angelic-alliance": "39f6414c886c57c48c249f3746da0055",
+  "souldrinker": "65df8a5df9015c2cbaa122e92f899eab",
+  "blade-of-binding": "8409366de9325d89ab494f7de5ded4c0",
+  "edge-of-chaos": "8bf121dad7435190ab0142f54fb1b418",
+  "arachne": "33e0182edbb058a2849af7bb3cd06aef",
+  "sword-of-whistlebone": "9e88be5801ce579798fcf99c15d9a598",
+  "malathua-cleaver": "5ec26e0f4fe153dc8814c065defb1ab5",
+  "sword-of-the-pirate-king": "6fb9c16c5614537eb7c697fd7a46312e",
+  "silksword-of-the-kirin": "5ffcee527b595371adcc42df09b5981b",
+  "perfect-silksword": "ed5257c5600150888e57c55fc98c9a02",
+  "assassins-blade": "de8b4c90bc205ee7b603e23da1ac6bba",
+  "edge-of-balance": "24107428f9d85593b43746ef377a50d2",
+  "sword-of-nemesis": "3712f5d43a885ccb81e415a1dc21d157",
+  "dragon-flame-tongue": "2fab2f3bb089590582f4056fecc8676b",
+  "titan-trident": "0031acc2eb4e5ad29e1f7bb64098a180",
+  "dwarven-crossbow": "1493644d77cb52bd9e31e8d12b5444ea",
+  "shadow-axe": "8db148b598e6590dad7bf695a386956c",
+  "staff-of-sar-aggreth": "913de4119a935f96b52d816a6d6e916b",
+  "staff-of-ashas-eightfold": "e3599597ee705ca5b2acbbfd69646572",
+  "staff-of-cleansing": "70627866e1d553618b046fa42b49dea9",
+  "staff-of-heaven": "860038fabb3c5be6baa88e92c2fc94a6",
+  "cloak-of-sandro": "8a8c8694ba605b51931099a16db665a8",
+  "cloak-of-the-lich": "855720d1b83156918e3f560ed940e69e",
+  "libram-of-last-rites": "6d07a81f1aad57b9baddff682dcd28d7",
+  "boots-of-the-walking-dead": "3f64cfa872265d9a806793ed9bd15c74",
+  "hourglass-of-order": "9b7ba629a7f65b4b82198d2c0cd4d3fa",
+  "necromancers-chasuble": "49c4d02f305955b28de3cfe59a648074",
+  "ring-of-the-unrepentant": "ebef14596fff50999ff9fcc6213dedd4",
+  "amulet-of-necromancy": "9abd495d54575d2da423ec39613f0770",
+  "heart-of-darkness": "ca27cdd3e01552f8b9a56b7f520c88d3",
+  "blood-scarf": "fcef928f79ce5346a78146590dcbf6b0",
+  "skull-ring": "683e61db85a658369cad795c2029727a",
+  "bone-spaulders": "1c783155b67a531f845a165b1b19c41d",
+  "spiders-helm": "d9c2788a8fc4594b80571a63934fb3e4",
+  "shadowsteel-armor": "ec15818295fe5149b8826824e39d30b3",
+  "cloak-of-darkness": "2b9ab85e5dbe536b922befde72cffbde",
+  "crystal-eyeglass": "1b88ddc3bec15d7aaba769a0a52e1475",
+  "sandals-of-the-prophet": "52f4364ec4815c0a9526f47a76b00034",
+  "archmage-gauntlets": "7cc134748e885ad7b9bb9b470cd0ce79",
+  "archmages-codex": "baa4177aa555582fb856163f550a53ce",
+  "supreme-crown-magister": "0708278278fc5283928971ee9c14fe00",
+  "robe-of-sar-issus": "0d72cd79f1ae564396d24b32210e8479",
+  "crest-of-courage": "f2330b9091d65b3ca3617fb42757016a",
+  "lions-shield": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+  "guardians-helm": "8fccbc83ee6153ad8f8e5457b8519ce9",
+  "cloak-of-elrath": "d77190ce4f365807b32b2d7d47a7586f",
+  "celestial-shield": "ab1608583aee5c0b8bb14e7b3348b0e4",
+  "guardians-breastplate": "5afdc7efdcb75edea1024b5e28082ec4",
+  "sun-cross": "b655cc280bc25b4a814cc87589c21281",
+  "amulet-of-the-jaguar": "8cc6cc5b493651529230a54c9fda6803",
+  "legions-war-banner": "0e396b4029775910b7b4ba4a01c1b379",
+  "crag-hack-helmet": "1c9941ee972e5143bd7e7b8d21975c2c",
+  "primal-rage-belt": "10a0ccfc65e35f0d8c9da24f83872265",
+  "gauntlets-of-the-cyclops": "5f02ace2b5c856219a1903322dfe6ee1",
+  "pauldrons-of-the-avenger": "6555c82fe3e0564989a805e3d11931ba",
+  "vial-of-poison": "f78da19c83cb5008a0468e22a98a0591",
+  "assassins-gloves": "35f5c981fd405a7ebdc1e430b61adfef",
+  "assassins-boots": "2c365df3bf985a1395a6402510f651ee",
+  "assassins-mask": "ded46df357375bae824336e610494300",
+  "unicorn-horn-bow": "f03fd2dc44635fec8f2ed533c39394c0",
+  "ring-of-celerity": "3e3f4614bcfb567ab9f1cc986c360c27",
+  "dragon-eye-pendant": "af8934e6efc25aeb9aca610b46ab451b",
+  "dragonscale-armor": "f73eaf01105b5e6996d905f12a432a54",
+  "cloak-of-shalassa": "2107d2e61d13566b9afc1cfe59c441c1",
+  "elemental-ring": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+  "cup-of-thunder": "13abbafed6da5b5995ba6c244309f1be",
+  "tear-of-asha": "88f3f0e1cd0f58ab8a806c20ae931381",
+  "dragon-skull": "13190942d47d5162a73633699446efd5",
+  "tuidhanas-ashes": "e611992fe940566ba8121877758e6d4b",
+  "madmans-mask": "ad0926ae95bb578ca23591fdeb5f2171",
+  "mask-of-false-face": "fde2c403ef805606a57f23bff522950d"
+ },
+ "tiers": {
+  "0/2": "0a55e7cce50c5e6585548f27caa9ed94",
+  "0/4": "5079340977ba5770bc5b8bb9ad484eef",
+  "0/6": "797841eaecaf5bc88c5231e8068e06a3",
+  "0/8": "4d9340136b3a5e10840d90ae968f2898",
+  "0/10": "da00a60a835a5de299e16e8829f1191e",
+  "0/12": "1545eee697df5e01a6289412c8fafade",
+  "0/14": "7e39bc5bfe2b56ed826802c4c61eb9cd",
+  "1/2": "895faa2bed645dcd98eae84842cdfd9b",
+  "1/4": "9da9fe351d735dad85b8b4ea3ef167cf",
+  "1/6": "ddbb1883b97351e6829ba160535efaba",
+  "1/8": "b5e8b6a7990b58a3adb097b3cd045432",
+  "1/10": "ad01659321665d33ad141c20183c430e",
+  "2/2": "2743ae9f16e75f75a6a4f7ac0016deaa",
+  "2/4": "65a80bb589db51b1883e623aa85ca745",
+  "2/6": "8d1db70e083c5422a780034e55900029",
+  "2/8": "6096dd920df356fd8bf6150697609391",
+  "3/2": "c5a588703e965c24a24af2366d1e39c0",
+  "3/4": "7efa21fc39fa536ea41ebda50681faae",
+  "3/6": "d6556a722ed350edbb18f6cc383b2542",
+  "3/8": "04e65dd03bd557ebb5cff11935a3b87d",
+  "4/2": "fb7c5f5ded725917986acc5c1a783a9e",
+  "4/4": "ea26ede5d8eb5d8c9ebd92702286af1a",
+  "4/6": "14fef421733e5547b29eb2f1ef9c14a9",
+  "4/8": "2605aef8c84c54c6867348121235be4f",
+  "5/2": "477082997a2458caa344011e1480c495",
+  "5/4": "d1903bc19caa581fbcbe9dba44c5430f",
+  "5/6": "f5126f9305f75bfc8a871e5df0c3b0b6",
+  "5/8": "136f3c6e895c532fb8cb228b58039f86",
+  "6/2": "9207d995869d514681b09f0c1d0724bd",
+  "6/4": "63d39d14bfed5076b6f3bd0478323423",
+  "6/6": "ede2e556f3b652b481357f24ba79fc51",
+  "6/8": "8074238e54f152939a0e33fedf7de308"
+ },
+ "legacy": [
+  "02e65fdd5b9a5fc09975df4207a4eb37",
+  "2732b39fdc035b8cbb1b965b78123cb2",
+  "353a15fa8f4b5c6783bf8d90e3729973",
+  "7481182d395a517bb8dcc1ec2a94172c",
+  "99540a78675a548bbffa58f87f93c24a",
+  "a528bdee5ca6568eacde2ef67694f86f",
+  "af8a0e39dd1a528e80aa9333406f781c",
+  "bcea395867295deb94f853116791bb8f",
+  "e03425714a9357ecb40a10fbae467132",
+  "f7b68fca8f705503893af89361d1a619"
+ ],
+ "asset_ids_sha256": "230586b33debc5acaca2b4410483980046b533f4ee6a40c85bf7372be45bcb07",
+ "guid_fields": [
+  "abil",
+  "ability",
+  "ally_buff",
+  "anchor",
+  "attacker_buff",
+  "blind_buff",
+  "buff",
+  "carrier_buff",
+  "cd_buff",
+  "debuff",
+  "effect_buff",
+  "enemy_buff",
+  "entangle",
+  "exhaust_buff",
+  "fallback_buff",
+  "fatigue_buff",
+  "feature",
+  "guard_buff",
+  "invis_buff",
+  "item",
+  "para_buff",
+  "pen_buff",
+  "per_combat_res",
+  "pierce_sr_buff",
+  "ray_guid",
+  "resource",
+  "shackle",
+  "slow_buff",
+  "spell",
+  "stag_buff",
+  "staggered_buff",
+  "stun_buff",
+  "sunder_buff",
+  "tear_buff",
+  "touch_buff",
+  "undead_fact",
+  "vamp_guid",
+  "vuln_buff",
+  "weapon"
+ ]
+}

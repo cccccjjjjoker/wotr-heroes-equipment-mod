@@ -13,6 +13,13 @@
     "Value": -2,
     "m_Flags": 0,
     "name": "$AddStatBonus$4b2e2829-449d-54df-b368-9f7821a1dd09"
+   },
+   {
+    "$type": "4c36aacebf153574eb39757fc3965edb, AddCondition",
+    "Condition": "Slowed",
+    "Exceptions": null,
+    "m_Flags": 0,
+    "name": "$AddCondition$678ccb60-25be-51a9-815d-301b27065876"
    }
   ],
   "Comment": "",

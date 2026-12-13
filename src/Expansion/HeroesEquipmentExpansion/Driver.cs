@@ -133,11 +133,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private static bool IsLiveFact(EntityFact fact)
     {
-        if (fact != null)
-        {
-            return !fact.IsDisposed;
-        }
-        return false;
+        return fact != null && fact.IsActive && !fact.IsDisposed;
     }
 
     internal static Feature GetDirectSetFact(UnitEntityData unit, BlueprintGuid guid)
@@ -153,7 +149,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         {
             foreach (EntityFact item in list)
             {
-                if (item == null || !item.IsActive)
+                if (!IsLiveFact(item))
                 {
                     continue;
                 }
@@ -382,113 +378,11 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private readonly List<UnitEntityData> _trackedUnitsBuffer = new();
     private readonly HashSet<UnitEntityData> _trackedUnitsSeen = new();
-    private List<UnitEntityData> GetPartyUnits(Player player)
-    {
-        _trackedUnitsBuffer.Clear();
-        _trackedUnitsSeen.Clear();
-        if (player == null)
-        {
-            return _trackedUnitsBuffer;
-        }
-        try
-        {
-            AddList(player.PartyAndPets);
-        }
-        catch (Exception)
-        {
-            try
-            {
-                AddList(player.Party);
-            }
-            catch (Exception)
-            {
-            }
-        }
-        try
-        {
-            AddList(player.AllCharacters);
-        }
-        catch (Exception)
-        {
-        }
-        return _trackedUnitsBuffer;
-        void AddList(List<UnitEntityData> src)
-        {
-            if (src != null)
-            {
-                for (int i = 0; i < src.Count; i++)
-                {
-                    UnitEntityData unitEntityData = src[i];
-                    if (!(unitEntityData == null) && unitEntityData.Descriptor != null)
-                    {
-                        UnitEntityData unitEntityData2 = unitEntityData.Master ?? unitEntityData;
-                        UnitPartCompanion unitPartCompanion = unitEntityData2.Get<UnitPartCompanion>();
-                        if ((unitPartCompanion == null || unitPartCompanion.State != CompanionState.ExCompanion) && (unitEntityData.IsPlayerFaction || unitEntityData2.IsPlayerFaction) && _trackedUnitsSeen.Add(unitEntityData))
-                        {
-                            _trackedUnitsBuffer.Add(unitEntityData);
-                        }
-                    }
-                }
-            }
-        }
-    }
+    private List<UnitEntityData> GetPartyUnits(Player player) =>
+        EquipmentRoster.Collect(player, _trackedUnitsBuffer, _trackedUnitsSeen);
 
-    internal static ItemEntity GetBodySlotItem(UnitBody body, int index)
-    {
-        if (body == null)
-        {
-            return null;
-        }
-        switch (index)
-        {
-            case 0:
-                return body.PrimaryHand?.MaybeItem;
-            case 1:
-                return body.SecondaryHand?.MaybeItem;
-            case 2:
-                return body.SecondaryHand?.MaybeShield;
-            case 3:
-                return body.Armor?.MaybeItem;
-            case 4:
-                return body.Shirt?.MaybeItem;
-            case 5:
-                return body.Belt?.MaybeItem;
-            case 6:
-                return body.Head?.MaybeItem;
-            case 7:
-                return body.Glasses?.MaybeItem;
-            case 8:
-                return body.Feet?.MaybeItem;
-            case 9:
-                return body.Gloves?.MaybeItem;
-            case 10:
-                return body.Neck?.MaybeItem;
-            case 11:
-                return body.Ring1?.MaybeItem;
-            case 12:
-                return body.Ring2?.MaybeItem;
-            case 13:
-                return body.Wrist?.MaybeItem;
-            case 14:
-                return body.Shoulders?.MaybeItem;
-            case 15:
-            case 16:
-            case 17:
-            case 18:
-            case 19:
-                {
-                    UsableSlot[] quickSlots = body.QuickSlots;
-                    int num = index - 15;
-                    if (quickSlots == null || num >= quickSlots.Length)
-                    {
-                        return null;
-                    }
-                    return quickSlots[num]?.MaybeItem;
-                }
-            default:
-                return null;
-        }
-    }
+    internal static ItemEntity GetBodySlotItem(UnitBody body, int index) =>
+        EquipmentRoster.GetBodySlotItem(body, index);
 
     private bool HasStateDrift()
     {

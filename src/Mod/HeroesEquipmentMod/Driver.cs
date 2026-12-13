@@ -228,6 +228,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     public void OnAreaActivated()
     {
+        ChainCasting.ResetCombat();
         EquipmentMechanics.InvalidateAllCaches();
         _dirty = true;
         _pendingInventorySweep = true;
@@ -243,6 +244,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         _applied.Clear();
         _snapshots.Clear();
         _legacySwept.Clear();
+        ChainCasting.ResetCombat();
         EquipmentMechanics.OnAreaUnload();
         _dirty = true;
         _pendingInventorySweep = true;
@@ -257,6 +259,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         if (!inCombat)
         {
+            ChainCasting.ResetCombat();
             _pendingCombatSettle = true;
         }
         _dirty = true;
@@ -391,110 +394,19 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         EquipmentMechanics.SyncPartyWide();
     }
 
-    private List<UnitEntityData> GetPartyUnits(Player player)
-    {
-        _trackedUnitsBuffer.Clear();
-        _trackedUnitsSeen.Clear();
-        if (player == null)
-        {
-            return _trackedUnitsBuffer;
-        }
-        try
-        {
-            AddList(player.PartyAndPets);
-        }
-        catch (Exception)
-        {
-            try
-            {
-                AddList(player.Party);
-            }
-            catch (Exception)
-            {
-            }
-        }
-        try
-        {
-            AddList(player.AllCharacters);
-        }
-        catch (Exception)
-        {
-        }
-        return _trackedUnitsBuffer;
-        void AddList(List<UnitEntityData> src)
-        {
-            if (src != null)
-            {
-                for (int i = 0; i < src.Count; i++)
-                {
-                    UnitEntityData unitEntityData = src[i];
-                    if (!(unitEntityData == null) && unitEntityData.Descriptor != null)
-                    {
-                        UnitEntityData unitEntityData2 = unitEntityData.Master ?? unitEntityData;
-                        UnitPartCompanion unitPartCompanion = unitEntityData2.Get<UnitPartCompanion>();
-                        if ((unitPartCompanion == null || unitPartCompanion.State != CompanionState.ExCompanion) && (unitEntityData.IsPlayerFaction || unitEntityData2.IsPlayerFaction) && _trackedUnitsSeen.Add(unitEntityData))
-                        {
-                            _trackedUnitsBuffer.Add(unitEntityData);
-                        }
-                    }
-                }
-            }
-        }
-    }
+    private List<UnitEntityData> GetPartyUnits(Player player) =>
+        EquipmentRoster.Collect(player, _trackedUnitsBuffer, _trackedUnitsSeen);
 
+    // Slots 14..21 track all weapon sets for tier updates. Only active hands score.
     private static ItemEntity GetBodySlotItem(UnitBody body, int index)
     {
-        if (body == null)
-        {
-            return null;
-        }
-        switch (index)
-        {
-            case 0:
-                return body.PrimaryHand?.MaybeItem;
-            case 1:
-                return body.SecondaryHand?.MaybeItem;
-            case 2:
-                return body.Armor?.MaybeItem;
-            case 3:
-                return body.Shirt?.MaybeItem;
-            case 4:
-                return body.Belt?.MaybeItem;
-            case 5:
-                return body.Head?.MaybeItem;
-            case 6:
-                return body.Glasses?.MaybeItem;
-            case 7:
-                return body.Feet?.MaybeItem;
-            case 8:
-                return body.Gloves?.MaybeItem;
-            case 9:
-                return body.Neck?.MaybeItem;
-            case 10:
-                return body.Ring1?.MaybeItem;
-            case 11:
-                return body.Ring2?.MaybeItem;
-            case 12:
-                return body.Wrist?.MaybeItem;
-            case 13:
-                return body.Shoulders?.MaybeItem;
-            default:
-                {
-                    if (index >= 22) return HeroesEquipmentExpansion.Driver.GetBodySlotItem(body, index - 7);
-                    int num = (index - 14) / 2;
-                    bool flag = (index - 14) % 2 == 1;
-                    IList<HandsEquipmentSet> handsEquipmentSets = body.HandsEquipmentSets;
-                    if (handsEquipmentSets == null || num < 0 || num >= handsEquipmentSets.Count || handsEquipmentSets[num] == null)
-                    {
-                        return null;
-                    }
-                    if (!flag)
-                    {
-                        return handsEquipmentSets[num].PrimaryHand?.MaybeItem;
-                    }
-                    return handsEquipmentSets[num].SecondaryHand?.MaybeItem;
-                }
-        }
+        if (body == null || index < 0) return null;
+        if (index < 14) return EquipmentRoster.GetBodySlotItem(body, index < 2 ? index : index + 1);
+        if (index >= 22) return EquipmentRoster.GetBodySlotItem(body, index - 7);
+        int set = (index - 14) / 2;
+        var sets = body.HandsEquipmentSets;
+        if (sets == null || set >= sets.Count || sets[set] == null) return null;
+        return index % 2 == 0 ? sets[set].PrimaryHand?.MaybeItem : sets[set].SecondaryHand?.MaybeItem;
     }
 
     private bool HasStateDrift()
@@ -708,6 +620,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         ReconcileEnchantments(unit);
         SweepOrphanModAbilities(unit, dictionary, value);
         EquipmentMechanics.SyncUnit(unit);
+        ChainCasting.OnGearChanged(unit);
     }
 
     private void ReconcileCommanderEnduringSync(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)

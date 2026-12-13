@@ -24,15 +24,14 @@ public static class Main
         {
             ModData modData = ModData.Load(modEntry.Path);
             Resonance.Load(modEntry.Path);
+            ChainCasting.Initialize(modEntry);
             if (!HeroesEquipmentExpansion.Main.Load(modEntry)) return false;
             Bootstrap.Init(modEntry.Path, modEntry.Logger);
-            UiTweaks.Apply(modData);
             SoulreaverRefund.Warn = delegate (string msg)
             {
                 modEntry.Logger.Warning(msg);
             };
             SoulreaverRefund.Init(modData);
-            ThunderStaffBonuses.Init(modData);
             ShadowsteelArmorPatch.Init(modData);
             EquipmentVisualTintPatch.Init(modData);
             EquipmentMechanics.Init(modData, modEntry);
@@ -54,6 +53,7 @@ public static class Main
     private static bool OnToggle(ModEntry modEntry, bool value)
     {
         Enabled = value;
+        ChainCasting.Refresh();
         HeroesEquipmentExpansion.Main.SetEnabled(value);
         if (value)
         {

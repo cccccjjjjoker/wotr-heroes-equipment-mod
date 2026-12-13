@@ -1,29 +1,196 @@
 using System;
-using System.Linq;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
+using System.IO;
 using System.Reflection;
+using HarmonyLib;
+using Kingmaker.EntitySystem.Stats;
+using HeroesEquipmentMod;
 using Kingmaker.Blueprints;
 using Newtonsoft.Json.Linq;
-using System.IO;
-class Check{
-static int Main(string[] args){
-try{
-var asm=Assembly.Load("HeroesEquipmentMod");var t=asm.GetType("Resonance");var flags=BindingFlags.NonPublic|BindingFlags.Static;string path=Path.GetFullPath("package/HeroesEquipmentMod");
-t.GetMethod("Load",flags).Invoke(null,new object[]{path});
-foreach(var m in new[]{"HeroesEquipmentMod","HeroesEquipmentExpansion"}){
-var def=asm.GetType(m+".ModData");object o=def.GetMethod("Load").Invoke(null,new object[]{path+(m.EndsWith("Mod")?"":"/Expansion")});
-foreach(var k in new[]{"Items","BlueprintFiles","Loc","Vendors","Mechanics"})Console.WriteLine(m+" "+k+" "+((ICollection)def.GetField(k).GetValue(o)).Count);
+
+class Check
+{
+    const BindingFlags All = BindingFlags.Public | BindingFlags.NonPublic |
+        BindingFlags.Static | BindingFlags.Instance | BindingFlags.DeclaredOnly;
+
+    static void Require(bool ok, string reason)
+    {
+        if (!ok) throw new Exception(reason);
+    }
+
+    static void CheckHooks(Assembly asm)
+    {
+        int classes = 0, hooks = 0;
+        var names = new[] { "Prefix", "Postfix", "Finalizer", "Transpiler" };
+        foreach (var type in asm.GetTypes())
+        {
+            var methods = type.GetMethods(All).Where(p => names.Contains(p.Name)).ToArray();
+            var attr = type.GetCustomAttributes(typeof(HarmonyPatch), false).Cast<HarmonyPatch>().SingleOrDefault();
+            if (methods.Length == 0 && attr == null) continue;
+            Require(attr != null && methods.Length != 0, "Incomplete patch " + type);
+            var info = attr.info;
+            var custom = type.GetMethod("TargetMethod", All);
+            MethodBase target;
+            if (custom != null)
+                target = (MethodBase)custom.Invoke(null, null);
+            else if (info.methodType == MethodType.Constructor)
+                target = AccessTools.DeclaredConstructor(info.declaringType, info.argumentTypes);
+            else if (info.methodType == MethodType.Getter)
+                target = AccessTools.DeclaredPropertyGetter(info.declaringType, info.methodName);
+            else
+                target = AccessTools.DeclaredMethod(info.declaringType, info.methodName, info.argumentTypes);
+            Require(target != null && target.GetMethodBody() != null, "Missing target for " + type);
+            var pars = target.GetParameters();
+            foreach (var hook in methods)
+            {
+                Require(hook.IsStatic, hook.ToString());
+                foreach (var par in hook.GetParameters())
+                {
+                    string name = par.Name;
+                    var expected = par.ParameterType;
+                    if (expected.IsByRef) expected = expected.GetElementType();
+                    Type actual;
+                    if (name == "__instance") actual = target.DeclaringType;
+                    else if (name == "__result") actual = ((MethodInfo)target).ReturnType;
+                    else if (name.StartsWith("___"))
+                        actual = AccessTools.Field(target.DeclaringType, name.Substring(3)).FieldType;
+                    else if (name == "__state" || name == "__exception" || hook.Name == "Transpiler") continue;
+                    else if (name.StartsWith("__"))
+                        actual = pars[int.Parse(name.Substring(2))].ParameterType;
+                    else
+                    {
+                        var match = pars.SingleOrDefault(p => p.Name == name);
+                        Require(match != null, type + " missing parameter " + name + " on " + target);
+                        actual = match.ParameterType;
+                    }
+                    if (actual.IsByRef) actual = actual.GetElementType();
+                    Require(expected.IsAssignableFrom(actual), type + " bad parameter " + name);
+                }
+                hooks++;
+            }
+            classes++;
+        }
+        Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
+        Require(classes == 39 && hooks == 41, "Unexpected loss of patches");
+    }
+
+    static void CheckRules()
+    {
+        var config = new System.Xml.Serialization.XmlSerializer(typeof(Settings));
+        using (var xml = new MemoryStream())
+        {
+            config.Serialize(xml, new Settings { EnableChainCasting = false });
+            xml.Position = 0;
+            Require(!((Settings)config.Deserialize(xml)).EnableChainCasting, "UMM settings round trip");
+        }
+        var turn = new object();
+        var time = TimeSpan.Zero;
+        var w = new ChainWindow();
+        Require(!w.IsAvailable(turn, time) && w.Offer(turn, time), "opening");
+        Require(w.TryReserve(turn, time) && !w.TryReserve(turn, time), "queue");
+        w.Finish(false);
+        Require(w.TryReserve(turn, time), "cancel");
+        w.Finish(true);
+        Require(!w.IsAvailable(turn, time) && !w.Offer(new object(), time), "once");
+        w = new ChainWindow();
+        w.Offer(turn, time);
+        Require(!w.IsAvailable(new object(), time) && !w.IsAvailable(null, time), "turn expiry");
+        w.Expire();
+        Require(!w.IsAvailable(turn, time) && !w.Offer(turn, time), "toggle or gear change");
+        w = new ChainWindow();
+        w.Offer(null, time);
+        Require(w.IsAvailable(null, TimeSpan.FromMilliseconds(5999)) &&
+            !w.IsAvailable(null, TimeSpan.FromSeconds(6)) && !w.IsAvailable(turn, time), "real time");
+        Require(new Settings().EnableChainCasting && ChainCasting.Allowed(true,true,false) &&
+            !ChainCasting.Allowed(true,true,true) && !ChainCasting.Allowed(true,false,false) &&
+            !ChainCasting.Allowed(false,true,false), "settings");
+        for (int level = 0; level <= 10; level++)
+        {
+            Require(ChainCasting.CanPrime(level,true,false) == (level >= 6) &&
+                !ChainCasting.CanPrime(level,false,false) && !ChainCasting.CanPrime(level,true,true) &&
+                ChainCasting.CanFollow(level) == (level <= 4), "level " + level);
+        }
+        var t = Resonance.Tiers.Single(x => x.s == 0 && x.need == 8);
+        Require(t.id == ChainCasting.TierId && Resonance.Description(t,true,true).Contains("自由动作") &&
+            !Resonance.Description(t,true,false).Contains("冥法连咏") &&
+            Resonance.Description(t,false,true).Contains("free action") &&
+            !Resonance.Description(t,false,false).Contains("Chain Casting"), "chain text");
+        var health = (ModifiableValue)System.Runtime.Serialization.FormatterServices
+            .GetUninitializedObject(typeof(ModifiableValue));
+        var entry = new TrackedModifier { Tag = "ShalassaAbsorb",
+            Mod = new ModifiableValue.Modifier { ModValue = 80, AppliedTo = health } };
+        var list = new List<TrackedModifier> { entry };
+        var now = TimeSpan.FromMinutes(35);
+        Require(TemporaryHealth.Renew(list,entry.Tag,60,80,now) &&
+            entry.ExpireGameTime == new DateTime(TimeSpan.FromMinutes(95).Ticks) &&
+            entry.Mod.ModValue == 80, "renew higher shield");
+        Require(!TemporaryHealth.Renew(list,"Other",60,80,now) &&
+                !TemporaryHealth.Renew(list,entry.Tag,90,90,now) &&
+                !TemporaryHealth.Renew(list,entry.Tag,60,40,now), "replace depleted or weaker shield");
+        Require(TemporaryHealth.Duration("Lich4pcShield").TotalHours == 24, "lich duration");
+        foreach (var tag in new[] {"AshaBlessingTempHp", "ShalassaAbsorb", "TuidhanaTempHP", "SandroStaffShield"})
+            Require(TemporaryHealth.Duration(tag).TotalHours == 1, "duration " + tag);
+    }
+
+    static void CheckFields(IEnumerable rows)
+    {
+        foreach (object row in rows)
+        {
+            var type = row.GetType();
+            var raw = (JObject)type.GetField("Raw").GetValue(row);
+            Require((string)raw["kind"] == (string)type.GetField("Kind").GetValue(row), "kind");
+            foreach (var pair in raw.Properties())
+            {
+                var v = pair.Value.Type == JTokenType.String ? (string)pair.Value : null;
+                if (v == null || v.Length != 32 || !v.All(Uri.IsHexDigit)) continue;
+                var id = BlueprintGuid.Parse(v);
+                var parsed = (BlueprintGuid)type.GetMethod("GuidField").Invoke(row, new object[] { pair.Name });
+                Require(id == parsed, type + " did not parse " + pair.Name);
+                string name = pair.Name == "per_combat_res" ? "PerCombatRes" :
+                    char.ToUpperInvariant(pair.Name[0]) + pair.Name.Substring(1);
+                var field = type.GetField(name + "Guid");
+                if (field != null)
+                    Require((BlueprintGuid)field.GetValue(row) == id, "field " + name);
+            }
+        }
+    }
+
+    static int Main()
+    {
+        try
+        {
+            var asm = typeof(Resonance).Assembly;
+            var path = Path.GetFullPath("package/HeroesEquipmentMod");
+            Require(asm.ManifestModule.ModuleVersionId == Assembly.ReflectionOnlyLoad(
+                File.ReadAllBytes(Path.Combine(path,"HeroesEquipmentMod.dll"))).ManifestModule.ModuleVersionId, "DLL mismatch");
+            CheckHooks(asm);
+            Resonance.Load(path);
+            CheckRules();
+            var main = HeroesEquipmentMod.ModData.Load(path);
+            var extra = HeroesEquipmentExpansion.ModData.Load(Path.Combine(path,"Expansion"));
+            Require(main.Items.Count == 51 && extra.Items.Count == 35 &&
+                main.Mechanics.Count == 299 && extra.Mechanics.Count == 57, "manifest load");
+            CheckFields(main.Mechanics);
+            CheckFields(extra.Mechanics);
+            var cfg = JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));
+            var ids = cfg["items"].Select(i => BlueprintGuid.Parse((string)i["id"])).ToArray();
+            var cases = JArray.Parse(File.ReadAllText("tests.json"));
+            foreach (var c in cases)
+            {
+                var gear = new HashSet<BlueprintGuid>(c["items"].Select(x => ids[(int)x-1]));
+                string line = string.Join(",",Resonance.Count(gear));
+                Require(line == (string)c["expect"], c["name"] + " actual " + line);
+            }
+            Console.WriteLine("PASS: " + cases.Count + " outfits, parsed mechanics, chain casting and shields");
+            return 0;
+        }
+        catch (ReflectionTypeLoadException error)
+        {
+            foreach (var e in error.LoaderExceptions) Console.WriteLine(e.Message);
+            return 1;
+        }
+        catch (Exception error) { Console.WriteLine(error); return 1; }
+    }
 }
-var data=JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));
-var ids=data["items"].Select(i=>BlueprintGuid.Parse((string)i["id"])).ToArray();
-var count=t.GetMethod("Count",flags);
-foreach(var c in JArray.Parse(File.ReadAllText("tests.json"))){
-var gear=new HashSet<BlueprintGuid>(c["items"].Select(x=>ids[(int)x-1]));
-int[] v=(int[])count.Invoke(null,new object[]{gear});string line=string.Join(",",v);
-if(line!=(string)c["expect"])throw new Exception("failed "+c["name"]+" actual "+line+" expected "+c["expect"]);
-Console.WriteLine(c["name"]+" "+line);
-}
-Console.WriteLine("OK");return 0;
-}catch(Exception e){Console.WriteLine(e);return 1;}
-}}

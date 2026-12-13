@@ -6,6 +6,12 @@ import shutil
 import subprocess
 import tempfile
 import zipfile
+import sys
+from tools.content import generate, check
+
+if not __debug__:
+    sys.exit("Package verification requires assertions enabled")
+game = Path(sys.argv[1]).resolve().parents[1]
 
 out = Path("outputs")
 out.mkdir(exist_ok=True)
@@ -14,19 +20,28 @@ folder = Path(name)
 info = json.loads((folder / "Info.json").read_text("utf-8-sig"))
 archive = out / (name + "-" + info["Version"] + ".zip")
 assemblies = Path("src/bin/Release/net481")
-files = {"Info.json": folder / "Info.json", name + ".dll": assemblies / (name + ".dll")}
+files = {}
 for root, prefix in [(folder, ""), (Path("HeroesEquipmentExpansion"), "Expansion/")]:
-    for part in ("AssetBundles", "blueprints", "data"):
+    for part in ("AssetBundles", "data/icons"):
         for path in (root / part).rglob("*"):
             if path.is_file():
-                files[prefix + path.relative_to(root).as_posix()] = path
+                check(part == "AssetBundles" or path.name == "manifest.json" or path.suffix == ".png", path)
+                files[prefix + path.relative_to(root).as_posix()] = (
+                    path.read_text('utf-8').encode() if path.suffix == '.json' else path.read_bytes())
+
+files["Info.json"] = folder.joinpath("Info.json").read_text("utf-8-sig").encode()
+files[name + ".dll"] = (assemblies / (name + ".dll")).read_bytes()
+generate(files, game)
+check(info['Id'] == name and '<Version>' + info['Version'] + '</Version>' in
+      Path('src/HeroesEquipmentMod.csproj').read_text(), 'version mismatch')
 
 with tempfile.TemporaryDirectory(dir=out) as tmp:
     tmp = Path(tmp).resolve()
     with zipfile.ZipFile(tmp / archive.name, "w", zipfile.ZIP_DEFLATED) as z:
         for key, path in sorted(files.items()):
-            z.writestr(zipfile.ZipInfo(name + "/" + key), path.read_bytes(), zipfile.ZIP_DEFLATED)
+            z.writestr(zipfile.ZipInfo(name + "/" + key), path, zipfile.ZIP_DEFLATED)
     with zipfile.ZipFile(tmp / archive.name) as z:
+        assert all(k.startswith(name + "/") and not k.endswith((".cs", ".csproj", ".py", ".pdb", ".log", ".cache")) for k in z.namelist())
         assert z.testzip() is None
         assert sum(k.endswith(".dll") for k in z.namelist()) == 1
         assert sum(k.endswith("Info.json") for k in z.namelist()) == 1

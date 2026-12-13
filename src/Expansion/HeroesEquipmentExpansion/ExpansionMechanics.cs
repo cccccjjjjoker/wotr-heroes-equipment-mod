@@ -122,7 +122,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             }
             AbilityData spell = ruleCastSpell.Spell;
             BlueprintItemEquipmentUsable sourceItemUsableBlueprint = (spell.StickyTouch ?? spell).SourceItemUsableBlueprint;
-            if (sourceItemUsableBlueprint != null && sourceItemUsableBlueprint.Type == UsableItemType.Scroll)
+            if (ExcludedSource(sourceItemUsableBlueprint))
             {
                 return;
             }
@@ -135,6 +135,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                     if (AcceptedHighSpells.TryGetValue(value, out var value2))
                     {
                         value2.Delivery = context;
+                        AcceptedHighSpells.Remove(context);
                         AcceptedHighSpells.Add(context, value2);
                         ClaimFirstHighSpell(initiator2, value2);
                     }
@@ -166,6 +167,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                             AcceptedCombatId = _combatId,
                             AcceptedInCombat = (initiator2.IsInCombat || Game.Instance.Player.IsInCombat)
                         };
+                        AcceptedHighSpells.Remove(context);
                         AcceptedHighSpells.Add(context, firstHighSpell);
                         ClaimFirstHighSpell(initiator2, firstHighSpell);
                     }
@@ -186,6 +188,9 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
+    private static bool ExcludedSource(BlueprintItemEquipmentUsable source) =>
+        source != null && (source.Type == UsableItemType.Scroll || source.Type == UsableItemType.Wand);
+
     [HarmonyPatch(typeof(UnitPartTouch), "Init")]
     private static class TouchSpellOriginPatch
     {
@@ -195,7 +200,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             if (ability != null)
             {
                 TouchSpellOrigins.Remove(ability);
-                if (Main.Enabled && context != null && ((object)source == null || (source.SourceItemUsableBlueprint?.Type).GetValueOrDefault() != UsableItemType.Scroll) && (context.ForceIgnoreSpellResist || AcceptedHighSpells.TryGetValue(context, out var _)))
+                if (Main.Enabled && context != null && source != null && !ExcludedSource((source.StickyTouch ?? source).SourceItemUsableBlueprint) && (context.ForceIgnoreSpellResist || AcceptedHighSpells.TryGetValue(context, out var _)))
                 {
                     TouchSpellOrigins.Add(ability, context);
                 }
@@ -206,167 +211,18 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
     [HarmonyPatch(typeof(ContextDurationValue), "Calculate")]
     private static class MagisterDurationPatch
     {
-        [CompilerGenerated]
-        private sealed class _003CTranspiler_003Ed__1 : IEnumerable<CodeInstruction>, IEnumerable, IEnumerator<CodeInstruction>, IDisposable, IEnumerator
-        {
-            private int _003C_003E1__state;
+        private static readonly AccessTools.FieldRef<ContextRankConfig, ContextRankBaseValueType> RankBase =
+            AccessTools.FieldRefAccess<ContextRankConfig, ContextRankBaseValueType>("m_BaseValueType");
 
-            private CodeInstruction _003C_003E2__current;
-
-            private int _003C_003El__initialThreadId;
-
-            private IEnumerable<CodeInstruction> instructions;
-
-            public IEnumerable<CodeInstruction> _003C_003E3__instructions;
-
-            private MethodInfo _003Cnative_003E5__2;
-
-            private MethodInfo _003Cevaluate_003E5__3;
-
-            private IEnumerator<CodeInstruction> _003C_003E7__wrap3;
-
-            CodeInstruction IEnumerator<CodeInstruction>.Current
-            {
-                [DebuggerHidden]
-                get
-                {
-                    return _003C_003E2__current;
-                }
-            }
-
-            object IEnumerator.Current
-            {
-                [DebuggerHidden]
-                get
-                {
-                    return _003C_003E2__current;
-                }
-            }
-
-            [DebuggerHidden]
-            public _003CTranspiler_003Ed__1(int _003C_003E1__state)
-            {
-                this._003C_003E1__state = _003C_003E1__state;
-                _003C_003El__initialThreadId = Environment.CurrentManagedThreadId;
-            }
-
-            [DebuggerHidden]
-            void IDisposable.Dispose()
-            {
-                int num = _003C_003E1__state;
-                if (num == -3 || num == 1)
-                {
-                    try
-                    {
-                    }
-                    finally
-                    {
-                        _003C_003Em__Finally1();
-                    }
-                }
-                _003Cnative_003E5__2 = null;
-                _003Cevaluate_003E5__3 = null;
-                _003C_003E7__wrap3 = null;
-                _003C_003E1__state = -2;
-            }
-
-            private bool MoveNext()
-            {
-                try
-                {
-                    switch (_003C_003E1__state)
-                    {
-                        default:
-                            return false;
-                        case 0:
-                            _003C_003E1__state = -1;
-                            _003Cnative_003E5__2 = AccessTools.Method(typeof(ContextValueHelper), "CalculateDiceValue");
-                            _003Cevaluate_003E5__3 = AccessTools.DeclaredMethod(typeof(MagisterDurationPatch), "CalculateDurationDiceValue");
-                            _003C_003E7__wrap3 = instructions.GetEnumerator();
-                            _003C_003E1__state = -3;
-                            break;
-                        case 1:
-                            _003C_003E1__state = -3;
-                            break;
-                    }
-                    if (_003C_003E7__wrap3.MoveNext())
-                    {
-                        CodeInstruction current = _003C_003E7__wrap3.Current;
-                        if (current.Calls(_003Cnative_003E5__2))
-                        {
-                            current.operand = _003Cevaluate_003E5__3;
-                        }
-                        _003C_003E2__current = current;
-                        _003C_003E1__state = 1;
-                        return true;
-                    }
-                    _003C_003Em__Finally1();
-                    _003C_003E7__wrap3 = null;
-                    return false;
-                }
-                catch
-                {
-                    //try-fault
-                    ((IDisposable)this).Dispose();
-                    throw;
-                }
-            }
-
-            bool IEnumerator.MoveNext()
-            {
-                //ILSpy generated this explicit interface implementation from .override directive in MoveNext
-                return this.MoveNext();
-            }
-
-            private void _003C_003Em__Finally1()
-            {
-                _003C_003E1__state = -1;
-                if (_003C_003E7__wrap3 != null)
-                {
-                    _003C_003E7__wrap3.Dispose();
-                }
-            }
-
-            [DebuggerHidden]
-            void IEnumerator.Reset()
-            {
-                throw new NotSupportedException();
-            }
-
-            [DebuggerHidden]
-            IEnumerator<CodeInstruction> IEnumerable<CodeInstruction>.GetEnumerator()
-            {
-                _003CTranspiler_003Ed__1 _003CTranspiler_003Ed__;
-                if (_003C_003E1__state == -2 && _003C_003El__initialThreadId == Environment.CurrentManagedThreadId)
-                {
-                    _003C_003E1__state = 0;
-                    _003CTranspiler_003Ed__ = this;
-                }
-                else
-                {
-                    _003CTranspiler_003Ed__ = new _003CTranspiler_003Ed__1(0);
-                }
-                _003CTranspiler_003Ed__.instructions = _003C_003E3__instructions;
-                return _003CTranspiler_003Ed__;
-            }
-
-            [DebuggerHidden]
-            IEnumerator IEnumerable.GetEnumerator()
-            {
-                return ((IEnumerable<CodeInstruction>)this).GetEnumerator();
-            }
-        }
-
-        private static readonly AccessTools.FieldRef<ContextRankConfig, ContextRankBaseValueType> RankBase = AccessTools.FieldRefAccess<ContextRankConfig, ContextRankBaseValueType>("m_BaseValueType");
-
-        [IteratorStateMachine(typeof(_003CTranspiler_003Ed__1))]
         private static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
         {
-            //yield-return decompiler failed: Unexpected instruction in Iterator.Dispose()
-            return new _003CTranspiler_003Ed__1(-2)
+            var native = AccessTools.Method(typeof(ContextValueHelper), "CalculateDiceValue");
+            var replacement = AccessTools.DeclaredMethod(typeof(MagisterDurationPatch), nameof(CalculateDurationDiceValue));
+            foreach (var instruction in instructions)
             {
-                _003C_003E3__instructions = instructions
-            };
+                if (instruction.Calls(native)) instruction.operand = replacement;
+                yield return instruction;
+            }
         }
 
         private static int CalculateDurationDiceValue(DiceType diceType, ContextValue diceCount, ContextValue flatBonus, MechanicsContext context)
@@ -473,17 +329,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    private sealed class TrackedModifier
-    {
-        public ModifiableValue Stat;
-
-        public ModifiableValue.Modifier Mod;
-
-        public DateTime? ExpireGameTime;
-
-        public string Tag;
-    }
-
     private sealed class DamageOutcome
     {
         public int HPBefore;
@@ -517,7 +362,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             PendingRipostes.Remove(ruleAttackWithWeapon);
             UnitEntityData item = value.Item1;
             UnitEntityData initiator = __instance.Initiator;
-            if (Main.Enabled && __instance.AttackRoll.IsHit && !_inExtraAttack && item.State.IsConscious && (object)initiator != null && !initiator.State.IsDead && item.IsEnemy(initiator))
+            if (Main.Enabled && !__instance.AttackRoll.IsFake && __instance.AttackRoll.IsHit && !_inExtraAttack && item.State.IsConscious && (object)initiator != null && !initiator.State.IsDead && item.IsEnemy(initiator))
             {
                 ItemEntityWeapon itemEntityWeapon = item.Body?.PrimaryHand?.MaybeWeapon;
                 if (itemEntityWeapon != null && (itemEntityWeapon.Blueprint?.IsMelee).GetValueOrDefault() && initiator.IsUnitInRange(item.Position, item.Descriptor.GetWeaponRange(itemEntityWeapon.Blueprint).Meters + item.Corpulence) && (!value.Item2.Bool("per_round") || ConsumePerRoundFlag(item, "riposte")))
@@ -1329,7 +1174,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             return null;
         }
         UnitMechCache orBuildUnitCache = GetOrBuildUnitCache(unit);
-        if (orBuildUnitCache != null && orBuildUnitCache.FactByGuid.TryGetValue(g, out var value))
+        if (orBuildUnitCache != null && orBuildUnitCache.FactByGuid.TryGetValue(g, out var value) &&
+            value != null && value.IsActive && !value.IsDisposed)
         {
             return value;
         }
@@ -1340,8 +1186,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
         for (int i = 0; i < list.Count; i++)
         {
-            BlueprintFact blueprint = list[i].Blueprint;
-            if (blueprint != null && blueprint.AssetGuid == g)
+            BlueprintFact blueprint = list[i]?.Blueprint;
+            if (blueprint != null && blueprint.AssetGuid == g && list[i].IsActive && !list[i].IsDisposed)
             {
                 return list[i];
             }
@@ -1669,26 +1515,16 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    private static void GrantTempHp(UnitEntityData unit, int amount, string tag, int rounds = 10)
+    private static void GrantTempHp(UnitEntityData unit, int amount, string tag)
     {
-        if (unit?.Stats == null || amount <= 0)
-        {
-            return;
-        }
+        if (unit?.Stats == null || amount <= 0) return;
         CleanupExpiredTrackedMods(unit);
-        if ((int)unit.Stats.TemporaryHitPoints >= amount && UnitTrackedMods.TryGetValue(unit, out var value))
-        {
-            for (int i = 0; i < value.Count; i++)
-            {
-                if (value[i].Tag == tag && value[i].Mod.ModValue >= amount)
-                {
-                    return;
-                }
-            }
-        }
+        if (UnitTrackedMods.TryGetValue(unit, out var entries) &&
+            TemporaryHealth.Renew(entries, tag, amount, (int)unit.Stats.TemporaryHitPoints,
+                Game.Instance?.TimeController?.GameTime ?? TimeSpan.Zero)) return;
         RemoveTrackedByTag(unit, tag);
-        ModifiableValue.Modifier mod = AddTrackedStatModifier(unit.Stats.TemporaryHitPoints, amount, tag);
-        RecordTrackedMod(unit, unit.Stats.TemporaryHitPoints, mod, tag, new Rounds(600).Seconds);
+        var mod = AddTrackedStatModifier(unit.Stats.TemporaryHitPoints, amount, tag);
+        RecordTrackedMod(unit, unit.Stats.TemporaryHitPoints, mod, tag, TemporaryHealth.Duration(tag));
     }
 
     private static void RestoreAllPerCombatResources()
@@ -2183,17 +2019,11 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
+    // Duplicate flags also belong to other mods. Only our own echo is recursive.
     private static bool IsEchoContext(MechanicsContext context)
     {
-        if (!_inAutoSpell)
-        {
-            if (context == null)
-            {
-                return false;
-            }
-            return (context.SourceAbilityContext?.IsDuplicateSpellApplied).GetValueOrDefault();
-        }
-        return true;
+        var source = context as AbilityExecutionContext ?? context?.SourceAbilityContext;
+        return source != null && OwnEcho.TryGetValue(source, out _);
     }
 
     private static Buff FindSpellBuff(UnitEntityData caster, string kind)
@@ -2217,7 +2047,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void OnEventAboutToTrigger(RuleCastSpell evt)
     {
-        if (!Main.Enabled || evt == null || evt.Spell?.Blueprint?.Type != AbilityType.Spell || evt.IsDuplicateSpellApplied || _inAutoSpell || !evt.Initiator.IsPlayerFaction || evt.Spell.Spellbook == null || evt.Spell.SourceItem != null)
+        if (!Main.Enabled || evt == null || evt.Spell?.Blueprint?.Type != AbilityType.Spell || evt.IsDuplicateSpellApplied || IsEchoContext(evt.Context) || !evt.Initiator.IsPlayerFaction || evt.Spell.Spellbook == null || evt.Spell.SourceItem != null)
         {
             return;
         }
@@ -2769,6 +2599,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void OnEventDidTrigger(RuleAttackWithWeapon evt)
     {
+        if (evt?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null || evt.Weapon == null)
         {
             return;
@@ -2820,6 +2651,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void OnEventAboutToTrigger(RuleAttackRoll evt)
     {
+        if (evt?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null)
         {
             return;
@@ -2853,6 +2685,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void OnEventDidTrigger(RuleAttackRoll evt)
     {
+        if (evt?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null)
         {
             return;
@@ -2988,6 +2821,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void OnEventAboutToTrigger(RulePrepareDamage evt)
     {
+        if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null || _inExtraDamage)
         {
             return;
@@ -3167,6 +3001,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void OnEventAboutToTrigger(RuleCalculateDamage evt)
     {
+        if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null)
         {
             return;
@@ -3219,6 +3054,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void OnEventDidTrigger(RuleCalculateDamage evt)
     {
+        if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Target == null || evt.ParentRule == null)
         {
             return;
@@ -3279,7 +3115,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
         DamageOutcomes.TryGetValue(evt, out var value);
         DamageOutcomes.Remove(evt);
-        if (!Main.Enabled || evt.Target == null || evt.IsFake || evt.Result <= 0)
+        if (!Main.Enabled || evt.Target == null || evt.IsFake || evt.AttackRoll?.IsFake == true || evt.Result <= 0)
         {
             return;
         }

@@ -143,17 +143,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         public readonly Dictionary<int, int> DailyUsed = new Dictionary<int, int>();
     }
 
-    private sealed class TrackedModifier
-    {
-        public ModifiableValue Stat;
-
-        public ModifiableValue.Modifier Mod;
-
-        public DateTime? ExpireGameTime;
-
-        public string Tag;
-    }
-
     private static EquipmentMechanics _instance;
 
     private static ModData _data;
@@ -248,7 +237,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     private static readonly Dictionary<UnitEntityData, (int sig, List<TrackedModifier> mods)> UndeadPartyModsApplied = new Dictionary<UnitEntityData, (int, List<TrackedModifier>)>();
 
-    private static readonly Dictionary<UnitEntityData, UnitEntityData> UndeadKingRavenerByCaster = new Dictionary<UnitEntityData, UnitEntityData>();
 
     private static readonly Dictionary<UnitEntityData, (int id, int sr)> CleansingSrApplied = new Dictionary<UnitEntityData, (int, int)>();
 
@@ -412,7 +400,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         AoOExtraApplied.Clear();
         SummonModsApplied.Clear();
         UndeadPartyModsApplied.Clear();
-        UndeadKingRavenerByCaster.Clear();
         CleansingSrApplied.Clear();
         PendingConsumedDoublePhys.Clear();
         PendingLethalSaveRules.Clear();
@@ -458,7 +445,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         {
             EntityFact entityFact = list[i];
             BlueprintFact blueprintFact = entityFact?.Blueprint;
-            if (blueprintFact == null)
+            if (blueprintFact == null || !entityFact.IsActive || entityFact.IsDisposed)
             {
                 continue;
             }
@@ -813,7 +800,8 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             return null;
         }
         UnitMechCache orBuildUnitCache = GetOrBuildUnitCache(unit);
-        if (orBuildUnitCache != null && orBuildUnitCache.FactByGuid.TryGetValue(g, out var value))
+        if (orBuildUnitCache != null && orBuildUnitCache.FactByGuid.TryGetValue(g, out var value) &&
+            value != null && value.IsActive && !value.IsDisposed)
         {
             return value;
         }
@@ -824,8 +812,8 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
         for (int i = 0; i < list.Count; i++)
         {
-            BlueprintFact blueprint = list[i].Blueprint;
-            if (blueprint != null && blueprint.AssetGuid == g)
+            BlueprintFact blueprint = list[i]?.Blueprint;
+            if (blueprint != null && blueprint.AssetGuid == g && list[i].IsActive && !list[i].IsDisposed)
             {
                 return list[i];
             }
@@ -1109,27 +1097,16 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
     }
 
-    internal static void GrantTempHp(UnitEntityData unit, int amount, string tag, int rounds = 10)
+    internal static void GrantTempHp(UnitEntityData unit, int amount, string tag)
     {
-        if (unit?.Stats == null || amount <= 0)
-        {
-            return;
-        }
+        if (unit?.Stats == null || amount <= 0) return;
         CleanupExpiredTrackedMods(unit);
-        if (UnitTrackedMods.TryGetValue(unit, out var value))
-        {
-            for (int i = 0; i < value.Count; i++)
-            {
-                if (value[i].Tag == tag && value[i].Mod != null && value[i].Mod.ModValue >= amount && (int)unit.Stats.TemporaryHitPoints >= amount)
-                {
-                    value[i].ExpireGameTime = new DateTime(((Game.Instance?.TimeController?.GameTime ?? TimeSpan.Zero) + new Rounds(tag == "Lich4pcShield" ? 14400 : 600).Seconds).Ticks);
-                    return;
-                }
-            }
-        }
+        if (UnitTrackedMods.TryGetValue(unit, out var entries) &&
+            TemporaryHealth.Renew(entries, tag, amount, (int)unit.Stats.TemporaryHitPoints,
+                Game.Instance?.TimeController?.GameTime ?? TimeSpan.Zero)) return;
         RemoveTrackedByTag(unit, tag);
-        ModifiableValue.Modifier mod = unit.Stats.TemporaryHitPoints.AddModifier(amount, ModifierDescriptor.UntypedStackable);
-        RecordTrackedMod(unit, unit.Stats.TemporaryHitPoints, mod, tag, new Rounds(tag == "Lich4pcShield" ? 14400 : 600).Seconds);
+        var mod = unit.Stats.TemporaryHitPoints.AddModifier(amount, ModifierDescriptor.UntypedStackable);
+        RecordTrackedMod(unit, unit.Stats.TemporaryHitPoints, mod, tag, TemporaryHealth.Duration(tag));
     }
 
     private static void TriggerSafeAutoSpell(UnitEntityData caster, UnitEntityData target, BlueprintAbility spell, int cl, int dc, SpellSchool? schoolOverride = null)
@@ -1919,6 +1896,15 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         {
             return;
         }
+        var source = evt.Reason?.Ability?.Blueprint ?? evt.Reason?.Context?.SourceAbility;
+        var enemy = evt.Reason?.Caster ?? evt.Reason?.Context?.MaybeCaster;
+        if (evt.Initiator.IsPlayerFaction && source?.Type == AbilityType.Spell &&
+            enemy != null && enemy.IsEnemy(evt.Initiator))
+        {
+            var save = GetBestActiveMech(evt.Initiator, "spell_save_bonus");
+            if (save != null)
+                evt.AddModifier(save.Int("bonus", 2), GetUnitFact(evt.Initiator, save.FeatureGuid), ModifierDescriptor.Insight);
+        }
         if (_inAutoSpell && _overrideAutoDc.HasValue)
         {
             int num = _overrideAutoDc.Value - evt.DifficultyClass;
@@ -2129,7 +2115,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                             ApplyTimedBuff(item2, initiator, buffGuid, rounds);
                             if (num > 0)
                             {
-                                GrantTempHp(item2, num, "DirgeTempHp", rounds);
+                                GrantTempHp(item2, num, "DirgeTempHp");
                             }
                         }
                         else if (initiator.IsEnemy(item2) && blueprintGuid != BlueprintGuid.Empty)
@@ -2159,17 +2145,10 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                 {
                     int characterLevel = initiator.Descriptor.Progression.CharacterLevel;
                     int amount2 = bestActiveMech4.Int("temp_base", 40) + characterLevel * bestActiveMech4.Int("temp_per_lv", 3);
-                    GrantTempHp(initiator, amount2, "Lich4pcShield", 14400);
+                    GrantTempHp(initiator, amount2, "Lich4pcShield");
                 }
             }
-            if (initiator.IsPlayerFaction && blueprint.Type == AbilityType.Spell && blueprint.School == SpellSchool.Necromancy && evt.Spell.SpellLevel >= 6)
-            {
-                MechanicDef bestActiveMech5 = GetBestActiveMech(initiator, "undead_king_4pc_lord");
-                if (bestActiveMech5 != null)
-                {
-                    TrySummonUndeadKingRavener(initiator, bestActiveMech5);
-                }
-            }
+
         }
     }
 
@@ -2359,20 +2338,8 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         PartyAuraIndex partyAuraIndex = EnsurePartyAuras();
         int num = (partyAuraIndex.HasAnyUndeadKing4pc ? 1 : 0);
         int maxUndeadSummonAmuletLv = partyAuraIndex.MaxUndeadSummonAmuletLv;
-        int num2 = 0;
-        if (UndeadKingRavenerByCaster.Count > 0)
-        {
-            foreach (UnitEntityData value2 in UndeadKingRavenerByCaster.Values)
-            {
-                if ((object)value2 == unit)
-                {
-                    num2 = 1;
-                    break;
-                }
-            }
-        }
         int num3 = (IsFriendlySummon(unit) ? maxUndeadSummonAmuletLv : 0);
-        int num4 = num * 10000 + num3 * 10 + num2;
+        int num4 = num * 10000 + num3 * 10;
         if (UndeadPartyModsApplied.TryGetValue(unit, out (int, List<TrackedModifier>) value))
         {
             if (value.Item1 == num4)
@@ -2407,13 +2374,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                 AddTrackedStat(list, unit.Stats.AdditionalAttackBonus, 4, ModifierDescriptor.Profane, "UndeadLord");
                 AddTrackedStat(list, unit.Stats.AdditionalDamage, 4, ModifierDescriptor.Profane, "UndeadLord");
             }
-            if (num2 > 0)
-            {
-                AddTrackedStat(list, unit.Stats.Strength, 6, ModifierDescriptor.UntypedStackable, "UndeadLord");
-                AddTrackedStat(list, unit.Stats.Dexterity, 6, ModifierDescriptor.UntypedStackable, "UndeadLord");
-                AddTrackedStat(list, unit.Stats.Charisma, 6, ModifierDescriptor.UntypedStackable, "UndeadLord");
-                AddTrackedStat(list, unit.Stats.AC, 6, ModifierDescriptor.UntypedStackable, "UndeadLord");
-            }
             UndeadPartyModsApplied[unit] = (num4, list);
         }
     }
@@ -2429,47 +2389,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                 Mod = mod,
                 Tag = tag
             });
-        }
-    }
-
-    private static void TrySummonUndeadKingRavener(UnitEntityData caster, MechanicDef uk4)
-    {
-        if (caster == null || uk4 == null || (UndeadKingRavenerByCaster.TryGetValue(caster, out var value) && value != null && value.IsInGame && !value.Descriptor.State.IsDead))
-        {
-            return;
-        }
-        BlueprintGuid blueprintGuid = uk4.GuidField("ravener_bp");
-        if (blueprintGuid == BlueprintGuid.Empty)
-        {
-            return;
-        }
-        BlueprintUnit blueprintUnit = ResourcesLibrary.TryGetBlueprint<BlueprintUnit>(blueprintGuid);
-        if (blueprintUnit == null)
-        {
-            return;
-        }
-        try
-        {
-            int level = Math.Max(10, caster.Descriptor.Progression.CharacterLevel);
-            RuleSummonUnit ruleSummonUnit = new RuleSummonUnit(caster, blueprintUnit, caster.Position, new Rounds(10), level);
-            Rulebook.Trigger(ruleSummonUnit);
-            if (ruleSummonUnit.SummonedUnit != null)
-            {
-                UndeadKingRavenerByCaster[caster] = ruleSummonUnit.SummonedUnit;
-                SyncUndeadUnitBonuses(ruleSummonUnit.SummonedUnit);
-            }
-        }
-        catch (Exception ex)
-        {
-            ModEntry entry = _entry;
-            if (entry != null)
-            {
-                ModLogger logger = entry.Logger;
-                if (logger != null)
-                {
-                    logger.Warning("UndeadKing ravener summon failed: " + ex.Message);
-                }
-            }
         }
     }
 
@@ -2752,6 +2671,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     public void OnEventDidTrigger(RuleAttackWithWeapon evt)
     {
+        if (evt?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null || evt.Weapon == null || !evt.Initiator.IsPlayerFaction)
         {
             return;
@@ -2881,6 +2801,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     public void OnEventAboutToTrigger(RuleAttackRoll evt)
     {
+        if (evt?.IsFake == true) return;
         if (Main.Enabled && !(evt?.Initiator == null) && !(evt.Target == null) && evt.Initiator.IsPlayerFaction)
         {
             MechanicDef bestActiveMech = GetBestActiveMech(evt.Initiator, "assassin_pierce_imm");
@@ -2894,6 +2815,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     public void OnEventDidTrigger(RuleAttackRoll evt)
     {
+        if (evt?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null)
         {
             return;
@@ -3120,6 +3042,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     public void OnEventAboutToTrigger(RulePrepareDamage evt)
     {
+        if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null)
         {
             return;
@@ -3396,6 +3319,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     public void OnEventAboutToTrigger(RuleCalculateDamage evt)
     {
+        if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null)
         {
             return;
@@ -3558,6 +3482,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     public void OnEventDidTrigger(RuleCalculateDamage evt)
     {
+        if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Target == null || evt.ParentRule == null)
         {
             return;
@@ -3643,7 +3568,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                     if (value < bestActiveMech.Int("max_per_combat", 3))
                     {
                         PerCombatCounts[(item, "dirge_guard")] = value + 1;
-                        GrantTempHp(target, bestActiveMech.Int("shield", 15), "DirgeGuard", 5);
+                        GrantTempHp(target, bestActiveMech.Int("shield", 15), "DirgeGuard");
                         target.Descriptor.State.RemoveConditionAll(UnitCondition.Shaken);
                         target.Descriptor.State.RemoveConditionAll(UnitCondition.Frightened);
                         target.Descriptor.State.RemoveConditionAll(UnitCondition.Cowering);
@@ -3743,6 +3668,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     public void OnEventDidTrigger(RuleDealDamage evt)
     {
+        if (evt?.IsFake == true || evt?.AttackRoll?.IsFake == true) return;
         if (!Main.Enabled || evt?.Target == null)
         {
             return;
@@ -3792,7 +3718,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             else if (value2.Item1 == "rose_death_ward")
             {
                 ApplyTimedBuff(target, target, item.GuidField("cd_buff"), 99);
-                GrantTempHp(target, Math.Max(50, target.MaxHP / 2), "RoseWardImm", 1);
+                GrantTempHp(target, Math.Max(50, target.MaxHP / 2), "RoseWardImm");
                 DealForceAoe(target, target.Position, item.Int("radius", 15), item.Int("thorn_dice", 10));
             }
             else if (value2.Item1 == "breath_of_life_rescue")
@@ -3990,6 +3916,10 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                     ApplyTimedBuff(initiator, initiator, bestActiveMech13.GuidField("touch_buff"), 3);
                 }
             }
+            var chill = GetBestActiveMech(initiator, "kirin_chill");
+            if (chill != null && WeaponMatches(itemEntityWeapon, chill) && initiator.IsEnemy(target))
+                ApplyTimedBuff(target, initiator, chill.BuffGuid, chill.Int("rounds", 2));
+
             MechanicDef bestActiveMech14 = GetBestActiveMech(initiator, "kirin_ice_prison_burst");
             if (bestActiveMech14 != null && WeaponMatches(itemEntityWeapon, bestActiveMech14))
             {
@@ -4133,7 +4063,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             if (bestActiveMech24 != null && bestActiveMech24.Int("necro_shield_pct") > 0)
             {
                 int amount3 = Math.Max(2, evt.Result * bestActiveMech24.Int("necro_shield_pct") / 100);
-                GrantTempHp(initiator, amount3, "SandroStaffShield", 600);
+                GrantTempHp(initiator, amount3, "SandroStaffShield");
             }
         }
         if ((blueprintAbility.School == SpellSchool.Necromancy || (blueprintAbility.SpellDescriptor & SpellDescriptor.MindAffecting) != SpellDescriptor.None) && evt.Result > 0)
@@ -4146,7 +4076,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                 {
                     num9 = Math.Max(1, (evt.Reason?.Ability?.SpellLevel).GetValueOrDefault(1));
                 }
-                GrantTempHp(initiator, num9 * bestActiveMech25.Int("mult", 4), "SandroCloakShield", 600);
+                GrantTempHp(initiator, num9 * bestActiveMech25.Int("mult", 4), "SandroCloakShield");
                 HeroesEquipmentExpansion.ExpansionMechanics.ShareShield(initiator, num9 * bestActiveMech25.Int("mult", 4));
             }
         }
@@ -4180,8 +4110,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
         if (initiator.IsPlayerFaction && !initiator.Descriptor.State.IsDead && evt.Result > 0)
         {
-            bool flag5;
-            bool num10 = (flag5 = blueprintAbility != null && blueprintAbility.Type == AbilityType.Spell && blueprintAbility.School == SpellSchool.Necromancy);
+            bool num10 = blueprintAbility != null && blueprintAbility.Type == AbilityType.Spell && blueprintAbility.School == SpellSchool.Necromancy;
             bool flag6 = evt.AttackRoll != null && evt.AttackRoll.IsHit && (evt.AttackRoll.AttackType.IsMelee() || evt.AttackRoll.AttackType.IsTouch());
             if (num10 || flag6)
             {
@@ -4189,16 +4118,8 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                 if (bestActiveMech28 != null)
                 {
                     int amount4 = Math.Max(1, evt.Result * bestActiveMech28.Int("pct", 20) / 100);
-                    GrantTempHp(initiator, amount4, "BloodScarfShield", (flag5 ? 1 : 0) * 590 + 10);
+                    GrantTempHp(initiator, amount4, "BloodScarfShield");
                 }
-            }
-        }
-        if (initiator.IsPlayerFaction && initiator.IsEnemy(target) && (target.HPLeft <= 0 || target.Descriptor.State.IsDead))
-        {
-            MechanicDef bestActiveMech29 = GetBestActiveMech(initiator, "undead_king_4pc_lord");
-            if (bestActiveMech29 != null)
-            {
-                TrySummonUndeadKingRavener(initiator, bestActiveMech29);
             }
         }
     }
@@ -4351,7 +4272,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             int num2 = Math.Max(0, value2 - num);
             if (num2 > 0)
             {
-                GrantTempHp(initiator, num2, "SandroVampShield", 600);
+                GrantTempHp(initiator, num2, "SandroVampShield");
             }
         }
     }

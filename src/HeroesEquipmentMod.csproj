@@ -1,7 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <AssemblyName>HeroesEquipmentMod</AssemblyName>
-    <Version>0.3.0</Version>
+    <Version>0.3.1</Version>
+    <Deterministic>true</Deterministic>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType>none</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
     <DefaultItemExcludes>$(DefaultItemExcludes);**/Properties/**</DefaultItemExcludes>
     <TargetFramework>net481</TargetFramework>
   </PropertyGroup>
@@ -21,6 +25,7 @@
     <Reference Include='UnityEngine.TextRenderingModule'><HintPath>$(GameManaged)\UnityEngine.TextRenderingModule.dll</HintPath></Reference>
     <Reference Include='Owlcat.Runtime.Visual'><HintPath>$(GameManaged)\Owlcat.Runtime.Visual.dll</HintPath></Reference></ItemGroup>
   <ItemGroup>
+    <Reference Include="UnityEngine.IMGUIModule" HintPath="$(GameManaged)\UnityEngine.IMGUIModule.dll" />
     <Reference Include="UnityEngine.CoreModule">
       <HintPath>$(GameManaged)\UnityEngine.CoreModule.dll</HintPath>
     </Reference>

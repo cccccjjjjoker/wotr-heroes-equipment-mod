@@ -1,0 +1,11 @@
+*.cs text eol=lf
+*.csproj text eol=lf
+*.jbp text eol=lf
+*.json text eol=lf
+*.lst text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary
+*.zip binary
+*.bundle binary
+*.ps1 text eol=lf

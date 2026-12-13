@@ -35,6 +35,10 @@ namespace HeroesEquipmentMod
                 && (turn != null || (now >= openedAt && now - openedAt < TimeSpan.FromSeconds(6)));
         }
 
+        // Losing the tier suspends use without consuming or extending the window.
+        public bool CanUse(object currentTurn, TimeSpan now, bool equipped) =>
+            equipped && IsAvailable(currentTurn, now);
+
         public bool TryReserve(object currentTurn, TimeSpan now)
         {
             if (!IsAvailable(currentTurn, now))

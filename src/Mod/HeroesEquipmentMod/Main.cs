@@ -12,12 +12,17 @@ public static class Main
 
     internal static bool Enabled = true;
 
+    internal static bool BlocksLegacy(bool enabled, bool active) => enabled || active;
+
     public static bool Load(ModEntry modEntry)
     {
-        if (UnityModManager.FindMod("HeroesEquipmentExpansion") != null)
+        var legacy = UnityModManager.FindMod("HeroesEquipmentExpansion");
+        if (legacy != null && BlocksLegacy(legacy.Enabled, legacy.Active))
         {
-            modEntry.Logger.Error("请先移出旧 HeroesEquipmentExpansion 文件夹，避免重复注册。"); return false;
+            modEntry.Logger.Error("请在 UMM 中停用旧版 HeroesEquipmentExpansion 或移出旧目录，再重启游戏。"); return false;
         }
+        if (legacy != null)
+            modEntry.Logger.Log("旧版 HeroesEquipmentExpansion 已停用，可保留或移走其目录。");
         ModEntry = modEntry;
         modEntry.OnToggle = OnToggle;
         try

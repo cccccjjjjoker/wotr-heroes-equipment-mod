@@ -72,7 +72,7 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
             if m["kind"] == "cursed_sword_strike":
                 assert m["buff"] == m["debuff"] and m["buff"] in bp
     cfg = read(pkg / "data/resonance.json")
-    assert len(bp) == 1469 and len(gear) == 86
+    assert len(bp) == 1471 and len(gear) == 86
     assert gear == {i["id"] for i in cfg["items"]} and gear <= bp.keys()
     assert set(cfg["legacy"]) <= bp.keys()
     assert len({t["id"] for t in cfg["tiers"]}) == 32

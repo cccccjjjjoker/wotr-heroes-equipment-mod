@@ -102,6 +102,19 @@
     },
     "m_Flags": 0,
     "name": "$AddDamageResistanceEnergy$af3c91e1-4378-5d8c-a45c-6e4af4a24855"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_6a1b1e31e0f95e0a8084e0964d362bb2"
+    ],
+    "name": "$AddFacts$c4ab6e40-e9f3-5a26-9a75-e102ba5585d5"
    }
   ],
   "Comment": "",

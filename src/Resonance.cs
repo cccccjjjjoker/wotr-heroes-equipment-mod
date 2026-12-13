@@ -8,7 +8,6 @@ using Kingmaker;
 using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Text;
 using HarmonyLib;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Items;
@@ -92,52 +91,73 @@ internal static class Resonance
         return f != null && f.IsActive && !f.IsDisposed;
     }
     internal static bool Has(UnitEntityData u, int tier) => u != null && u.IsPlayerFaction && Live(u, Tiers[tier].guid);
+    internal static IEnumerable<string> Preview(Item item, int[] scores, bool backup, bool zh,
+        bool chain, Func<Tier, bool> active)
+    {
+        string L(string cn, string en) => zh ? cn : en;
+        bool worn = scores != null && !backup;
+        if (item.universal && (!worn || !scores.Any(n => n > 0)))
+        {
+            yield return "<b><color=#5C2A14>" + L("【通用共鸣】", "[Resonance]") +
+                "</color></b>  <color=#6B4E2E>" + L("全系通用 +1 点", "Universal +1 pt") + "</color>";
+            yield return worn ? L("尚未装备任何共鸣系的核心部件。", "No core item equipped.")
+                : L("置于快捷栏时，为每个已激活的共鸣系额外提供 1 点共鸣。", "Place in a quick slot to add 1 point to each active set.");
+            yield break;
+        }
+        for (int s = 0; s < item.p.Length; s++)
+        {
+            int points = item.p[s];
+            if (points == 0 || (item.universal && scores[s] <= 0)) continue;
+            string label = item.universal ? L("全系通用", "Universal") :
+                item.weapon ? L("共鸣武器（同系取高）", "Weapon (highest counts)") :
+                item.core == s ? L("核心部件", "Core") : L("跨系联动", "Linked");
+            string heading = L($"【套装共鸣 · {data.sets[s]}】", $"[Resonance · {data.setsEn[s]}]");
+            string header = $"<b><color=#5C2A14>{heading}</color></b>  <color=#6B4E2E>{label} +{points}" +
+                L(" 点", points == 1 ? " pt" : " pts") + "</color>";
+            if (backup)
+                header += "\n<color=#7A7168>" + L("位于备用武器栏（当前未计分）", "Inactive weapon set (not counted)") + "</color>";
+            else if (worn)
+            {
+                int max = Tiers.Last(t => t.s == s).need;
+                header += "  <b><color=#1F5E2C>" + L($"当前 {scores[s]} / {max} 点", $"{scores[s]} / {max} pts") + "</color></b>";
+            }
+            yield return header;
+            foreach (var tier in Tiers)
+            {
+                if (tier.s != s) continue;
+                string name = L($"[{tier.need} 点] {tier.title}", $"[{tier.need} pts] {tier.titleEn}");
+                string body = L("：", ": ") + Description(tier, zh, chain);
+                yield return worn && active(tier)
+                    ? $"<color=#1F5E2C><b>◆ {name}</b></color><color=#26211C>{body}</color>"
+                    : $"<color=#7A7168>◇ {name}{body}</color>";
+            }
+        }
+        if (!worn || item.core < 0 || item.p.Where((points, s) => s != item.core && points > 0).Any())
+            yield return "<size=85%><color=#7A7168>" +
+                L("每系需至少 1 件核心部件。共鸣武器同系取最高值，跨系联动合计至多 +2 点。",
+                  "Requires a core item. Only the highest weapon bonus counts. Linked items grant up to +2 pts per set.") +
+                "</color></size>";
+    }
+
     [HarmonyPatch(typeof(TooltipTemplateItem), "GetBody")]
     static class ItemBody
     {
         static void Postfix(TooltipTemplateItem __instance, BlueprintItem ___m_BlueprintItem, ref IEnumerable<ITooltipBrick> __result)
         {
             if (!HeroesEquipmentMod.Main.Enabled || data == null) return;
-            var entity = __instance.m_Item; var bp = entity?.Blueprint ?? ___m_BlueprintItem;
-            if (bp == null || !lookup.TryGetValue(bp.AssetGuid, out var item)) return;
+            var entity = __instance.m_Item;
+            var bp = entity?.Blueprint ?? ___m_BlueprintItem;
+            if (bp == null || !lookup.TryGetValue(bp.AssetGuid, out var item) || !item.p.Any(x => x > 0)) return;
             var u = entity?.Wielder?.Unit ?? entity?.HoldingSlot?.Owner?.Unit;
-            var gear = u == null ? null : Gear(u);
-            var score = gear == null ? null : Count(gear);
+            bool backup = u != null && item.weapon &&
+                !ReferenceEquals(entity, EquipmentRoster.GetBodySlotItem(u.Body, 0)) &&
+                !ReferenceEquals(entity, EquipmentRoster.GetBodySlotItem(u.Body, 1));
+            var score = u == null || backup ? null : Count(Gear(u));
             bool zh = LocalizationManager.CurrentPack?.Locale == Locale.zhCN;
-            var text = new StringBuilder();
-            for (int s = 0; s < 7; s++)
-            {
-                if (item.p[s] == 0) continue;
-                var role = item.core == s ? (zh ? "（正式）" : " (core)") :
-                    item.weapon ? (zh ? "（武器取高）" : " (highest weapon)") :
-                    item.universal ? (zh ? "（通用）" : " (universal)") : (zh ? "（联动）" : " (linked)");
-                text.Append("\n").Append(zh ? data.sets[s] : data.setsEn[s]).Append("  +").Append(item.p[s]).Append(role);
-                if (score == null) continue;
-                text.Append("   ").Append(score[s]).Append(zh ? " 点" : " pts");
-                int next = 0;
-                bool any = false;
-                foreach (var t in Tiers)
-                {
-                    if (t.s != s) continue;
-                    if (Live(u, t.guid))
-                    {
-                        text.Append("\n◆ ").Append(zh ? t.title : t.titleEn).Append("  ")
-                            .Append(Description(t, zh, ChainCasting.Enabled));
-                        any = true;
-                    }
-                    else if (next == 0 && t.need > score[s]) next = t.need;
-                }
-                if (!any) text.Append(zh ? "  未激活" : "  Inactive");
-                if (next > 0)
-                    text.Append(zh ? $"\n下一档还需 {next - score[s]} 点" : $"\nPoints to next tier: {next - score[s]}");
-            }
-            if (text.Length == 0) return;
-            text.Insert(0, score == null ? (zh ? "共鸣归属 · 装备后查看已激活效果" : "Resonance · Equip to see active effects") :
-                gear.Contains(bp.AssetGuid) ? (zh ? "当前穿戴者的共鸣" : "Wearer’s resonance") :
-                (zh ? "备用装备 · 不计入当前共鸣" : "Inactive weapon set · No points contributed"));
-            if (score == null || item.core < 0)
-                text.Append(zh ? "\n每系须有正式成员。联动合计最多2点。" : "\nEach set needs a core item. Linked items grant up to 2 points per set.");
-            __result = __result.Concat(new ITooltipBrick[] { new TooltipBrickText(text.ToString()) });
+            var bricks = new List<ITooltipBrick> { new TooltipBrickSeparator(TooltipBrickElementType.Medium) };
+            foreach (var line in Preview(item, score, backup, zh, ChainCasting.Enabled, t => Live(u, t.guid)))
+                bricks.Add(new TooltipBrickText(line));
+            __result = __result.Concat(bricks);
         }
     }
 }

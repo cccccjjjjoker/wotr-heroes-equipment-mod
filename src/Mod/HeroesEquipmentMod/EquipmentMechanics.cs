@@ -3662,8 +3662,39 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
     }
 
+    // Snapshot a live target before damage. Later hits against the same corpse cannot detonate it.
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<RuleDealDamage, MechanicDef> FlameKills = new();
+
     public void OnEventAboutToTrigger(RuleDealDamage evt)
     {
+        if (!Main.Enabled || _inExtraDamage || evt?.AttackRoll == null || evt.IsFake ||
+            evt.AttackRoll.IsFake || !evt.AttackRoll.IsHit || evt.Initiator?.IsPlayerFaction != true ||
+            evt.Target == null || evt.Target.HPLeft <= 0 || evt.Target.Descriptor.State.IsDead) return;
+        var burst = GetBestActiveMech(evt.Initiator, "flame_kill_burst");
+        var weapon = evt.AttackRoll.WeaponStats?.Weapon ?? evt.AttackRoll.RuleAttackWithWeapon?.Weapon;
+        if (burst != null && weapon != null && WeaponMatches(weapon, burst) && evt.Initiator.IsEnemy(evt.Target))
+            FlameKills.Add(evt, burst);
+    }
+
+    internal static bool CanBurn(bool self, bool dead, bool ally, bool enemy) => !self && !dead && !ally && enemy;
+
+    private static void FlameBurst(UnitEntityData caster, UnitEntityData victim, MechanicDef burst)
+    {
+        if (_inExtraDamage) return;
+        _inExtraDamage = true;
+        try
+        {
+            var radius = burst.Int("radius", 20).Feet().Meters;
+            foreach (var unit in GameHelper.GetTargetsAround(victim.Position, radius, checkLOS: false).ToList())
+            {
+                if (unit == null || unit == victim || !CanBurn(unit == caster, unit.Descriptor.State.IsDead,
+                    caster.IsAlly(unit), caster.IsEnemy(unit))) continue;
+                // The existing fire damage handler applies tier-specific penetration and vulnerability.
+                var fire = new EnergyDamage(new DiceFormula(burst.Int("dice", 10), DiceType.D6), 0, DamageEnergyType.Fire);
+                Rulebook.Trigger(new RuleDealDamage(caster, unit, fire));
+            }
+        }
+        finally { _inExtraDamage = false; }
     }
 
     public void OnEventDidTrigger(RuleDealDamage evt)
@@ -3890,14 +3921,10 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                     }
                 }
             }
+            if (FlameKills.TryGetValue(evt, out var burst) && (target.HPLeft <= 0 || target.Descriptor.State.IsDead))
+                FlameBurst(initiator, target, burst);
             if (evt.AttackRoll.IsCriticalConfirmed || target.HPLeft <= 0)
             {
-                MechanicDef bestActiveMech11 = GetBestActiveMech(initiator, "flame_crit_kill_fireball");
-                if (bestActiveMech11 != null && WeaponMatches(itemEntityWeapon, bestActiveMech11))
-                {
-                    BlueprintAbility abilityBp = GetAbilityBp(bestActiveMech11.GuidField("spell"));
-                    TriggerSafeAutoSpell(initiator, target, abilityBp, bestActiveMech11.Int("cl", 15), bestActiveMech11.Int("dc", 26));
-                }
                 if (evt.AttackRoll.IsCriticalConfirmed)
                 {
                     MechanicDef bestActiveMech12 = GetBestActiveMech(initiator, "chaos_crit_hammer_steal");

@@ -80,16 +80,22 @@
     "name": "$SpellPenetrationBonus$d74194c5-7faa-5dff-8bc6-9c0a603150bd"
    },
    {
-    "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
-    "CheckSpellDescriptor": true,
-    "SpellDescriptorsList": {
+    "$type": "b28a328470454009a7413b591eb4d867, DraconicBloodlineArcana",
+    "name": "$DraconicBloodlineArcana$58589733-a8f2-507b-a5f9-30472aec3d3e",
+    "m_Overrides": [],
+    "SpellDescriptor": {
      "m_IntValue": 1
     },
-    "DiceBonuses": [
-     2
-    ],
-    "DiceValues": [],
-    "name": "$AddSpellDiceBonusTrigger$3b3d581a-0a64-5b38-a80e-1d6b58cdad85"
+    "SpellsOnly": true,
+    "UseContextBonus": true,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null
+    }
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",

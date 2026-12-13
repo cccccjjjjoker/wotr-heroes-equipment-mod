@@ -74,6 +74,7 @@ def generate(files, game):
     check(len(gear) == 86 and set(gear) == {x['id'] for x in cfg['items']}, 'item ID drift')
     digest = hashlib.sha256('\n'.join(sorted(all_bp)).encode()).hexdigest()
     check(digest == contract['asset_ids_sha256'], 'existing blueprint ID changed')
+    validate_changes(all_bp, contract)
     check(sorted(cfg['legacy']) == contract['legacy'], 'legacy drift')
     check(len(cfg['sets']) == len(cfg['setsEn']) == 7, 'sets')
     for t in cfg['tiers']:
@@ -82,7 +83,7 @@ def generate(files, game):
         feature = all_bp[t['id']]
         title = loc[feature['m_DisplayName']['m_Key']]
         desc = loc[feature['m_Description']['m_Key']]
-        title['zhCN'] = f"{cfg['sets'][t['s']]} · {t['title']}（{t['need']}点）"
+        title['zhCN'] = f"{cfg['sets'][t['s']]} · {t['title']}（{t['need']} 点）"
         title['enGB'] = f"{cfg['setsEn'][t['s']]} · {t['titleEn']} ({t['need']} points)"
         desc['zhCN'], desc['enGB'] = t['desc'], t['descEn']
         if t['id'] == CHAIN:
@@ -116,7 +117,7 @@ def generate(files, game):
             missing -= load(lang_file)['strings'].keys()
             check(not missing, (lang, missing))
     validate_text(all_bp, loc, gear)
-    print('Verified 356 mechanics, 86 equipment IDs, 1469 blueprint IDs and both locales.')
+    print('Verified 356 mechanics, 86 equipment IDs, 1471 blueprint IDs and both locales.')
 
 
 def validate_mechanics(root, manifest, contract, bp):
@@ -133,7 +134,7 @@ def validate_mechanics(root, manifest, contract, bp):
         if kind == 'thunder_dual_stack':
             types = [c['$type'].split(', ')[-1] for c in bp[row['feature']]['Components']]
             check('IncreaseSpellDescriptorCasterLevel' in types and
-                  (not row['dice'] or 'AddSpellDiceBonusTrigger' in types), kind)
+                  (not row['dice'] or 'DraconicBloodlineArcana' in types), kind)
         elif kind == 'sandro_cloak_undead_mind':
             check(row['feature'] in read('src/Mod/HeroesEquipmentMod/SandroCloakBonuses.cs'), kind)
         elif kind == 'per_combat_res_only':
@@ -150,6 +151,8 @@ def validate_mechanics(root, manifest, contract, bp):
                 check(v in bp or v in contract['vanilla'], (kind, v))
         if kind == 'undead_king_4pc_lord':
             check(row['feature'] == CHAIN, kind)
+        if kind == 'flame_kill_burst':
+            check(row['dice'] == 10 and row['radius'] == 20 and row['stage'] in (3, 4, 5), row)
         if kind == 'kirin_chill':
             check(row['rounds'] == 2 and any(c.get('Condition') == 'Slowed'
                   for c in bp[row['buff']]['Components']), kind)
@@ -157,10 +160,69 @@ def validate_mechanics(root, manifest, contract, bp):
             check(row['bonus'] == 2 and row['descriptor'] == 'Insight', kind)
 
 
+def validate_changes(bp, contract):
+    toggle, buff = contract['cold_toggle']
+    original = sorted(bp.keys() - {toggle, buff})
+    check(len(bp) == 1471 and hashlib.sha256('\n'.join(original).encode()).hexdigest()
+          == contract['v0311_ids'], 'legacy blueprint drift')
+    ability = bp[toggle]
+    check(ability['m_Buff'] == '!bp_' + buff and ability['ActivationType'] == 'Immediately'
+          and ability['m_ActivateWithUnitCommand'] == 'Free' and ability['DoNotTurnOffOnRest']
+          and not ability['OnlyInCombat'] and not ability['Components'], 'cold toggle')
+    effects = bp[buff]['Components']
+    check(len(effects) == 1 and effects[0]['$type'].endswith(', ChangeSpellElementalDamage')
+          and effects[0]['Element'] == 'Cold', 'cold conversion')
+    seen, grants = {}, set()
+    for uid, feature in bp.items():
+        for c in feature.get('Components', []):
+            name = c['$type'].split(', ')[-1]
+            check(name != 'AddSpellDiceBonusTrigger', uid)
+            if name == 'AddFacts' and '!bp_' + toggle in c['m_Facts']:
+                grants.add(feature['name'])
+            if name == 'DraconicBloodlineArcana':
+                value = c['Value']
+                check(c['name'] and c['UseContextBonus'] and c['SpellsOnly'] and
+                      value['ValueType'] == 'Simple' and value['Value'] > 0, uid)
+                seen.setdefault(uid, []).append([c['SpellDescriptor']['m_IntValue'], value['Value']])
+    check(grants == {f'staff-of-the-tides_Feature_T{i}' for i in range(1, 6)}, grants)
+    check(seen == contract['elemental_bonus'] and len(seen) == 11 and
+          sum(map(len, seen.values())) == 14, 'elemental bonus changed')
+
+
+TAGS = re.compile(r'<(/?)(color|b|i|size)(?:=[^>]+)?>|\{(g\|[^}]+|/g)\}', re.I)
+
+
+def validate_markup(value, key):
+    opened = []
+    for token in TAGS.finditer(value):
+        tag = token[2].lower() if token[2] else 'g'
+        if token[1] or token[3] == '/g':
+            check(opened and opened.pop() == tag, (key, token[0]))
+        else:
+            opened.append(tag)
+    check(not opened and '\ufffd' not in value, (key, opened))
+
+
 def validate_text(bp, loc, gear):
     def text(v, prop):
         return loc.get((v.get(prop) or {}).get('m_Key'), {}).get('zhCN', '')
+    cards = set()
+    for uid, item in gear.items():
+        if bp[uid]['$type'].endswith('BlueprintItemWeapon'):
+            for tier in item.get('tiers') or [item['static']]:
+                cards.add(bp[tier['enchant']]['m_Description']['m_Key'])
+        else:
+            cards.add(bp[uid]['m_DescriptionText']['m_Key'])
+    for key in cards:
+        for locale in ('zhCN', 'enGB'):
+            body = loc[key][locale]
+            check(body.startswith('<b>') and '• ' in body and 'Full effects of this tier' not in body, key)
     for x in loc.values():
+        for locale in ('zhCN', 'enGB'):
+            validate_markup(x[locale], x['SimpleName'])
+        plain = TAGS.sub('', x['zhCN'])
+        check(not re.search(r'(?<![A-Za-z])(CL|DC|AC|DR|BAB|SR)(?![A-Za-z])', plain), x['SimpleName'])
+        check(all(line.count('；') <= 4 for line in plain.splitlines()), x['SimpleName'])
         check(x['zhCN'].strip() and x['enGB'].strip() and
               not re.search('[一-鿿]', x['enGB']), x['SimpleName'])
     names = {i['cn'] for i in gear.values()}

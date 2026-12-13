@@ -1,0 +1,54 @@
+{
+ "AssetId": "6a1b1e31e0f95e0a8084e0964d362bb2",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "4f3e878a-647e-5743-8c7b-346fc874656f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "298ba605-12b9-59b2-91d6-49051023a87d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "f913e1086c5b32f428774fa1eed85944",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_7ad83cd9291a56e28d1b8a74fd0070fa",
+  "Group": "None",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": false,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": true,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "staff-of-the-tides_ColdSwitch"
+ }
+}

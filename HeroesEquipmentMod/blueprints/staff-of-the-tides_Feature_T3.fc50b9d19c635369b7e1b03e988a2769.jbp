@@ -132,6 +132,19 @@
     "UseThisAsResource": false,
     "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
     "name": "$AddAbilityResources$67cea276-d1d6-5ce1-aa1b-de3bdd3ba7c9"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_6a1b1e31e0f95e0a8084e0964d362bb2"
+    ],
+    "name": "$AddFacts$fb107b97-cfdd-5814-982f-891c5bc691f0"
    }
   ],
   "Comment": "",

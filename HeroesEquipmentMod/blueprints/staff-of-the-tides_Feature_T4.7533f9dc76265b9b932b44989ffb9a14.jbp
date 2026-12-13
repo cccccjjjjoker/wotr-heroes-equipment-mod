@@ -112,16 +112,22 @@
     "name": "$AddDamageResistanceEnergy$873f37aa-7c9e-5db6-946b-5c6d343537b4"
    },
    {
-    "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
-    "CheckSpellDescriptor": true,
-    "SpellDescriptorsList": {
+    "$type": "b28a328470454009a7413b591eb4d867, DraconicBloodlineArcana",
+    "name": "$DraconicBloodlineArcana$2dcef6f9-a31e-5297-bf41-1a3f9de77f5e",
+    "m_Overrides": [],
+    "SpellDescriptor": {
      "m_IntValue": 4
     },
-    "DiceBonuses": [
-     2
-    ],
-    "DiceValues": [],
-    "name": "$AddSpellDiceBonusTrigger$fe34a3d6-3038-5185-937f-cb26faad7283"
+    "SpellsOnly": true,
+    "UseContextBonus": true,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null
+    }
    },
    {
     "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
@@ -160,6 +166,19 @@
     "UseThisAsResource": false,
     "m_Resource": "!bp_90b9055c91075d77ba55ded536d281f9",
     "name": "$AddAbilityResources$fd81ca94-c5a0-562c-88b2-70d7c15655dd"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_6a1b1e31e0f95e0a8084e0964d362bb2"
+    ],
+    "name": "$AddFacts$b68b182d-4b95-5bd1-888e-337f0532fb27"
    }
   ],
   "Comment": "",

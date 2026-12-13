@@ -1,0 +1,55 @@
+{
+ "AssetId": "7ad83cd9291a56e28d1b8a74fd0070fa",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [
+   "$ChangeSpellElementalDamage$0bb220a8-1725-5a00-8e61-6c2516bc650e"
+  ],
+  "Components": [
+   {
+    "$type": "5efc5125f635b5f4f94f04ad41f9ea26, ChangeSpellElementalDamage",
+    "name": "$ChangeSpellElementalDamage$0bb220a8-1725-5a00-8e61-6c2516bc650e",
+    "m_Overrides": [],
+    "Element": "Cold"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "4f3e878a-647e-5743-8c7b-346fc874656f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "298ba605-12b9-59b2-91d6-49051023a87d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "f913e1086c5b32f428774fa1eed85944",
+   "fileid": 21300000
+  },
+  "IsClassFeature": false,
+  "m_Flags": "HiddenInUi, StayOnDeath",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "staff-of-the-tides_coldswitch_buff"
+ }
+}

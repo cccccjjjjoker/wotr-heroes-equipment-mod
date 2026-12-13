@@ -9710,10 +9710,9 @@
    "weapon": "2fab2f3bb089590582f4056fecc8676b",
    "slug": "dragon-flame-tongue",
    "stage": 3,
-   "kind": "flame_crit_kill_fireball",
-   "spell": "2d81362af43aeac4387a3d4fced489c3",
-   "cl": 15,
-   "dc": 26
+   "kind": "flame_kill_burst",
+   "dice": 10,
+   "radius": 20
   },
   {
    "feature": "842b3d07d6fc56738baf57452858d32e",
@@ -9740,10 +9739,9 @@
    "weapon": "2fab2f3bb089590582f4056fecc8676b",
    "slug": "dragon-flame-tongue",
    "stage": 4,
-   "kind": "flame_crit_kill_fireball",
-   "spell": "2d81362af43aeac4387a3d4fced489c3",
-   "cl": 15,
-   "dc": 26
+   "kind": "flame_kill_burst",
+   "dice": 10,
+   "radius": 20
   },
   {
    "feature": "fe36df3f3a71530abe8b4fa6fad65f1b",
@@ -9770,10 +9768,9 @@
    "weapon": "2fab2f3bb089590582f4056fecc8676b",
    "slug": "dragon-flame-tongue",
    "stage": 5,
-   "kind": "flame_crit_kill_fireball",
-   "spell": "2d81362af43aeac4387a3d4fced489c3",
-   "cl": 15,
-   "dc": 26
+   "kind": "flame_kill_burst",
+   "dice": 10,
+   "radius": 20
   },
   {
    "feature": "3b2ba4a01e7554e1b4dafa9f1d387cc0",

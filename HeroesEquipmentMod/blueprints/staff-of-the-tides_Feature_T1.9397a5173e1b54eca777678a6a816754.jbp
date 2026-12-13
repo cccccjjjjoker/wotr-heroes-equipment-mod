@@ -26,6 +26,19 @@
     "SpellsOnly": false,
     "m_Flags": 0,
     "name": "$IncreaseSpellDescriptorCasterLevel$8fd8e6f1-3b4a-51f4-b712-4fcc2ed314df"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_6a1b1e31e0f95e0a8084e0964d362bb2"
+    ],
+    "name": "$AddFacts$ecd8b144-bf1e-5e57-b89d-6998bb6514f3"
    }
   ],
   "Comment": "",

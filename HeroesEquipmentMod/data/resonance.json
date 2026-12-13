@@ -1392,7 +1392,7 @@
    "s": 0,
    "need": 2,
    "title": "死灵秘法",
-   "desc": "所有法术的施法者等级+2，法术穿透检定+4，死灵系与咒法系法术的豁免难度等级+1。",
+   "desc": "所有法术的施法者等级 +2，法术穿透检定 +4，死灵系与咒法系法术的豁免难度等级 +1。",
    "titleEn": "Necromantic Lore",
    "descEn": "You gain +2 to caster level and +4 on checks to overcome spell resistance. The DC of your necromancy and conjuration spells increases by 1."
   },
@@ -1410,7 +1410,7 @@
    "s": 0,
    "need": 6,
    "title": "灵魂收割",
-   "desc": "死灵系与咒法系的伤害或控制法术额外造成每施法者等级1d6点污邪伤害。施法者获得40点临时生命值，每角色等级再增加3点，持续24小时。每次施法至多获得一次临时生命值。",
+   "desc": "死灵系与咒法系的伤害或控制法术额外造成每施法者等级 1d6 点污邪伤害。施法者获得 40 点临时生命值，每角色等级再增加 3 点，持续 24 小时。每次施法至多获得一次临时生命值。",
    "titleEn": "Soul Harvest",
    "descEn": "Offensive and control spells of the necromancy and conjuration schools deal an additional 1d6 points of unholy damage per caster level. Once per cast, you gain 40 temporary hit points plus 3 per character level for 24 hours."
   },
@@ -1419,10 +1419,10 @@
    "s": 0,
    "need": 8,
    "title": "亡灵统御",
-   "desc": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。\n冥法连咏。仅限装备者本人，每场战斗一次。以标准动作成功施放一道五环及以上的死灵系法术，或一道任意环级的巫妖道途专属法术后，本轮内可用自由动作施放下一道四环及以下的任意学派法术。两道法术均须来自法术书，照常消耗法术位和材料。",
+   "desc": "友方不死生物的全部属性获得 +6 污邪加值和伤害减免 10/善良。死灵系法术豁免难度等级 +2，心智影响法术豁免难度等级 +3。\n冥法连咏。仅限装备者本人，每场战斗一次。以标准动作成功施放一道五环及以上的死灵系法术，或一道任意环级的巫妖道途专属法术后，本轮内可用自由动作施放下一道一至四环的任意学派法术。两道法术均须来自法术书，照常消耗法术位和材料。",
    "titleEn": "Undead Mastery",
-   "descEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. Once per combat, after successfully casting a necromancy spell of 5th level or higher or an exclusive Lich spell of any level as a standard action, the wearer can cast their next spell of 4th level or lower from any school as a free action this round. Both spells must come from your spellbook and consume spell slots and material components as usual.",
-   "baseZh": "友方不死生物的全部属性获得+6污邪加值和伤害减免10/善良。死灵系法术豁免难度等级+2，心智影响法术豁免难度等级+3。",
+   "descEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. Once per combat, after successfully casting a necromancy spell of 5th level or higher or an exclusive Lich spell of any level as a standard action, the wearer can cast their next spell of 1st to 4th level from any school as a free action this round. Both spells must come from your spellbook and consume spell slots and material components as usual.",
+   "baseZh": "友方不死生物的全部属性获得 +6 污邪加值和伤害减免 10/善良。死灵系法术豁免难度等级 +2，心智影响法术豁免难度等级 +3。",
    "baseEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3."
   },
   {
@@ -1430,7 +1430,7 @@
    "s": 0,
    "need": 10,
    "title": "大巫妖",
-   "desc": "智力、感知与魅力各+4，所有法术豁免难度等级+3，每日已掌握的1至10环法术位各增加1个。免疫流血、毒素、疾病与震慑。",
+   "desc": "智力、感知与魅力各 +4，所有法术豁免难度等级 +3，每次休息已掌握的 1 至 10 环法术位各增加 1 个。免疫流血、毒素、疾病与震慑。",
    "titleEn": "Archlich",
    "descEn": "You gain +4 to Intelligence, Wisdom and Charisma, +3 to spell DCs and one additional daily spell slot of each spell level you know from 1st to 10th. You are immune to bleed, poison, disease and stun."
   },
@@ -1439,7 +1439,7 @@
    "s": 0,
    "need": 12,
    "title": "鬼王降临",
-   "desc": "智力、感知与魅力额外各+4，所有法术豁免难度等级额外+2。每场战斗一次，受到致命伤害时，生命值至少维持在1点，持续1轮，并立即回复100点生命值。",
+   "desc": "智力、感知与魅力额外各 +4，所有法术豁免难度等级额外 +2。每场战斗一次，受到致命伤害时，生命值至少维持在 1 点，持续 1 轮，并立即回复 100 点生命值。",
    "titleEn": "Rise of the Undead King",
    "descEn": "You gain an additional +4 to Intelligence, Wisdom and Charisma and +2 to spell DCs. Once per combat, lethal damage instead heals you for 100 hit points and prevents your hit points from falling below 1 for 1 round."
   },
@@ -1448,7 +1448,7 @@
    "s": 0,
    "need": 14,
    "title": "永恒不朽",
-   "desc": "所有法术施法者等级+1，咒法系法术豁免难度等级+1。每场战斗首次击杀非召唤敌人时，恢复一个已消耗的最高9环法术位，并为30英尺内友方不死生物恢复80点生命。",
+   "desc": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复一个已消耗的最高 9 环法术位，并为 30 英尺内友方不死生物恢复 80 点生命。",
    "titleEn": "Eternal Reign",
    "descEn": "You gain +1 to caster level and +1 to the DC of conjuration spells. Your first kill of a non-summoned enemy each combat restores your highest expended spell slot of 9th level or lower and heals allied undead within 30 feet for 80 hit points."
   },
@@ -1457,7 +1457,7 @@
    "s": 1,
    "need": 2,
    "title": "诅咒防护",
-   "desc": "防御等级+5，所有豁免检定+4，近战攻击检定+2。所有法术施法者等级与豁免难度等级+1，死灵和咒法系法术豁免难度等级额外+1。",
+   "desc": "防御等级 +5，所有豁免检定 +4，近战攻击检定 +2。所有法术施法者等级与豁免难度等级 +1，死灵和咒法系法术豁免难度等级额外 +1。",
    "titleEn": "Cursed Aegis",
    "descEn": "You gain +5 to AC, +4 on saving throws, +2 on melee attack rolls and +1 to caster level and spell DCs. Necromancy and conjuration spells gain an additional +1 to their DC."
   },
@@ -1466,7 +1466,7 @@
    "s": 1,
    "need": 4,
    "title": "四重灾厄",
-   "desc": "30英尺内敌人陷入迟缓与战栗，力量和敏捷-4，攻击和豁免检定-2。自身近战伤害+6。",
+   "desc": "30 英尺内敌人陷入迟缓与战栗，力量和敏捷 -4，攻击和豁免检定 -2。自身近战伤害 +6。",
    "titleEn": "Fourfold Curse",
    "descEn": "Enemies within 30 feet are slowed and shaken and take a –4 penalty to Strength and Dexterity and a –2 penalty on attack rolls and saving throws. You gain +6 to melee damage."
   },
@@ -1475,7 +1475,7 @@
    "s": 1,
    "need": 6,
    "title": "摄魂魔刃",
-   "desc": "近战攻击检定+4，近战命中额外造成4d6点污邪伤害，并使目标防御等级和法术抗力降低4点，持续2轮。",
+   "desc": "近战攻击检定 +4，近战命中额外造成 4d6 点污邪伤害，并使目标防御等级和法术抗力降低 4 点，持续 2 轮。",
    "titleEn": "Soulreaver",
    "descEn": "You gain +4 on melee attack rolls. Melee hits deal an additional 4d6 points of unholy damage and reduce the target’s AC and spell resistance by 4 for 2 rounds."
   },
@@ -1484,7 +1484,7 @@
    "s": 1,
    "need": 8,
    "title": "死亡骑士",
-   "desc": "近战重击威胁范围扩大1，重击额外造成8d6点污邪伤害。每轮首次近战命中30英尺内存活敌人时，以全额攻击加值追加一次攻击。",
+   "desc": "近战重击威胁范围扩大 1，重击额外造成 8d6 点污邪伤害。每轮首次近战命中 30 英尺内存活敌人时，以全额攻击加值追加一次攻击。",
    "titleEn": "Death Knight",
    "descEn": "Your melee critical threat range increases by 1. Melee critical hits deal an additional 8d6 points of unholy damage. Once per round, your first melee hit against a surviving enemy within 30 feet grants an extra attack at your full attack bonus."
   },
@@ -1493,7 +1493,7 @@
    "s": 1,
    "need": 10,
    "title": "恐怖君王",
-   "desc": "力量、敏捷与体质各+6，近战攻击无视20点物理伤害减免。每轮首次近战重击或击杀时，恢复40点生命，并对15英尺内敌人造成8d6点负能量伤害。",
+   "desc": "力量、敏捷与体质各 +6，近战攻击无视 20 点物理伤害减免。每轮首次近战重击或击杀时，恢复 40 点生命，并对 15 英尺内敌人造成 8d6 点负能量伤害。",
    "titleEn": "Dread Lord",
    "descEn": "You gain +6 to Strength, Dexterity and Constitution. Melee attacks bypass 20 points of physical damage reduction. Your first melee critical hit or kill each round heals you for 40 hit points and deals 8d6 points of negative energy damage to enemies within 15 feet."
   },
@@ -1502,7 +1502,7 @@
    "s": 2,
    "need": 2,
    "title": "奥术洞察",
-   "desc": "法术穿透检定获得+4加值，所有法术的施法者等级获得+2加值、豁免难度等级获得+1加值。",
+   "desc": "法术穿透检定获得 +4 加值，所有法术的施法者等级获得 +2 加值、豁免难度等级获得 +1 加值。",
    "titleEn": "Arcane Insight",
    "descEn": "You gain +4 on checks to overcome spell resistance, +2 to caster level and +1 to spell DCs."
   },
@@ -1520,7 +1520,7 @@
    "s": 2,
    "need": 6,
    "title": "大法师真传",
-   "desc": "智力、感知与魅力属性值各获得+4加值，每日6至9环法术位各增加1个。每轮限1次，施放单体伤害或控制法术时自动向30英尺内另一名敌人弹射一次。",
+   "desc": "智力、感知与魅力属性值各获得 +4 加值，每次休息 6 至 9 环法术位各增加 1 个。每轮限 1 次，施放单体伤害或控制法术时自动向 30 英尺内另一名敌人弹射一次。",
    "titleEn": "Archmage’s Legacy",
    "descEn": "You gain +4 to Intelligence, Wisdom and Charisma and one additional daily spell slot of each level from 6th to 9th. Once per round, a single-target damage or control spell also strikes another enemy within 30 feet."
   },
@@ -1538,7 +1538,7 @@
    "s": 3,
    "need": 2,
    "title": "坚守",
-   "desc": "防御等级获得+4加值，获得伤害减免15/—，并免疫能量吸取与属性吸取。",
+   "desc": "防御等级获得 +4 加值，获得伤害减免 15/—，并免疫能量吸取与属性吸取。",
    "titleEn": "Stand Firm",
    "descEn": "You gain +4 to AC, DR 15/— and immunity to energy drain and ability drain."
   },
@@ -1547,7 +1547,7 @@
    "s": 3,
    "need": 4,
    "title": "圣堂光辉",
-   "desc": "展开30英尺圣堂光辉灵光，使范围内友军的攻击检定与所有豁免检定获得+3加值、武器视同善良阵营与寒铁材质，并使范围内邪恶敌人的攻击检定承受-2减值。",
+   "desc": "展开 30 英尺圣堂光辉灵光，使范围内友军的攻击检定与所有豁免检定获得 +3 加值、武器视同善良阵营与寒铁材质，并使范围内邪恶敌人的攻击检定承受 -2 减值。",
    "titleEn": "Radiance of Heaven",
    "descEn": "Allies within 30 feet gain +3 on attack rolls and saving throws. Their weapons count as good-aligned and cold iron. Evil enemies in the aura take a –2 penalty on attack rolls."
   },
@@ -1556,7 +1556,7 @@
    "s": 3,
    "need": 6,
    "title": "天使降临",
-   "desc": "每回合首次命中（近战或伤害神术）触发 15英尺圣光震荡，对敌方造成 6d6 点神圣伤害并为友方回复 30 点生命值；每场战斗 1 次，任一友方濒死时自动为其触发满效「生命之息」。",
+   "desc": "每回合首次命中（近战或伤害神术）触发 15 英尺圣光震荡，对敌方造成 6d6 点神圣伤害并为友方回复 30 点生命值；每场战斗 1 次，任一友方濒死时自动为其触发满效「生命之息」。",
    "titleEn": "Angelic Descent",
    "descEn": "Each turn, your first melee hit or damaging divine spell deals 6d6 points of holy damage to enemies and heals allies for 30 hit points within 15 feet. Once per combat, a dying ally automatically receives a maximized Breath of Life."
   },
@@ -1565,7 +1565,7 @@
    "s": 3,
    "need": 8,
    "title": "不落圣城",
-   "desc": "圣堂救援触发时，自身及30英尺内友军获得「天命所归」，持续10分钟，每战一次。不消耗原有使用次数。",
+   "desc": "圣堂救援触发时，自身及 30 英尺内友军获得「天命所归」，持续 10 分钟，每战一次。不消耗原有使用次数。",
    "titleEn": "Unconquered Citadel",
    "descEn": "Once per combat, when an ally is rescued, you and allies within 30 feet gain Inevitable Fate for 10 minutes without expending a use."
   },
@@ -1574,7 +1574,7 @@
    "s": 4,
    "need": 2,
    "title": "军势",
-   "desc": "力量与体质属性值各获得+4加值，移动与冲锋无视困难地形，武器攻击视同精金与寒铁材质。",
+   "desc": "力量与体质属性值各获得 +4 加值，移动与冲锋无视困难地形，武器攻击视同精金与寒铁材质。",
    "titleEn": "Might of Arms",
    "descEn": "You gain +4 to Strength and Constitution and ignore difficult terrain while moving or charging. Your weapons count as adamantine and cold iron."
   },
@@ -1592,7 +1592,7 @@
    "s": 4,
    "need": 6,
    "title": "破阵",
-   "desc": "每轮一次，冲锋时首次命中使目标的防御等级降低4点，持续2轮。",
+   "desc": "每轮一次，冲锋时首次命中使目标的防御等级降低 4 点，持续 2 轮。",
    "titleEn": "Break the Line",
    "descEn": "Once per round, the first hit of a charge reduces the target’s AC by 4 for 2 rounds."
   },
@@ -1601,7 +1601,7 @@
    "s": 4,
    "need": 8,
    "title": "军团践踏",
-   "desc": "击杀敌人后，30英尺内友军下一次武器命中附加6d6点物理伤害，持续1轮，每轮一次。",
+   "desc": "击杀敌人后，30 英尺内友军下一次武器命中附加 6d6 点物理伤害，持续 1 轮，每轮一次。",
    "titleEn": "Trampling Legion",
    "descEn": "Once per round on a kill, allies within 30 feet deal an additional 6d6 points of physical damage on their next weapon hit within 1 round."
   },
@@ -1610,7 +1610,7 @@
    "s": 5,
    "need": 2,
    "title": "潜袭",
-   "desc": "敏捷属性值获得+4加值，隐匿检定获得+10加值，偷袭伤害增加3d6，武器攻击无视敌方普通隐蔽失手率；在隐匿或隐形状态下发动的每次攻击额外造成6点力场伤害。",
+   "desc": "敏捷属性值获得 +4 加值，隐匿检定获得 +10 加值，偷袭伤害增加 3d6，武器攻击无视敌方普通隐蔽失手率；在隐匿或隐形状态下发动的每次攻击额外造成 6 点力场伤害。",
    "titleEn": "Ambush",
    "descEn": "You gain +4 to Dexterity, +10 on Stealth checks and 3d6 sneak attack damage. Your weapons ignore the miss chance from normal concealment. Attacks made while hidden or invisible deal 6 additional points of force damage."
   },
@@ -1619,7 +1619,7 @@
    "s": 5,
    "need": 4,
    "title": "暗影猎手",
-   "desc": "先攻检定双骰取高；每场战斗第 1 轮全部攻击自动按目标措手不及防御等级结算；对生命值低于 50% 的敌人武器伤害提高 30%。",
+   "desc": "先攻检定掷两次取较高结果；每场战斗第 1 轮全部攻击自动按目标措手不及防御等级结算；对生命值低于 50% 的敌人武器伤害提高 30%。",
    "titleEn": "Shadow Hunter",
    "descEn": "Roll initiative twice and take the better result. During the first round of combat, your attacks target flat-footed AC. Your weapons deal 30% more damage to enemies below half health."
   },
@@ -1628,7 +1628,7 @@
    "s": 5,
    "need": 6,
    "title": "致命标记",
-   "desc": "每轮首次命中措手不及的敌人时，其防御等级降低3点，持续2轮。",
+   "desc": "每轮首次命中措手不及的敌人时，其防御等级降低 3 点，持续 2 轮。",
    "titleEn": "Death Mark",
    "descEn": "Your first hit against a flat-footed enemy each round reduces its AC by 3 for 2 rounds."
   },
@@ -1637,7 +1637,7 @@
    "s": 5,
    "need": 8,
    "title": "终结",
-   "desc": "每轮一次，命中生命值低于一半且带有「致命标记」的目标时，额外造成10d6点力场伤害。",
+   "desc": "每轮一次，命中生命值低于一半且带有「致命标记」的目标时，额外造成 10d6 点力场伤害。",
    "titleEn": "Execution",
    "descEn": "Once per round, hitting a marked enemy below half health deals an additional 10d6 points of force damage."
   },
@@ -1646,7 +1646,7 @@
    "s": 6,
    "need": 2,
    "title": "龙血",
-   "desc": "最大生命值提高角色等级×5，所有豁免检定获得+3加值，并免疫眩晕与恐惧效应。",
+   "desc": "最大生命值提高角色等级×5，所有豁免检定获得 +3 加值，并免疫眩晕与恐惧效应。",
    "titleEn": "Dragon Blood",
    "descEn": "Your maximum hit points increase by 5 per character level. You gain +3 on saving throws and immunity to daze and fear."
   },
@@ -1655,7 +1655,7 @@
    "s": 6,
    "need": 4,
    "title": "龙神降福",
-   "desc": "全六维属性各获得+4加值，攻击与施法无视常规元素抗性。每场战斗1次，承受致命伤害时保留1点生命值持续1轮并回复120点生命值。",
+   "desc": "所有属性各获得 +4 加值，攻击与施法无视常规元素抗性。每场战斗 1 次，承受致命伤害时保留 1 点生命值持续 1 轮并回复 120 点生命值。",
    "titleEn": "Blessing of the Dragon Gods",
    "descEn": "You gain +4 to all ability scores. Your attacks and spells ignore ordinary elemental resistances. Once per combat, lethal damage instead heals you for 120 hit points and prevents your hit points from falling below 1 for 1 round."
   },
@@ -1664,7 +1664,7 @@
    "s": 6,
    "need": 6,
    "title": "龙息回响",
-   "desc": "首次元素伤害在目标周围 10英尺对敌方附加同属性 6d6 伤害。每轮一次。",
+   "desc": "首次元素伤害在目标周围 10 英尺对敌方附加同属性 6d6 伤害。每轮一次。",
    "titleEn": "Echoing Breath",
    "descEn": "Once per round, dealing elemental damage deals another 6d6 points of the same type to enemies within 10 feet of the target."
   },
@@ -1673,7 +1673,7 @@
    "s": 6,
    "need": 8,
    "title": "群龙觉醒",
-   "desc": "每场战斗首次使用雷霆龙息或冥龙吐息后3轮内，每轮首次以武器或法术伤害敌人时额外造成10d6点对应属性伤害。",
+   "desc": "每场战斗首次使用雷霆龙息或冥龙吐息后 3 轮内，每轮首次以武器或法术伤害敌人时额外造成 10d6 点对应属性伤害。",
    "titleEn": "Awakening of the Dragons",
    "descEn": "For 3 rounds after your first use of Thunder Breath or Nether Breath each combat, your first damaging weapon hit or spell each round deals an additional 10d6 points of the corresponding damage type."
   }

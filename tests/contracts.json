@@ -101,9 +101,6 @@
    "element feature ignore_imm ignore_res imm_half kind slug stage weapon",
    "element feature ignore_imm ignore_res kind slug stage weapon"
   ],
-  "flame_crit_kill_fireball": [
-   "cl dc feature kind slug spell stage weapon"
-  ],
   "flame_mark_3": [
    "buff feature kind pierce_base_15 rounds slug stage weapon"
   ],
@@ -284,6 +281,9 @@
   ],
   "wolf_flank_5": [
    "crit_bite feature kind slug stage team_dice weapon"
+  ],
+  "flame_kill_burst": [
+   "dice feature kind radius slug stage weapon"
   ]
  },
  "HeroesEquipmentExpansion": {
@@ -876,7 +876,7 @@
   "e03425714a9357ecb40a10fbae467132",
   "f7b68fca8f705503893af89361d1a619"
  ],
- "asset_ids_sha256": "230586b33debc5acaca2b4410483980046b533f4ee6a40c85bf7372be45bcb07",
+ "asset_ids_sha256": "b834a1bf5e149ac12b946f71fe26126fc286bfab1e09f86389805f8b85c64bca",
  "guid_fields": [
   "abil",
   "ability",
@@ -917,5 +917,90 @@
   "vamp_guid",
   "vuln_buff",
   "weapon"
+ ],
+ "elemental_bonus": {
+  "79f06630b54258848c7559759c20f3a6": [
+   [
+    1073741824,
+    2
+   ]
+  ],
+  "a085d2ba48c85b739d7e7a8f7e0d9319": [
+   [
+    1073741824,
+    4
+   ]
+  ],
+  "7533f9dc76265b9b932b44989ffb9a14": [
+   [
+    4,
+    2
+   ]
+  ],
+  "5bf686a19db75b4288940e3bf22d55e1": [
+   [
+    4,
+    3
+   ]
+  ],
+  "3a62067a270851d49e6d689e8106c49f": [
+   [
+    8,
+    2
+   ],
+   [
+    1073741824,
+    2
+   ]
+  ],
+  "e30707b5aeff52a585af2b53d88072ef": [
+   [
+    8,
+    3
+   ],
+   [
+    1073741824,
+    3
+   ]
+  ],
+  "4a708a2faa5e574bbc5f01527acf2056": [
+   [
+    8,
+    4
+   ],
+   [
+    1073741824,
+    4
+   ]
+  ],
+  "60c7dc0a5a7d51838cbc82a927533f40": [
+   [
+    8,
+    2
+   ]
+  ],
+  "be675e5f06705e2d92ecfec01ad52d26": [
+   [
+    1,
+    2
+   ]
+  ],
+  "a4195b0f449b562fabd5753eba33d273": [
+   [
+    1,
+    3
+   ]
+  ],
+  "5837e2e466bd5df8a71e33afae2f9f6b": [
+   [
+    1,
+    4
+   ]
+  ]
+ },
+ "v0311_ids": "230586b33debc5acaca2b4410483980046b533f4ee6a40c85bf7372be45bcb07",
+ "cold_toggle": [
+  "6a1b1e31e0f95e0a8084e0964d362bb2",
+  "7ad83cd9291a56e28d1b8a74fd0070fa"
  ]
 }

@@ -79,28 +79,40 @@
     "name": "$SpellPenetrationBonus$dbc4fa6a-43ad-5056-baae-f390c8535cd3"
    },
    {
-    "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
-    "CheckSpellDescriptor": true,
-    "SpellDescriptorsList": {
+    "$type": "b28a328470454009a7413b591eb4d867, DraconicBloodlineArcana",
+    "name": "$DraconicBloodlineArcana$23e94c60-b1be-58a9-882a-7f31913ed4d3",
+    "m_Overrides": [],
+    "SpellDescriptor": {
      "m_IntValue": 8
     },
-    "DiceBonuses": [
-     2
-    ],
-    "DiceValues": [],
-    "name": "$AddSpellDiceBonusTrigger$8eb45ee5-b890-5be1-ab5c-53c6c833ae32"
+    "SpellsOnly": true,
+    "UseContextBonus": true,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null
+    }
    },
    {
-    "$type": "72c7b92d604dadd42b462f75bbbaaf45, AddSpellDiceBonusTrigger",
-    "CheckSpellDescriptor": true,
-    "SpellDescriptorsList": {
+    "$type": "b28a328470454009a7413b591eb4d867, DraconicBloodlineArcana",
+    "name": "$DraconicBloodlineArcana$7ae0b3a0-11fb-5f1b-abad-5e1a657a08fc",
+    "m_Overrides": [],
+    "SpellDescriptor": {
      "m_IntValue": 1073741824
     },
-    "DiceBonuses": [
-     2
-    ],
-    "DiceValues": [],
-    "name": "$AddSpellDiceBonusTrigger$4991ba7f-7b55-5a07-ba6a-9aac7172e9d4"
+    "SpellsOnly": true,
+    "UseContextBonus": true,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null
+    }
    },
    {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",

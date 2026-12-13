@@ -85,6 +85,13 @@ class Check
             xml.Position = 0;
             Require(!((Settings)config.Deserialize(xml)).EnableChainCasting, "UMM settings round trip");
         }
+        Require(!HeroesEquipmentMod.Main.BlocksLegacy(false,false) &&
+            HeroesEquipmentMod.Main.BlocksLegacy(false,true) && HeroesEquipmentMod.Main.BlocksLegacy(true,false)
+            && HeroesEquipmentMod.Main.BlocksLegacy(true,true), "legacy expansion");
+        Require(EquipmentMechanics.CanBurn(false,false,false,true) &&
+            !EquipmentMechanics.CanBurn(true,false,false,true) && !EquipmentMechanics.CanBurn(false,true,false,true) &&
+            !EquipmentMechanics.CanBurn(false,false,true,true) && !EquipmentMechanics.CanBurn(false,false,false,false),
+            "flame burst target filter");
         var turn = new object();
         var time = TimeSpan.Zero;
         var w = new ChainWindow();
@@ -97,8 +104,10 @@ class Check
         w = new ChainWindow();
         w.Offer(turn, time);
         Require(!w.IsAvailable(new object(), time) && !w.IsAvailable(null, time), "turn expiry");
+        Require(!ChainCasting.CanFollow(0) && w.IsAvailable(turn, time), "cantrip does not consume");
+        Require(!w.CanUse(turn, time, false) && w.CanUse(turn, time, true), "re-equip within turn");
         w.Expire();
-        Require(!w.IsAvailable(turn, time) && !w.Offer(turn, time), "toggle or gear change");
+        Require(!w.IsAvailable(turn, time) && !w.Offer(turn, time), "toggle off");
         w = new ChainWindow();
         w.Offer(null, time);
         Require(w.IsAvailable(null, TimeSpan.FromMilliseconds(5999)) &&
@@ -113,7 +122,7 @@ class Check
                 ChainCasting.CanPrime(level,false,true,true,false) &&
                 !ChainCasting.CanPrime(level,true,true,false,false) &&
                 !ChainCasting.CanPrime(level,true,true,true,true) &&
-                ChainCasting.CanFollow(level) == (level <= 4), "level " + level);
+                ChainCasting.CanFollow(level) == (level >= 1 && level <= 4), "level " + level);
         }
         Require(ChainCasting.IsLichSpell(BlueprintGuid.Parse("bbbcaa880ac0fa0479ce3ee8ac937d50")) &&
             !ChainCasting.IsLichSpell(BlueprintGuid.Parse("03944622fbe04824684ec29ff2cec6a7")), "exclusive lich spells");
@@ -122,6 +131,19 @@ class Check
             !Resonance.Description(t,true,false).Contains("冥法连咏") &&
             Resonance.Description(t,false,true).Contains("free action") &&
             !Resonance.Description(t,false,false).Contains("Chain Casting"), "chain text");
+        var core = new Resonance.Item { core = 0, p = new int[] {2,0,0,0,0,0,0} };
+        var any = new Resonance.Item { core = -1, universal = true, p = new int[] {1,1,1,1,1,1,1} };
+        var score = new int[] {8,0,0,0,0,0,0};
+        Func<Resonance.Tier,bool> lit = tier => tier.need <= 8;
+        var shop = Resonance.Preview(core,null,false,true,true,lit).ToArray();
+        var worn = Resonance.Preview(core,score,false,true,false,lit).ToArray();
+        Require(shop.Count(line => line.Contains("◇")) == 7 && shop.Any(line => line.Contains("一至四环"))
+            && worn.First().Contains("8 / 14") && worn.Count(line => line.Contains("◆")) == 4 &&
+            worn.Count(line => line.Contains("◇")) == 3 && !worn.Any(line => line.Contains("冥法连咏")), "shop and equipped");
+        Require(Resonance.Preview(core,null,true,false,true,lit).First().Contains("not counted") &&
+            Resonance.Preview(any,null,false,true,true,lit).Count() == 2 &&
+            Resonance.Preview(any,new int[7],false,true,true,lit).Count() == 2 &&
+            Resonance.Preview(any,score,false,false,true,lit).Count(line => line.Contains("[Resonance")) == 1, "universal and backup");
         var health = (ModifiableValue)System.Runtime.Serialization.FormatterServices
             .GetUninitializedObject(typeof(ModifiableValue));
         var entry = new TrackedModifier { Tag = "ShalassaAbsorb",
@@ -188,7 +210,7 @@ class Check
                 string line = string.Join(",",Resonance.Count(gear));
                 Require(line == (string)c["expect"], c["name"] + " actual " + line);
             }
-            Console.WriteLine("PASS: " + cases.Count + " outfits, parsed mechanics, chain casting and shields");
+            Console.WriteLine("PASS: " + cases.Count + " outfits, parsed mechanics, chain casting, shields, legacy loading, flame targets and resonance previews");
             return 0;
         }
         catch (ReflectionTypeLoadException error)

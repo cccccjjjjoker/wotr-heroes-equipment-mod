@@ -91,16 +91,16 @@ namespace HeroesEquipmentMod
 
         internal static bool IsLichSpell(BlueprintGuid id) => LichSpells.Contains(id);
 
-        internal static bool CanPrime(int level, bool necromancy, bool lich, bool standard, bool fullRound) =>
-            standard && !fullRound && ((necromancy && level >= 5) || lich);
+        internal static bool CanPrime(int level, bool necromancy, bool lich, bool standard, bool nativeFullRound) =>
+            standard && !nativeFullRound && ((necromancy && level >= 5) || lich);
 
         private static bool CanPrime(AbilityData spell, CommandType action) =>
             CanPrime(spell.SpellLevel, spell.Blueprint.School == SpellSchool.Necromancy,
                 IsLichSpell(spell.Blueprint.AssetGuid) ||
                 (spell.Blueprint.Parent != null && IsLichSpell(spell.Blueprint.Parent.AssetGuid)),
-                action == CommandType.Standard, spell.RequireFullRoundAction);
+                action == CommandType.Standard, spell.Blueprint.IsFullRoundAction);
 
-        internal static bool CanFollow(int level) => level >= 0 && level <= 4;
+        internal static bool CanFollow(int level) => level >= 1 && level <= 4;
 
         internal static void Initialize(ModEntry entry)
         {
@@ -149,11 +149,6 @@ namespace HeroesEquipmentMod
 
         internal static void ResetCombat() => Windows.Clear();
 
-        internal static void OnGearChanged(UnitEntityData unit)
-        {
-            if (Windows.TryGetValue(unit, out var window) && !Equipped(unit)) window.Expire();
-        }
-
         private static bool Equipped(UnitEntityData unit) => Resonance.Live(unit, SetFeature);
 
         private static bool SpellbookSpell(AbilityData spell)
@@ -192,7 +187,7 @@ namespace HeroesEquipmentMod
             var unit = spell.Caster?.Unit;
             if (unit == null || !Windows.TryGetValue(unit, out var window) || !SpellbookSpell(spell)
                 || !CanFollow(spell.SpellLevel) || !CombatMoment(unit, out var turn, out var now)
-                || !window.IsAvailable(turn, now) || !Equipped(unit))
+                || !window.CanUse(turn, now, Equipped(unit)))
                 return null;
 
             return window;

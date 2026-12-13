@@ -549,8 +549,20 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         _legacyFactsToRemove.Clear();
     }
 
+    private static readonly BlueprintGuid ColdSwitch = BlueprintGuid.Parse("6a1b1e31e0f95e0a8084e0964d362bb2");
+
+    private static ActivatableAbility ColdToggle(UnitEntityData unit)
+    {
+        foreach (var fact in unit.Facts.List)
+            if (fact is ActivatableAbility ability && !ability.IsDisposed && ability.Blueprint.AssetGuid == ColdSwitch)
+                return ability;
+        return null;
+    }
+
     private void Reconcile(UnitEntityData unit)
     {
+        // AddFacts removes the old toggle before granting the next tier's copy.
+        bool restoreCold = ColdToggle(unit)?.IsOn == true;
         SweepLegacyStubFacts(unit);
         Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = Desired(unit);
         if (!_applied.TryGetValue(unit, out var value))
@@ -620,7 +632,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         ReconcileEnchantments(unit);
         SweepOrphanModAbilities(unit, dictionary, value);
         EquipmentMechanics.SyncUnit(unit);
-        ChainCasting.OnGearChanged(unit);
+        if (restoreCold && ColdToggle(unit) is ActivatableAbility cold && !cold.IsOn)
+            cold.IsOn = true;
     }
 
     private void ReconcileCommanderEnduringSync(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)

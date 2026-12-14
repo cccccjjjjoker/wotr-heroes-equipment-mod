@@ -29,9 +29,11 @@ namespace HeroesEquipmentMod
             return true;
         }
 
+        internal bool Pending => offered && !reserved && !spent;
+
         public bool IsAvailable(object currentTurn, TimeSpan now)
         {
-            return offered && !reserved && !spent && ReferenceEquals(turn, currentTurn)
+            return Pending && ReferenceEquals(turn, currentTurn)
                 && (turn != null || (now >= openedAt && now - openedAt < TimeSpan.FromSeconds(6)));
         }
 

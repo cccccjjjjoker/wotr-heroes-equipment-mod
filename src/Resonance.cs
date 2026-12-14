@@ -26,6 +26,7 @@ internal static class Resonance
     internal sealed class Tier { public string id, title, desc, titleEn, descEn, baseZh, baseEn; public int s, need; public BlueprintGuid guid; }
     sealed class Config { public string[] sets, setsEn, legacy; public Item[] items; public Tier[] tiers; }
     static Config data;
+    private static Tier[][] bySet;
     internal const string ChainDescriptionKey = "8bd66c97-b3de-52e5-aa1e-6a684e33dbd3";
     private static Tier chainTier;
 
@@ -56,49 +57,83 @@ internal static class Resonance
         data.tiers = data.tiers.OrderBy(t => t.s).ThenBy(t => t.need).ToArray();
         if (data.tiers.Length != 32 || data.items.Length != 86 || data.items.Any(x => x.p.Length != 7))
             throw new InvalidDataException("Incomplete resonance data");
+        bySet = Enumerable.Range(0, 7).Select(i => Tiers.Where(t => t.s == i).ToArray()).ToArray();
         chainTier = Tiers.Single(t => t.s == 0 && t.need == 8 && t.id == ChainCasting.TierId);
+        ClearFactTypes();
         BaseFacts.Clear();
         lookup = data.items.ToDictionary(i => BlueprintGuid.Parse(i.id));
         foreach (var id in data.legacy) BaseFacts.Add(BlueprintGuid.Parse(id));
         foreach (var t in Tiers) { t.guid = BlueprintGuid.Parse(t.id); if (t.s < 2) BaseFacts.Add(t.guid); }
     }
-    internal static int[] Count(HashSet<BlueprintGuid> equipped)
+    // Each owner reuses its own scratch space. Only the final score can escape to a caller.
+    internal sealed class Scores
     {
-        var result = new int[7]; var weapon = new int[7]; var link = new int[7]; int unlocked = 0, universal = 0;
-        foreach (var g in equipped)
-        {
-            if (!lookup.TryGetValue(g, out var item)) continue;
-            if (item.universal) { universal = 1; continue; }
-            if (item.core >= 0 && item.p[item.core] > 0) unlocked |= 1 << item.core;
-            for (int s = 0; s < 7; s++)
-            {
-                int p = item.p[s]; if (item.weapon) weapon[s] = Math.Max(weapon[s], p);
-                else if (item.core == s) result[s] += p;
-                else link[s] += p;
-            }
-        }
-        for (int s = 0; s < 7; s++) result[s] = (unlocked & (1 << s)) == 0 ? 0 : result[s] + weapon[s] + Math.Min(2, link[s]) + universal;
-        return result;
-    }
-    internal static HashSet<BlueprintGuid> Gear(UnitEntityData unit) => Gear(unit, null, out _);
+        private readonly HashSet<BlueprintGuid> ids = new();
+        private readonly int[] weapon = new int[7], link = new int[7];
+        internal readonly int[] Points = new int[7];
 
-    private static HashSet<BlueprintGuid> Gear(UnitEntityData unit, ItemEntity inspected, out bool backup)
-    {
-        // Points use blueprint IDs, but two hand sets can hold different copies of the same item.
-        var ids = new HashSet<BlueprintGuid>();
-        backup = inspected != null;
-        for (int i = 0; i < 20; i++)
+        internal bool ReadGear(UnitEntityData unit, ItemEntity inspected, HashSet<ItemEntity> worn)
         {
-            var equipped = EquipmentRoster.GetBodySlotItem(unit.Body, i);
-            if (equipped == null) continue;
-            if (ReferenceEquals(inspected, equipped)) backup = false;
-            if (equipped.Blueprint != null) ids.Add(equipped.Blueprint.AssetGuid);
+            ids.Clear();
+            worn?.Clear();
+            bool backup = inspected != null;
+            var body = unit.Body;
+            for (int i = 0; i < 20; i++)
+            {
+                var item = EquipmentRoster.GetBodySlotItem(body, i);
+                if (item == null) continue;
+                if (ReferenceEquals(inspected, item)) backup = false;
+                if (item.Blueprint == null) continue;
+                worn?.Add(item);
+                ids.Add(item.Blueprint.AssetGuid);
+            }
+            if (!backup) Calculate(ids);
+            return backup;
         }
-        return ids;
+
+        internal int[] Calculate(HashSet<BlueprintGuid> equipped)
+        {
+            Array.Clear(Points, 0, 7);
+            Array.Clear(weapon, 0, 7);
+            Array.Clear(link, 0, 7);
+            int unlocked = 0, universal = 0;
+            foreach (var g in equipped)
+            {
+                if (!lookup.TryGetValue(g, out var item)) continue;
+                if (item.universal) { universal = 1; continue; }
+                if (item.core >= 0 && item.p[item.core] > 0) unlocked |= 1 << item.core;
+                for (int s = 0; s < 7; s++)
+                {
+                    int p = item.p[s];
+                    if (item.weapon) weapon[s] = Math.Max(weapon[s], p);
+                    else if (item.core == s) Points[s] += p;
+                    else link[s] += p;
+                }
+            }
+            for (int s = 0; s < 7; s++)
+                Points[s] = (unlocked & (1 << s)) == 0 ? 0 : Points[s] + weapon[s] + Math.Min(2, link[s]) + universal;
+            return Points;
+        }
     }
+
+    // Cache blueprint definitions only. Ownership and activity are always queried live.
+    private static readonly Dictionary<BlueprintGuid, BlueprintUnitFact> factTypes = new();
+    internal static void ClearFactTypes() => factTypes.Clear();
+
+    internal static BlueprintUnitFact FactType(BlueprintGuid id)
+    {
+        if (!factTypes.TryGetValue(id, out var bp) || bp == null)
+        {
+            bp = ResourcesLibrary.TryGetBlueprint<BlueprintUnitFact>(id);
+            if (bp != null) factTypes[id] = bp;
+        }
+        return bp;
+    }
+
     internal static bool Live(UnitEntityData u, BlueprintGuid id)
     {
-        var bp = ResourcesLibrary.TryGetBlueprint<BlueprintUnitFact>(id); var f = bp == null ? null : u.Descriptor.GetFact(bp);
+        var bp = FactType(id);
+        var f = bp == null ? null : u.Descriptor.GetFact(bp);
         return f != null && f.IsActive && !f.IsDisposed;
     }
     internal static bool Has(UnitEntityData u, int tier) => u != null && u.IsPlayerFaction && Live(u, Tiers[tier].guid);
@@ -129,13 +164,12 @@ internal static class Resonance
                 header += "\n<color=#7A7168>" + L("位于备用武器栏（当前未计分）", "Inactive weapon set (not counted)") + "</color>";
             else if (worn)
             {
-                int max = Tiers.Last(t => t.s == s).need;
+                int max = bySet[s][bySet[s].Length - 1].need;
                 header += "  <b><color=#1F5E2C>" + L($"当前 {scores[s]} / {max} 点", $"{scores[s]} / {max} pts") + "</color></b>";
             }
             yield return header;
-            foreach (var tier in Tiers)
+            foreach (var tier in bySet[s])
             {
-                if (tier.s != s) continue;
                 string name = L($"[{tier.need} 点] {tier.title}", $"[{tier.need} pts] {tier.titleEn}");
                 string body = L("：", ": ") + Description(tier, zh, chain);
                 yield return worn && active(tier)
@@ -153,6 +187,8 @@ internal static class Resonance
     [HarmonyPatch(typeof(TooltipTemplateItem), "GetBody")]
     static class ItemBody
     {
+        [ThreadStatic] private static Scores scratch;
+
         static void Postfix(TooltipTemplateItem __instance, BlueprintItem ___m_BlueprintItem, ref IEnumerable<ITooltipBrick> __result)
         {
             if (!HeroesEquipmentMod.Main.Enabled || data == null) return;
@@ -161,8 +197,14 @@ internal static class Resonance
             if (bp == null || !lookup.TryGetValue(bp.AssetGuid, out var item) || !item.p.Any(x => x > 0)) return;
             var u = entity?.Wielder?.Unit ?? entity?.HoldingSlot?.Owner?.Unit;
             bool backup = false;
-            var gear = u != null && entity != null ? Gear(u, entity, out backup) : null;
-            var score = gear == null || backup ? null : Count(gear);
+            int[] score = null;
+            if (u != null && entity != null)
+            {
+                var work = scratch ??= new Scores();
+                backup = work.ReadGear(u, entity, null);
+                // Preview can request nested tooltips. Never share a mutable score with it.
+                if (!backup) score = (int[])work.Points.Clone();
+            }
             bool zh = LocalizationManager.CurrentPack?.Locale == Locale.zhCN;
             var bricks = new List<ITooltipBrick> { new TooltipBrickSeparator(TooltipBrickElementType.Medium) };
             foreach (var line in Preview(item, score, backup, zh, ChainCasting.Enabled, t => Live(u, t.guid)))

@@ -19,8 +19,6 @@ internal static class Bootstrap
 
     private static bool _inited;
 
-    private static int _applied;
-
     private static FieldInfo _visualParamsField;
 
     private static FieldInfo _weaponModelField;
@@ -156,11 +154,6 @@ internal static class Bootstrap
             if (_cachedLinksField != null && _cachedLinksField.FieldType == typeof(bool))
             {
                 _cachedLinksField.SetValue(obj, false);
-            }
-            _applied++;
-            if (WeaponBundle.LogOnce("redirect:" + text))
-            {
-                Log.Log("[visuals] '" + blueprintScriptableObject.name + "' model " + text2 + " -> " + value + " " + $"({_applied}/{ModelMap.BlueprintCount})");
             }
         }
         catch (Exception ex)

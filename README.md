@@ -1,8 +1,10 @@
 # 《开拓者：正义之怒》英雄无敌装备 Mod
 
-## 0.3.3 · 备用盾牌共鸣与古炎爆特效
+## 0.3.4 · 装备同步与战斗性能优化
 
-[下载 0.3.3 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.3/HeroesEquipmentMod-0.3.3.zip) · [上一版 0.3.2](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.2) · [更新日志](CHANGELOG.md) · [开发说明](docs/development.md) · [旧版资料](docs/README-before-0.3.0.md)
+[下载 0.3.4 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.4/HeroesEquipmentMod-0.3.4.zip) · [上一版 0.3.3](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.3) · [更新日志](CHANGELOG.md) · [开发说明](docs/development.md) · [旧版资料](docs/README-before-0.3.0.md)
+
+本次更新仅优化性能。换装、切换武器组和升级时，优先更新状态发生变化的角色。读档和切图仍检查全队，包括未出战的队友。装备数值、共鸣规则及获取方式保持不变。
 
 共 86 件装备，含 32 把随等级成长的王朝武器。商店和背包可以预览装备所属共鸣系的各档奖励。穿戴后，详情页显示共鸣进度，绿色实心菱形标明已生效的档位，灰色空心菱形标明其余档位。备用武器和盾牌不计入当前点数，仍可预览全部档位。86 件装备均配有专属图标。
 
@@ -16,7 +18,7 @@
 
 ### 安装、升级与回退
 
-- **全新安装**　退出游戏，将安装包解压到 `Mods`。检查 `Mods/HeroesEquipmentMod/Info.json` 和同目录下的 `Expansion/`，启动后在 UMM 确认版本为 0.3.3。
+- **全新安装**　退出游戏，将安装包解压到 `Mods`。检查 `Mods/HeroesEquipmentMod/Info.json` 和同目录下的 `Expansion/`，启动后在 UMM 确认版本为 0.3.4。
 - **从旧版升级**　先备份存档、模组和设置。将旧主包（含自定义目录）移出 `Mods`。在 UMM 中停用独立二期 `HeroesEquipmentExpansion` 并重启游戏，或移出旧二期目录。已停用且未激活的旧二期目录可以保留。再按上一步安装。保留已有的 `Settings.xml`，只让 UMM 加载一个主包。先用存档副本测试。
 - **原独立连咏**　请关闭 `HeroesEquipmentChainCasting` 并重启游戏，已停用的目录可保留。同时启用时内置连咏暂停，独立版 1.0.0 仍依赖旧四件套。
 - **回退**　退出游戏，移走新版，恢复原有模组、相关设置和升级前的存档。[0.3.0 正式版](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.0)
@@ -25,7 +27,7 @@
 
 《湮灭法杖》的「法师裂解术」需要 TabletopTweaks-Base 提供相关资源。「解除魔法」和「高等解除魔法」不依赖该资源。
 
-0.3.3 已通过离线构建、配装、双语共鸣预览及安装包检查。切换武器组后的界面显示、古炎爆特效、图标加载与旧档兼容性仍待游戏内验证。
+0.3.4 已通过离线编译、更新队列、配装、双语共鸣预览和安装包检查。旧档读入、连续换装、召唤及大型战斗中的表现仍待游戏内验证。
 
 ### 本地构建
 

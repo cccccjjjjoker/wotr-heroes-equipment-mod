@@ -1082,6 +1082,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     internal static void TickTrackedModifiers()
     {
+        if (UnitTrackedMods.Count == 0) return;
         UnitEntityData[] array = UnitTrackedMods.Keys.ToArray();
         for (int i = 0; i < array.Length; i++)
         {
@@ -1492,7 +1493,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    private static void CleanupExpiredTrackedMods(UnitEntityData unit)
+    internal static void CleanupExpiredTrackedMods(UnitEntityData unit)
     {
         if (unit == null || !UnitTrackedMods.TryGetValue(unit, out var value))
         {
@@ -2840,8 +2841,9 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         NewDamage(evt, initiator, target, ruleAttackRoll, itemEntityWeapon, flag);
         if (flag)
         {
-            BaseDamage[] array = evt.DamageBundle.ToArray();
             List<MechanicDef> activeMechs = GetActiveMechs(initiator, "all_spell_die_bonus");
+            // The bonus can append damage. Snapshot once, and only when there is a consumer.
+            var array = activeMechs.Count == 0 ? Array.Empty<BaseDamage>() : evt.DamageBundle.ToArray();
             for (int i = 0; i < activeMechs.Count; i++)
             {
                 MechanicDef mechanicDef = activeMechs[i];

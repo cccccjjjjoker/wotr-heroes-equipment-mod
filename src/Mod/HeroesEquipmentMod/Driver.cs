@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 using HeroesWeaponVisuals;
+using Expansion = HeroesEquipmentExpansion;
+using ExpansionMechanics = HeroesEquipmentExpansion.ExpansionMechanics;
 using Kingmaker;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
@@ -34,7 +36,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
         public int ActiveHandSetIndex;
 
-        public readonly ItemEntity[] Slots = new ItemEntity[27];
+        public readonly ItemEntity[] Slots = new ItemEntity[28];
 
         public bool IsDead;
     }
@@ -59,6 +61,9 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private readonly HashSet<UnitEntityData> _trackedUnitsSeen = new HashSet<UnitEntityData>();
 
+    private readonly List<UnitEntityData> _activeParty = new();
+    private bool _refreshParty;
+
     private bool _pendingInventorySweep = true;
 
     private static Driver _instance;
@@ -72,10 +77,14 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     private float _fallbackTimer;
 
     private bool _bootstrapped;
+    private bool _extraReady;
 
     private bool _iconsEnsured;
 
-    private bool _dirty = true;
+    private readonly EquipmentChanges<UnitEntityData> _changes = new();
+    private readonly Resonance.Scores _scores = new();
+    private readonly Expansion.Driver.FactOrigins _origins = new();
+    private Expansion.Driver Extra => Expansion.Main.Equipment;
 
     private bool _pendingCombatSettle;
 
@@ -145,14 +154,14 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             EventBus.Subscribe(this);
             _subscribed = true;
         }
-        _dirty = true;
+        _changes.RefreshAll();
     }
 
     internal static void NotifyEnabled()
     {
         if (_instance != null)
         {
-            _instance._dirty = true;
+            _instance._changes.RefreshAll();
         }
     }
 
@@ -179,50 +188,26 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 ResetUnequippedToBaseTier(previousItem);
             }
         }
-        UnitEntityData unitEntityData = slot?.Owner?.Unit;
-        if (unitEntityData == null || unitEntityData.IsPlayerFaction)
-        {
-            if (unitEntityData != null)
-            {
-                EquipmentMechanics.InvalidateUnit(unitEntityData);
-            }
-            else
-            {
-                EquipmentMechanics.InvalidateAllCaches();
-            }
-            _dirty = true;
-        }
+        MarkChanged(slot?.Owner?.Unit);
     }
 
-    public void HandleUnitChangeActiveEquipmentSet(UnitDescriptor unit)
-    {
-        if (unit?.Unit == null || unit.Unit.IsPlayerFaction)
-        {
-            if (unit?.Unit != null)
-            {
-                EquipmentMechanics.InvalidateUnit(unit.Unit);
-            }
-            else
-            {
-                EquipmentMechanics.InvalidateAllCaches();
-            }
-            _dirty = true;
-        }
-    }
+    public void HandleUnitChangeActiveEquipmentSet(UnitDescriptor unit) => MarkChanged(unit?.Unit);
 
-    public void HandleLevelUpComplete(UnitEntityData unit, bool isChargen)
+    public void HandleLevelUpComplete(UnitEntityData unit, bool isChargen) => MarkChanged(unit);
+
+    private void MarkChanged(UnitEntityData unit)
     {
-        if (unit == null || unit.IsPlayerFaction)
+        if (unit == null)
         {
-            if (unit != null)
-            {
-                EquipmentMechanics.InvalidateUnit(unit);
-            }
-            else
-            {
-                EquipmentMechanics.InvalidateAllCaches();
-            }
-            _dirty = true;
+            EquipmentMechanics.InvalidateAllCaches();
+            ExpansionMechanics.InvalidateAllCaches();
+            _changes.RefreshAll();
+        }
+        else if (unit.IsPlayerFaction)
+        {
+            EquipmentMechanics.InvalidateUnit(unit);
+            ExpansionMechanics.InvalidateUnit(unit);
+            _changes.Mark(unit);
         }
     }
 
@@ -230,7 +215,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         ChainCasting.ResetCombat();
         EquipmentMechanics.InvalidateAllCaches();
-        _dirty = true;
+        ExpansionMechanics.InvalidateAllCaches();
+        _changes.RefreshAll();
         _pendingInventorySweep = true;
         Player player = Game.Instance?.Player;
         if (player != null && !player.IsInCombat)
@@ -246,39 +232,39 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         _legacySwept.Clear();
         ChainCasting.ResetCombat();
         EquipmentMechanics.OnAreaUnload();
-        _dirty = true;
+        Extra.Unload();
+        Resonance.ClearFactTypes();
+        _changes.Reset();
+        _activeParty.Clear();
+        _trackedUnitsBuffer.Clear();
+        _trackedUnitsSeen.Clear();
         _pendingInventorySweep = true;
     }
 
     public void OnAreaDidLoad()
     {
-        _dirty = true;
+        _changes.RefreshAll();
     }
 
     public void HandlePartyCombatStateChanged(bool inCombat)
     {
+        _refreshParty = true;
         if (!inCombat)
         {
             ChainCasting.ResetCombat();
             _pendingCombatSettle = true;
         }
-        _dirty = true;
+        _changes.CheckRoster();
     }
 
     public void HandleFullScreenUiChanged(bool state, FullScreenUIType fullScreenUIType)
     {
-        if (!state)
-        {
-            _dirty = true;
-        }
+        if (!state) _changes.CheckRoster();
     }
 
     public void HandleUnitSpawned(UnitEntityData unit)
     {
-        if (unit != null && unit.IsPlayerFaction)
-        {
-            _dirty = true;
-        }
+        if (unit != null && unit.IsPlayerFaction) _changes.Mark(unit);
     }
 
     private void Update()
@@ -288,10 +274,50 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         {
             return;
         }
+        // Loading one set of blueprints must not block the other set.
+        if (Extra.Ready() && !_extraReady)
+        {
+            _extraReady = true;
+            _changes.RefreshAll();
+        }
+        if (!_bootstrapped || !_iconsEnsured) PrepareMain();
+        if (!_bootstrapped && !_extraReady) return;
+        _fallbackTimer += Time.unscaledDeltaTime;
+        bool periodic = _fallbackTimer >= FallbackInterval;
+        if (!periodic && !_changes.Pending) return;
+        if (periodic) _fallbackTimer = 0f;
+        var player = Game.Instance?.Player;
+        if (player == null)
+        {
+            // Keep pending work until the player is available.
+            _changes.RefreshAll();
+            return;
+        }
+        if (_bootstrapped) Registrar.EnsureLocalizationUpToDate(_data);
+        if (_extraReady) Extra.Maintain(periodic);
+        if (_pendingCombatSettle)
+        {
+            _pendingCombatSettle = false;
+            if (!player.IsInCombat) SoulreaverRefund.SettleAfterCombat();
+        }
+        bool requested = _changes.Pending;
+        _changes.Begin();
+        try
+        {
+            SyncRoster(player, requested);
+        }
+        finally
+        {
+            _changes.End();
+        }
+    }
+
+    private void PrepareMain()
+    {
         if (!_bootstrapped)
         {
             _bootstrapTimer += Time.unscaledDeltaTime;
-            if (_bootstrapTimer < 0.5f)
+            if (_bootstrapTimer < BootstrapInterval)
             {
                 return;
             }
@@ -303,7 +329,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                     return;
                 }
                 _bootstrapped = Registrar.IsBootstrapped;
-                _dirty = true;
+                _changes.RefreshAll();
             }
             catch (Exception ex)
             {
@@ -323,85 +349,73 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 Warn("icons", ex2.Message);
             }
         }
-        if (_pendingCombatSettle)
+    }
+
+    private void SyncRoster(Player player, bool requested)
+    {
+        var units = EquipmentRoster.Collect(player, _trackedUnitsBuffer, _trackedUnitsSeen, out int activeCount);
+        bool changed = _changes.FullPass || _refreshParty || _snapshots.Count != units.Count;
+        _refreshParty = false;
+        if (EquipmentChanges<UnitEntityData>.UpdateParty(_activeParty, units, activeCount))
+            changed = true;
+        foreach (var unit in units)
         {
-            _pendingCombatSettle = false;
-            Player player = Game.Instance?.Player;
-            if (player != null && !player.IsInCombat)
+            if (unit == null || unit.Descriptor == null) continue;
+            bool dead = unit.Descriptor.State.IsDead;
+            if (!_changes.Includes(unit) && !HasStateDrift(unit, dead))
             {
-                SoulreaverRefund.SettleAfterCombat();
-            }
-        }
-        if (!_dirty)
-        {
-            _fallbackTimer += Time.unscaledDeltaTime;
-            if (_fallbackTimer < 5f)
-            {
-                return;
-            }
-            _fallbackTimer = 0f;
-            Registrar.EnsureLocalizationUpToDate(_data);
-            if (!HasStateDrift())
-            {
-                return;
-            }
-        }
-        _dirty = false;
-        _fallbackTimer = 0f;
-        Registrar.EnsureLocalizationUpToDate(_data);
-        Player player2 = Game.Instance?.Player;
-        if (player2 == null)
-        {
-            return;
-        }
-        if (!player2.IsInCombat)
-        {
-            SoulreaverRefund.SettleAfterCombat();
-        }
-        List<UnitEntityData> partyUnits = GetPartyUnits(player2);
-        if (partyUnits == null)
-        {
-            return;
-        }
-        for (int i = 0; i < partyUnits.Count; i++)
-        {
-            UnitEntityData unitEntityData = partyUnits[i];
-            if (unitEntityData == null || unitEntityData.Descriptor == null)
-            {
+                // A timed modifier can expire without any equipment changing.
+                if (!dead && requested)
+                {
+                    if (_bootstrapped) EquipmentMechanics.CleanupExpiredTrackedMods(unit);
+                    if (_extraReady) ExpansionMechanics.CleanupExpiredTrackedMods(unit);
+                }
                 continue;
             }
-            if (unitEntityData.Descriptor.State.IsDead)
+            changed = true;
+            if (dead)
             {
-                UpdateSnapshot(unitEntityData, isDead: true);
+                UpdateSnapshot(unit, true);
                 continue;
             }
             try
             {
-                Reconcile(unitEntityData);
-                UpdateSnapshot(unitEntityData, isDead: false);
+                // Resolve both groups from the same active slots, even when one group is still loading.
+                _scores.ReadGear(unit, null, Extra.Worn);
+                bool ok = !_extraReady || Extra.TryReconcile(unit, _scores.Points, _origins);
+                _origins.Clear();
+                if (_bootstrapped) Reconcile(unit, _scores.Points);
+                if (ok) UpdateSnapshot(unit, false);
+                else _snapshots.Remove(unit);
             }
-            catch (Exception ex3)
+            catch (Exception ex)
             {
-                Warn("unit-sync", unitEntityData.CharacterName + ": " + ex3.Message);
+                // Keep the unit eligible for the next periodic retry, without a hot retry loop.
+                _snapshots.Remove(unit);
+                Warn("unit-sync", unit.CharacterName + ": " + ex.Message);
+            }
+            finally
+            {
+                _origins.Clear();
             }
         }
-        if (_pendingInventorySweep)
+        if (!changed) return;
+        if (_bootstrapped && _pendingInventorySweep)
         {
             _pendingInventorySweep = false;
-            SweepInventoryDynastyWeapons(player2);
+            SweepInventoryDynastyWeapons(player);
         }
-        PruneStaleUnits(partyUnits);
-        EquipmentMechanics.SyncPartyWide();
+        PruneStaleUnits(_trackedUnitsSeen);
+        if (_extraReady) Extra.Finish(_trackedUnitsSeen);
+        if (_bootstrapped) EquipmentMechanics.SyncPartyWide();
     }
-
-    private List<UnitEntityData> GetPartyUnits(Player player) =>
-        EquipmentRoster.Collect(player, _trackedUnitsBuffer, _trackedUnitsSeen);
 
     // Slots 14..21 track all weapon sets for tier updates. Only active hands score.
     private static ItemEntity GetBodySlotItem(UnitBody body, int index)
     {
         if (body == null || index < 0) return null;
         if (index < 14) return EquipmentRoster.GetBodySlotItem(body, index < 2 ? index : index + 1);
+        if (index == 27) return EquipmentRoster.GetBodySlotItem(body, 2); // active shield
         if (index >= 22) return EquipmentRoster.GetBodySlotItem(body, index - 7);
         int set = (index - 14) / 2;
         var sets = body.HandsEquipmentSets;
@@ -409,59 +423,19 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         return index % 2 == 0 ? sets[set].PrimaryHand?.MaybeItem : sets[set].SecondaryHand?.MaybeItem;
     }
 
-    private bool HasStateDrift()
+    private bool HasStateDrift(UnitEntityData unit, bool dead)
     {
-        Player player = Game.Instance?.Player;
-        if (player == null)
-        {
-            return false;
-        }
-        List<UnitEntityData> partyUnits = GetPartyUnits(player);
-        if (partyUnits == null)
-        {
-            return false;
-        }
-        int num = 0;
-        for (int i = 0; i < partyUnits.Count; i++)
-        {
-            UnitEntityData unitEntityData = partyUnits[i];
-            if (unitEntityData == null || unitEntityData.Descriptor == null)
-            {
-                continue;
-            }
-            num++;
-            if (!_snapshots.TryGetValue(unitEntityData, out var value))
-            {
-                return true;
-            }
-            bool isDead = unitEntityData.Descriptor.State.IsDead;
-            if (value.IsDead != isDead)
-            {
-                return true;
-            }
-            if (isDead)
-            {
-                continue;
-            }
-            UnitProgressionData progression = unitEntityData.Descriptor.Progression;
-            UnitBody body = unitEntityData.Body;
-            if (value.Level != progression.CharacterLevel || value.Mythic != progression.MythicLevel || value.ActiveHandSetIndex != (body?.CurrentHandEquipmentSetIndex ?? (-1)) || !string.Equals(value.LastMythicClassName, progression.LastMythicClass?.name, StringComparison.Ordinal))
-            {
-                return true;
-            }
-            for (int j = 0; j < value.Slots.Length; j++)
-            {
-                if (value.Slots[j] != GetBodySlotItem(body, j))
-                {
-                    return true;
-                }
-            }
-        }
-        if (_snapshots.Count == num)
-        {
-            return _applied.Count > num;
-        }
-        return true;
+        if (!_snapshots.TryGetValue(unit, out var snapshot) || snapshot.IsDead != dead) return true;
+        if (dead) return false;
+        var progression = unit.Descriptor.Progression;
+        var body = unit.Body;
+        if (snapshot.Level != progression.CharacterLevel || snapshot.Mythic != progression.MythicLevel ||
+            snapshot.ActiveHandSetIndex != (body?.CurrentHandEquipmentSetIndex ?? -1) ||
+            !string.Equals(snapshot.LastMythicClassName, progression.LastMythicClass?.name, StringComparison.Ordinal))
+            return true;
+        for (int i = 0; i < snapshot.Slots.Length; i++)
+            if (snapshot.Slots[i] != GetBodySlotItem(body, i)) return true;
+        return false;
     }
 
     private void UpdateSnapshot(UnitEntityData unit, bool isDead)
@@ -475,7 +449,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         if (isDead)
         {
             value.ActiveHandSetIndex = -1;
-            for (int i = 0; i < 27; i++)
+            for (int i = 0; i < value.Slots.Length; i++)
             {
                 value.Slots[i] = null;
             }
@@ -493,7 +467,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
     }
 
-    private void PruneStaleUnits(List<UnitEntityData> units)
+    private void PruneStaleUnits(HashSet<UnitEntityData> units)
     {
         _staleUnits.Clear();
         foreach (UnitEntityData key in _applied.Keys)
@@ -559,12 +533,12 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         return null;
     }
 
-    private void Reconcile(UnitEntityData unit)
+    private void Reconcile(UnitEntityData unit, int[] points)
     {
         // AddFacts removes the old toggle before granting the next tier's copy.
         bool restoreCold = ColdToggle(unit)?.IsOn == true;
         SweepLegacyStubFacts(unit);
-        Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = Desired(unit);
+        Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = Desired(unit, points);
         if (!_applied.TryGetValue(unit, out var value))
         {
             value = new Dictionary<BlueprintGuid, EntityFact>();
@@ -572,7 +546,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
         foreach (var guid in Resonance.BaseFacts)
         {
-            var found = HeroesEquipmentExpansion.Driver.GetDirectSetFact(unit, guid);
+            var found = _origins.Direct(unit, guid);
             if (found != null) value[guid] = found; else value.Remove(guid);
         }
         _removeFactKeys.Clear();
@@ -1145,7 +1119,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         return tierDef;
     }
 
-    private Dictionary<BlueprintGuid, BlueprintUnitFact> Desired(UnitEntityData unit)
+    private Dictionary<BlueprintGuid, BlueprintUnitFact> Desired(UnitEntityData unit, int[] points)
     {
         _desiredBuffer.Clear();
         _equippedDefsBuffer.Clear();
@@ -1165,7 +1139,6 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 EvaluateEquippedItem(unit, bodySlotItem, characterLevel, mythicLevel);
             }
         }
-        var points = Resonance.Count(Resonance.Gear(unit));
         foreach (var t in Resonance.Tiers)
             if (t.s < 2 && points[t.s] >= t.need) Add(_desiredBuffer, t.guid, null);
         if (unit.IsMainCharacter)

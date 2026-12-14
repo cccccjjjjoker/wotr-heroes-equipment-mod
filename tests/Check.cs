@@ -76,6 +76,57 @@ class Check
         Require(classes == 39 && hooks == 41, "Unexpected loss of patches");
     }
 
+    static void CheckEquipmentUpdates()
+    {
+        Require(typeof(UnityEngine.MonoBehaviour).IsAssignableFrom(typeof(HeroesEquipmentMod.Driver))
+            && !typeof(UnityEngine.MonoBehaviour).IsAssignableFrom(typeof(HeroesEquipmentExpansion.Driver))
+            && typeof(HeroesEquipmentExpansion.Driver).GetMethod("Update", All) == null,
+            "one equipment update loop");
+        var party = new List<int>();
+        var roster = new List<int> { 1, 2, 3 };
+        Require(EquipmentChanges<int>.UpdateParty(party, roster, 2) && party.Count == 2 &&
+            !EquipmentChanges<int>.UpdateParty(party, roster, 2), "stable active party");
+        roster[2] = 4;
+        Require(!EquipmentChanges<int>.UpdateParty(party, roster, 2), "reserve replacement");
+        roster[1] = 4;
+        roster[2] = 2;
+        Require(EquipmentChanges<int>.UpdateParty(party, roster, 2) && party[1] == 4, "active reserve swap");
+        Require(EquipmentChanges<int>.UpdateParty(party, roster, 0) && party.Count == 0, "clear active party");
+        var changes = new EquipmentChanges<int>();
+        changes.Begin();
+        Require(changes.Includes(1) && changes.Includes(2), "full sync at startup");
+        changes.End();
+        Require(!changes.Pending, "idle");
+        changes.Mark(1);
+        changes.Mark(1);
+        changes.CheckRoster();
+        changes.Begin();
+        Require(changes.Includes(1) && !changes.Includes(2), "local change and UI close");
+        changes.Mark(2);
+        Require(!changes.Includes(2), "reentrant event isolation");
+        changes.End();
+        Require(changes.Pending, "preserve events during sync");
+        changes.Begin();
+        Require(changes.Includes(2) && !changes.Includes(1), "next pass");
+        changes.RefreshAll();
+        changes.End();
+        changes.Begin();
+        Require(changes.Includes(3), "unknown owner invalidates all");
+        changes.End();
+        changes.CheckRoster();
+        changes.Begin();
+        Require(!changes.Includes(1) && !changes.Includes(2), "roster check alone does not force a rebuild");
+        changes.End();
+        changes.Mark(1);
+        changes.Reset();
+        changes.Begin();
+        Require(changes.Includes(2), "first pass after area transition");
+        changes.End();
+        changes.Begin();
+        Require(!changes.Includes(1), "no stale dirty units after area unload");
+        changes.End();
+    }
+
     static void CheckRules()
     {
         var config = new System.Xml.Serialization.XmlSerializer(typeof(Settings));
@@ -96,11 +147,11 @@ class Check
         var time = TimeSpan.Zero;
         var w = new ChainWindow();
         Require(!w.IsAvailable(turn, time) && w.Offer(turn, time), "opening");
-        Require(w.TryReserve(turn, time) && !w.TryReserve(turn, time), "queue");
+        Require(w.Pending && w.TryReserve(turn, time) && !w.Pending && !w.TryReserve(turn, time), "queue");
         w.Finish(false);
-        Require(w.TryReserve(turn, time), "cancel");
+        Require(w.Pending && w.TryReserve(turn, time), "cancel");
         w.Finish(true);
-        Require(!w.IsAvailable(turn, time) && !w.Offer(new object(), time), "once");
+        Require(!w.Pending && !w.IsAvailable(turn, time) && !w.Offer(new object(), time), "once");
         w = new ChainWindow();
         w.Offer(turn, time);
         Require(!w.IsAvailable(new object(), time) && !w.IsAvailable(null, time), "turn expiry");
@@ -208,6 +259,7 @@ class Check
                 File.ReadAllBytes(Path.Combine(path,"HeroesEquipmentMod.dll"))).ManifestModule.ModuleVersionId, "DLL mismatch");
             CheckHooks(asm);
             Resonance.Load(path);
+            CheckEquipmentUpdates();
             CheckRules();
             var main = HeroesEquipmentMod.ModData.Load(path);
             var extra = HeroesEquipmentExpansion.ModData.Load(Path.Combine(path,"Expansion"));
@@ -218,13 +270,15 @@ class Check
             var cfg = JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));
             var ids = cfg["items"].Select(i => BlueprintGuid.Parse((string)i["id"])).ToArray();
             var cases = JArray.Parse(File.ReadAllText("tests.json"));
+            var scores = new Resonance.Scores();
             foreach (var c in cases)
             {
                 var gear = new HashSet<BlueprintGuid>(c["items"].Select(x => ids[(int)x-1]));
-                string line = string.Join(",",Resonance.Count(gear));
+                string line = string.Join(",",scores.Calculate(gear));
                 Require(line == (string)c["expect"], c["name"] + " actual " + line);
             }
-            Console.WriteLine("PASS: " + cases.Count + " outfits, parsed mechanics, chain casting, shields, legacy loading, flame targets, shields in active and backup slots and resonance previews");
+            Require(scores.Calculate(new HashSet<BlueprintGuid>()).All(p => p == 0), "no score carryover");
+            Console.WriteLine("PASS: incremental updates, shared scores, " + cases.Count + " outfits, parsed mechanics, chain casting, shields, legacy loading, flame targets, shields in active and backup slots and resonance previews");
             return 0;
         }
         catch (ReflectionTypeLoadException error)

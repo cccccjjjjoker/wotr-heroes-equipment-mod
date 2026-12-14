@@ -10,8 +10,9 @@ using Kingmaker.UnitLogic.Parts;
 
 internal static class EquipmentRoster
 {
-    internal static List<UnitEntityData> Collect(Player player, List<UnitEntityData> units, HashSet<UnitEntityData> seen)
+    internal static List<UnitEntityData> Collect(Player player, List<UnitEntityData> units, HashSet<UnitEntityData> seen, out int activeCount)
     {
+        activeCount = 0;
         units.Clear();
         seen.Clear();
         if (player == null)
@@ -32,6 +33,8 @@ internal static class EquipmentRoster
             {
             }
         }
+        // Active members are the prefix of the deduplicated roster. Keep their order for aura ties.
+        activeCount = units.Count;
         try
         {
             AddList(player.AllCharacters);

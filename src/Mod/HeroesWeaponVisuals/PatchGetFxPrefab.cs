@@ -24,14 +24,6 @@ internal static class PatchGetFxPrefab
             {
                 return;
             }
-            if (WeaponBundle.LogOnce("ask:" + text))
-            {
-                ModLogger log = Bootstrap.Log;
-                if (log != null)
-                {
-                    log.Log("[visuals] GetFxPrefab('" + text + "') game wanted " + string.Format("{0} inHand={1} ", (__result == null) ? "<null>" : __result.name, __instance.IsInHand) + "-> override '" + prefab.name + "'");
-                }
-            }
             GameObject gameObject = WeaponBundle.GraftOntoDonor(text, __result);
             if (gameObject == null)
             {

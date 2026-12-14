@@ -23,14 +23,6 @@ internal static class PatchSkipInheritedSheath
             {
                 return true;
             }
-            if (WeaponBundle.LogOnce("nosheath:" + text))
-            {
-                ModLogger log = Bootstrap.Log;
-                if (log != null)
-                {
-                    log.Log("[visuals] skipped inherited sheath model for '" + text + "'");
-                }
-            }
             return false;
         }
         catch (Exception ex)

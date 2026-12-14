@@ -257,7 +257,6 @@ internal static class WeaponBundle
             return;
         }
         Shader shader = null;
-        string text = "<none>";
         Renderer[] componentsInChildren;
         if (donor != null)
         {
@@ -268,7 +267,6 @@ internal static class WeaponBundle
                 if (sharedMaterial != null && sharedMaterial.shader != null && sharedMaterial.shader.isSupported)
                 {
                     shader = sharedMaterial.shader;
-                    text = donor.name;
                     break;
                 }
             }
@@ -276,7 +274,6 @@ internal static class WeaponBundle
         if (shader == null)
         {
             shader = Shader.Find("Owlcat/Lit");
-            text = "<Shader.Find>";
         }
         if (shader == null)
         {
@@ -286,7 +283,6 @@ internal static class WeaponBundle
             }
             return;
         }
-        int num = 0;
         componentsInChildren = target.GetComponentsInChildren<Renderer>(includeInactive: true);
         for (int i = 0; i < componentsInChildren.Length; i++)
         {
@@ -294,12 +290,7 @@ internal static class WeaponBundle
             if (!(sharedMaterial2 == null) && !(sharedMaterial2.shader == shader))
             {
                 sharedMaterial2.shader = shader;
-                num++;
             }
-        }
-        if (num > 0 && LoggedOnce.Add("graft:" + target.name))
-        {
-            _log.Log($"[visuals] {target.name}: grafted shader '{shader.name}' from {text} onto {num} material(s)");
         }
     }
 
@@ -367,25 +358,9 @@ internal static class WeaponBundle
         gameObject2.transform.localRotation = identity * Quaternion.Euler(transformSpec.Euler);
         gameObject2.transform.localScale = new Vector3(transformSpec.Scale, transformSpec.Scale * num5, transformSpec.Scale);
         gameObject2.transform.localPosition = transformSpec.Offset;
-        if (LoggedOnce.Add("fit:" + text))
-        {
-            ModLogger log = _log;
-            if (log != null)
-            {
-                log.Log($"[visuals] {gameObject.name}: stretch x{num5:0.###} target {num4:0.###}m " + $"(donor '{donor.name}' {num:0.###}m, ours {num3:0.###}m, " + $"json scale {transformSpec.Scale:0.###}, " + $"euler {transformSpec.Euler.x:0.#}/{transformSpec.Euler.y:0.#}/{transformSpec.Euler.z:0.#})");
-            }
-        }
         Track(value2.name, gameObject2.transform, num5, transformSpec.Euler);
         GraftShaders(donor, gameObject2);
         Grafts[text] = gameObject;
-        if (LoggedOnce.Add("rig:" + text))
-        {
-            ModLogger log2 = _log;
-            if (log2 != null)
-            {
-                log2.Log("[visuals] " + gameObject.name + ": grafted onto donor rig '" + donor.name + "' (EquipmentOffsets kept, donor renderers hidden)");
-            }
-        }
         return gameObject;
     }
 
@@ -402,14 +377,6 @@ internal static class WeaponBundle
         }
         float num = ((!inHand) ? 0f : (offHand ? (-90f) : 180f));
         transform.localRotation = Quaternion.Euler(ModelTransforms.Resolve(value2.name, value).Euler) * Quaternion.AngleAxis(num, Vector3.up);
-        if (inHand && LoggedOnce.Add($"scimitar-grip:{blueprintGuid}:{offHand}"))
-        {
-            ModLogger log = _log;
-            if (log != null)
-            {
-                log.Log(string.Format("[visuals] {0}: scimitar {1}-hand roll {2:0} degrees", value2.name, offHand ? "off" : "main", num));
-            }
-        }
     }
 
     private static float TargetLength(string prefabName, float donorExtent)

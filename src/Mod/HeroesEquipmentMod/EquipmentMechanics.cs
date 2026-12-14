@@ -617,19 +617,17 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
     {
         if (Main.Enabled && _data != null)
         {
+            // Party membership and deaths can change without an equipment event.
+            PartyAuras.Dirty = true;
             PartyAuraIndex partyAuraIndex = EnsurePartyAuras();
             if (partyAuraIndex.HasAnyCleansingSr || CleansingSrApplied.Count > 0)
             {
                 SyncCleansingAuraSr();
             }
-            if (partyAuraIndex.HasAnySummonAura || SummonModsApplied.Count > 0)
-            {
-                SyncAllFriendlySummons();
-            }
-            if (partyAuraIndex.HasAnyUndeadKing4pc || partyAuraIndex.MaxUndeadSummonAmuletLv > 0 || UndeadPartyModsApplied.Count > 0)
-            {
-                SyncAllFriendlyUndeadUnits();
-            }
+            bool summons = partyAuraIndex.HasAnySummonAura || SummonModsApplied.Count > 0;
+            bool undead = partyAuraIndex.HasAnyUndeadKing4pc || partyAuraIndex.MaxUndeadSummonAmuletLv > 0 ||
+                UndeadPartyModsApplied.Count > 0;
+            if (summons || undead) SyncFriendlyUnits(summons, undead);
             PruneStaleUnitReferences();
         }
     }
@@ -1075,7 +1073,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
     }
 
-    private static void CleanupExpiredTrackedMods(UnitEntityData unit)
+    internal static void CleanupExpiredTrackedMods(UnitEntityData unit)
     {
         if (unit == null || !UnitTrackedMods.TryGetValue(unit, out var value))
         {
@@ -2299,34 +2297,28 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         return true;
     }
 
-    private static void SyncAllFriendlyUndeadUnits()
+    private static void PruneInactive<T>(Dictionary<UnitEntityData, T> applied)
     {
-        if (UndeadPartyModsApplied.Count > 0)
+        StaleUnitsBuffer.Clear();
+        foreach (var unit in applied.Keys)
+            if (unit == null || !unit.IsInGame || unit.Descriptor == null || unit.Descriptor.State.IsDead)
+                StaleUnitsBuffer.Add(unit);
+        foreach (var unit in StaleUnitsBuffer) applied.Remove(unit);
+    }
+
+    private static void SyncFriendlyUnits(bool summons, bool undead)
+    {
+        if (summons) PruneInactive(SummonModsApplied);
+        if (undead) PruneInactive(UndeadPartyModsApplied);
+        var units = Game.Instance?.State?.Units;
+        if (units == null) return;
+        foreach (var unit in units)
         {
-            StaleUnitsBuffer.Clear();
-            foreach (UnitEntityData key in UndeadPartyModsApplied.Keys)
-            {
-                if (key == null || !key.IsInGame || key.Descriptor == null || key.Descriptor.State.IsDead)
-                {
-                    StaleUnitsBuffer.Add(key);
-                }
-            }
-            for (int i = 0; i < StaleUnitsBuffer.Count; i++)
-            {
-                UndeadPartyModsApplied.Remove(StaleUnitsBuffer[i]);
-            }
-        }
-        EntityPool<UnitEntityData> entityPool = Game.Instance?.State?.Units;
-        if (entityPool == null)
-        {
-            return;
-        }
-        foreach (UnitEntityData item in entityPool)
-        {
-            if (item != null && item.IsPlayerFaction && item.Descriptor != null && !item.Descriptor.State.IsDead && IsUndeadUnit(item))
-            {
-                SyncUndeadUnitBonuses(item);
-            }
+            if (unit == null || !unit.IsPlayerFaction || unit.Descriptor == null || unit.Descriptor.State.IsDead)
+                continue;
+            // Each helper retains its own eligibility check for direct spawn events.
+            if (summons) SyncUnitOrSummon(unit);
+            if (undead) SyncUndeadUnitBonuses(unit);
         }
     }
 
@@ -2390,37 +2382,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                 Mod = mod,
                 Tag = tag
             });
-        }
-    }
-
-    private static void SyncAllFriendlySummons()
-    {
-        if (SummonModsApplied.Count > 0)
-        {
-            StaleUnitsBuffer.Clear();
-            foreach (UnitEntityData key in SummonModsApplied.Keys)
-            {
-                if (key == null || !key.IsInGame || key.Descriptor == null || key.Descriptor.State.IsDead)
-                {
-                    StaleUnitsBuffer.Add(key);
-                }
-            }
-            for (int i = 0; i < StaleUnitsBuffer.Count; i++)
-            {
-                SummonModsApplied.Remove(StaleUnitsBuffer[i]);
-            }
-        }
-        EntityPool<UnitEntityData> entityPool = Game.Instance?.State?.Units;
-        if (entityPool == null)
-        {
-            return;
-        }
-        foreach (UnitEntityData item in entityPool)
-        {
-            if (item != null && item.Descriptor != null && !item.Descriptor.State.IsDead && IsFriendlySummon(item))
-            {
-                SyncUnitOrSummon(item);
-            }
         }
     }
 

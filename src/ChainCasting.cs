@@ -185,9 +185,9 @@ namespace HeroesEquipmentMod
         {
             if (Windows.Count == 0 || !Enabled || spell == null) return null;
             var unit = spell.Caster?.Unit;
-            if (unit == null || !Windows.TryGetValue(unit, out var window) || !SpellbookSpell(spell)
+            if (unit == null || !Windows.TryGetValue(unit, out var window) || !window.Pending || !SpellbookSpell(spell)
                 || !CanFollow(spell.SpellLevel) || !CombatMoment(unit, out var turn, out var now)
-                || !window.CanUse(turn, now, Equipped(unit)))
+                || !window.IsAvailable(turn, now) || !Equipped(unit))
                 return null;
 
             return window;

@@ -1,6 +1,4 @@
 using System;
-using HarmonyLib;
-using UnityEngine;
 using UnityModManagerNet;
 
 namespace HeroesEquipmentExpansion;
@@ -10,6 +8,8 @@ public static class Main
     internal static ModEntry ModEntry;
 
     internal static bool Enabled = true;
+
+    internal static Driver Equipment { get; private set; }
 
     public static bool Load(ModEntry modEntry)
     {
@@ -22,10 +22,8 @@ public static class Main
             MetamagicPatches.Init(modData, modEntry);
             ExpansionMechanics.Init(modData, modEntry);
 
-            GameObject gameObject = new GameObject("HeroesEquipmentExpansion.Driver");
-            UnityEngine.Object.DontDestroyOnLoad(gameObject);
-            gameObject.hideFlags = HideFlags.HideAndDontSave;
-            gameObject.AddComponent<Driver>().Init(modData, modEntry);
+            Equipment = new Driver();
+            Equipment.Init(modData, modEntry);
             modEntry.Logger.Log($"{modEntry.Info.Version} expansion: {modData.Items.Count} items / {modData.BlueprintFiles.Count} blueprint files / " + $"{modData.Sets.Count} sets / {modData.Mechanics.Count} mechanics / " + $"{modData.Loc.Count} strings / {modData.Vendors.Count} vendor rows");
             return true;
         }
@@ -40,10 +38,6 @@ public static class Main
     {
         Enabled = value;
 
-        if (value)
-        {
-            Driver.NotifyEnabled();
-        }
         return true;
     }
 }

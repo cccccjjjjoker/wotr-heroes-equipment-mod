@@ -144,6 +144,20 @@ class Check
             Resonance.Preview(any,null,false,true,true,lit).Count() == 2 &&
             Resonance.Preview(any,new int[7],false,true,true,lit).Count() == 2 &&
             Resonance.Preview(any,score,false,false,true,lit).Count(line => line.Contains("[Resonance")) == 1, "universal and backup");
+        // Both shields are Sanctuary core items, not weapons. A backup shield only previews tiers.
+        var shield = new Resonance.Item { weapon = false, core = 3, p = new int[] {0,0,0,1,0,0,0} };
+        var shieldScore = new int[] {0,0,0,8,0,0,0};
+        foreach (bool zh in new[] { true, false })
+        {
+            var inactive = Resonance.Preview(shield, null, true, zh, true, lit).ToArray();
+            var equipped = Resonance.Preview(shield, shieldScore, false, zh, true, lit).ToArray();
+            int tiers = Resonance.Tiers.Count(tier => tier.s == 3);
+            Require(inactive.First().Contains(zh ? "位于备用武器栏（当前未计分）" : "Inactive weapon set (not counted)")
+                && !inactive.First().Contains(" / ") && !inactive.Any(line => line.Contains("◆"))
+                && inactive.Count(line => line.Contains("◇") && line.Contains("#7A7168")) == tiers
+                && equipped.First().Contains("8 / 8") && equipped.Count(line => line.Contains("◆")) == tiers,
+                "shield preview in active and inactive hand sets");
+        }
         var health = (ModifiableValue)System.Runtime.Serialization.FormatterServices
             .GetUninitializedObject(typeof(ModifiableValue));
         var entry = new TrackedModifier { Tag = "ShalassaAbsorb",
@@ -210,7 +224,7 @@ class Check
                 string line = string.Join(",",Resonance.Count(gear));
                 Require(line == (string)c["expect"], c["name"] + " actual " + line);
             }
-            Console.WriteLine("PASS: " + cases.Count + " outfits, parsed mechanics, chain casting, shields, legacy loading, flame targets and resonance previews");
+            Console.WriteLine("PASS: " + cases.Count + " outfits, parsed mechanics, chain casting, shields, legacy loading, flame targets, shields in active and backup slots and resonance previews");
             return 0;
         }
         catch (ReflectionTypeLoadException error)

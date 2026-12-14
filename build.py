@@ -63,6 +63,9 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
             assert row["Key"] not in loc
             loc[row["Key"]] = row["zhCN"]
         manifest = read(data / "manifest.json")
+        icons = read(data / "icons/manifest.json")["icons"]
+        assert icons == {i["slug"]: "data/icons/" + i["slug"] + ".png" for i in manifest["items"]}
+        assert set(icons.values()) == {p.relative_to(d).as_posix() for p in (data / "icons").glob("*.png")}
         items = {i["guid"] for i in manifest["items"]}
         assert items == {i["item"] for i in read(data / "vendors.json")}
         gear.update(items)

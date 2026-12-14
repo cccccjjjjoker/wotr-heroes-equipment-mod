@@ -14,6 +14,7 @@
   "cloak-of-the-lich": "data/icons/cloak-of-the-lich.png",
   "dragon-flame-tongue": "data/icons/dragon-flame-tongue.png",
   "dragonbone-staff": "data/icons/dragonbone-staff.png",
+  "dwarven-crossbow": "data/icons/dwarven-crossbow.png",
   "edge-of-balance": "data/icons/edge-of-balance.png",
   "edge-of-chaos": "data/icons/edge-of-chaos.png",
   "heart-of-darkness": "data/icons/heart-of-darkness.png",
@@ -28,6 +29,7 @@
   "perfect-silksword": "data/icons/perfect-silksword.png",
   "ring-of-the-unrepentant": "data/icons/ring-of-the-unrepentant.png",
   "sandro-staff": "data/icons/sandro-staff.png",
+  "shadow-axe": "data/icons/shadow-axe.png",
   "shadowsteel-armor": "data/icons/shadowsteel-armor.png",
   "silksword-of-the-kirin": "data/icons/silksword-of-the-kirin.png",
   "skull-ring": "data/icons/skull-ring.png",
@@ -37,6 +39,7 @@
   "staff-of-ashas-eightfold": "data/icons/staff-of-ashas-eightfold.png",
   "staff-of-cleansing": "data/icons/staff-of-cleansing.png",
   "staff-of-crystal-roses": "data/icons/staff-of-crystal-roses.png",
+  "staff-of-heaven": "data/icons/staff-of-heaven.png",
   "staff-of-sar-aggreth": "data/icons/staff-of-sar-aggreth.png",
   "staff-of-the-tides": "data/icons/staff-of-the-tides.png",
   "sword-of-nemesis": "data/icons/sword-of-nemesis.png",
@@ -46,6 +49,7 @@
   "sword-of-whistlebone": "data/icons/sword-of-whistlebone.png",
   "the-oblivion": "data/icons/the-oblivion.png",
   "thunder-staff": "data/icons/thunder-staff.png",
+  "titan-trident": "data/icons/titan-trident.png",
   "will-of-urgash": "data/icons/will-of-urgash.png"
  }
 }

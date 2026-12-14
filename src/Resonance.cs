@@ -13,6 +13,7 @@ using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Items;
 using Kingmaker.Blueprints.Facts;
 using Kingmaker.EntitySystem.Entities;
+using Kingmaker.Items;
 using Kingmaker.UI.MVVM._VM.Tooltip.Templates;
 using Kingmaker.UI.MVVM._VM.Tooltip.Bricks;
 using Owlcat.Runtime.UI.Tooltips;
@@ -79,10 +80,20 @@ internal static class Resonance
         for (int s = 0; s < 7; s++) result[s] = (unlocked & (1 << s)) == 0 ? 0 : result[s] + weapon[s] + Math.Min(2, link[s]) + universal;
         return result;
     }
-    internal static HashSet<BlueprintGuid> Gear(UnitEntityData unit)
+    internal static HashSet<BlueprintGuid> Gear(UnitEntityData unit) => Gear(unit, null, out _);
+
+    private static HashSet<BlueprintGuid> Gear(UnitEntityData unit, ItemEntity inspected, out bool backup)
     {
+        // Points use blueprint IDs, but two hand sets can hold different copies of the same item.
         var ids = new HashSet<BlueprintGuid>();
-        for (int i = 0; i < 20; i++) { var b = EquipmentRoster.GetBodySlotItem(unit.Body, i)?.Blueprint; if (b != null) ids.Add(b.AssetGuid); }
+        backup = inspected != null;
+        for (int i = 0; i < 20; i++)
+        {
+            var equipped = EquipmentRoster.GetBodySlotItem(unit.Body, i);
+            if (equipped == null) continue;
+            if (ReferenceEquals(inspected, equipped)) backup = false;
+            if (equipped.Blueprint != null) ids.Add(equipped.Blueprint.AssetGuid);
+        }
         return ids;
     }
     internal static bool Live(UnitEntityData u, BlueprintGuid id)
@@ -149,10 +160,9 @@ internal static class Resonance
             var bp = entity?.Blueprint ?? ___m_BlueprintItem;
             if (bp == null || !lookup.TryGetValue(bp.AssetGuid, out var item) || !item.p.Any(x => x > 0)) return;
             var u = entity?.Wielder?.Unit ?? entity?.HoldingSlot?.Owner?.Unit;
-            bool backup = u != null && item.weapon &&
-                !ReferenceEquals(entity, EquipmentRoster.GetBodySlotItem(u.Body, 0)) &&
-                !ReferenceEquals(entity, EquipmentRoster.GetBodySlotItem(u.Body, 1));
-            var score = u == null || backup ? null : Count(Gear(u));
+            bool backup = false;
+            var gear = u != null && entity != null ? Gear(u, entity, out backup) : null;
+            var score = gear == null || backup ? null : Count(gear);
             bool zh = LocalizationManager.CurrentPack?.Locale == Locale.zhCN;
             var bricks = new List<ITooltipBrick> { new TooltipBrickSeparator(TooltipBrickElementType.Medium) };
             foreach (var line in Preview(item, score, backup, zh, ChainCasting.Enabled, t => Live(u, t.guid)))

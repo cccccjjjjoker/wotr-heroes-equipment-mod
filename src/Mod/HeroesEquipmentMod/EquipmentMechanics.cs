@@ -27,6 +27,7 @@ using Kingmaker.UnitLogic.FactLogic;
 using Kingmaker.UnitLogic.Mechanics;
 using Kingmaker.UnitLogic.Parts;
 using Kingmaker.Utility;
+using Kingmaker.Visual.Particles;
 using TurnBased.Controllers;
 using UnityEngine;
 using UnityModManagerNet;
@@ -3678,14 +3679,34 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     internal static bool CanBurn(bool self, bool dead, bool ally, bool enemy) => !self && !dead && !ally && enemy;
 
+    // Fireball00 is the original Fireball projectile. Spawn its impact prefab only.
+    private static readonly BlueprintGuid FireballProjectile = BlueprintGuid.Parse("8927afa172e0fc54484a29fa0c4c40c4");
+
+    private static void PlayFlameBurstFx(Vector3 center)
+    {
+        try
+        {
+            var projectile = ResourcesLibrary.TryGetBlueprint<BlueprintProjectile>(FireballProjectile);
+            var impact = projectile?.ProjectileHit?.HitFx?.Load();
+            if (impact != null)
+                FxHelper.SpawnFxOnPoint(impact, center, true, Quaternion.identity);
+        }
+        catch (Exception ex)
+        {
+            _entry?.Logger?.Warning("Ancient Flameburst VFX unavailable: " + ex.Message);
+        }
+    }
+
     private static void FlameBurst(UnitEntityData caster, UnitEntityData victim, MechanicDef burst)
     {
         if (_inExtraDamage) return;
         _inExtraDamage = true;
         try
         {
+            var center = victim.Position;
             var radius = burst.Int("radius", 20).Feet().Meters;
-            foreach (var unit in GameHelper.GetTargetsAround(victim.Position, radius, checkLOS: false).ToList())
+            PlayFlameBurstFx(center);
+            foreach (var unit in GameHelper.GetTargetsAround(center, radius, checkLOS: false).ToList())
             {
                 if (unit == null || unit == victim || !CanBurn(unit == caster, unit.Descriptor.State.IsDead,
                     caster.IsAlly(unit), caster.IsEnemy(unit))) continue;

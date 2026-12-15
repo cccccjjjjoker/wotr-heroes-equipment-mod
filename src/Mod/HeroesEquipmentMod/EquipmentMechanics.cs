@@ -34,10 +34,11 @@ using UnityModManagerNet;
 
 namespace HeroesEquipmentMod;
 
-internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateAbilityParams>, IRulebookHandler<RuleCalculateAbilityParams>, ISubscriber, IGlobalRulebookSubscriber, IGlobalRulebookHandler<RuleApplyMetamagic>, IRulebookHandler<RuleApplyMetamagic>, IGlobalRulebookHandler<RuleCheckConcentration>, IRulebookHandler<RuleCheckConcentration>, IGlobalRulebookHandler<RuleSpellResistanceCheck>, IRulebookHandler<RuleSpellResistanceCheck>, IGlobalRulebookHandler<RuleDispelMagic>, IRulebookHandler<RuleDispelMagic>, IGlobalRulebookHandler<RuleSavingThrow>, IRulebookHandler<RuleSavingThrow>, IGlobalRulebookHandler<RuleCastSpell>, IRulebookHandler<RuleCastSpell>, IGlobalRulebookHandler<RuleSummonUnit>, IRulebookHandler<RuleSummonUnit>, ICalculateSummonUnitsCount, IGlobalSubscriber, IGlobalRulebookHandler<RuleCalculateAttacksCount>, IRulebookHandler<RuleCalculateAttacksCount>, IGlobalRulebookHandler<RuleCalculateAttackBonus>, IRulebookHandler<RuleCalculateAttackBonus>, IGlobalRulebookHandler<RuleAttackWithWeapon>, IRulebookHandler<RuleAttackWithWeapon>, IGlobalRulebookHandler<RuleCalculateAC>, IRulebookHandler<RuleCalculateAC>, IGlobalRulebookHandler<RuleAttackRoll>, IRulebookHandler<RuleAttackRoll>, IGlobalRulebookHandler<RulePrepareDamage>, IRulebookHandler<RulePrepareDamage>, IGlobalRulebookHandler<RuleCalculateDamage>, IRulebookHandler<RuleCalculateDamage>, IGlobalRulebookHandler<RuleDealDamage>, IRulebookHandler<RuleDealDamage>, IGlobalRulebookHandler<RuleHealDamage>, IRulebookHandler<RuleHealDamage>, IUnitBuffHandler, IUnitSpawnHandler, IPartyCombatHandler, ITurnBasedModeHandler, IUnitRestHandler
+internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCount, IGlobalSubscriber, IUnitSpawnHandler, IPartyCombatHandler, ITurnBasedModeHandler, IUnitRestHandler
 {
     private sealed class UnitMechCache
     {
+        internal int FactCount;
         public readonly Dictionary<string, MechanicDef> BestByKind = new Dictionary<string, MechanicDef>(StringComparer.Ordinal);
 
         public readonly Dictionary<string, List<MechanicDef>> ActiveByKind = new Dictionary<string, List<MechanicDef>>(StringComparer.Ordinal);
@@ -145,6 +146,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
     }
 
     private static EquipmentMechanics _instance;
+    internal static EquipmentMechanics Handler => _instance;
 
     private static ModData _data;
 
@@ -210,7 +212,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
 
     private static readonly Dictionary<UnitEntityData, int> RoundTracker = new Dictionary<UnitEntityData, int>();
 
-    private static readonly HashSet<(UnitEntityData unit, string key)> PerRoundFlags = new HashSet<(UnitEntityData, string)>();
+    private static readonly RoundFlags<UnitEntityData> PerRoundFlags = new();
 
     private static readonly Dictionary<(UnitEntityData unit, string key), int> PerCombatCounts = new Dictionary<(UnitEntityData, string), int>();
 
@@ -289,6 +291,42 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             _subscribed = true;
         }
     }
+
+    // Cross-unit effects can apply even when neither participant wears the item.
+    internal static bool NeedsSharedRule(RulebookEvent rule)
+    {
+        if (!Main.Enabled || rule == null) return false;
+        var a = PartyAuras;
+        switch (rule)
+        {
+            case RuleCalculateAbilityParams p: return _inAutoSpell || ResolveDynamicAbility(p) != null;
+            case RuleSavingThrow: return _inAutoSpell;
+            case RuleCastSpell c:
+                return c.Spell?.Blueprint != null && (AshStormAbilityGuids.Contains(c.Spell.Blueprint.AssetGuid) ||
+                    (c.Spell.ConvertedFrom?.Blueprint != null && AshStormAbilityGuids.Contains(c.Spell.ConvertedFrom.Blueprint.AssetGuid)));
+            case RuleSummonUnit summon: return summon.SummonedUnit?.IsPlayerFaction == true ||
+                (summon.Context != null && SummonMaximizeContexts.ContainsKey(summon.Context));
+            case RuleSpellResistanceCheck: return a.Dirty || a.HasAnyCursedSword;
+            case RuleCalculateAC: return a.Dirty || a.HasAnyChaosUnbalance;
+            case RuleAttackRoll attack: return attack.Target?.IsPlayerFaction == true && (a.Dirty || a.HasAnyNemesis);
+            case RulePrepareDamage hit: return hit.Initiator?.IsPlayerFaction == true &&
+                (a.Dirty || a.HasAnySummonColdIron || a.HasAnyWolfFlank5);
+            case RuleCalculateDamage calc:
+                return a.Dirty || a.HasAnyFlameMark || a.HasAnyUrgashScorch || PendingHalfColdImmunity.ContainsKey(calc) ||
+                    (calc.Target?.IsPlayerFaction == true &&
+                        (a.HasAnySummonDr || a.HasAnyUndeadKing4pc || a.HasAnyDirgeGuard || a.HasAnyCelestialSave));
+            case RuleDealDamage hit:
+                return a.Dirty || a.HasAnyBindingTeamRes || PendingLethalSaveRules.Contains(hit) ||
+                    PendingNegAbsorbHeal.ContainsKey(hit) || PendingConsumedDoublePhys.Contains(hit) ||
+                    FlameKills.TryGetValue(hit, out _);
+            case RuleHealDamage heal: return a.Dirty || a.HasWhistleRegenHalf ||
+                (heal.Target != null && UnitPreHealDamage.ContainsKey(heal.Target));
+            default: return false;
+        }
+    }
+
+    internal static bool TracksBuff(BlueprintGuid id) =>
+        OverchargeEffectByGuid.ContainsKey(id) || OverchargeCarrierByGuid.ContainsKey(id);
 
     private static void IndexManifestMechanics()
     {
@@ -425,7 +463,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
         if (UnitCaches.TryGetValue(unit, out var value))
         {
-            if (!value.Dirty)
+            if (!value.Dirty && value.FactCount == (unit.Facts?.List?.Count ?? -1))
             {
                 return value;
             }
@@ -438,6 +476,7 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
         value.Dirty = false;
         List<EntityFact> list = unit.Facts?.List;
+        value.FactCount = list?.Count ?? -1;
         if (list == null || _data.MechanicsByFeatureGuid.Count == 0)
         {
             return value;
@@ -931,23 +970,14 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             return;
         }
         RoundTracker[unit] = num;
-        if (PerRoundFlags.Count > 0)
-        {
-            PerRoundFlags.RemoveWhere(((UnitEntityData unit, string key) x) => x.unit == unit);
-        }
+        PerRoundFlags.Reset(unit);
         CleaverRoundHits[unit] = 0;
     }
 
-    private static bool ConsumePerRoundFlag(UnitEntityData unit, string key)
+    private static bool ConsumePerRoundFlag(UnitEntityData unit, string key, string slug = null, int index = -1)
     {
         CheckRoundRollover(unit);
-        (UnitEntityData, string) item = (unit, key);
-        if (PerRoundFlags.Contains(item))
-        {
-            return false;
-        }
-        PerRoundFlags.Add(item);
-        return true;
+        return PerRoundFlags.Add(unit, new PerRoundKey(key, slug, index));
     }
 
     private static bool IsFirstRound(UnitEntityData unit)
@@ -1648,10 +1678,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
     }
 
-    public void OnEventDidTrigger(RuleCalculateAbilityParams evt)
-    {
-    }
-
     private static DynamicAbilityDef ResolveDynamicAbility(RuleCalculateAbilityParams evt)
     {
         if (_data?.DynamicAbilitiesByGuid == null)
@@ -1810,20 +1836,12 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
     }
 
-    public void OnEventDidTrigger(RuleApplyMetamagic evt)
-    {
-    }
-
     public void OnEventAboutToTrigger(RuleCheckConcentration evt)
     {
         if (Main.Enabled && !(evt?.Initiator == null) && HasActiveKind(evt.Initiator, "cast_no_interrupt"))
         {
             evt.CustomDC = -999;
         }
-    }
-
-    public void OnEventDidTrigger(RuleCheckConcentration evt)
-    {
     }
 
     public void OnEventAboutToTrigger(RuleSpellResistanceCheck evt)
@@ -1857,10 +1875,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
     }
 
-    public void OnEventDidTrigger(RuleSpellResistanceCheck evt)
-    {
-    }
-
     public void OnEventAboutToTrigger(RuleDispelMagic evt)
     {
         if (!Main.Enabled || evt?.Initiator == null)
@@ -1883,10 +1897,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
                 evt.Bonus += num - num2;
             }
         }
-    }
-
-    public void OnEventDidTrigger(RuleDispelMagic evt)
-    {
     }
 
     public void OnEventAboutToTrigger(RuleSavingThrow evt)
@@ -2164,10 +2174,12 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         BlueprintGuid buffGuid2 = bestActiveMech.GuidField("blind_buff");
         Vector3 forward = caster.OrientationDirection;
         float meters = 30.Feet().Meters;
-        List<UnitEntityData> list = (from u in GameHelper.GetTargetsAround(caster.Position, meters, checkLOS: false)
-                                     where u != null && !u.Descriptor.State.IsDead && !caster.IsAlly(u) && caster.IsEnemy(u)
-                                     where u.DistanceTo(caster.Position) <= 5.Feet().Meters || Vector3.Dot((u.Position - caster.Position).normalized, forward) >= 0.45f
-                                     select u).ToList();
+        using var targets = CombatBuffer<UnitEntityData>.Rent();
+        var list = targets.Items;
+        foreach (var u in GameHelper.GetTargetsAround(caster.Position, meters, checkLOS: false))
+            if (u != null && !u.Descriptor.State.IsDead && !caster.IsAlly(u) && caster.IsEnemy(u) &&
+                (u.DistanceTo(caster.Position) <= 5.Feet().Meters || Vector3.Dot((u.Position - caster.Position).normalized, forward) >= 0.45f))
+                list.Add(u);
         _inExtraDamage = true;
         try
         {
@@ -2446,10 +2458,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         }
     }
 
-    public void OnEventDidTrigger(RuleCalculateAttacksCount evt)
-    {
-    }
-
     private static bool IsUnitHasted(UnitEntityData u)
     {
         if (u?.Buffs == null)
@@ -2534,10 +2542,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         {
             evt.AddModifier(1, GetUnitFact(initiator, bestActiveMech6.FeatureGuid), ModifierDescriptor.UntypedStackable);
         }
-    }
-
-    public void OnEventDidTrigger(RuleCalculateAttackBonus evt)
-    {
     }
 
     private static bool HasSlowOrDebuff(UnitEntityData dst, UnitEntityData atk)
@@ -2755,10 +2759,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         {
             evt.ForceFlatFooted = true;
         }
-    }
-
-    public void OnEventDidTrigger(RuleCalculateAC evt)
-    {
     }
 
     public void OnEventAboutToTrigger(RuleAttackRoll evt)
@@ -3275,10 +3275,6 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         goto IL_06e7;
     }
 
-    public void OnEventDidTrigger(RulePrepareDamage evt)
-    {
-    }
-
     public void OnEventAboutToTrigger(RuleCalculateDamage evt)
     {
         if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
@@ -3667,7 +3663,8 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             var center = victim.Position;
             var radius = burst.Int("radius", 20).Feet().Meters;
             PlayFlameBurstFx(center);
-            foreach (var unit in GameHelper.GetTargetsAround(center, radius, checkLOS: false).ToList())
+            using var targets = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(center, radius, checkLOS: false));
+            foreach (var unit in targets.Items)
             {
                 if (unit == null || unit == victim || !CanBurn(unit == caster, unit.Descriptor.State.IsDead,
                     caster.IsAlly(unit), caster.IsEnemy(unit))) continue;
@@ -4169,10 +4166,19 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
         {
             return;
         }
-        List<Buff> list = (from b in target.Buffs.Enumerable
-                           where (!b.IsNotDispelable && !b.HiddenInInspector && b.IsFromSpell && b.Context?.MaybeCaster == null) || (b.Context.MaybeCaster.IsAlly(target) && b.Blueprint != null)
-                           orderby (b.Context?.Params?.CasterLevel).GetValueOrDefault() descending
-                           select b).ToList();
+        using var snapshot = CombatBuffer<Buff>.Rent();
+        var list = snapshot.Items;
+        foreach (var b in target.Buffs.Enumerable)
+        {
+            var source = b.Context?.MaybeCaster;
+            if (source == null ? b.IsNotDispelable || b.HiddenInInspector || !b.IsFromSpell
+                               : !source.IsAlly(target) || b.Blueprint == null) continue;
+            // Preserve the original order of equal-level effects when the dispel cap applies.
+            int level = b.Context?.Params?.CasterLevel ?? 0;
+            int pos = list.Count;
+            while (pos > 0 && (list[pos - 1].Context?.Params?.CasterLevel ?? 0) < level) pos--;
+            list.Insert(pos, b);
+        }
         int num = 0;
         int characterLevel = caster.Descriptor.Progression.CharacterLevel;
         for (int i = 0; i < list.Count; i++)
@@ -4466,7 +4472,8 @@ internal sealed class EquipmentMechanics : IGlobalRulebookHandler<RuleCalculateA
             {
                 continue;
             }
-            List<SpellSlot> list = spellbook.GetMemorizedSpells(level).ToList();
+            using var slots = CombatBuffer<SpellSlot>.Copy(spellbook.GetMemorizedSpells(level));
+            var list = slots.Items;
             for (int num = list.Count - 1; num >= 0; num--)
             {
                 if (!list[num].Available)

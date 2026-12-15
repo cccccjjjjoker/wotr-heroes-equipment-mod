@@ -38,8 +38,10 @@ public static class Main
             };
             SoulreaverRefund.Init(modData);
             ShadowsteelArmorPatch.Init(modData);
-            EquipmentVisualTintPatch.Init(modData);
+            EquipmentVisualTintPatch.Init(modData, HeroesEquipmentExpansion.Main.Content);
             EquipmentMechanics.Init(modData, modEntry);
+            EquipmentIndex.Init(modData, HeroesEquipmentExpansion.Main.Content);
+            EquipmentRules.Subscribe();
             new Harmony("HeroesEquipmentMod.hooks").PatchAll(typeof(Main).Assembly);
             GameObject gameObject = new GameObject("HeroesEquipmentMod.Driver");
             UnityEngine.Object.DontDestroyOnLoad(gameObject);

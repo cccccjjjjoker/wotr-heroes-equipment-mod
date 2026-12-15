@@ -9,6 +9,7 @@ public static class Main
 
     internal static bool Enabled = true;
 
+    internal static ModData Content { get; private set; }
     internal static Driver Equipment { get; private set; }
 
     public static bool Load(ModEntry modEntry)
@@ -18,7 +19,7 @@ public static class Main
         try
         {
             ModData modData = ModData.Load(System.IO.Path.Combine(modEntry.Path, "Expansion"));
-            EquipmentVisualTintPatch.Init(modData);
+            Content = modData;
             MetamagicPatches.Init(modData, modEntry);
             ExpansionMechanics.Init(modData, modEntry);
 

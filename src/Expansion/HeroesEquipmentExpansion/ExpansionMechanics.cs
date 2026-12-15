@@ -47,7 +47,7 @@ using UnityModManagerNet;
 
 namespace HeroesEquipmentExpansion;
 
-internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscriber, ISubscriber, IGlobalRulebookHandler<RuleCalculateAbilityParams>, IRulebookHandler<RuleCalculateAbilityParams>, IGlobalRulebookSubscriber, IGlobalRulebookHandler<RuleRollD20>, IRulebookHandler<RuleRollD20>, IGlobalRulebookHandler<RuleSpellResistanceCheck>, IRulebookHandler<RuleSpellResistanceCheck>, IGlobalRulebookHandler<RuleSavingThrow>, IRulebookHandler<RuleSavingThrow>, IGlobalRulebookHandler<RuleCastSpell>, IRulebookHandler<RuleCastSpell>, IGlobalRulebookHandler<RuleCalculateAttacksCount>, IRulebookHandler<RuleCalculateAttacksCount>, IGlobalRulebookHandler<RuleCalculateAttackBonus>, IRulebookHandler<RuleCalculateAttackBonus>, IGlobalRulebookHandler<RuleCalculateWeaponStats>, IRulebookHandler<RuleCalculateWeaponStats>, IGlobalRulebookHandler<RuleAttackWithWeapon>, IRulebookHandler<RuleAttackWithWeapon>, IGlobalRulebookHandler<RuleCalculateAC>, IRulebookHandler<RuleCalculateAC>, IGlobalRulebookHandler<RuleAttackRoll>, IRulebookHandler<RuleAttackRoll>, IGlobalRulebookHandler<RulePrepareDamage>, IRulebookHandler<RulePrepareDamage>, IGlobalRulebookHandler<RuleCalculateDamage>, IRulebookHandler<RuleCalculateDamage>, IGlobalRulebookHandler<RuleDealDamage>, IRulebookHandler<RuleDealDamage>, IGlobalRulebookHandler<RuleHealDamage>, IRulebookHandler<RuleHealDamage>, IUnitBuffHandler, IPartyCombatHandler, ITurnBasedModeHandler, IUnitRestHandler
+internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscriber, ISubscriber, IPartyCombatHandler, ITurnBasedModeHandler, IUnitRestHandler
 {
     private sealed class FirstHighSpell
     {
@@ -294,6 +294,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     private sealed class UnitMechCache
     {
+        internal int FactCount;
         public readonly Dictionary<string, MechanicDef> BestByKind = new Dictionary<string, MechanicDef>(StringComparer.Ordinal);
 
         public readonly Dictionary<string, List<MechanicDef>> ActiveByKind = new Dictionary<string, List<MechanicDef>>(StringComparer.Ordinal);
@@ -572,6 +573,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
     private static (ContextRankConfig rank, MechanicsContext context, int bonus) _durationRank;
 
     private static ExpansionMechanics _instance;
+    internal static ExpansionMechanics Handler => _instance;
 
     private static ModData _data;
 
@@ -627,7 +629,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     private static readonly Dictionary<UnitEntityData, int> RoundTracker = new Dictionary<UnitEntityData, int>();
 
-    private static readonly HashSet<(UnitEntityData unit, string key)> PerRoundFlags = new HashSet<(UnitEntityData, string)>();
+    private static readonly RoundFlags<UnitEntityData> PerRoundFlags = new();
 
     private static readonly Dictionary<(UnitEntityData unit, string key), int> PerCombatCounts = new Dictionary<(UnitEntityData, string), int>();
 
@@ -679,9 +681,62 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     private static readonly ConditionalWeakTable<RuleAttackWithWeapon, MechanicDef> RadiantArrows = new ConditionalWeakTable<RuleAttackWithWeapon, MechanicDef>();
 
+    internal static bool IsResonanceSource(BlueprintGuid guid) => guid == RingId || guid == ScarfId;
+
+    internal static bool NeedsSharedRule(RulebookEvent rule)
+    {
+        if (!Main.Enabled || rule == null) return false;
+        switch (rule)
+        {
+            case RuleCalculateAbilityParams p:
+                return ResolveDynamicAbility(p) != null;
+            case RuleCastSpell cast:
+                if (ConsumedSpellBuffs.TryGetValue(cast, out _)) return true;
+                if (cast.Initiator?.IsPlayerFaction != true || cast.Spell?.Blueprint == null) return false;
+                var original = cast.Spell.ConvertedFrom?.Blueprint;
+                return IsEquipmentAbility(cast.Spell.Blueprint.AssetGuid) ||
+                    (original != null && IsEquipmentAbility(original.AssetGuid));
+            case RuleAttackWithWeapon weapon:
+                return weapon.Initiator != null && WarlordNextTouchSurge.Contains(weapon.Initiator);
+            case RuleSavingThrow save:
+                var caster = save.Reason?.Caster ?? save.Reason?.Context?.MaybeCaster;
+                return caster != null && FirstHighSpellCtxByCaster.ContainsKey(caster);
+            case RulePrepareDamage hit:
+                return hit.Initiator?.IsPlayerFaction == true &&
+                    (Rally.ContainsKey(hit.Initiator) || ScarfReady.Contains(hit.Initiator) ||
+                     (hit.ParentRule?.AttackRoll?.RuleAttackWithWeapon is RuleAttackWithWeapon attack &&
+                      (RadiantArrows.TryGetValue(attack, out _) || ActiveWarlordTouchAttacks.TryGetValue(attack, out _))) ||
+                     HasHolyAura(hit.Initiator));
+            case RuleCalculateDamage damage:
+                return (damage.ParentRule?.Reason?.Context ?? damage.Reason?.Context)?.AssociatedBlueprint
+                    is BlueprintBuff bp && AshEffectBuffGuids.Contains(bp.AssetGuid);
+            case RuleDealDamage hit: return DamageOutcomes.TryGetValue(hit, out _);
+            default: return false;
+        }
+    }
+
+    private static bool IsEquipmentAbility(BlueprintGuid id) =>
+        ManaRecallByAbilityGuid.ContainsKey(id) || CustomActiveByAbilityGuid.ContainsKey(id);
+
+    private static bool HasHolyAura(UnitEntityData unit)
+    {
+        foreach (var id in HolyAuraByBuffGuid.Keys)
+        {
+            var bp = GetBuffBp(id);
+            if (bp != null && unit.Buffs.GetBuff(bp) != null) return true;
+        }
+        return false;
+    }
+
+    internal static void ApplySharedConcealment(RuleAttackRoll roll)
+    {
+        if (roll != null && !roll.IsFake && HasAshAuraProtectionBypass(roll.Initiator, roll.Target))
+            roll.IgnoreConcealment = true;
+    }
+
     private static bool HasAshAuraProtectionBypass(UnitEntityData attacker, UnitEntityData target)
     {
-        if (!Main.Enabled || attacker == null || target == null || !attacker.IsEnemy(target))
+        if (!Main.Enabled || attacker == null || target == null)
         {
             return false;
         }
@@ -692,7 +747,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             if (buff != null && buff.IsActive)
             {
                 UnitEntityData unitEntityData = buff.Context?.MaybeCaster;
-                if (unitEntityData != null && (unitEntityData == attacker || unitEntityData.IsAlly(attacker)))
+                if (unitEntityData != null && attacker.IsEnemy(target) && (unitEntityData == attacker || unitEntityData.IsAlly(attacker)))
                 {
                     return true;
                 }
@@ -784,7 +839,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
     private static void TryRewardTuidhana(UnitEntityData caster)
     {
         MechanicDef bestActiveMech = GetBestActiveMech(caster, "necro_control_kill_temp_hp_pierce");
-        if (bestActiveMech != null && ConsumePerRoundFlag(caster, "n2_trigger_" + bestActiveMech.Slug))
+        if (bestActiveMech != null && ConsumePerRoundFlag(caster, "n2_trigger_", bestActiveMech.Slug))
         {
             ApplyTuidhanaReward(caster, bestActiveMech);
         }
@@ -948,13 +1003,10 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         RoundTracker.Clear();
         PerRoundFlags.Clear();
         PerCombatCounts.Clear();
-        TrackedModifier[] array = UnitTrackedMods.Values.SelectMany((List<TrackedModifier> mods) => mods).ToArray();
+        using var modifiers = CombatBuffer<TrackedModifier>.Rent();
+        foreach (var tracked in UnitTrackedMods.Values) modifiers.Items.AddRange(tracked);
         UnitTrackedMods.Clear();
-        TrackedModifier[] array2 = array;
-        for (int i = 0; i < array2.Length; i++)
-        {
-            array2[i].Mod.Remove();
-        }
+        foreach (var entry in modifiers.Items) entry.Mod.Remove();
         AoOExtraApplied.Clear();
         FirstHighSpellCtxByCaster.Clear();
         WarlordNextTouchSurge.Clear();
@@ -971,7 +1023,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
         if (UnitCaches.TryGetValue(unit, out var value))
         {
-            if (!value.Dirty)
+            if (!value.Dirty && value.FactCount == (unit.Facts?.List?.Count ?? -1))
             {
                 return value;
             }
@@ -984,6 +1036,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
         value.Dirty = false;
         List<EntityFact> list = unit.Facts?.List;
+        value.FactCount = list?.Count ?? -1;
         if (list == null || _data.MechanicsByFeatureGuid.Count == 0)
         {
             return value;
@@ -1083,11 +1136,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
     internal static void TickTrackedModifiers()
     {
         if (UnitTrackedMods.Count == 0) return;
-        UnitEntityData[] array = UnitTrackedMods.Keys.ToArray();
-        for (int i = 0; i < array.Length; i++)
-        {
-            CleanupExpiredTrackedMods(array[i]);
-        }
+        using var units = CombatBuffer<UnitEntityData>.Copy(UnitTrackedMods.Keys);
+        foreach (var unit in units.Items) CleanupExpiredTrackedMods(unit);
     }
 
     internal static void SyncPartyWide()
@@ -1294,23 +1344,14 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             return;
         }
         RoundTracker[unit] = num;
-        if (PerRoundFlags.Count > 0)
-        {
-            PerRoundFlags.RemoveWhere(((UnitEntityData unit, string key) x) => x.unit == unit);
-        }
+        PerRoundFlags.Reset(unit);
         WarlordNextTouchSurge.Remove(unit);
     }
 
-    private static bool ConsumePerRoundFlag(UnitEntityData unit, string key)
+    private static bool ConsumePerRoundFlag(UnitEntityData unit, string key, string slug = null, int index = -1)
     {
         CheckRoundRollover(unit);
-        (UnitEntityData, string) item = (unit, key);
-        if (PerRoundFlags.Contains(item))
-        {
-            return false;
-        }
-        PerRoundFlags.Add(item);
-        return true;
+        return PerRoundFlags.Add(unit, new PerRoundKey(key, slug, index));
     }
 
     private static bool IsFirstRound(UnitEntityData unit)
@@ -1876,10 +1917,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    public void OnEventDidTrigger(RuleCalculateAbilityParams evt)
-    {
-    }
-
     private static DynamicAbilityDef ResolveDynamicAbility(RuleCalculateAbilityParams evt)
     {
         if (_data?.DynamicAbilitiesByGuid == null || _data.DynamicAbilitiesByGuid.Count == 0)
@@ -1944,14 +1981,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    public void OnEventDidTrigger(RuleRollD20 evt)
-    {
-    }
-
-    public void OnEventAboutToTrigger(RuleSpellResistanceCheck evt)
-    {
-    }
-
     public void OnEventDidTrigger(RuleSpellResistanceCheck evt)
     {
         if (!Main.Enabled || evt?.Target == null || evt.Initiator == null)
@@ -1972,7 +2001,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         int num = Math.Max(0, bestActiveMech.Int("per_round", 1));
         for (int i = 0; i < num; i++)
         {
-            if (ConsumePerRoundFlag(target, "sr_feedback_" + i))
+            if (ConsumePerRoundFlag(target, "sr_feedback_", index: i))
             {
                 ApplyTimedBuff(target, target, bestActiveMech.BuffGuid, bestActiveMech.Int("rounds", 3));
                 break;
@@ -2291,7 +2320,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         {
             return;
         }
-        UnitEntityData[] array;
         if (string.Equals(a, "thunder_dragon_breath", StringComparison.OrdinalIgnoreCase))
         {
             BlueprintGuid blueprintGuid = m.GuidField("self_buff");
@@ -2311,8 +2339,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             _inExtraDamage = true;
             try
             {
-                array = GameHelper.GetTargetsAround(caster.Position, meters, checkLOS: false).ToArray();
-                foreach (UnitEntityData unitEntityData in array)
+                using var nearbyTargets = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(caster.Position, meters, checkLOS: false));
+                foreach (UnitEntityData unitEntityData in nearbyTargets.Items)
                 {
                     if (!(unitEntityData == null) && !unitEntityData.Descriptor.State.IsDead && caster.IsEnemy(unitEntityData) && !caster.IsAlly(unitEntityData) && (!(unitEntityData.DistanceTo(caster.Position) > 6.Feet().Meters) || !(Vector3.Dot((unitEntityData.Position - caster.Position).normalized, orientationDirection) < 0.25f) || !(Vector3.Distance(unitEntityData.Position, b) > 15.Feet().Meters)))
                     {
@@ -2349,8 +2377,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             _inExtraDamage = true;
             try
             {
-                array = GameHelper.GetTargetsAround(caster.Position, meters2, checkLOS: false).ToArray();
-                foreach (UnitEntityData unitEntityData2 in array)
+                using var nearbyTargets2 = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(caster.Position, meters2, checkLOS: false));
+                foreach (UnitEntityData unitEntityData2 in nearbyTargets2.Items)
                 {
                     if (!(unitEntityData2 == null) && !unitEntityData2.Descriptor.State.IsDead && caster.IsEnemy(unitEntityData2) && !caster.IsAlly(unitEntityData2) && (!(unitEntityData2.DistanceTo(caster.Position) > 6.Feet().Meters) || !(Vector3.Dot((unitEntityData2.Position - caster.Position).normalized, orientationDirection2) < 0.35f)))
                     {
@@ -2389,8 +2417,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         int num4 = m.Int("temp_hp", 120);
         int num5 = m.Int("max_spell_level", 8);
         EntityFact unitFact = GetUnitFact(caster, m.FeatureGuid);
-        array = GameHelper.GetTargetsAround(caster.Position, meters3, checkLOS: false).ToArray();
-        foreach (UnitEntityData unitEntityData3 in array)
+        using var nearbyTargets3 = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(caster.Position, meters3, checkLOS: false));
+        foreach (UnitEntityData unitEntityData3 in nearbyTargets3.Items)
         {
             if (!(unitEntityData3 == null) && unitEntityData3.Descriptor != null && !unitEntityData3.Descriptor.State.IsDead && caster.IsAlly(unitEntityData3) && unitEntityData3.IsPlayerFaction)
             {
@@ -2469,10 +2497,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    public void OnEventDidTrigger(RuleCalculateAttacksCount evt)
-    {
-    }
-
     public void OnEventAboutToTrigger(RuleCalculateAttackBonus evt)
     {
         if (!Main.Enabled || evt?.Initiator == null || evt.Target == null || !evt.Initiator.IsPlayerFaction)
@@ -2528,10 +2552,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    public void OnEventDidTrigger(RuleCalculateAttackBonus evt)
-    {
-    }
-
     public void OnEventAboutToTrigger(RuleCalculateWeaponStats evt)
     {
         if (!Main.Enabled || evt?.Initiator == null || !evt.Initiator.IsPlayerFaction)
@@ -2579,10 +2599,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    public void OnEventDidTrigger(RuleCalculateWeaponStats evt)
-    {
-    }
-
     public void OnEventAboutToTrigger(RuleAttackWithWeapon evt)
     {
         if (Main.Enabled && !(evt?.Initiator == null) && evt.Weapon != null && evt.Initiator.IsPlayerFaction)
@@ -2618,7 +2634,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         if (!_inExtraAttack && attackRoll != null && !attackRoll.IsFake && weapon.Blueprint.IsRanged && initiator.IsPlayerFaction && initiator.IsEnemy(target) && !target.State.IsDead)
         {
             MechanicDef bestActiveMech = GetBestActiveMech(initiator, "first_shot_extra_arrow");
-            if (bestActiveMech != null && MatchesWeaponFilter(weapon, bestActiveMech) && !RadiantArrows.TryGetValue(evt, out var _) && ConsumePerRoundFlag(initiator, "radiant_arrow_" + bestActiveMech.Slug))
+            if (bestActiveMech != null && MatchesWeaponFilter(weapon, bestActiveMech) && !RadiantArrows.TryGetValue(evt, out var _) && ConsumePerRoundFlag(initiator, "radiant_arrow_", bestActiveMech.Slug))
             {
                 TriggerFreeExtraAttack(initiator, target, weapon, bestActiveMech);
             }
@@ -2626,7 +2642,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         if (initiator.IsPlayerFaction && attackRoll != null && attackRoll.IsHit && evt.IsCharge && !_inExtraAttack)
         {
             MechanicDef bestActiveMech2 = GetBestActiveMech(initiator, "charge_bonus_extra_attack");
-            if (bestActiveMech2 != null && ConsumePerRoundFlag(initiator, "jaguar_charge_extra_" + bestActiveMech2.Slug))
+            if (bestActiveMech2 != null && ConsumePerRoundFlag(initiator, "jaguar_charge_extra_", bestActiveMech2.Slug))
             {
                 TriggerFreeExtraAttack(initiator, target, weapon);
             }
@@ -2644,10 +2660,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                 evt.ForceFlatFooted = true;
             }
         }
-    }
-
-    public void OnEventDidTrigger(RuleCalculateAC evt)
-    {
     }
 
     public void OnEventAboutToTrigger(RuleAttackRoll evt)
@@ -2723,8 +2735,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                 _inExtraDamage = true;
                 try
                 {
-                    UnitEntityData[] array = GameHelper.GetTargetsAround(target.Position, num.Feet().Meters, checkLOS: false).ToArray();
-                    foreach (UnitEntityData unitEntityData in array)
+                    using var nearbyTargets = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(target.Position, num.Feet().Meters, checkLOS: false));
+                    foreach (UnitEntityData unitEntityData in nearbyTargets.Items)
                     {
                         if (!(unitEntityData == null) && !unitEntityData.Descriptor.State.IsDead && target.IsEnemy(unitEntityData) && !target.IsAlly(unitEntityData) && (!flag || IsEvilUnit(unitEntityData)))
                         {
@@ -2843,7 +2855,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         {
             List<MechanicDef> activeMechs = GetActiveMechs(initiator, "all_spell_die_bonus");
             // The bonus can append damage. Snapshot once, and only when there is a consumer.
-            var array = activeMechs.Count == 0 ? Array.Empty<BaseDamage>() : evt.DamageBundle.ToArray();
+            using var damage = activeMechs.Count == 0 ? default : CombatBuffer<BaseDamage>.Copy(evt.DamageBundle);
             for (int i = 0; i < activeMechs.Count; i++)
             {
                 MechanicDef mechanicDef = activeMechs[i];
@@ -2853,7 +2865,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                     continue;
                 }
                 HashSet<string> hashSet = mechanicDef.StrSetField("elements");
-                BaseDamage[] array2;
                 if (hashSet != null && hashSet.Count > 0)
                 {
                     EntityFact unitFact = GetUnitFact(initiator, mechanicDef.FeatureGuid);
@@ -2861,8 +2872,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                     {
                         continue;
                     }
-                    array2 = array;
-                    foreach (BaseDamage baseDamage in array2)
+                    foreach (BaseDamage baseDamage in damage.Items)
                     {
                         if (baseDamage is EnergyDamage energyDamage && hashSet.Contains(energyDamage.EnergyType.ToString()))
                         {
@@ -2876,8 +2886,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                     continue;
                 }
                 int num2 = 0;
-                array2 = array;
-                foreach (BaseDamage baseDamage2 in array2)
+                foreach (BaseDamage baseDamage2 in damage.Items)
                 {
                     num2 += baseDamage2.Dice.ModifiedValue.Rolls;
                 }
@@ -2913,7 +2922,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             {
                 flag3 = flag2 || flag;
             }
-            if (flag3 && (!mechanicDef2.Bool("per_round") || ConsumePerRoundFlag(initiator, "extra_dmg_" + mechanicDef2.Slug)))
+            if (flag3 && (!mechanicDef2.Bool("per_round") || ConsumePerRoundFlag(initiator, "extra_dmg_", mechanicDef2.Slug)))
             {
                 int num3 = mechanicDef2.Int("dice");
                 if (num3 > 0)
@@ -2997,10 +3006,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
     }
 
-    public void OnEventDidTrigger(RulePrepareDamage evt)
-    {
-    }
-
     public void OnEventAboutToTrigger(RuleCalculateDamage evt)
     {
         if (evt?.ParentRule?.AttackRoll?.IsFake == true) return;
@@ -3031,7 +3036,9 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             }
             if (IsHolyDamageSpell(blueprintAbility, evt))
             {
-                int num2 = GetActiveMechs(initiator, "spell_heal_holy_pct").Sum((MechanicDef m) => Math.Max(0, m.Int("holy_pct")));
+                int num2 = 0;
+                foreach (var bonus in GetActiveMechs(initiator, "spell_heal_holy_pct"))
+                    num2 = checked(num2 + Math.Max(0, bonus.Int("holy_pct")));
                 if (num2 > 0)
                 {
                     foreach (BaseDamage item2 in evt.DamageBundle)
@@ -3103,10 +3110,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             return false;
         }
         return true;
-    }
-
-    public void OnEventAboutToTrigger(RuleDealDamage evt)
-    {
     }
 
     public void OnEventDidTrigger(RuleDealDamage evt)
@@ -3246,7 +3249,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         if (!_inExtraDamage && initiator.IsEnemy(target) && ((flag2 && evt.AttackRoll.AttackType.IsMelee()) || (flag3 && blueprintAbility.BlueprintNameIsDivineOrHoly(evt.Reason?.Ability?.SpellbookBlueprint))))
         {
             MechanicDef bestActiveMech4 = GetBestActiveMech(initiator, "first_hit_holy_shockwave");
-            if (bestActiveMech4 != null && ConsumePerRoundFlag(initiator, "holy_shockwave_" + bestActiveMech4.Slug))
+            if (bestActiveMech4 != null && ConsumePerRoundFlag(initiator, "holy_shockwave_", bestActiveMech4.Slug))
             {
                 ExecuteHolyShockwave(initiator, target.Position, bestActiveMech4);
             }
@@ -3307,8 +3310,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
         int amount = Math.Max(1, num * 3 / 2);
         EntityFact unitFact = GetUnitFact(caster, wave.FeatureGuid);
-        UnitEntityData[] array = GameHelper.GetTargetsAround(caster.Position, wave.Int("radius", 30).Feet(), checkLOS: false).ToArray();
-        foreach (UnitEntityData unitEntityData in array)
+        using var nearbyTargets = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(caster.Position, wave.Int("radius", 30).Feet(), checkLOS: false));
+        foreach (UnitEntityData unitEntityData in nearbyTargets.Items)
         {
             if (unitEntityData != caster && unitEntityData.IsPlayerFaction && caster.IsAlly(unitEntityData) && !caster.IsEnemy(unitEntityData))
             {
@@ -3331,8 +3334,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         _inExtraDamage = true;
         try
         {
-            UnitEntityData[] array = GameHelper.GetTargetsAround(center, meters, checkLOS: false).ToArray();
-            foreach (UnitEntityData unitEntityData in array)
+            using var nearbyTargets = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(center, meters, checkLOS: false));
+            foreach (UnitEntityData unitEntityData in nearbyTargets.Items)
             {
                 if (unitEntityData == null || unitEntityData.Descriptor.State.IsDead)
                 {
@@ -3384,24 +3387,32 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         _inExtraDamage = true;
         try
         {
-            List<UnitEntityData> list = GameHelper.GetTargetsAround(center, meters, checkLOS: false).Distinct().ToList();
-            List<UnitEntityData> list2 = list.Where((UnitEntityData u) => caster.IsEnemy(u) && !caster.IsAlly(u) && (!evilOnly || IsEvilUnit(u))).ToList();
-            if (num2 > 0)
+            using var all = CombatBuffer<UnitEntityData>.CopyDistinct(GameHelper.GetTargetsAround(center, meters, checkLOS: false));
+            using var enemies = CombatBuffer<UnitEntityData>.Rent();
+            var list = all.Items;
+            var list2 = enemies.Items;
+            foreach (var candidate in list)
             {
-                list2 = (from u in list2
-                         orderby (!(u == primaryTarget)) ? 1 : 0, u.DistanceTo(center)
-                         select u).Take(num2).ToList();
+                if (!caster.IsEnemy(candidate) || caster.IsAlly(candidate) || (evilOnly && !IsEvilUnit(candidate))) continue;
+                if (num2 <= 0) { list2.Add(candidate); continue; }
+                // Stable primary-first, then nearest-first, keeping at most the requested count.
+                int at = 0;
+                while (at < list2.Count && (list2[at] == primaryTarget ||
+                    (candidate != primaryTarget && list2[at].DistanceTo(center) <= candidate.DistanceTo(center)))) at++;
+                if (at >= num2) continue;
+                list2.Insert(at, candidate);
+                if (list2.Count > num2) list2.RemoveAt(num2);
             }
             if (list2.Count == 0 && blueprintGuid2 == BlueprintGuid.Empty)
             {
                 return;
             }
-            string item = "burst_" + b.Slug;
+            var item = new PerRoundKey("burst_", b.Slug);
             bool flag3 = b.Bool("per_round", fallback: true);
             if (flag3)
             {
                 CheckRoundRollover(caster);
-                if (PerRoundFlags.Contains((caster, item)))
+                if (PerRoundFlags.Contains(caster, item))
                 {
                     return;
                 }
@@ -3412,7 +3423,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             }
             if (flag3)
             {
-                PerRoundFlags.Add((caster, item));
+                PerRoundFlags.Add(caster, item);
             }
             if (blueprintGuid2 != BlueprintGuid.Empty)
             {
@@ -3497,10 +3508,6 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                 evt.AddModifierBonus((float)num / 100f, GetUnitFact(initiator, mechanicDef.FeatureGuid));
             }
         }
-    }
-
-    public void OnEventDidTrigger(RuleHealDamage evt)
-    {
     }
 
     private static bool HasWeaponTraining(UnitEntityData unit)
@@ -3761,20 +3768,35 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         PerCombatCounts[(u, tag)] = 1;
         return true;
     }
-    private static IEnumerable<UnitEntityData> Allies(UnitEntityData u)
+    private static CombatBuffer<UnitEntityData> Allies(UnitEntityData u)
     {
-        return GameHelper.GetTargetsAround(u.Position, 30.Feet().Meters, false).Where(t => t != null && !t.State.IsDead && t.IsPlayerFaction && !u.IsEnemy(t) && (u == t || u.IsAlly(t))).Append(u).Distinct().ToArray();
+        var result = CombatBuffer<UnitEntityData>.Rent();
+        var list = result.Items;
+        foreach (var t in GameHelper.GetTargetsAround(u.Position, 30.Feet().Meters, false))
+            if (t != null && !t.State.IsDead && t.IsPlayerFaction && !u.IsEnemy(t) &&
+                (u == t || u.IsAlly(t)) && !list.Contains(t)) list.Add(t);
+        if (!list.Contains(u)) list.Add(u);
+        return result;
     }
     internal static void ShareShield(UnitEntityData u, int hp)
     {
-        var friend = Allies(u).Where(t => t != u && HeroesEquipmentMod.EquipmentMechanics.IsUndeadUnit(t)).OrderBy(t => t.DistanceTo(u.Position)).FirstOrDefault();
+        using var allies = Allies(u);
+        UnitEntityData friend = null;
+        float closest = float.PositiveInfinity;
+        foreach (var ally in allies.Items)
+        {
+            if (ally == u || !HeroesEquipmentMod.EquipmentMechanics.IsUndeadUnit(ally)) continue;
+            float distance = ally.DistanceTo(u.Position);
+            if (friend == null || distance < closest) { closest = distance; friend = ally; }
+        }
         if (friend != null && ConsumePerRoundFlag(u, "sharedCloak")) HeroesEquipmentMod.EquipmentMechanics.GrantTempHp(friend, hp, "SharedCloak");
     }
     private static void Destiny(UnitEntityData u)
     {
         if (!Has(u, 19) || !Once(u, "destiny")) return;
         var bp = GetBuffBp(FateId); if (bp == null) return;
-        foreach (var t in Allies(u)) if (t.Buffs.GetBuff(bp) == null) ApplyTimedBuff(t, t, FateId, 100);
+        using var allies = Allies(u);
+        foreach (var t in allies.Items) if (t.Buffs.GetBuff(bp) == null) ApplyTimedBuff(t, t, FateId, 100);
     }
     private static void Burst(UnitEntityData u, UnitEntityData center, int feet, int dice, DamageEnergyType type)
     {
@@ -3782,7 +3804,8 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         _inExtraDamage = true;
         try
         {
-            foreach (var t in GameHelper.GetTargetsAround(center.Position, feet.Feet().Meters, false).ToArray())
+            using var targets = CombatBuffer<UnitEntityData>.Copy(GameHelper.GetTargetsAround(center.Position, feet.Feet().Meters, false));
+            foreach (var t in targets.Items)
                 if (t != null && !t.State.IsDead && u.IsEnemy(t) && !u.IsAlly(t))
                     Rulebook.Trigger(new RuleDealDamage(u, t, new EnergyDamage(new DiceFormula(dice, DiceType.D6), 0, type)));
         }
@@ -3810,10 +3833,12 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
             if (Has(u, 6) && Once(u, "eternal"))
             {
                 RestoreHighestExpendedSpellSlot(u, 9);
-                foreach (var ally in Allies(u)) if (HeroesEquipmentMod.EquipmentMechanics.IsUndeadUnit(ally)) GameHelper.HealDamage(u, ally, 80, Source(u, 6));
+                using (var allies = Allies(u))
+                    foreach (var ally in allies.Items) if (HeroesEquipmentMod.EquipmentMechanics.IsUndeadUnit(ally)) GameHelper.HealDamage(u, ally, 80, Source(u, 6));
             }
             if (Has(u, 23) && ConsumePerRoundFlag(u, "rally"))
-                foreach (var ally in Allies(u)) Rally[ally] = CurrentRound(ally) + 1;
+                using (var allies = Allies(u))
+                    foreach (var ally in allies.Items) Rally[ally] = CurrentRound(ally) + 1;
         }
         if (spell != null && spell.Type == AbilityType.Spell && spell.School == SpellSchool.Necromancy && Resonance.Live(u, ScarfId) && ConsumePerRoundFlag(u, "scarf"))
             ScarfReady.Add(u);

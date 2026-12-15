@@ -24,6 +24,11 @@ namespace HeroesEquipmentMod
     public sealed class Settings : UnityModManager.ModSettings
     {
         public bool EnableChainCasting = true;
+        public bool IndexTintItems = true;
+        public bool FilterEquipmentEvents = true;
+        public bool ReuseCombatBuffers = true;
+        public bool EventDrivenLocalization = true;
+        public bool ReusePreviewScores = true;
 
         public override void Save(ModEntry entry) => Save(this, entry);
     }
@@ -32,7 +37,8 @@ namespace HeroesEquipmentMod
     {
         internal const string TierId = "4d9340136b3a5e10840d90ae968f2898";
         private const string LegacyId = "HeroesEquipmentChainCasting";
-        private static Settings settings;
+        private static Settings settings = new();
+        internal static Settings Options => settings;
         private static ModEntry legacy;
         private static bool warned;
         private static readonly BlueprintGuid SetFeature = BlueprintGuid.Parse(TierId);

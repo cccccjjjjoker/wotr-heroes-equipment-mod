@@ -90,6 +90,7 @@ internal static class Registrar
     private static readonly List<SimpleBlueprint> PendingEnable = new List<SimpleBlueprint>();
 
     private static LocalizationPack _lastPack;
+    private static Locale _lastLocale;
 
     internal static bool LocInjected;
 
@@ -311,7 +312,7 @@ internal static class Registrar
             return;
         }
         LocalizationPack currentPack = LocalizationManager.CurrentPack;
-        if (currentPack == null || (LocInjected && currentPack == _lastPack))
+        if (currentPack == null || (LocInjected && currentPack == _lastPack && currentPack.Locale == _lastLocale))
         {
             return;
         }
@@ -331,6 +332,7 @@ internal static class Registrar
             }
         }
         _lastPack = currentPack;
+        _lastLocale = currentPack.Locale;
         LocInjected = true;
         InjectedStrings = num;
     }
@@ -338,7 +340,7 @@ internal static class Registrar
     internal static void EnsureLocalizationUpToDate(ModData data)
     {
         LocalizationPack currentPack = LocalizationManager.CurrentPack;
-        if (currentPack != null && (!LocInjected || currentPack != _lastPack))
+        if (currentPack != null && (!LocInjected || currentPack != _lastPack || currentPack.Locale != _lastLocale))
         {
             InjectLocalization(data);
         }

@@ -2,7 +2,7 @@
  "Id": "HeroesEquipmentMod",
  "DisplayName": "英雄无敌装备 · 共鸣",
  "Author": "YG",
- "Version": "0.3.4",
+ "Version": "0.3.4.1",
  "ManagerVersion": "0.23.0",
  "AssemblyName": "HeroesEquipmentMod.dll",
  "EntryMethod": "HeroesEquipmentMod.Main.Load"

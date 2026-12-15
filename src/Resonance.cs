@@ -137,12 +137,19 @@ internal static class Resonance
         return f != null && f.IsActive && !f.IsDisposed;
     }
     internal static bool Has(UnitEntityData u, int tier) => u != null && u.IsPlayerFaction && Live(u, Tiers[tier].guid);
+    internal static bool HasPoints(int[] points, int except = -1)
+    {
+        for (int i = 0; i < points.Length; i++)
+            if (i != except && points[i] > 0) return true;
+        return false;
+    }
+
     internal static IEnumerable<string> Preview(Item item, int[] scores, bool backup, bool zh,
-        bool chain, Func<Tier, bool> active)
+        bool chain, Func<Tier, bool> active, UnitEntityData wearer = null)
     {
         string L(string cn, string en) => zh ? cn : en;
         bool worn = scores != null && !backup;
-        if (item.universal && (!worn || !scores.Any(n => n > 0)))
+        if (item.universal && (!worn || !HasPoints(scores)))
         {
             yield return "<b><color=#5C2A14>" + L("【通用共鸣】", "[Resonance]") +
                 "</color></b>  <color=#6B4E2E>" + L("全系通用 +1 点", "Universal +1 pt") + "</color>";
@@ -172,12 +179,12 @@ internal static class Resonance
             {
                 string name = L($"[{tier.need} 点] {tier.title}", $"[{tier.need} pts] {tier.titleEn}");
                 string body = L("：", ": ") + Description(tier, zh, chain);
-                yield return worn && active(tier)
+                yield return worn && (active != null ? active(tier) : Live(wearer, tier.guid))
                     ? $"<color=#1F5E2C><b>◆ {name}</b></color><color=#26211C>{body}</color>"
                     : $"<color=#7A7168>◇ {name}{body}</color>";
             }
         }
-        if (!worn || item.core < 0 || item.p.Where((points, s) => s != item.core && points > 0).Any())
+        if (!worn || item.core < 0 || HasPoints(item.p, item.core))
             yield return "<size=85%><color=#7A7168>" +
                 L("每系需至少 1 件核心部件。共鸣武器同系取最高值，跨系联动合计至多 +2 点。",
                   "Requires a core item. Only the highest weapon bonus counts. Linked items grant up to +2 pts per set.") +
@@ -194,22 +201,35 @@ internal static class Resonance
             if (!HeroesEquipmentMod.Main.Enabled || data == null) return;
             var entity = __instance.m_Item;
             var bp = entity?.Blueprint ?? ___m_BlueprintItem;
-            if (bp == null || !lookup.TryGetValue(bp.AssetGuid, out var item) || !item.p.Any(x => x > 0)) return;
+            if (bp == null || !lookup.TryGetValue(bp.AssetGuid, out var item) || !HasPoints(item.p)) return;
             var u = entity?.Wielder?.Unit ?? entity?.HoldingSlot?.Owner?.Unit;
             bool backup = false;
-            int[] score = null;
-            if (u != null && entity != null)
+            Scores work = null;
+            try
             {
-                var work = scratch ??= new Scores();
-                backup = work.ReadGear(u, entity, null);
-                // Preview can request nested tooltips. Never share a mutable score with it.
-                if (!backup) score = (int[])work.Points.Clone();
+                if (u != null && entity != null)
+                {
+                    // Take ownership until Preview is fully rendered, including nested tooltips.
+                    work = scratch ?? new Scores();
+                    scratch = null;
+                    backup = work.ReadGear(u, entity, null);
+                }
+                bool zh = LocalizationManager.CurrentPack?.Locale == Locale.zhCN;
+                var bricks = new List<ITooltipBrick>(8) { new TooltipBrickSeparator(TooltipBrickElementType.Medium) };
+                foreach (var line in Preview(item, backup ? null : work?.Points, backup, zh, ChainCasting.Enabled, null, u))
+                    bricks.Add(new TooltipBrickText(line));
+                __result = Append(__result, bricks);
             }
-            bool zh = LocalizationManager.CurrentPack?.Locale == Locale.zhCN;
-            var bricks = new List<ITooltipBrick> { new TooltipBrickSeparator(TooltipBrickElementType.Medium) };
-            foreach (var line in Preview(item, score, backup, zh, ChainCasting.Enabled, t => Live(u, t.guid)))
-                bricks.Add(new TooltipBrickText(line));
-            __result = __result.Concat(bricks);
+            finally
+            {
+                if (work != null && ChainCasting.Options.ReusePreviewScores) scratch = work;
+            }
+        }
+
+        private static IEnumerable<ITooltipBrick> Append(IEnumerable<ITooltipBrick> original, List<ITooltipBrick> added)
+        {
+            foreach (var brick in original) yield return brick;
+            for (int i = 0; i < added.Count; i++) yield return added[i];
         }
     }
 }

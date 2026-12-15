@@ -87,11 +87,7 @@ internal sealed class Driver
         ExpansionMechanics.OnAreaUnload();
     }
 
-    internal void Maintain(bool periodic)
-    {
-        if (periodic) ExpansionMechanics.TickTrackedModifiers();
-        Registrar.EnsureLocalizationUpToDate(_data);
-    }
+    internal bool Initialized => _bootstrapped && _iconsEnsured && _codexVerified;
 
     private static bool IsLiveFact(EntityFact fact)
     {

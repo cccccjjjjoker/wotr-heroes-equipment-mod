@@ -74,7 +74,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private float _bootstrapTimer;
 
-    private float _fallbackTimer;
+    private float _nextRosterCheck;
 
     private bool _bootstrapped;
     private bool _extraReady;
@@ -157,11 +157,20 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         _changes.RefreshAll();
     }
 
+    internal static void RefreshLocalization()
+    {
+        if (_instance == null || !Main.Enabled) return;
+        if (_instance._bootstrapped) Registrar.EnsureLocalizationUpToDate(_instance._data);
+        if (_instance._extraReady) Expansion.Registrar.EnsureLocalizationUpToDate(Expansion.Main.Content);
+    }
+
     internal static void NotifyEnabled()
     {
         if (_instance != null)
         {
+            EquipmentIndex.Clear();
             _instance._changes.RefreshAll();
+            RefreshLocalization();
         }
     }
 
@@ -201,10 +210,12 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         {
             EquipmentMechanics.InvalidateAllCaches();
             ExpansionMechanics.InvalidateAllCaches();
+            EquipmentIndex.Clear();
             _changes.RefreshAll();
         }
         else if (unit.IsPlayerFaction)
         {
+            EquipmentIndex.Invalidate(unit);
             EquipmentMechanics.InvalidateUnit(unit);
             ExpansionMechanics.InvalidateUnit(unit);
             _changes.Mark(unit);
@@ -213,6 +224,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     public void OnAreaActivated()
     {
+        EquipmentIndex.Clear();
         ChainCasting.ResetCombat();
         EquipmentMechanics.InvalidateAllCaches();
         ExpansionMechanics.InvalidateAllCaches();
@@ -234,6 +246,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         EquipmentMechanics.OnAreaUnload();
         Extra.Unload();
         Resonance.ClearFactTypes();
+        EquipmentIndex.Clear();
         _changes.Reset();
         _activeParty.Clear();
         _trackedUnitsBuffer.Clear();
@@ -264,7 +277,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     public void HandleUnitSpawned(UnitEntityData unit)
     {
-        if (unit != null && unit.IsPlayerFaction) _changes.Mark(unit);
+        if (unit != null && unit.IsPlayerFaction) MarkChanged(unit);
     }
 
     private void Update()
@@ -275,17 +288,17 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             return;
         }
         // Loading one set of blueprints must not block the other set.
-        if (Extra.Ready() && !_extraReady)
+        if ((!_extraReady || !Extra.Initialized) && Extra.Ready() && !_extraReady)
         {
             _extraReady = true;
             _changes.RefreshAll();
         }
         if (!_bootstrapped || !_iconsEnsured) PrepareMain();
         if (!_bootstrapped && !_extraReady) return;
-        _fallbackTimer += Time.unscaledDeltaTime;
-        bool periodic = _fallbackTimer >= FallbackInterval;
-        if (!periodic && !_changes.Pending) return;
-        if (periodic) _fallbackTimer = 0f;
+        float now = Time.unscaledTime;
+        if (!_changes.Pending && now < _nextRosterCheck) return;
+        bool periodic = now >= _nextRosterCheck;
+        if (periodic) _nextRosterCheck = now + FallbackInterval;
         var player = Game.Instance?.Player;
         if (player == null)
         {
@@ -293,8 +306,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             _changes.RefreshAll();
             return;
         }
-        if (_bootstrapped) Registrar.EnsureLocalizationUpToDate(_data);
-        if (_extraReady) Extra.Maintain(periodic);
+        if (periodic && _extraReady) ExpansionMechanics.TickTrackedModifiers();
+        if (periodic && !EquipmentLocale.EventDriven) RefreshLocalization();
         if (_pendingCombatSettle)
         {
             _pendingCombatSettle = false;
@@ -373,6 +386,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 continue;
             }
             changed = true;
+            EquipmentIndex.Invalidate(unit);
             if (dead)
             {
                 UpdateSnapshot(unit, true);
@@ -385,7 +399,11 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 bool ok = !_extraReady || Extra.TryReconcile(unit, _scores.Points, _origins);
                 _origins.Clear();
                 if (_bootstrapped) Reconcile(unit, _scores.Points);
-                if (ok) UpdateSnapshot(unit, false);
+                if (ok)
+                {
+                    UpdateSnapshot(unit, false);
+                    if (_bootstrapped && _extraReady) EquipmentIndex.Publish(unit, Extra.Worn);
+                }
                 else _snapshots.Remove(unit);
             }
             catch (Exception ex)
@@ -427,6 +445,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         if (!_snapshots.TryGetValue(unit, out var snapshot) || snapshot.IsDead != dead) return true;
         if (dead) return false;
+        if (_bootstrapped && _extraReady && unit.IsPlayerFaction && EquipmentIndex.Read(unit) == GearMask.Unknown)
+            return true;
         var progression = unit.Descriptor.Progression;
         var body = unit.Body;
         if (snapshot.Level != progression.CharacterLevel || snapshot.Mythic != progression.MythicLevel ||
@@ -491,6 +511,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
         for (int j = 0; j < _staleUnits.Count; j++)
         {
+            EquipmentIndex.Invalidate(_staleUnits[j]);
             _snapshots.Remove(_staleUnits[j]);
             _legacySwept.Remove(_staleUnits[j]);
         }

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using System.Runtime.CompilerServices;
 using HarmonyLib;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Items;
@@ -24,9 +25,12 @@ internal static class EquipmentVisualTintPatch
     })]
     internal static class AddPatch
     {
+        private static bool Prepare() => add != null && remove != null;
+
         private static bool Prefix(ItemEntity item, UnitEntityData unit, Character avatar)
         {
-            if ((UnityEngine.Object)(object)avatar == null || unit == null || !IsTargetItem(item) || AddEquipmentEntityMethod == null)
+            var palette = SelectPalette(item);
+            if (palette == null || avatar == null || unit == null || add == null)
             {
                 return true;
             }
@@ -48,10 +52,10 @@ internal static class EquipmentVisualTintPatch
                     EquipmentEntity equipmentEntity2 = links[i]?.Load();
                     if (!(equipmentEntity2 == null))
                     {
-                        EquipmentEntity orCreateTintedEntity = GetOrCreateTintedEntity(equipmentEntity2);
+                        EquipmentEntity orCreateTintedEntity = GetOrCreateTintedEntity(equipmentEntity2, palette);
                         if (orCreateTintedEntity != null)
                         {
-                            AddEquipmentEntityMethod.Invoke(avatar, new object[4] { orCreateTintedEntity, false, -1, -1 });
+                            add(avatar, orCreateTintedEntity, false, -1, -1);
                             flag = true;
                         }
                     }
@@ -86,9 +90,12 @@ internal static class EquipmentVisualTintPatch
     })]
     internal static class RemovePatch
     {
+        private static bool Prepare() => add != null && remove != null;
+
         private static bool Prefix(ItemEntity item, UnitEntityData unit, Character avatar)
         {
-            if ((UnityEngine.Object)(object)avatar == null || unit == null || !IsTargetItem(item) || RemoveEquipmentEntityMethod == null)
+            var palette = SelectPalette(item);
+            if (palette == null || avatar == null || unit == null || remove == null)
             {
                 return true;
             }
@@ -109,11 +116,11 @@ internal static class EquipmentVisualTintPatch
                     EquipmentEntity equipmentEntity2 = links[i]?.Load();
                     if (!(equipmentEntity2 == null))
                     {
-                        if (ClonedCache.TryGetValue(equipmentEntity2.GetInstanceID(), out var value) && value != null)
+                        if (palette.Models.TryGetValue(equipmentEntity2, out var value) && value != null)
                         {
-                            RemoveEquipmentEntityMethod.Invoke(avatar, new object[2] { value, false });
+                            remove(avatar, value, false);
                         }
-                        RemoveEquipmentEntityMethod.Invoke(avatar, new object[2] { equipmentEntity2, false });
+                        remove(avatar, equipmentEntity2, false);
                     }
                 }
                 avatar.IsDirty = true;
@@ -135,89 +142,98 @@ internal static class EquipmentVisualTintPatch
         }
     }
 
-    private static BlueprintGuid _spidersHelmGuid = BlueprintGuid.Parse("d9c2788a8fc4594b80571a63934fb3e4");
-
-    private static readonly Dictionary<int, EquipmentEntity> ClonedCache = new Dictionary<int, EquipmentEntity>();
-
-    private static readonly Dictionary<int, Texture2D> TextureCache = new Dictionary<int, Texture2D>();
-
-    private static readonly MethodInfo GetActualRaceMethod = AccessTools.Method(typeof(UnitEntityView), "GetActualRace", new Type[1] { typeof(UnitEntityData) });
-
-    private static readonly MethodInfo AddEquipmentEntityMethod = AccessTools.Method(typeof(Character), "AddEquipmentEntity", new Type[4]
+    // Separate palettes even when the game reuses a source asset for both helmets.
+    private sealed class Palette
     {
-        typeof(EquipmentEntity),
-        typeof(bool),
-        typeof(int),
-        typeof(int)
-    });
-
-    private static readonly MethodInfo RemoveEquipmentEntityMethod = AccessTools.Method(typeof(Character), "RemoveEquipmentEntity", new Type[2]
-    {
-        typeof(EquipmentEntity),
-        typeof(bool)
-    });
-
+        internal readonly bool Bronze;
+        internal readonly ConditionalWeakTable<EquipmentEntity, EquipmentEntity> Models = new();
+        internal readonly ConditionalWeakTable<Texture2D, Texture2D> Textures = new();
+        internal Palette(bool bronze) => Bronze = bronze;
+    }
+    private static readonly Palette Cyan = new(false), Bronze = new(true);
+    private static readonly HashSet<BlueprintGuid> Targets = new();
+    private static BlueprintGuid spider, crag;
+    private static Func<UnitEntityData, Race> race;
+    private static Action<Character, EquipmentEntity, bool, int, int> add;
+    private static Action<Character, EquipmentEntity, bool> remove;
     private static bool _loggedError;
 
-    internal static void Init(ModData data)
+    internal static bool Bind()
     {
-        if (data == null)
+        try
         {
-            return;
+            var signature = new[] { typeof(ItemEntity), typeof(UnitEntityData), typeof(Character) };
+            foreach (var name in new[] { "AddItemEquipment", "RemoveItemEquipment" })
+                if (AccessTools.DeclaredMethod(typeof(UnitEntityView), name, signature) == null)
+                    throw new MissingMethodException(typeof(UnitEntityView).FullName, name);
+            var get = AccessTools.Method(typeof(UnitEntityView), "GetActualRace", new[] { typeof(UnitEntityData) });
+            var attach = AccessTools.Method(typeof(Character), "AddEquipmentEntity",
+                new[] { typeof(EquipmentEntity), typeof(bool), typeof(int), typeof(int) });
+            var detach = AccessTools.Method(typeof(Character), "RemoveEquipmentEntity",
+                new[] { typeof(EquipmentEntity), typeof(bool) });
+            race = (Func<UnitEntityData, Race>)Delegate.CreateDelegate(typeof(Func<UnitEntityData, Race>), get);
+            add = (Action<Character, EquipmentEntity, bool, int, int>)Delegate.CreateDelegate(
+                typeof(Action<Character, EquipmentEntity, bool, int, int>), attach);
+            remove = (Action<Character, EquipmentEntity, bool>)Delegate.CreateDelegate(
+                typeof(Action<Character, EquipmentEntity, bool>), detach);
+            return true;
         }
-        foreach (ItemDef item in data.Items)
+        catch (Exception ex)
         {
-            if (item != null && string.Equals(item.Slug, "spiders-helm", StringComparison.Ordinal) && item.ItemGuid != BlueprintGuid.Empty)
-            {
-                _spidersHelmGuid = item.ItemGuid;
-                break;
-            }
+            add = null;
+            remove = null;
+            Main.ModEntry?.Logger.Warning("Equipment tint unavailable, using native visuals: " + ex.Message);
+            return false;
         }
     }
 
-    private static bool IsTargetItem(ItemEntity item)
+    internal static void Init(ModData data, HeroesEquipmentExpansion.ModData extra)
     {
-        if (!Main.Enabled || item == null)
-        {
-            return false;
-        }
-        BlueprintItem blueprintItem = item.VisualSourceItemBlueprint ?? item.Blueprint;
-        if (blueprintItem != null)
-        {
-            return blueprintItem.AssetGuid == _spidersHelmGuid;
-        }
-        return false;
+        spider = BlueprintGuid.Parse("d9c2788a8fc4594b80571a63934fb3e4");
+        crag = BlueprintGuid.Parse("1c9941ee972e5143bd7e7b8d21975c2c");
+        foreach (var item in data.Items)
+            if (item?.Slug == "spiders-helm" && item.ItemGuid != BlueprintGuid.Empty) spider = item.ItemGuid;
+        foreach (var item in extra.Items)
+            if (item?.Slug == "crag-hack-helmet" && item.ItemGuid != BlueprintGuid.Empty) crag = item.ItemGuid;
+        Targets.Clear();
+        Targets.Add(spider);
+        Targets.Add(crag);
+        Bind();
+    }
+
+    internal static int Style(BlueprintGuid id)
+    {
+        if (ChainCasting.Options.IndexTintItems && !Targets.Contains(id)) return 0;
+        return id == spider ? 1 : id == crag ? 2 : 0;
+    }
+
+    private static Palette SelectPalette(ItemEntity item)
+    {
+        if (!Main.Enabled || item == null) return null;
+        var bp = item.VisualSourceItemBlueprint ?? item.Blueprint;
+        if (bp == null) return null;
+        return Style(bp.AssetGuid) switch { 1 => Cyan, 2 => Bronze, _ => null };
     }
 
     private static Race ResolveRace(UnitEntityData unit)
     {
-        if (GetActualRaceMethod != null)
-        {
-            try
-            {
-                return (Race)GetActualRaceMethod.Invoke(null, new object[1] { unit });
-            }
-            catch
-            {
-            }
-        }
-        return (unit?.Descriptor?.Progression?.Race?.RaceId).GetValueOrDefault();
+        try { return race(unit); }
+        catch { return (unit?.Descriptor?.Progression?.Race?.RaceId).GetValueOrDefault(); }
     }
 
-    private static EquipmentEntity GetOrCreateTintedEntity(EquipmentEntity orig)
+    private static EquipmentEntity GetOrCreateTintedEntity(EquipmentEntity orig, Palette palette)
     {
         if (orig == null)
         {
             return null;
         }
-        int instanceID = orig.GetInstanceID();
-        if (ClonedCache.TryGetValue(instanceID, out var value) && value != null)
+        if (palette.Models.TryGetValue(orig, out var value) && value != null)
         {
             return value;
         }
         EquipmentEntity equipmentEntity = UnityEngine.Object.Instantiate(orig);
         equipmentEntity.hideFlags = HideFlags.HideAndDontSave;
-        equipmentEntity.name = orig.name + "_HEM_SpiderDarkCyan";
+        equipmentEntity.name = orig.name + (palette.Bronze ? "_HEE_CragBronze" : "_HEM_SpiderDarkCyan");
         equipmentEntity.ColorPresets = null;
         if (equipmentEntity.BodyParts != null)
         {
@@ -235,28 +251,28 @@ internal static class EquipmentVisualTintPatch
                     {
                         if (characterTextureDescription.DiffuseTexture != null)
                         {
-                            characterTextureDescription.DiffuseTexture = GetOrCreateTintedTexture(characterTextureDescription.DiffuseTexture);
+                            characterTextureDescription.DiffuseTexture = GetOrCreateTintedTexture(characterTextureDescription.DiffuseTexture, palette);
                         }
                         if (characterTextureDescription.ActiveTexture != null)
                         {
-                            characterTextureDescription.ActiveTexture = GetOrCreateTintedTexture(characterTextureDescription.ActiveTexture);
+                            characterTextureDescription.ActiveTexture = GetOrCreateTintedTexture(characterTextureDescription.ActiveTexture, palette);
                         }
                     }
                 }
             }
         }
-        ClonedCache[instanceID] = equipmentEntity;
+        palette.Models.Remove(orig);
+        palette.Models.Add(orig, equipmentEntity);
         return equipmentEntity;
     }
 
-    private static Texture2D GetOrCreateTintedTexture(Texture2D src)
+    private static Texture2D GetOrCreateTintedTexture(Texture2D src, Palette palette)
     {
         if (src == null)
         {
             return null;
         }
-        int instanceID = src.GetInstanceID();
-        if (TextureCache.TryGetValue(instanceID, out var value) && value != null)
+        if (palette.Textures.TryGetValue(src, out var value) && value != null)
         {
             return value;
         }
@@ -272,7 +288,7 @@ internal static class EquipmentVisualTintPatch
             texture2D = new Texture2D(width, height, TextureFormat.RGBA32, mipChain: true, linear: false)
             {
                 hideFlags = HideFlags.HideAndDontSave,
-                name = src.name + "_HEM_DarkCyan",
+                name = src.name + (palette.Bronze ? "_HEE_Bronze" : "_HEM_DarkCyan"),
                 wrapMode = src.wrapMode,
                 filterMode = src.filterMode,
                 anisoLevel = src.anisoLevel
@@ -290,14 +306,15 @@ internal static class EquipmentVisualTintPatch
             Color32 color = pixels[i];
             float num = 0.299f * (float)(int)color.r + 0.587f * (float)(int)color.g + 0.114f * (float)(int)color.b;
             float num2 = ((num > 95f) ? ((num - 95f) * 0.18f) : 0f);
-            float f = num * 0.56f + (float)(int)color.r * 0.12f + num2 * 0.55f;
-            float f2 = num * 0.72f + (float)(int)color.g * 0.14f + num2 * 0.85f;
-            float f3 = num * 0.9f + (float)(int)color.b * 0.16f + 6f + num2 * 1.15f;
+            float f = palette.Bronze ? num * 1.42f + 22f : num * 0.56f + (float)(int)color.r * 0.12f + num2 * 0.55f;
+            float f2 = palette.Bronze ? num * 0.98f + 10f : num * 0.72f + (float)(int)color.g * 0.14f + num2 * 0.85f;
+            float f3 = palette.Bronze ? num * 0.54f + 2f : num * 0.9f + (float)(int)color.b * 0.16f + 6f + num2 * 1.15f;
             pixels[i] = new Color32((byte)Mathf.Clamp(Mathf.RoundToInt(f), 0, 255), (byte)Mathf.Clamp(Mathf.RoundToInt(f2), 0, 255), (byte)Mathf.Clamp(Mathf.RoundToInt(f3), 0, 255), color.a);
         }
         texture2D.SetPixels32(pixels);
         texture2D.Apply(updateMipmaps: true, makeNoLongerReadable: true);
-        TextureCache[instanceID] = texture2D;
+        palette.Textures.Remove(src);
+        palette.Textures.Add(src, texture2D);
         return texture2D;
     }
 }

@@ -22,7 +22,7 @@ class Check
 
     static void CheckHooks(Assembly asm)
     {
-        int classes = 0, hooks = 0;
+        int classes = 0, hooks = 0, attach = 0, detach = 0, locale = 0;
         var names = new[] { "Prefix", "Postfix", "Finalizer", "Transpiler" };
         foreach (var type in asm.GetTypes())
         {
@@ -42,6 +42,14 @@ class Check
             else
                 target = AccessTools.DeclaredMethod(info.declaringType, info.methodName, info.argumentTypes);
             Require(target != null && target.GetMethodBody() != null, "Missing target for " + type);
+            if (target.Name == "AddItemEquipment") attach++;
+            if (target.Name == "RemoveItemEquipment") detach++;
+            if (target.Name == "OnLocaleChanged")
+            {
+                Require(target.IsStatic && target.GetParameters().Length == 0 &&
+                    ((MethodInfo)target).ReturnType == typeof(void), "locale event signature");
+                locale++;
+            }
             var pars = target.GetParameters();
             foreach (var hook in methods)
             {
@@ -73,7 +81,12 @@ class Check
             classes++;
         }
         Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
-        Require(classes == 39 && hooks == 41, "Unexpected loss of patches");
+        Require(classes == 38 && hooks == 40 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
+        var handlers = asm.GetTypes().Where(t => t.GetInterfaces().Any(i =>
+            i.Name.StartsWith("IGlobalRulebookHandler"))).ToArray();
+        Require(handlers.Length == 1 && handlers[0] == typeof(EquipmentRules) &&
+            handlers[0].GetInterfaces().Count(i => i.Name.StartsWith("IGlobalRulebookHandler")) == 19,
+            "Expected a single dispatcher for 19 rule types");
     }
 
     static void CheckEquipmentUpdates()
@@ -249,6 +262,73 @@ class Check
         }
     }
 
+    static void CheckPerformance(HeroesEquipmentMod.ModData main, HeroesEquipmentExpansion.ModData extra)
+    {
+        var settings = ChainCasting.Options;
+        Require(settings.IndexTintItems && settings.ReuseCombatBuffers && settings.FilterEquipmentEvents &&
+            settings.EventDrivenLocalization && settings.ReusePreviewScores, "performance defaults");
+        EquipmentVisualTintPatch.Init(main, extra);
+        Require(EquipmentVisualTintPatch.Bind(), "equipment delegates");
+        foreach (var item in main.Items)
+            Require(EquipmentVisualTintPatch.Style(item.ItemGuid) == (item.Slug == "spiders-helm" ? 1 : 0), item.Slug);
+        foreach (var item in extra.Items)
+            Require(EquipmentVisualTintPatch.Style(item.ItemGuid) == (item.Slug == "crag-hack-helmet" ? 2 : 0), item.Slug);
+        Require(EquipmentVisualTintPatch.Style(BlueprintGuid.Empty) == 0, "unrelated item");
+        EquipmentIndex.Init(main, extra);
+        foreach (var id in main.MechanicsByFeatureGuid.Keys)
+            Require((EquipmentIndex.Feature(id) & GearMask.Main) != 0, "main feature");
+        foreach (var id in extra.MechanicsByFeatureGuid.Keys)
+            Require((EquipmentIndex.Feature(id) & GearMask.Expansion) != 0, "expansion feature");
+        foreach (var tier in Resonance.Tiers)
+            Require((EquipmentIndex.Feature(tier.guid) & GearMask.Expansion) != 0, "resonance tier");
+        GearMask all = GearMask.None;
+        foreach (var id in main.MechanicsByFeatureGuid.Keys.Concat(extra.MechanicsByFeatureGuid.Keys))
+            all |= EquipmentIndex.Feature(id);
+        Require(all == (GearMask.Both | GearMask.Concentration | GearMask.FireCost | GearMask.PirateAttacks |
+            GearMask.InvisibleAttacks | GearMask.Reroll | GearMask.Concealment | GearMask.FirstRound), "flags " + all);
+        var cache = new Wearers<object>();
+        var a = new object();
+        var b = new object();
+        Require(cache.Read(a, 3) == GearMask.Unknown, "spawn");
+        cache.Publish(a, GearMask.None, 3);
+        cache.Publish(b, GearMask.Expansion, 3);
+        Require(cache.Read(a, 3) == GearMask.None, "unequipped");
+        cache.Invalidate(a);
+        Require(cache.Read(a, 3) == GearMask.Unknown, "replace same number of equipped items");
+        cache.Publish(a, GearMask.Main, 3);
+        Require((cache.Read(a, 3) | cache.Read(b, 3)) == GearMask.Both, "two participants");
+        Require(cache.Read(a, 4) == GearMask.Unknown && cache.Read(a, 3) == GearMask.Unknown, "level and fact count");
+        cache.Publish(a, GearMask.Both, 4);
+        cache.Invalidate(a);
+        Require(cache.Read(a, 4) == GearMask.Unknown && cache.Read(b, 3) == GearMask.Expansion, "respec");
+        cache.Publish(a, GearMask.None, 4);
+        cache.Clear();
+        Require(cache.Read(a, 4) == GearMask.Unknown && cache.Read(b, 3) == GearMask.Unknown, "area unload");
+        using (var targets = CombatBuffer<object>.CopyDistinct(new[] { a, b, a, b }))
+            Require(targets.Items.SequenceEqual(new[] { a, b }), "unique target order");
+        using (var nextTargets = CombatBuffer<object>.CopyDistinct(new[] { b, a }))
+            Require(nextTargets.Items.SequenceEqual(new[] { b, a }), "no targets retained");
+        var flags = new RoundFlags<object>();
+        var k = new PerRoundKey("arrow", "a", 1);
+        Require(flags.Add(a,k) && !flags.Add(a,new PerRoundKey("arrow","a",1)) && flags.Add(b,k) &&
+            flags.Add(a,new PerRoundKey("arrow","a",2)), "round key isolation");
+        flags.Reset(a);
+        Require(flags.Add(a,k) && flags.Contains(b,k), "round reset");
+        flags.Clear();
+        Require(!flags.Contains(b,k), "combat reset");
+        using (var outer = CombatBuffer<object>.Rent())
+        {
+            outer.Items.Add(a);
+            using (var inner = CombatBuffer<object>.Copy(outer.Items))
+            {
+                inner.Items.Clear();
+                Require(outer.Items.Count == 1, "nested snapshot");
+            }
+        }
+        using (var next = CombatBuffer<object>.Rent()) Require(next.Items.Count == 0, "snapshot reset");
+        Console.WriteLine("PASS: tint delegates, dispatcher, equipment masks, invalidation, nested snapshots and round flags");
+    }
+
     static int Main()
     {
         try
@@ -265,6 +345,7 @@ class Check
             var extra = HeroesEquipmentExpansion.ModData.Load(Path.Combine(path,"Expansion"));
             Require(main.Items.Count == 51 && extra.Items.Count == 35 &&
                 main.Mechanics.Count == 299 && extra.Mechanics.Count == 57, "manifest load");
+            CheckPerformance(main, extra);
             CheckFields(main.Mechanics);
             CheckFields(extra.Mechanics);
             var cfg = JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));

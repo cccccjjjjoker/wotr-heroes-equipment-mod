@@ -2,9 +2,9 @@
 
 《开拓者：正义之怒》装备模组，支持简体中文和英文。
 
-## 0.3.5 · 十系共鸣（本地测试版）
+## 0.3.5 · 十系共鸣
 
-[0.3.5 测试包](dist/HeroesEquipmentMod-0.3.5.zip) · [新增装备与获取方式](docs/equipment-035.md) · [更新日志](CHANGELOG.md) · [开发说明](docs/development.md) · [旧版资料](docs/README-before-0.3.0.md)
+[下载 0.3.5 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.5/HeroesEquipmentMod-0.3.5.zip) · [上一版 0.3.4.1](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.4.1) · [新增装备与获取方式](docs/equipment-035.md) · [更新日志](CHANGELOG.md) · [开发说明](docs/development.md) · [旧版资料](docs/README-before-0.3.0.md)
 
 共 153 件装备，含 32 把随等级成长的王朝武器。新增 67 件装备和精灵射手、圣言先知、杉提瑞与泰坦战装三系共鸣，十系共有 44 档奖励。暗影刺客可强化弯刀，龙之祝福可与其他系同时计点。佩戴一件本系核心即可激活该系计分。同系武器只取最高点，跨系部件合计最多提供 2 点。
 

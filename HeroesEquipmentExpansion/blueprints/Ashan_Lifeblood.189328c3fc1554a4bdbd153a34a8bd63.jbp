@@ -1,0 +1,61 @@
+{
+ "AssetId": "189328c3fc1554a4bdbd153a34a8bd63",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "9d4672af30f00454283d77f755545363, AddEffectFastHealing",
+    "Bonus": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Heal": 10,
+    "m_Flags": 0,
+    "name": "$AddEffectFastHealing$df766ba4-598b-5258-8146-1551a83b753a"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "0fa93642-48e2-5940-ab00-6ceb1965102b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "46a28335-3e3a-547d-87d2-da2b88a2195f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Lifeblood"
+ }
+}

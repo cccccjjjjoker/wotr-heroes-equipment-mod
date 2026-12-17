@@ -1,0 +1,84 @@
+{
+ "AssetId": "2a26caffdb5055a888ffaeb16c17fb8d",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveFortitude",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$5c1b8fbc-fa21-5f6d-be2e-7be34b742a1c"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveReflex",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$2ed3a9cc-feba-563b-8e31-76d93c92dd19"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveWill",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$b3a7fd1c-5088-5110-be92-21e1de61bc89"
+   },
+   {
+    "$type": "c710f226e81f95242bff17f7ac9783fe, AddConcealment",
+    "name": "$AddConcealment$981f6205-bef4-588f-a918-8c55b162f108",
+    "m_Overrides": [],
+    "Descriptor": "Blur",
+    "Concealment": "Partial",
+    "CheckWeaponRangeType": false,
+    "RangeType": "Melee",
+    "CheckDistance": false,
+    "DistanceGreater": {
+     "m_Value": 0.0
+    },
+    "OnlyForAttacks": false
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "34f15c65-7d43-5695-923f-320b4ca60d83",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "91fe33bd-fc9a-5932-b310-d8fe7ee085d8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "shadow-double-cloak_Feature"
+ }
+}

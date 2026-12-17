@@ -12,7 +12,8 @@ namespace HeroesEquipmentMod;
 
 // Preserve the original expansion-before-primary order. Keep non-rule subscriptions
 // (rest, turn and combat lifecycle) on their original owners.
-internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandler, IGlobalSubscriber,
+internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandler, IHealingHandler, IUnitMoveHandler, IGlobalSubscriber,
+    IGlobalRulebookHandler<RuleCalculateAttackBonusWithoutTarget>,
     IGlobalRulebookHandler<RuleApplyMetamagic>,
     IGlobalRulebookHandler<RuleAttackRoll>,
     IGlobalRulebookHandler<RuleAttackWithWeapon>,
@@ -41,6 +42,23 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
         EventBus.Subscribe(instance);
     }
 
+    public void HandleUnitMovement(UnitEntityData unit)
+    {
+        if (Main.Enabled && (EquipmentIndex.Read(unit) & GearMask.Expansion) != 0) ExpansionMechanics.Moved(unit);
+    }
+
+    public void HandleHealing(RuleHealDamage evt)
+    {
+        if (Main.Enabled && evt.Initiator?.IsPlayerFaction == true) ExpansionMechanics.Purify(evt);
+    }
+
+    public void OnEventAboutToTrigger(RuleCalculateAttackBonusWithoutTarget evt)
+    {
+        if (Main.Enabled && evt.Initiator?.IsPlayerFaction == true) ExpansionMechanics.AshanBefore(evt);
+    }
+
+    public void OnEventDidTrigger(RuleCalculateAttackBonusWithoutTarget evt) { }
+
     private static GearMask Participants(RulebookEvent evt)
     {
         if (evt == null || !Main.Enabled) return GearMask.None;
@@ -62,10 +80,15 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void HandleBuffDidAdded(Buff buff)
     {
         if (!Main.Enabled || buff?.Owner?.Unit == null || buff.Context == null) return;
+        if (ExpansionMechanics.PreventDeafness(buff)) return;
         var mask = ChainCasting.Options.FilterEquipmentEvents
             ? EquipmentIndex.Read(buff.Owner.Unit) | EquipmentIndex.Read(buff.Context.MaybeCaster)
             : GearMask.Unknown;
-        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.Handler.HandleBuffDidAdded(buff);
+        if ((mask & GearMask.Expansion) != 0)
+        {
+            ExpansionMechanics.DebuffHit(buff);
+            ExpansionMechanics.Handler.HandleBuffDidAdded(buff);
+        }
         if ((mask & GearMask.Main) != 0 || (buff.Blueprint != null && EquipmentMechanics.TracksBuff(buff.Blueprint.AssetGuid)))
             EquipmentMechanics.Handler.HandleBuffDidAdded(buff);
     }
@@ -85,6 +108,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleAttackRoll evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         else ExpansionMechanics.ApplySharedConcealment(evt);
@@ -95,6 +119,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventDidTrigger(RuleAttackRoll evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanAfter(evt);
         if ((mask & GearMask.Expansion) != 0)
             ExpansionMechanics.Handler.OnEventDidTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -104,6 +129,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleAttackWithWeapon evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0)
@@ -113,6 +139,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventDidTrigger(RuleAttackWithWeapon evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanAfter(evt);
         if ((mask & GearMask.Expansion) != 0)
             ExpansionMechanics.Handler.OnEventDidTrigger(evt);
         if ((mask & GearMask.Main) != 0)
@@ -122,6 +149,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCalculateAC evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.FirstRound) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Concealment) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -133,6 +161,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCalculateAbilityParams evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -144,6 +173,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCalculateAttackBonus evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0)
@@ -166,6 +196,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCalculateDamage evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -184,6 +215,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCalculateWeaponStats evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
     }
@@ -193,6 +225,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCastSpell evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -202,6 +235,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventDidTrigger(RuleCastSpell evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanAfter(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventDidTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -227,6 +261,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventDidTrigger(RuleDealDamage evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanAfter(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventDidTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -245,6 +280,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleHealDamage evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -261,6 +297,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RulePrepareDamage evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -272,15 +309,20 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleRollD20 evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & (GearMask.Reroll | GearMask.Expansion)) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
     }
 
-    public void OnEventDidTrigger(RuleRollD20 evt) { }
+    public void OnEventDidTrigger(RuleRollD20 evt)
+    {
+        if (Main.Enabled) ExpansionMechanics.AshanAfter(evt);
+    }
 
     public void OnEventAboutToTrigger(RuleSavingThrow evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
@@ -299,6 +341,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleSpellResistanceCheck evt)
     {
         var mask = Participants(evt);
+        if (Main.Enabled) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
             EquipmentMechanics.Handler.OnEventAboutToTrigger(evt);
     }
@@ -313,6 +356,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleSummonUnit evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Main) != 0 || EquipmentMechanics.NeedsSharedRule(evt))
             EquipmentMechanics.Handler.OnEventAboutToTrigger(evt);
     }

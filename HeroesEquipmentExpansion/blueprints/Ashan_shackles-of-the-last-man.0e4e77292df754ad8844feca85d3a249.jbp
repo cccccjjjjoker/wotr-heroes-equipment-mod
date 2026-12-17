@@ -1,0 +1,73 @@
+{
+ "AssetId": "0e4e77292df754ad8844feca85d3a249",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Frightened",
+    "name": "$AddConditionImmunity$d2b93207-69b7-576d-8888-72cf138a3831"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null,
+    "name": "$BuffDescriptorImmunity$3104a6e3-5f45-594f-b9bd-c3b350ea0d49"
+   },
+   {
+    "$type": "2fcb3a86db6cbf846bb0252ef04ba9b8, SpellImmunityToSpellDescriptor",
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 32
+    },
+    "m_CasterIgnoreImmunityFact": null,
+    "name": "$SpellImmunityToSpellDescriptor$2a2ae555-3f86-5a62-b4cd-40ffb921474b"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "756e6c08-8626-5c4c-8760-5ea7326f69fb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ff4eee44-564b-557e-a9d2-c77d134ba3b3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_shackles-of-the-last-man"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "AssetId": "a687762f5b9b5579813b9e24052ac90b",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "m_Feature": "!bp_a862b7da7f575bd6be31afab5906fb7b",
+    "name": "$AddUnitFeatureEquipment$0476cc9e-8905-5b6b-9d9e-79150f6c7934"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "f8eb27de-48ba-5ab6-ab69-345b683b9461",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "62d24947-ec6e-5771-bfb6-013b4a34a2f7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "titans-gladius_Enchant"
+ }
+}

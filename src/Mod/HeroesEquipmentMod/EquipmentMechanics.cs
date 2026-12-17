@@ -656,6 +656,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
     {
         if (Main.Enabled && _data != null)
         {
+            PartyBenefits.SyncPartyWide();
             // Party membership and deaths can change without an equipment event.
             PartyAuras.Dirty = true;
             PartyAuraIndex partyAuraIndex = EnsurePartyAuras();
@@ -687,11 +688,10 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
                 continue;
             }
             int num = 15 + unitEntityData.Descriptor.Progression.CharacterLevel / 2;
-            float meters = 32.Feet().Meters;
             for (int j = 0; j < list.Count; j++)
             {
                 UnitEntityData unitEntityData2 = list[j];
-                if (!(unitEntityData2 == null) && unitEntityData2.Descriptor != null && !unitEntityData2.Descriptor.State.IsDead && (unitEntityData2 == unitEntityData || unitEntityData2.DistanceTo(unitEntityData.Position) <= meters) && (!dictionary.TryGetValue(unitEntityData2, out var value) || num > value))
+                if (!(unitEntityData2 == null) && unitEntityData2.Descriptor != null && !unitEntityData2.Descriptor.State.IsDead && (!dictionary.TryGetValue(unitEntityData2, out var value) || num > value))
                 {
                     dictionary[unitEntityData2] = num;
                 }
@@ -4160,11 +4160,11 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
         }
     }
 
-    private static void DispelTargetBuffs(UnitEntityData caster, UnitEntityData target, int fixedCl, int maxCount, bool clone)
+    internal static int DispelTargetBuffs(UnitEntityData caster, UnitEntityData target, int fixedCl, int maxCount, bool clone)
     {
         if (caster == null || target?.Buffs == null || maxCount <= 0)
         {
-            return;
+            return 0;
         }
         using var snapshot = CombatBuffer<Buff>.Rent();
         var list = snapshot.Items;
@@ -4205,6 +4205,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
                 }
             }
         }
+        return num;
     }
 
     private static bool HasEnergyDamageResult(IReadOnlyList<DamageValue> list, DamageEnergyType energyType)

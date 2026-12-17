@@ -1,0 +1,120 @@
+{
+ "AssetId": "93bab208b29c55c8ac3cefd54f5ef3b5",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "AC",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$7d4eace4-28f1-5057-bc84-4ae6f808418b"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "Alignment": 0,
+    "BypassedByAlignment": false,
+    "BypassedByEpic": false,
+    "BypassedByForm": false,
+    "BypassedByMagic": false,
+    "BypassedByMaterial": false,
+    "BypassedByMeleeWeapon": false,
+    "BypassedByReality": false,
+    "BypassedByWeaponType": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 15,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$8f1402ff-d2c7-5fda-bad7-97d6ef5ce793"
+   },
+   {
+    "$type": "ab37fa61304c9074e9f973f421162aef, AddFortification",
+    "Bonus": 50,
+    "UseContextValue": false,
+    "Value": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$AddFortification$03884db8-74d8-5558-93a4-6e4d50d8051b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "Speed",
+    "Value": 30,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$c6699a51-a93d-5f3c-b535-f797afb1c105"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Prone",
+    "name": "$AddConditionImmunity$57e96821-a06b-5ab9-a4bc-e411cd89f3a7"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Stunned",
+    "name": "$AddConditionImmunity$d34d3ec0-7d4d-5fb3-b495-9ebd5b2bd737"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "88b26a65-99f4-5379-a471-966b45a419c9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "0ef8f139-e224-553a-9413-3087dfb605c7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "shantiri-armor_Feature"
+ }
+}

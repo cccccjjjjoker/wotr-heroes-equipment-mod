@@ -1,0 +1,50 @@
+{
+ "AssetId": "6a74302cc60b5b6e9b8b7e65e7874165",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "m_Feature": "!bp_bd703601aceb59c2941c9ded1d68594c",
+    "name": "$AddUnitFeatureEquipment$792c2814-6c81-5dbb-95e9-16fbd6194e6e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "09e59437-f379-5675-94af-a3208c6e724c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "e0ed1e4d-5e8e-5c2c-922a-ffb0ff39721e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "knights-honor-lance_Enchant"
+ }
+}

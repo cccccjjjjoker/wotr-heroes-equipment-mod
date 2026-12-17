@@ -79,6 +79,33 @@
     "School": "Transmutation",
     "m_Flags": 0,
     "name": "$IncreaseSpellSchoolDC$98f9a788-e38b-5a88-9fe8-c36bbf619cf5"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$0607b355-0a31-54d9-b79a-841088fc9e3d"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d2d2130a-2074-552d-9a48-a48e1ed19ad6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$fb8a3dc4-c9e3-5e0b-8744-621681a4999b"
    }
   ],
   "Comment": "",
@@ -114,8 +141,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "supreme-crown-magister_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

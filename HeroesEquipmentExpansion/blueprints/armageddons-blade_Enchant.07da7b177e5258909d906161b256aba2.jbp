@@ -1,0 +1,50 @@
+{
+ "AssetId": "07da7b177e5258909d906161b256aba2",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "m_Feature": "!bp_97e59c4f43b15c3c92438ad443bb9aa3",
+    "name": "$AddUnitFeatureEquipment$f911fda7-4493-5761-9969-8dbd6542b145"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "901aea55-28d9-5230-b638-9d5d35302fe2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "f6a33b75-e3ef-548b-a37d-ef5c5888571c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "armageddons-blade_Enchant"
+ }
+}

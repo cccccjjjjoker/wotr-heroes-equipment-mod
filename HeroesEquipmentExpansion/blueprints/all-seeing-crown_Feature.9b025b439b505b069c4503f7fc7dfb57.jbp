@@ -1,0 +1,58 @@
+{
+ "AssetId": "9b025b439b505b069c4503f7fc7dfb57",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Competence",
+    "Stat": "SkillPerception",
+    "Value": 10,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$a8f0d11b-eb65-5f47-a129-456651c4eaa5"
+   },
+   {
+    "$type": "4c36aacebf153574eb39757fc3965edb, AddCondition",
+    "m_Flags": 0,
+    "Condition": "TrueSeeing",
+    "name": "$AddCondition$adf3173e-f466-5b88-b868-fa691eefcb26"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "b0b35554-1b81-5fa8-b8ae-55f88204073c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "cd1aba39-ff94-5a5a-be0c-47c264b766af",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "all-seeing-crown_Feature"
+ }
+}

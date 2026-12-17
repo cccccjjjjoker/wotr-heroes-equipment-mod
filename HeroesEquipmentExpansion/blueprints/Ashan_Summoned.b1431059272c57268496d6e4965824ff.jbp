@@ -1,0 +1,149 @@
+{
+ "AssetId": "b1431059272c57268496d6e4965824ff",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Strength",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$94ef4e72-bea7-5197-95b6-45ba18773ad9"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Dexterity",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$3106331e-878a-5397-a960-c690507c5de3"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Constitution",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$30a29a73-c651-5232-8394-5c57abe45fc6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "AdditionalAttackBonus",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$cb3d15e3-9f6f-5f2a-8ccf-d8d470e45845"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "AdditionalDamage",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$eab0c9c8-b83c-592e-b70a-cae10bc06e5a"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "Alignment": 0,
+    "BypassedByAlignment": false,
+    "BypassedByEpic": false,
+    "BypassedByForm": false,
+    "BypassedByMagic": false,
+    "BypassedByMaterial": false,
+    "BypassedByMeleeWeapon": false,
+    "BypassedByReality": false,
+    "BypassedByWeaponType": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 10,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$3f4b23f7-94a5-548c-be3a-e30836861d75"
+   },
+   {
+    "$type": "a1d2cd2c99d5ea2428dfe069d71945b0, AddOutgoingPhysicalDamageProperty",
+    "AddAlignment": false,
+    "Alignment": "Good",
+    "AddForm": false,
+    "Form": 0,
+    "AddMagic": true,
+    "AddMaterial": true,
+    "Material": "ColdIron",
+    "AddReality": false,
+    "Reality": "Ghost",
+    "AffectAnyPhysicalDamage": true,
+    "AgainstFactOwner": false,
+    "CheckRange": false,
+    "CheckWeaponType": false,
+    "IsRanged": false,
+    "MyAlignment": false,
+    "NaturalAttacks": true,
+    "NotUnarmed": false,
+    "m_UnitFact": null,
+    "m_WeaponType": null,
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddOutgoingPhysicalDamageProperty$1315e6ea-4380-5625-a4e4-3953c144dba8"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "ab306a46-39e3-5ace-8f60-61ee91ba42e6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "d3d6b0d1-77b4-5dd7-9ef7-dc69b4bfcc3a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Summoned"
+ }
+}

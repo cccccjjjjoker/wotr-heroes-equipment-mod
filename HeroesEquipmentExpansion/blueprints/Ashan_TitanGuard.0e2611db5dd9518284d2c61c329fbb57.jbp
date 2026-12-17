@@ -1,0 +1,106 @@
+{
+ "AssetId": "0e2611db5dd9518284d2c61c329fbb57",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "Alignment": 0,
+    "BypassedByAlignment": false,
+    "BypassedByEpic": false,
+    "BypassedByForm": false,
+    "BypassedByMagic": false,
+    "BypassedByMaterial": false,
+    "BypassedByMeleeWeapon": false,
+    "BypassedByReality": false,
+    "BypassedByWeaponType": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 5,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$c50018b1-25de-586f-b16e-4e6205c9aedb"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Luck",
+    "Stat": "SaveFortitude",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$91e08f8f-b85f-5559-8e18-54aa20690ce8"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Luck",
+    "Stat": "SaveReflex",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$248b798e-367a-51a7-b1bf-68758aced8e3"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Luck",
+    "Stat": "SaveWill",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$50b7d23f-dd99-5c22-a050-cd3d7be9091d"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "fb46a795-d208-5fa6-8aef-7b0018ea93eb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "2c5c7a65-1c99-5143-8398-d14d33d7add6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_TitanGuard"
+ }
+}

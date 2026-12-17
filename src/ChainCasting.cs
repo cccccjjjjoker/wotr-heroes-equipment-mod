@@ -201,6 +201,8 @@ namespace HeroesEquipmentMod
 
         private static void ActionTypePostfix(AbilityData __instance, ref CommandType __result)
         {
+            if (__result == CommandType.Standard && HeroesEquipmentExpansion.ExpansionMechanics.SwiftWord(__instance))
+                __result = CommandType.Swift;
             if (Windows.Count != 0 && !checkingNativeAction && __result != CommandType.Free && Ready(__instance) != null)
                 __result = CommandType.Free;
         }

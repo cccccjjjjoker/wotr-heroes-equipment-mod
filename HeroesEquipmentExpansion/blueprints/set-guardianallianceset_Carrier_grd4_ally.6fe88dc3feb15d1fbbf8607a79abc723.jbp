@@ -4,14 +4,7 @@
   "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
   "PrototypeLink": null,
   "m_Overrides": [],
-  "Components": [
-   {
-    "$type": "25b073dd90738ed46939db4777aafe17, AddAreaEffect",
-    "m_Overrides": [],
-    "m_AreaEffect": "!bp_70c71c2bb0b45c7393adf200261d1b60",
-    "name": "$AddAreaEffect$c5a3bd20-6832-5ab5-8ff1-acecae1a884f"
-   }
-  ],
+  "Components": [],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {

@@ -21,12 +21,6 @@
     "name": "$AddFortification$f559fefb-057a-58ad-b7c4-93f453809e8b"
    },
    {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
-    "m_Buff": "!bp_dda96d5b1e2350cea677e1c016785cad",
-    "name": "$AuraFeatureComponent$917272b7-d9a0-590d-8a10-56913f389870"
-   },
-   {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
     "CasterLevel": 0,
     "DoNotRestoreMissingFacts": false,
@@ -82,8 +76,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "celestial-shield_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

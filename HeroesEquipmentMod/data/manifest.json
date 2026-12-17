@@ -6410,8 +6410,8 @@
    "guid": "70627866e1d553618b046fa42b49dea9",
    "cn": "净化法杖",
    "en": "Staff of Cleansing",
-   "shop": "C2Scroll",
-   "cost": 41000,
+   "shop": "C1Barkeep",
+   "cost": 3800,
    "stock": 1,
    "kind": "staff",
    "is_static": false,
@@ -9827,7 +9827,7 @@
    "slug": "shadow-axe",
    "stage": 1,
    "kind": "shadow_axe_crit_invis_touch",
-   "invis_buff": "e6b35473a237a6045969253beb09777c",
+   "invis_buff": "cbcf6a8986ad50cea2eba00f115c0fe0",
    "touch_buff": "1ef2057210535681b34ec0cdd255f073"
   },
   {

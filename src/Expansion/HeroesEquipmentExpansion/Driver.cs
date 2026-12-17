@@ -274,6 +274,7 @@ internal sealed class Driver
         SweepOrphanModAbilities(unit, dictionary, value);
         ExpansionMechanics.InvalidateUnit(unit);
         ExpansionMechanics.SyncUnit(unit);
+        ExpansionMechanics.SyncAshan(unit);
     }
 
     private void ReconcileCommanderEnduringSync(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)

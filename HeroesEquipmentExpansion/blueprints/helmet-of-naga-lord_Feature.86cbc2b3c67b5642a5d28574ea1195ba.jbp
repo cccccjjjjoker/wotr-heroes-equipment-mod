@@ -1,0 +1,143 @@
+{
+ "AssetId": "86cbc2b3c67b5642a5d28574ea1195ba",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Intelligence",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$7c464093-ceec-58e1-8848-556b4159c6db"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Wisdom",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$479372c0-4949-5e7a-9181-28134c50a643"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Charisma",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$acf7ea51-280f-5252-bd4e-bc0fdc8280ba"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Strength",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$9202e072-95c1-5f88-8c34-e006e0c632cf"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Dexterity",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$e5b8f4cf-ff62-5f6d-ad86-5a07e1b1dc8a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "AC",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$5cf5f343-006d-526f-a656-bcedf996a805"
+   },
+   {
+    "$type": "483fb23d5cb1dcb43817b1b835a30ceb, AddEnergyImmunity",
+    "m_Flags": 0,
+    "Type": "Cold",
+    "name": "$AddEnergyImmunity$3cceb8f6-4f4d-55ee-975c-7e8b1a16b8f1"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Blindness",
+    "name": "$AddConditionImmunity$1388b1f1-a89b-5bbd-b745-67d0c7bbb6a6"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Paralyzed",
+    "name": "$AddConditionImmunity$e4786556-fe33-5b92-9067-0b3796cb5718"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Staggered",
+    "name": "$AddConditionImmunity$8c3c6233-4362-505b-91d4-5a8244ed39ad"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false,
+    "Dummy": null,
+    "HasDifficultyRequirements": false,
+    "InvertDifficultyRequirements": false,
+    "MinDifficulty": "Story",
+    "m_Facts": [
+     "!bp_a80ef29a6c7e5b718a51b31fd5dc9fd2"
+    ],
+    "name": "$AddFacts$ee296f47-236f-5c37-97a7-5950e01782b8"
+   },
+   {
+    "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
+    "Amount": 0,
+    "RestoreAmount": true,
+    "RestoreOnLevelUp": false,
+    "UseThisAsResource": false,
+    "m_Resource": "!bp_7e97f7144d35545293ad854554133464",
+    "name": "$AddAbilityResources$fa2df7b1-a8b8-5f88-8b7b-2bc137d093ed"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "7bed404b-8bc5-5e7e-ace6-9a6193c038bd",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "384f5033-5ef4-587b-9e6a-ee841d3163a8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "helmet-of-naga-lord_Feature"
+ }
+}

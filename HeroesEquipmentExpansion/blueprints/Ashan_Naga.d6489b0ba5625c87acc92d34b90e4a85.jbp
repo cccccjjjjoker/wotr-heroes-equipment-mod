@@ -1,0 +1,65 @@
+{
+ "AssetId": "d6489b0ba5625c87acc92d34b90e4a85",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "AdditionalAttackBonus",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$047689b6-dab8-55af-af77-518bf6f94466"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Dodge",
+    "Stat": "AC",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$e2c8413c-f545-5ceb-8efb-c7e7adb9cc57"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "c8870a5c-a32d-56bf-85dc-37ade15259b7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "c707dcaa-bf15-5cfa-812c-1a65f7ae9af8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "f913e1086c5b32f428774fa1eed85944",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Naga"
+ }
+}

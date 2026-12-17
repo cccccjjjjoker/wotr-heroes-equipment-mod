@@ -1,0 +1,50 @@
+{
+ "AssetId": "fedf1f7ded395eb68163c00814dfa3f3",
+ "Data": {
+  "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "m_Feature": "!bp_a839bb1c1dab5b30a194239377ab9b88",
+    "name": "$AddUnitFeatureEquipment$a56c0809-d4f4-526c-ab57-dcd4ce146895"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "9a65bbee-a3d1-5d95-b43d-9a3fc53a5c5a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "16c7624d-afb7-5b3d-a206-547e8432071d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 10,
+  "WeaponFxPrefab": null,
+  "name": "shroomwood-bow_Enchant"
+ }
+}

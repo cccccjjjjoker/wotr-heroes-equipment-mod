@@ -1,0 +1,105 @@
+{
+ "AssetId": "72b3da1429465986b38eb95d97513992",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "Initiative",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$11abc5eb-f9ed-598b-bb60-ca7370c61893"
+   },
+   {
+    "$type": "a1d2cd2c99d5ea2428dfe069d71945b0, AddOutgoingPhysicalDamageProperty",
+    "AddAlignment": false,
+    "Alignment": "Good",
+    "AddForm": false,
+    "Form": 0,
+    "AddMagic": false,
+    "AddMaterial": true,
+    "Material": "ColdIron",
+    "AddReality": false,
+    "Reality": "Ghost",
+    "AffectAnyPhysicalDamage": true,
+    "AgainstFactOwner": false,
+    "CheckRange": true,
+    "CheckWeaponType": false,
+    "IsRanged": true,
+    "MyAlignment": false,
+    "NaturalAttacks": true,
+    "NotUnarmed": false,
+    "m_UnitFact": null,
+    "m_WeaponType": null,
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddOutgoingPhysicalDamageProperty$4975c1dc-646f-51fe-832b-5f3d6d5feffd"
+   },
+   {
+    "$type": "a1d2cd2c99d5ea2428dfe069d71945b0, AddOutgoingPhysicalDamageProperty",
+    "AddAlignment": false,
+    "Alignment": "Good",
+    "AddForm": false,
+    "Form": 0,
+    "AddMagic": false,
+    "AddMaterial": true,
+    "Material": "Adamantite",
+    "AddReality": false,
+    "Reality": "Ghost",
+    "AffectAnyPhysicalDamage": true,
+    "AgainstFactOwner": false,
+    "CheckRange": true,
+    "CheckWeaponType": false,
+    "IsRanged": true,
+    "MyAlignment": false,
+    "NaturalAttacks": true,
+    "NotUnarmed": false,
+    "m_UnitFact": null,
+    "m_WeaponType": null,
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddOutgoingPhysicalDamageProperty$2f37d28c-ba7a-5106-bcb1-2ebd8727239e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "758fd9ae-1bbf-5ee8-9ff0-8d59d267d26c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "e8130522-37c4-5e81-8e9f-b072dbfe4ef7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": false,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "Resonance7_4"
+ }
+}

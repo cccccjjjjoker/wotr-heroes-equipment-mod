@@ -75,10 +75,10 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
             if m["kind"] == "cursed_sword_strike":
                 assert m["buff"] == m["debuff"] and m["buff"] in bp
     cfg = read(pkg / "data/resonance.json")
-    assert len(bp) == 1471 and len(gear) == 86
+    assert len(bp) == 1782 and len(gear) == 153
     assert gear == {i["id"] for i in cfg["items"]} and gear <= bp.keys()
     assert set(cfg["legacy"]) <= bp.keys()
-    assert len({t["id"] for t in cfg["tiers"]}) == 32
+    assert len({t["id"] for t in cfg["tiers"]}) == 44
     for t in cfg["tiers"]:
         f = bp[t["id"]]
         assert not f["HideInCharacterSheetAndLevelUp"] and not f["HideInUI"]
@@ -87,5 +87,8 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
     shutil.copy("tests/tests.json", tmp / "tests.json")
     subprocess.run([str((assemblies / "Check.exe").resolve())], cwd=tmp, check=True)
     shutil.copyfile(tmp / archive.name, archive)
+    dist = Path('dist')
+    dist.mkdir(exist_ok=True)
+    shutil.copyfile(archive, dist / archive.name)
     print(len(bp), "blueprints,", len(loc), "localized entries,", len(gear), "items")
     print(archive, hashlib.sha256(archive.read_bytes()).hexdigest())

@@ -1,0 +1,61 @@
+{
+ "AssetId": "67cde6ae60ca5540a72e529b1074f521",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Prone",
+    "name": "$AddConditionImmunity$e7b11ea8-3df3-545b-bd2f-da88f8d1a990"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "ForceMove",
+    "name": "$AddConditionImmunity$1551c9f4-9d9c-562d-9cd0-eea65b1f1ac5"
+   },
+   {
+    "$type": "c1736e5a075e99a48b2449d5007cf722, ManeuverImmunity",
+    "m_Flags": 0,
+    "Type": "BullRush",
+    "name": "$ManeuverImmunity$a6ffb730-552e-50b2-a918-41352a557f9e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "50dd2e46-17bf-55c2-9d17-40a1807763d8",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "6cf60fc1-fe48-5bc1-909c-f85f8b8256cf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "axe-of-mountain-lords_Feature"
+ }
+}

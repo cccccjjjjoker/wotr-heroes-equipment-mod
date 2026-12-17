@@ -73,6 +73,33 @@
      "!bp_33d90d1a7ebd540fa95e09139285d6fc"
     ],
     "name": "$AddFacts$91889031-77a7-5c2b-b4ff-19e20655c493"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6e26c6c9-fee4-5f9c-a736-2e4400274356"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$2b3109de-6c1c-5a1b-85da-dc28262ce48a"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$1bf3be40-0a78-54e4-8c53-4c0cd6f08981"
    }
   ],
   "Comment": "",
@@ -108,8 +135,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "libram-of-last-rites_Feature_T1"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

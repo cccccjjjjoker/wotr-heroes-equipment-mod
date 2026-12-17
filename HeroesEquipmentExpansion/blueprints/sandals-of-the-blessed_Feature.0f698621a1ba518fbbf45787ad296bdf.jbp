@@ -1,0 +1,120 @@
+{
+ "AssetId": "0f698621a1ba518fbbf45787ad296bdf",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Sacred",
+    "Stat": "Strength",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$8f00ad19-c8a2-55a2-8514-614b6a113346"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Sacred",
+    "Stat": "Dexterity",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$c91c95e0-2241-5c4f-a302-53b07938ab01"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Sacred",
+    "Stat": "Constitution",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$a528e188-2b7b-5d87-8d04-7be58f7523c9"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Sacred",
+    "Stat": "Intelligence",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$df5914e1-6b81-5673-88ab-177266727621"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Sacred",
+    "Stat": "Wisdom",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$ef47d605-3f74-5fe2-9495-e1ffe2ef9f9c"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Sacred",
+    "Stat": "Charisma",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$709922ff-901a-50c5-b135-7315ac5c6f14"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "Speed",
+    "Value": 10,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$e92bb278-ba27-52b2-8227-5cc17c91c2d1"
+   },
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "m_Flags": 0,
+    "Amount": 1,
+    "Levels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "name": "$AddSpellsPerDay$095a80f0-a6a3-5cd1-9c56-ced46cf5ad86"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "2d08276f-1bc2-58d5-a1e1-11f9b9c0e291",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "b1287523-8e0c-5673-9cd0-f38b8a1f66a2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sandals-of-the-blessed_Feature"
+ }
+}

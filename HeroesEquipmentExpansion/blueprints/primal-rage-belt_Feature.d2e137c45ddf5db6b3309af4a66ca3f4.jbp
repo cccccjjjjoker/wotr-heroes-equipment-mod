@@ -86,6 +86,33 @@
     "UseThisAsResource": false,
     "m_Resource": "!bp_9ac9f95083a15393807a4bc1db5f3d14",
     "name": "$AddAbilityResources$473d3a36-759c-5686-88c1-cb29f4d46c56"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Strength",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$73e2849c-4708-5ed0-b760-ad0cd5474376"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Dexterity",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$09e219bd-af0b-56c6-b12d-e36536a51143"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$3dfe0939-dbd1-540f-a94a-cee8bd87561b"
    }
   ],
   "Comment": "",
@@ -121,8 +148,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "primal-rage-belt_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

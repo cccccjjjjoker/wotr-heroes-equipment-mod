@@ -130,12 +130,6 @@
     }
    },
    {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
-    "m_Buff": "!bp_effda0bb2375506d977c3200663ff950",
-    "name": "$AuraFeatureComponent$a19d5e74-31d5-54b8-88ff-55e87a985af2"
-   },
-   {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
     "CasterLevel": 0,
     "DoNotRestoreMissingFacts": false,
@@ -214,8 +208,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "staff-of-the-tides_Feature_T4"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

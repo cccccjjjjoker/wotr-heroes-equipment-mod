@@ -1,0 +1,158 @@
+{
+ "AssetId": "151c784b87045b93979d6eb78402c011",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Strength",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$736d597d-7f32-5994-beb6-ec4b447f1963"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Dexterity",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$dd98eed6-e1db-59c7-a55e-4386340ca189"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Constitution",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$ded8536d-a9ba-556e-b157-c34ba7679245"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Intelligence",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$ff435e9e-1978-5669-bd0a-cc5e8475b3a9"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Wisdom",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$24038499-b8fe-5d7d-913a-c1e1944509b2"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Charisma",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$ec3d8b78-3640-54a6-8e32-b919333c2883"
+   },
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "Alignment": 0,
+    "BypassedByAlignment": false,
+    "BypassedByEpic": false,
+    "BypassedByForm": false,
+    "BypassedByMagic": false,
+    "BypassedByMaterial": false,
+    "BypassedByMeleeWeapon": false,
+    "BypassedByReality": false,
+    "BypassedByWeaponType": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 10,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$756546ed-edaf-58b6-b293-8ba2ddb19ed5"
+   },
+   {
+    "$type": "a1d2cd2c99d5ea2428dfe069d71945b0, AddOutgoingPhysicalDamageProperty",
+    "AddAlignment": true,
+    "Alignment": "Good",
+    "AddForm": false,
+    "Form": 0,
+    "AddMagic": false,
+    "AddMaterial": true,
+    "Material": "ColdIron",
+    "AddReality": false,
+    "Reality": "Ghost",
+    "AffectAnyPhysicalDamage": true,
+    "AgainstFactOwner": false,
+    "CheckRange": false,
+    "CheckWeaponType": false,
+    "IsRanged": false,
+    "MyAlignment": false,
+    "NaturalAttacks": true,
+    "NotUnarmed": false,
+    "m_UnitFact": null,
+    "m_WeaponType": null,
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddOutgoingPhysicalDamageProperty$88c45b63-e884-5222-b932-29a6cf9910d7"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9f7d6509-491a-5811-9b4b-6b82b09e4ca6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "5c3e426c-b1f0-548d-9d70-4cb270d917b7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Amber"
+ }
+}

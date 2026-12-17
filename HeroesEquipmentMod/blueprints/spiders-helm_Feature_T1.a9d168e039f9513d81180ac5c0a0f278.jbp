@@ -105,6 +105,33 @@
     "Condition": "Paralyzed",
     "m_Flags": 0,
     "name": "$AddConditionImmunity$a6d2e1fb-8540-56c0-bfac-b58d1555eb41"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$d4a0db28-f7ab-57a9-a2fc-6589703fc881"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$244991cb-4e03-51be-aa2b-bce3b198407c"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$27784585-2861-5ac3-8cc3-ffad1a5aa794"
    }
   ],
   "Comment": "",
@@ -140,8 +167,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "spiders-helm_Feature_T1"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

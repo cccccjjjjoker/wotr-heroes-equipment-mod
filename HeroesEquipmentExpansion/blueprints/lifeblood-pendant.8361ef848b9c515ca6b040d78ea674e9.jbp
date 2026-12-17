@@ -1,0 +1,77 @@
+{
+ "AssetId": "8361ef848b9c515ca6b040d78ea674e9",
+ "Data": {
+  "$type": "c5833a3cc6524c84ea8a97b09dff8b8f, BlueprintItemEquipmentNeck",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "99d74013-0174-5f64-aa2e-20f352438bac",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "1bce5baf-0d20-5ee2-9de3-41bd7ebac156",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "b55c1ab3bcf388b42b22dbe2a1097209",
+   "fileid": 21300000
+  },
+  "m_Cost": 4500,
+  "m_Weight": 0.1,
+  "m_IsNotable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "AmuletPut",
+  "m_InventoryTakeSound": "AmuletTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 15,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": null,
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_7c6b532085cb586e93fd2fa558cbfb68"
+  ],
+  "m_InventoryEquipSound": "AmuletPut",
+  "name": "lifeblood-pendant"
+ }
+}

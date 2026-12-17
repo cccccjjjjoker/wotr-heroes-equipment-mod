@@ -24,7 +24,7 @@ internal static class Resonance
 {
     internal sealed class Item { public string id, name; public bool weapon, universal; public int core; public int[] p; }
     internal sealed class Tier { public string id, title, desc, titleEn, descEn, baseZh, baseEn; public int s, need; public BlueprintGuid guid; }
-    sealed class Config { public string[] sets, setsEn, legacy; public Item[] items; public Tier[] tiers; }
+    sealed class Config { public Dictionary<string,string> party, effects; public string[] sets, setsEn, legacy; public Item[] items; public Tier[] tiers; }
     static Config data;
     private static Tier[][] bySet;
     internal const string ChainDescriptionKey = "8bd66c97-b3de-52e5-aa1e-6a684e33dbd3";
@@ -55,11 +55,13 @@ internal static class Resonance
         data = JsonConvert.DeserializeObject<Config>(File.ReadAllText(Path.Combine(root, "data", "resonance.json")));
         // Keep the compiled combat hooks synchronized with the table, even if the JSON is reordered.
         data.tiers = data.tiers.OrderBy(t => t.s).ThenBy(t => t.need).ToArray();
-        if (data.tiers.Length != 32 || data.items.Length != 86 || data.items.Any(x => x.p.Length != 7))
+        if (data.tiers.Length != 44 || data.items.Length != 153 || data.items.Any(x => x.p.Length != 10))
             throw new InvalidDataException("Incomplete resonance data");
-        bySet = Enumerable.Range(0, 7).Select(i => Tiers.Where(t => t.s == i).ToArray()).ToArray();
+        bySet = Enumerable.Range(0, 10).Select(i => Tiers.Where(t => t.s == i).ToArray()).ToArray();
         chainTier = Tiers.Single(t => t.s == 0 && t.need == 8 && t.id == ChainCasting.TierId);
         ClearFactTypes();
+        PartyBenefits.Load(data.party);
+        HeroesEquipmentExpansion.ExpansionMechanics.LoadAshan(data.effects);
         BaseFacts.Clear();
         lookup = data.items.ToDictionary(i => BlueprintGuid.Parse(i.id));
         foreach (var id in data.legacy) BaseFacts.Add(BlueprintGuid.Parse(id));
@@ -69,8 +71,8 @@ internal static class Resonance
     internal sealed class Scores
     {
         private readonly HashSet<BlueprintGuid> ids = new();
-        private readonly int[] weapon = new int[7], link = new int[7];
-        internal readonly int[] Points = new int[7];
+        private readonly int[] weapon = new int[10], link = new int[10];
+        internal readonly int[] Points = new int[10];
 
         internal bool ReadGear(UnitEntityData unit, ItemEntity inspected, HashSet<ItemEntity> worn)
         {
@@ -93,16 +95,16 @@ internal static class Resonance
 
         internal int[] Calculate(HashSet<BlueprintGuid> equipped)
         {
-            Array.Clear(Points, 0, 7);
-            Array.Clear(weapon, 0, 7);
-            Array.Clear(link, 0, 7);
+            Array.Clear(Points, 0, 10);
+            Array.Clear(weapon, 0, 10);
+            Array.Clear(link, 0, 10);
             int unlocked = 0, universal = 0;
             foreach (var g in equipped)
             {
                 if (!lookup.TryGetValue(g, out var item)) continue;
-                if (item.universal) { universal = 1; continue; }
+                if (item.universal) { universal++; continue; }
                 if (item.core >= 0 && item.p[item.core] > 0) unlocked |= 1 << item.core;
-                for (int s = 0; s < 7; s++)
+                for (int s = 0; s < 10; s++)
                 {
                     int p = item.p[s];
                     if (item.weapon) weapon[s] = Math.Max(weapon[s], p);
@@ -110,7 +112,7 @@ internal static class Resonance
                     else link[s] += p;
                 }
             }
-            for (int s = 0; s < 7; s++)
+            for (int s = 0; s < 10; s++)
                 Points[s] = (unlocked & (1 << s)) == 0 ? 0 : Points[s] + weapon[s] + Math.Min(2, link[s]) + universal;
             return Points;
         }

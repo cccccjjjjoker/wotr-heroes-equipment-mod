@@ -1,0 +1,88 @@
+{
+ "AssetId": "95d71127f5e35db98f78bb045fdde9cf",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveFortitude",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$b9eed1d8-d91a-5c2d-ab87-39c16ee60dab"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveReflex",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$d2389172-3cc8-5612-93d9-89a79b320a0d"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveWill",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$875c0677-65b4-5cef-8a0c-a58db27100b0"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "SkillStealth",
+    "Value": 10,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$5a0d2781-56e5-54cd-bae8-6d8fab01918f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "SneakAttack",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$e74bb807-e1bd-51a4-80f7-5c17777527c2"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e828102c-9b43-5d73-a456-9a8f1ed4b2e4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "23a69400-4e76-52f9-933a-c52a856542e4",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "cloak-of-malassa_Feature"
+ }
+}

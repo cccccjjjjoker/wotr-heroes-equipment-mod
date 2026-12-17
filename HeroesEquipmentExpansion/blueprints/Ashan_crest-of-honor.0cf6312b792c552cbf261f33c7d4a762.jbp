@@ -1,0 +1,83 @@
+{
+ "AssetId": "0cf6312b792c552cbf261f33c7d4a762",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Morale",
+    "Stat": "AdditionalAttackBonus",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$83889a59-8c1d-5fbc-8dbf-dd3f9e17ad0f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Morale",
+    "Stat": "SaveFortitude",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$58b34a5a-ea94-5d7f-8b01-2f8d86397c44"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Morale",
+    "Stat": "SaveReflex",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$db785c92-8274-50dc-a4f7-aa0bddb21340"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Morale",
+    "Stat": "SaveWill",
+    "Value": 2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$b66586e4-fea8-59bc-867b-10723ac5bb86"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3e671fa7-7376-5c79-bdff-d71308f13d15",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "7e5079bf-f5c1-5d5a-aa9c-2f8e1e72873e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_crest-of-honor"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "AssetId": "f0def5c07cb25d43bfe7ddb9b9f55745",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Intelligence",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$28666db0-fb59-562a-a8b2-63eda5d2fcf1"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Wisdom",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$00898a4b-05e4-5c76-8d1f-4af876988a1f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Charisma",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$97297dd8-7811-5e3d-a683-4bc534e16f6d"
+   },
+   {
+    "$type": "fcf08ef6643263e468326d011e438bba, DispelCasterLevelCheckBonus",
+    "Value": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "m_Flags": 0,
+    "name": "$DispelCasterLevelCheckBonus$35db7f5c-30ce-5308-823e-534bafece1fe"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "88e3982a-58b1-59fc-bfd2-b9da8a53a6f0",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "fdf3c430-b838-5514-baf6-d22af3998d80",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "humble-coif-of-the-prophet_Feature"
+ }
+}

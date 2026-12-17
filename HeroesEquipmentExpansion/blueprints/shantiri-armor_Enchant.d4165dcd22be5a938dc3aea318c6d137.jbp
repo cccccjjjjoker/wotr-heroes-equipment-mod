@@ -1,0 +1,57 @@
+{
+ "AssetId": "d4165dcd22be5a938dc3aea318c6d137",
+ "Data": {
+  "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "m_Feature": "!bp_93bab208b29c55c8ac3cefd54f5ef3b5",
+    "name": "$AddUnitFeatureEquipment$5759595a-2bb4-5544-8ab7-7ee4de85a62e"
+   },
+   {
+    "$type": "306292a5a570d7d4bb9a3858bcd26869, AdvanceArmorStats",
+    "m_Flags": 0,
+    "MaxDexBonusShift": 17,
+    "ArmorCheckPenaltyShift": 3,
+    "ArcaneSpellFailureShift": -25,
+    "name": "$AdvanceArmorStats$da82f5e1-8dae-5933-acd7-23485e255b29"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 5,
+  "name": "shantiri-armor_Enchant"
+ }
+}

@@ -6,12 +6,6 @@
   "m_Overrides": [],
   "Components": [
    {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
-    "m_Buff": "!bp_4bd439183f9f5dbcafccdee2fefcfa76",
-    "name": "$AuraFeatureComponent$3ddb1854-dbb1-5564-833b-f90a46f3581a"
-   },
-   {
     "$type": "fd82ca085bd60c04fb03d1091acc66cb, AddAbilityResources",
     "Amount": 0,
     "RestoreAmount": true,
@@ -54,8 +48,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "sun-cross_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

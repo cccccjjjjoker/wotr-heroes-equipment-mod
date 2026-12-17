@@ -48,6 +48,7 @@ internal static class StaffMetamagic
 
     private const string UrgashFireRod = "StaffRod_UrgashFire_";
 
+    private static readonly BlueprintGuid ColdConversion = BlueprintGuid.Parse("7ad83cd9291a56e28d1b8a74fd0070fa");
     private const string TidesColdRod = "StaffRod_TidesCold_";
 
     private static readonly Dictionary<BlueprintActivatableAbility, RodCacheEntry> RodCache = new Dictionary<BlueprintActivatableAbility, RodCacheEntry>();
@@ -122,7 +123,11 @@ internal static class StaffMetamagic
                     }
                     else if (rodInfo.Kind == RodKind.TidesCold)
                     {
-                        __result = (ability.Blueprint.SpellDescriptor & SpellDescriptor.Cold) != 0;
+                        var elements = ability.Blueprint.SpellDescriptor;
+                        const SpellDescriptor converted = SpellDescriptor.Fire | SpellDescriptor.Acid |
+                            SpellDescriptor.Electricity | SpellDescriptor.Sonic;
+                        __result = (elements & SpellDescriptor.Cold) != 0 ||
+                            ((elements & converted) != 0 && Resonance.Live(caster.Unit, ColdConversion));
                     }
                     return;
                 }

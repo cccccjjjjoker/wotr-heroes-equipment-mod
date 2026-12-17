@@ -62,6 +62,40 @@ internal static class WeaponBundle
 
     private static readonly HashSet<string> Redirected = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
+    private static Transform vault;
+    private static Transform Vault
+    {
+        get
+        {
+            if (vault == null)
+            {
+                var root = new GameObject("HeroesWeaponVisuals_PrefabVault");
+                root.SetActive(false);
+                root.hideFlags = HideFlags.HideAndDontSave;
+                UnityEngine.Object.DontDestroyOnLoad(root);
+                vault = root.transform;
+            }
+            return vault;
+        }
+    }
+
+    internal static GameObject Recover(string blueprint)
+    {
+        var key = BlueprintPrefabGuid(blueprint);
+        if (key == null || !SeededPrefabs.TryGetValue(key, out var cached) || cached == null) return null;
+        Seed(key, cached);
+        return cached;
+    }
+
+    private static void ReplaceSeed(string key, GameObject next)
+    {
+        if (SeededPrefabs.TryGetValue(key, out var old) && old != null && old != next)
+            UnityEngine.Object.Destroy(old);
+        SeededPrefabs[key] = next;
+        foreach (var pair in ModelMap.BlueprintToPrefab)
+            if (pair.Value == key) BlueprintPrefabs[pair.Key] = next;
+    }
+
     internal static int PrefabCount => SeededPrefabs.Count;
 
     internal static int BoundBlueprints => BlueprintPrefabs.Count;
@@ -105,7 +139,7 @@ internal static class WeaponBundle
             EnsureShaders(gameObject2);
             if (Seed(text2, gameObject2))
             {
-                SeededPrefabs[text2] = gameObject2;
+                ReplaceSeed(text2, gameObject2);
                 RawPrefabs[text2] = gameObject;
                 num++;
             }
@@ -189,7 +223,7 @@ internal static class WeaponBundle
         ModelTransforms.Reload();
         foreach (GameObject value2 in Grafts.Values)
         {
-            if (value2 != null)
+            if (value2 != null && !SeededPrefabs.ContainsValue(value2))
             {
                 UnityEngine.Object.Destroy(value2);
             }
@@ -204,7 +238,7 @@ internal static class WeaponBundle
                 GameObject gameObject2 = BuildWrapper(gameObject, item.Key);
                 if (Seed(item.Key, gameObject2))
                 {
-                    SeededPrefabs[item.Key] = gameObject2;
+                    ReplaceSeed(item.Key, gameObject2);
                     num++;
                 }
             }
@@ -311,7 +345,8 @@ internal static class WeaponBundle
         }
         GameObject gameObject = UnityEngine.Object.Instantiate(donor);
         gameObject.name = value2.name + "_hv";
-        UnityEngine.Object.DontDestroyOnLoad(gameObject);
+        gameObject.transform.SetParent(Vault, false);
+        gameObject.SetActive(true);
         Vector3 longAxis;
         Vector3 flatAxis;
         float num = DonorFrame(gameObject, out longAxis, out flatAxis);
@@ -393,6 +428,17 @@ internal static class WeaponBundle
         return Mathf.Max(donorExtent * 1.15f, 1.15f);
     }
 
+    private static Vector3[] Samples(Mesh mesh)
+    {
+        if (mesh.isReadable) return mesh.vertices;
+        Bounds box = mesh.bounds;
+        var points = new Vector3[8];
+        for (int i = 0; i < points.Length; i++)
+            points[i] = new Vector3((i & 1) == 0 ? box.min.x : box.max.x,
+                (i & 2) == 0 ? box.min.y : box.max.y, (i & 4) == 0 ? box.min.z : box.max.z);
+        return points;
+    }
+
     private static float DonorFrame(GameObject rig, out Vector3 longAxis, out Vector3 flatAxis)
     {
         longAxis = Vector3.up;
@@ -404,7 +450,7 @@ internal static class WeaponBundle
             Mesh sharedMesh = meshFilter.sharedMesh;
             if (!(sharedMesh == null))
             {
-                Vector3[] vertices = sharedMesh.vertices;
+                Vector3[] vertices = Samples(sharedMesh);
                 Matrix4x4 matrix4x = rig.transform.worldToLocalMatrix * meshFilter.transform.localToWorldMatrix;
                 int num = Mathf.Max(1, vertices.Length / 512);
                 for (int j = 0; j < vertices.Length; j += num)
@@ -419,7 +465,7 @@ internal static class WeaponBundle
             Mesh sharedMesh2 = skinnedMeshRenderer.sharedMesh;
             if (!(sharedMesh2 == null))
             {
-                Vector3[] vertices2 = sharedMesh2.vertices;
+                Vector3[] vertices2 = Samples(sharedMesh2);
                 Matrix4x4 matrix4x2 = rig.transform.worldToLocalMatrix * skinnedMeshRenderer.transform.localToWorldMatrix;
                 int num2 = Mathf.Max(1, vertices2.Length / 512);
                 for (int k = 0; k < vertices2.Length; k += num2)
@@ -747,7 +793,7 @@ internal static class WeaponBundle
         {
             return false;
         }
-        SeededPrefabs[text] = gameObject2;
+        ReplaceSeed(text, gameObject2);
         Redirected.Add(blueprintGuid);
         return true;
     }
@@ -756,7 +802,8 @@ internal static class WeaponBundle
     {
         ModelTransforms.TransformSpec transformSpec = ModelTransforms.Resolve(source.name, prefabGuid);
         GameObject gameObject = new GameObject(source.name + "_hv");
-        UnityEngine.Object.DontDestroyOnLoad(gameObject);
+        gameObject.transform.SetParent(Vault, false);
+        gameObject.SetActive(true);
         GameObject gameObject2 = UnityEngine.Object.Instantiate(source);
         gameObject2.name = "model";
         gameObject2.transform.SetParent(gameObject.transform, worldPositionStays: false);

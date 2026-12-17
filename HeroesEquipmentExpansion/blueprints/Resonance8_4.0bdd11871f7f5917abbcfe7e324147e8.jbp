@@ -1,0 +1,60 @@
+{
+ "AssetId": "0bdd11871f7f5917abbcfe7e324147e8",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "m_Flags": 0,
+    "Amount": 1,
+    "Levels": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "name": "$AddSpellsPerDay$8b161dcc-a096-558b-b29a-e31c3e16f8da"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "364f6eca-6fb5-5004-9271-8a2ea81bbe2c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "0b4f9573-b16a-53c2-9da2-5de449fc2cbb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1081f51087f27eb40b1469a7beb2c892",
+   "fileid": 21300000
+  },
+  "HideInUI": false,
+  "HideInCharacterSheetAndLevelUp": false,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "Resonance8_4"
+ }
+}

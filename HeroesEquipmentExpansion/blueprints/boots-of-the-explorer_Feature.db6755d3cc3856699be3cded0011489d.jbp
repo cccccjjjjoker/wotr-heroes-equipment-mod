@@ -1,0 +1,181 @@
+{
+ "AssetId": "db6755d3cc3856699be3cded0011489d",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$b3d897a8-7b25-5fc3-9998-5fe0eea1eea2",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Paralyzed"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$761c4139-41fe-57af-86d9-b5d0db627723",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Entangled"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$3c588671-ce75-5091-8d7d-ae9770b2dba6",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "DifficultTerrain"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$e4543e50-7170-5485-b84b-60a1bb1654a4",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Slowed"
+   },
+   {
+    "$type": "c1736e5a075e99a48b2449d5007cf722, ManeuverImmunity",
+    "m_Flags": 0,
+    "name": "$ManeuverImmunity$0de1b9c8-b7fd-58cd-8ace-ad340f7f1a63",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Type": "Grapple"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$fb1a6dca-b7cf-50b6-8c03-78704e3130a0",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "CantMove"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Flags": 0,
+    "name": "$BuffDescriptorImmunity$9c6c4e90-059d-527c-b174-6414fbb2d1da",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 562949988024320
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null
+   },
+   {
+    "$type": "a672a3cd16b6adb46824a887253d88c5, SpecificBuffImmunity",
+    "m_Flags": 0,
+    "name": "$SpecificBuffImmunity$abac4641-8375-57bb-ae3f-90125f4ba2f3",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Alignment": "None",
+    "m_Buff": "!bp_73b860ae69621ac4fb27d7bbeef914ba"
+   },
+   {
+    "$type": "a672a3cd16b6adb46824a887253d88c5, SpecificBuffImmunity",
+    "m_Flags": 0,
+    "name": "$SpecificBuffImmunity$0625ac20-ca54-5cf6-aaa7-d95b5b4d43b6",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Alignment": "None",
+    "m_Buff": "!bp_0bc608c3f2b548b44b7146b7530613ac"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$3939752a-baa9-56cf-aed8-7ec3851a90e9",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Staggered"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Speed",
+    "Value": 20,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$4cbd8fd0-30b9-5dbb-ac2e-76e95148181c"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Fatigued",
+    "name": "$AddConditionImmunity$53d96f0c-9e9b-5a3d-b997-c06d9ef619b2"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Exhausted",
+    "name": "$AddConditionImmunity$3df5131b-4f09-59ca-8e87-f365073a78da"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3fd89f73-8cc1-54fc-99f4-988a7446556b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "2cba9fd1-a4a4-5939-8ddb-ce9ae39c95b9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "boots-of-the-explorer_Feature"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "AssetId": "90462609d49356de8d7720349c3b480f",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "b155ca7d82d896e488ab8e3d9c052dc7, AddPartyEncumbrance",
+    "m_Flags": 0,
+    "Value": 300,
+    "name": "$AddPartyEncumbrance$b4b33d1b-685b-5ccb-9c12-5ef361549b93"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "68ad1f86-8be4-59e5-acc8-b92ad1117e49",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "bfc570c8-f693-5624-8d6b-ef35e6fe9d54",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "bag-of-endless-gold_Feature"
+ }
+}

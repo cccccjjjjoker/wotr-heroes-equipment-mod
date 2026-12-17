@@ -114,12 +114,6 @@
     "name": "$AddStatBonus$a3259169-19c7-5a67-bda8-15c064a1c441"
    },
    {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
-    "m_Buff": "!bp_bfad11ba06d95aa899239cca1f249bf7",
-    "name": "$AuraFeatureComponent$2a7b9bea-c1d5-59d5-855b-52dec69866b6"
-   },
-   {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
     "CasterLevel": 0,
     "DoNotRestoreMissingFacts": false,
@@ -175,8 +169,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "tear-of-asha_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

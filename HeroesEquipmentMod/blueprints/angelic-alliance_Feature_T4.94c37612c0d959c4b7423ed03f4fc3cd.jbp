@@ -138,12 +138,6 @@
     }
    },
    {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
-    "m_Buff": "!bp_b77e1dd7b2b75d0990dd5febd1f36e27",
-    "name": "$AuraFeatureComponent$a7efadf6-20f2-5041-a496-ca0424f90aeb"
-   },
-   {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
     "CasterLevel": 0,
     "DoNotRestoreMissingFacts": false,
@@ -209,8 +203,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "angelic-alliance_Feature_T4"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

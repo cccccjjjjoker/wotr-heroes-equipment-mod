@@ -71,10 +71,7 @@ internal static class ModelTransforms
 
     internal static void Tick()
     {
-        if (Input.GetKeyDown(KeyCode.F11))
-        {
-            WeaponBundle.Reload();
-        }
+        // Live prefab replacement is disabled in release builds.
     }
 
     internal static void SetSpec(string key, TransformSpec spec)
@@ -188,7 +185,7 @@ internal static class ModelTransforms
         {
             JObject jObject = new JObject
             {
-                ["_readme"] = "euler/offset/scale per prefab. 'default' applies to every weapon; keys may be prefab names or 32-char prefab guids. Press F11 in game to reload.",
+                ["_readme"] = "euler/offset/scale per prefab. 'default' applies to every weapon; keys may be prefab names or 32-char prefab guids.",
                 ["default"] = SpecToJson(Identity())
             };
             string[] prefabGuids = ModelMap.PrefabGuids;

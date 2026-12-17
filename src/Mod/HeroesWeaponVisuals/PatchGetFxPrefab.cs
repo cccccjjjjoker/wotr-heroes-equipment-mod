@@ -20,7 +20,13 @@ internal static class PatchGetFxPrefab
         try
         {
             string text = BlueprintGuidOf(__instance);
-            if (text == null || WeaponBundle.IsRedirected(text) || !WeaponBundle.TryGetPrefab(text, out var prefab))
+            if (text == null) return;
+            if (WeaponBundle.IsRedirected(text))
+            {
+                if (__result == null) __result = WeaponBundle.Recover(text);
+                return;
+            }
+            if (!WeaponBundle.TryGetPrefab(text, out var prefab))
             {
                 return;
             }

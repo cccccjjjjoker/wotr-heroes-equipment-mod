@@ -1,0 +1,79 @@
+{
+ "AssetId": "b9b23d42e331506c87f9c7c36612fddb",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "81aa21cb58bd1d444bb5cb8e5bdf8233, AddMirrorImage",
+    "m_Flags": 0,
+    "name": "$AddMirrorImage$adb54809-be49-5c4f-84c3-be0a248af284",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Count": {
+     "DiceType": "D4",
+     "DiceCountValue": {
+      "ValueType": "Simple",
+      "Value": 1,
+      "ValueRank": "Default",
+      "ValueShared": "Damage",
+      "Property": "None",
+      "m_CustomProperty": null,
+      "m_AbilityParameter": "Level"
+     },
+     "BonusValue": {
+      "ValueType": "Simple",
+      "Value": 2,
+      "ValueRank": "ProjectilesCount",
+      "ValueShared": "Damage",
+      "Property": "None",
+      "m_CustomProperty": null,
+      "m_AbilityParameter": "Level"
+     }
+    },
+    "MaxCount": 8
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "2918080a-2c46-527e-9363-9664abe1be9f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "62020b61-901a-54d1-a00c-7daa8d8c1c69",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Mirrors"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "AssetId": "7fb3247121a3589197e951951c323dd5",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "25b073dd90738ed46939db4777aafe17, AddAreaEffect",
+    "m_Overrides": [],
+    "m_AreaEffect": "!bp_92a4e7e6776e5b519ac677cf50f8a57b",
+    "name": "$AddAreaEffect$f352c887-e93a-5897-8db9-682d95a40cd0"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "b23e982c-5618-5221-8d2d-c218563e893b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "c8408470-5ccb-544a-8c0f-3747f1abb751",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d940d18e107dfc841afedaf24836c6c4",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Gaze"
+ }
+}

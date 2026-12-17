@@ -1,0 +1,79 @@
+{
+ "AssetId": "27b757d7731f54c5af1e31636a93b757",
+ "Data": {
+  "$type": "d2b20f73f4e701d4e9e34b8b67465048, BlueprintItemEquipmentShoulders",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "62798878-5f23-599e-863c-4ea18c67410f",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "0d2f46c5-52d2-5baf-9b07-c6bd4334af37",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "11eb8583c605c8144920450524d638f9",
+   "fileid": 21300000
+  },
+  "m_Cost": 42000,
+  "m_Weight": 3.0,
+  "m_IsNotable": false,
+  "m_IsJunk": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_1d1a2ff4200e4dd088c5a37a077c9584",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "CloakPut",
+  "m_InventoryTakeSound": "CloakTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 17,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_0b7044e0b3694be19b2308aadeb772d5",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 25,
+  "m_Enchantments": [
+   "!bp_56a4aa42e046505ebd27bd68671b4555"
+  ],
+  "m_InventoryEquipSound": "CloakPut",
+  "name": "spaulders-of-the-prophet"
+ }
+}

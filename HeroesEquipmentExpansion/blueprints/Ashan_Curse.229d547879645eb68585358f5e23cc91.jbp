@@ -1,0 +1,92 @@
+{
+ "AssetId": "229d547879645eb68585358f5e23cc91",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "AC",
+    "Value": -2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$373e4df3-e154-5108-bf55-6e87fdd307b2"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "SaveReflex",
+    "Value": -2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$9c21d0c7-0aea-542b-b9f1-0e0f06955309"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "SaveWill",
+    "Value": -2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$ad36a634-131b-561a-8933-56c0dc7b4383"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "SaveFortitude",
+    "Value": -2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$8c3cb861-eb4c-5351-b350-bc9c3bdcfec5"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "AdditionalAttackBonus",
+    "Value": -2,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$3e22db13-b42b-55d7-b80c-9ea4202e2e0a"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3ba4769b-e608-581d-a8e9-aa8f42689315",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "5b436cd0-8d4f-5f61-9aed-b2de7bd70b32",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Curse"
+ }
+}

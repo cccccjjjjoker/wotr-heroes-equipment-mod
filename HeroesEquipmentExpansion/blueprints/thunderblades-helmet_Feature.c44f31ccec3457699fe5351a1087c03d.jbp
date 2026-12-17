@@ -1,0 +1,121 @@
+{
+ "AssetId": "c44f31ccec3457699fe5351a1087c03d",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Intelligence",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$905d943e-3a99-54d4-8ac6-cf62b6636919"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Wisdom",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$f25e4982-97ce-5b89-a062-361086aa9cb6"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Charisma",
+    "Value": 8,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$203408c8-d394-5f2f-849b-8c9264ff6ecf"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Strength",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$549fc504-9fd9-587b-9d84-58c7214e768b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Dexterity",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$966fd34c-aa43-5ed6-8c79-ba49b9b2e9cd"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Insight",
+    "Stat": "Constitution",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$ea7d4055-94d2-50bd-8dd7-0ad95ae9993a"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Paralyzed",
+    "name": "$AddConditionImmunity$c44f0468-fb33-51bb-a96f-c147fe05b742"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Staggered",
+    "name": "$AddConditionImmunity$de158b13-1b5e-58d3-9c3c-6f4811bd67db"
+   },
+   {
+    "$type": "483fb23d5cb1dcb43817b1b835a30ceb, AddEnergyImmunity",
+    "m_Flags": 0,
+    "Type": "Electricity",
+    "name": "$AddEnergyImmunity$2e57b201-9236-5ebc-b144-66de8aed0bcf"
+   },
+   {
+    "$type": "483fb23d5cb1dcb43817b1b835a30ceb, AddEnergyImmunity",
+    "m_Flags": 0,
+    "Type": "Sonic",
+    "name": "$AddEnergyImmunity$2face9da-3076-5bba-b917-b87ba7798171"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e57ed606-d55a-5df6-9264-fd869403dfdb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ce984580-9e09-5f1b-8bee-33489fb4e28e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "thunderblades-helmet_Feature"
+ }
+}

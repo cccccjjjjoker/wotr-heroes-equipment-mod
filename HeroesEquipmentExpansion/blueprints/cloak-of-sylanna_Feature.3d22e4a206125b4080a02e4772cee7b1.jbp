@@ -1,0 +1,85 @@
+{
+ "AssetId": "3d22e4a206125b4080a02e4772cee7b1",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveFortitude",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$42ac6c98-a234-5f62-b4e9-39bcc873c043"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveReflex",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$29f87462-05af-5c2b-877b-ee3b0a2296ad"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Resistance",
+    "Stat": "SaveWill",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$0f95e575-909f-5c7b-8a68-4561a7d68402"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "Speed",
+    "Value": 15,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$80fbc7d6-d50b-5c1d-98fe-f7e92464c9cf"
+   },
+   {
+    "$type": "ca7d97c55d304a27893e88799caaba17, AddParametrizedFeatures",
+    "m_Flags": 0,
+    "m_Features": [],
+    "name": "$AddParametrizedFeatures$707c7bf7-89df-55af-abe1-66b8fbec748b"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3fb14c8c-e8aa-5105-afbc-6f8aa27d97a1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "ac97cdb9-433a-5529-9686-6644d4342a46",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "cloak-of-sylanna_Feature"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "AssetId": "7677c10d4313591281883ce3870cddbd",
+ "Data": {
+  "$type": "579ddce9e6b6d8e44b05e0715cc66741, BlueprintItemArmor",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "325a5c51-b06c-5b2d-bb75-5bbeb39d96cf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "a1298da1-14ab-5627-bff0-1734d7a429f9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "f3110cab13891014a848adb447d6246d",
+   "fileid": 21300000
+  },
+  "m_Cost": 64000,
+  "m_Weight": 0.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": null,
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "",
+  "m_InventoryTakeSound": "",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 20,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_b527c77b36a69a044b0ee00435b883ba",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Type": "!bp_c850ba40ed3a61b489b438a5ffa71de9",
+  "m_Size": "Medium",
+  "m_VisualParameters": {
+   "m_SoundType": "None",
+   "m_InventoryEquipSound": "",
+   "m_InventoryPutSound": "",
+   "m_InventoryTakeSound": "",
+   "m_AnimationFoleySound": "",
+   "m_OverrideMissEffect": null
+  },
+  "m_Enchantments": [
+   "!bp_730387ec235851e0836f4690bca10d7c",
+   "!bp_6628f9d77fd07b54c911cd8930c0d531"
+  ],
+  "m_OverrideShardItem": false,
+  "m_OverrideDestructible": false,
+  "name": "pirate-armour"
+ }
+}

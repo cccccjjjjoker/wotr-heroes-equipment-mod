@@ -148,12 +148,6 @@
     "name": "$AddFacts$5ed45e35-9e0e-5063-b343-3f1e354b4c4a"
    },
    {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
-    "m_Buff": "!bp_effda0bb2375506d977c3200663ff950",
-    "name": "$AuraFeatureComponent$cd148ac1-a020-5a83-af4d-4c760407e3f9"
-   },
-   {
     "$type": "ed134c3349f647269ca648a850a41ebf, AscendantElement",
     "Element": "Cold",
     "m_Flags": 0,
@@ -238,8 +232,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "staff-of-the-tides_Feature_T5"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

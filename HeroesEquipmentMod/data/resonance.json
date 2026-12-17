@@ -5,8 +5,11 @@
   "魔导师与先知",
   "圣堂守护与天使联盟",
   "军阀战神",
-  "暗影刺客与精灵射手",
-  "龙之祝福"
+  "暗影刺客",
+  "龙之祝福",
+  "精灵射手",
+  "圣言先知",
+  "杉提瑞与泰坦战装"
  ],
  "items": [
   {
@@ -18,6 +21,9 @@
    "p": [
     2,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -38,6 +44,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -51,6 +60,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -70,6 +82,9 @@
     1,
     0,
     0,
+    0,
+    0,
+    1,
     0
    ]
   },
@@ -83,6 +98,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -102,6 +120,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -114,6 +135,9 @@
    "p": [
     1,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -134,7 +158,10 @@
     0,
     0,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -147,6 +174,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -166,6 +196,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -179,6 +212,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -198,6 +234,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -213,6 +252,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -230,6 +272,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -245,6 +290,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -262,6 +310,9 @@
     1,
     1,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -274,6 +325,9 @@
    "p": [
     1,
     2,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -294,6 +348,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -309,6 +366,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -326,6 +386,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -341,6 +404,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -358,6 +424,9 @@
     0,
     1,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -374,6 +443,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -390,7 +462,10 @@
     0,
     0,
     1,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -406,6 +481,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -422,6 +500,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -436,6 +517,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -454,7 +538,10 @@
     0,
     1,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -470,7 +557,10 @@
     0,
     1,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -486,7 +576,10 @@
     0,
     1,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -501,7 +594,10 @@
     0,
     0,
     0,
+    0,
+    0,
     1,
+    0,
     0
    ]
   },
@@ -518,6 +614,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -534,6 +633,9 @@
     1,
     0,
     0,
+    0,
+    0,
+    1,
     0
    ]
   },
@@ -550,7 +652,10 @@
     0,
     0,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -566,6 +671,9 @@
     1,
     0,
     0,
+    0,
+    0,
+    1,
     0
    ]
   },
@@ -582,6 +690,9 @@
     1,
     0,
     0,
+    0,
+    0,
+    1,
     0
    ]
   },
@@ -593,6 +704,9 @@
    "universal": false,
    "p": [
     2,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -614,6 +728,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -625,6 +742,9 @@
    "universal": false,
    "p": [
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -646,6 +766,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -662,6 +785,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -673,6 +799,9 @@
    "universal": false,
    "p": [
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -694,6 +823,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -705,6 +837,9 @@
    "universal": false,
    "p": [
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -726,6 +861,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -737,6 +875,9 @@
    "universal": false,
    "p": [
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -758,6 +899,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -770,6 +914,9 @@
    "p": [
     0,
     2,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -790,6 +937,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -802,6 +952,9 @@
    "p": [
     0,
     2,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -822,6 +975,9 @@
     0,
     0,
     2,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -835,6 +991,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -854,6 +1013,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -867,6 +1029,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -886,6 +1051,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -899,6 +1067,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -918,6 +1089,9 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -932,6 +1106,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -950,6 +1127,9 @@
     1,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -964,6 +1144,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -982,6 +1165,9 @@
     1,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -996,6 +1182,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -1014,6 +1203,9 @@
     2,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1028,6 +1220,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -1046,6 +1241,9 @@
     0,
     1,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1061,6 +1259,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -1078,6 +1279,9 @@
     0,
     2,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1093,6 +1297,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -1110,6 +1317,9 @@
     0,
     1,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1125,6 +1335,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -1142,6 +1355,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1158,6 +1374,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1174,6 +1393,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1190,13 +1412,16 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
   {
    "id": "f03fd2dc44635fec8f2ed533c39394c0",
    "name": "独角兽角弓",
-   "core": 5,
+   "core": -1,
    "weapon": true,
    "universal": false,
    "p": [
@@ -1205,7 +1430,10 @@
     0,
     0,
     0,
+    0,
+    0,
     1,
+    0,
     0
    ]
   },
@@ -1222,6 +1450,9 @@
     0,
     0,
     2,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1238,7 +1469,10 @@
     0,
     0,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -1254,7 +1488,10 @@
     0,
     0,
     0,
-    2
+    2,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -1270,7 +1507,10 @@
     0,
     0,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -1286,7 +1526,10 @@
     0,
     0,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -1302,7 +1545,10 @@
     0,
     0,
     0,
-    2
+    2,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -1312,6 +1558,9 @@
    "weapon": false,
    "universal": true,
    "p": [
+    1,
+    1,
+    1,
     1,
     1,
     1,
@@ -1334,7 +1583,10 @@
     0,
     0,
     0,
-    1
+    1,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -1350,6 +1602,9 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1366,6 +1621,9 @@
     0,
     1,
     0,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -1381,6 +1639,1282 @@
     1,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "1e3c4d5e95b254c18bbbf1ec41442c17",
+   "name": "月刃",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fdf17447438a5d758b1f23e596af7f0a",
+   "name": "神射手之弩",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "2d13bc96f93c5c208820f0999d60deca",
+   "name": "半人马之弓",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fed54ca685d1503d8dc3f5e0d2f78451",
+   "name": "翡翠和弓",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "4223e6b80e955c6380196a90f8c1b696",
+   "name": "西莱纳风语披风",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b72957819a235c76906531c7458bf32b",
+   "name": "全知之冠",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "c1a44ffd8a5a55ff8c56f11cc864e876",
+   "name": "旅人之靴",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "4d67a2df09ff5312b60ee042ea941698",
+   "name": "精灵疾风戒",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "a7f3f179eefe5403b6b5e6ddfaf4f970",
+   "name": "海精灵护符",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8b4b3d34b7aa549bbb36bfc05bc695ac",
+   "name": "冬风稳弦护腕",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "2c044518e11c57119f8d187fc6f58ed8",
+   "name": "神圣种子",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "701c45089c3e56c9807dfc8fab3298e4",
+   "name": "末日之刃",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "e4cb7420441d5bf2981a5abff5f04981",
+   "name": "骑士荣耀长枪",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "1343a739bc87526d9ad31f8b77be0af3",
+   "name": "无心死神的镰刀",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "22afb764c61c55c591dc1f4cecd41c57",
+   "name": "泰坦风暴长柄刀",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7706110b3bed55c985e17eaa02171a9a",
+   "name": "战争替身战戟",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "28f6d4a706805f63892ef38ec9e09b31",
+   "name": "先知法袍",
+   "core": 8,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "def27ae9de0d574cbe4d9292df4590cc",
+   "name": "天使之音",
+   "core": 8,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "27b757d7731f54c5af1e31636a93b757",
+   "name": "先知护肩披风",
+   "core": 8,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "1ccc97d0f67452dabc42b4a5dfd885bf",
+   "name": "先知谦卑冠巾",
+   "core": 8,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "3ad82d702ce256639ce8d1ff297600cb",
+   "name": "祝福凉鞋",
+   "core": 8,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "19dcddca213c5f4c90fad8e205561eed",
+   "name": "先知圣典护腕",
+   "core": 8,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "34eff5e894cd5098baf291935ffa8793",
+   "name": "德鲁伊星语手环",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "f5ce666f65005bf889122a8838ff44b9",
+   "name": "布里希加琥珀",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "2eebbe370877589bbac66de4cff5bf60",
+   "name": "杉提瑞泰坦秘银甲",
+   "core": 9,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "362df6af9a615459bccfc35e5125bfb9",
+   "name": "巨人杀手双锋护手",
+   "core": 9,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "b4c061f3b998564094762c3068033ca1",
+   "name": "雷刃头盔",
+   "core": 9,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "718ddf8aa9ba5397a58cb5933c0305ba",
+   "name": "加速之戒",
+   "core": 9,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7154bb3dc486592985a8fb9eb505ee88",
+   "name": "泰坦守护护腕",
+   "core": 9,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "71250f5ba69a50e9b5d7f7512bccd7ec",
+   "name": "丰饶之角",
+   "core": 9,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "b8c37655f8b950afa87205216dcdc5c2",
+   "name": "泰坦之剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "dff01227759a5c5cba5a9e10d0802012",
+   "name": "杉提瑞月盘",
+   "core": -1,
+   "weapon": false,
+   "universal": true,
+   "p": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "a0361b78c5965098b1ec9569cd06127c",
+   "name": "山岭王者之斧",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "ea60b6b1305852de9ba5df14411e30c4",
+   "name": "黑魔剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "29cc668766aa56ea8d95feb49127ec75",
+   "name": "萨-伊苏斯法杖",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "fe39ae9f8b705e29802725637e01539e",
+   "name": "审判之剑",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "79e1cf1b10df51198b276513aec5768a",
+   "name": "牛头人战斧",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "93a591e830195b8e9554bb3b9b166a4c",
+   "name": "理想弩",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "425caa9eb8f75b0cb87007f25154c36a",
+   "name": "海盗弩",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "576a7b5b1aae5255b93e5df4e48f416e",
+   "name": "蕈木弓",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ae09a142d8f550feab4d2ae446978fe9",
+   "name": "绯红镰刀",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "083fbef5375252309ee237ee926fe083",
+   "name": "阿尔卡斯披风",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "28ae3c50705d5be887f6752e1d794740",
+   "name": "马拉萨披风",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "a71b9195f671545ba496f0d664d04900",
+   "name": "伊拉斯披风",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7ea41481381954c987814e460842ec94",
+   "name": "胸腔盔甲",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "527dad42445d54a08979ae2a49e5ae0b",
+   "name": "白骨靴子",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "e0a5c314593759498c3f9f4210a82d6a",
+   "name": "影子替身",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "d8aea9b25e105d6d9e182635541b8fa2",
+   "name": "传奇英雄之甲",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7677c10d4313591281883ce3870cddbd",
+   "name": "海盗护甲",
+   "core": 5,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "2bd3106fbcb9526db0c5277420b04552",
+   "name": "娜迦领主之盔",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "04f33beb3a885c2280e2a6204d2e0ff3",
+   "name": "矮人盾",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "dbdd3573e6a351ad924fea6584a48ce4",
+   "name": "焰金护盾",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "5357ad257b6c5a70b207da56bd3ccc30",
+   "name": "无尽金币钱袋",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "57e460f0eb435e7b8e64346c1387fe6b",
+   "name": "无尽金币袋",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "e0f140788148539c9f3c281c9433eca7",
+   "name": "无尽金币箱",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "755184766c2f529fb0f89a38699a18d2",
+   "name": "探险家之靴",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "63590c3ece9755f6aa58da9c5f8dbf31",
+   "name": "矮人镐",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "5426f1177ec9512a806095a1d45c4e5b",
+   "name": "战争枷锁",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "98fea8f8b90a5fdf8c5a7ff164ed32ed",
+   "name": "召唤戒指",
+   "core": 0,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "13630b310fb757938524a89465176dcb",
+   "name": "四叶草",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "4ef544f27319510f811ff5b94a980ca5",
+   "name": "金马蹄",
+   "core": -1,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "24c49c63c0e1515bba1b3f21d5e7163a",
+   "name": "荣誉徽章",
+   "core": 3,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8361ef848b9c515ca6b040d78ea674e9",
+   "name": "生命之血挂坠",
+   "core": 6,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3f7f0b0b4705561f865aae825923e5a7",
+   "name": "军团战鼓",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "19be50e578d75a02b872c1603cd94430",
+   "name": "军团战角",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "8b5b94b0d4685285a8b41c5b69eaec02",
+   "name": "牛头人护手",
+   "core": 4,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "2fd262f6821c5544b01e1f8dfbbe63fa",
+   "name": "海精灵六分仪",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
     0,
     0
    ]
@@ -1448,9 +2982,9 @@
    "s": 0,
    "need": 14,
    "title": "永恒不朽",
-   "desc": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复一个已消耗的最高 9 环法术位，并为 30 英尺内友方不死生物恢复 80 点生命。",
+   "desc": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复已消耗的最高环级法术位 1 个，自 10 环向下顺延。每次休息，7–10 环每环至多恢复 2 个，4–6 环各 3 个，1–3 环各 4 个。无论能否恢复法术位，均为 30 英尺内友方不死生物回复 80 点生命值。",
    "titleEn": "Eternal Reign",
-   "descEn": "You gain +1 to caster level and +1 to the DC of conjuration spells. Your first kill of a non-summoned enemy each combat restores your highest expended spell slot of 9th level or lower and heals allied undead within 30 feet for 80 hit points."
+   "descEn": "Caster level +1 and conjuration DC +1. The first non-summoned enemy slain each combat restores your highest expended spell slot, starting at level 10. Per rest, restore up to 2 slots per level at levels 7–10, 3 at 4–6 and 4 at 1–3. Allied undead within 30 feet heal 80 HP even if no slot is restored."
   },
   {
    "id": "895faa2bed645dcd98eae84842cdfd9b",
@@ -1547,9 +3081,9 @@
    "s": 3,
    "need": 4,
    "title": "圣堂光辉",
-   "desc": "展开 30 英尺圣堂光辉灵光，使范围内友军的攻击检定与所有豁免检定获得 +3 加值、武器视同善良阵营与寒铁材质，并使范围内邪恶敌人的攻击检定承受 -2 减值。",
+   "desc": "当前队伍所有友军的攻击检定与所有豁免检定 +3，武器视同善良阵营与寒铁材质。30 英尺内邪恶敌人的攻击检定 -2。",
    "titleEn": "Radiance of Heaven",
-   "descEn": "Allies within 30 feet gain +3 on attack rolls and saving throws. Their weapons count as good-aligned and cold iron. Evil enemies in the aura take a –2 penalty on attack rolls."
+   "descEn": "All party members gain +3 on attack rolls and saving throws. Their weapons count as good-aligned and cold iron. Evil enemies within 30 feet take a –2 penalty on attack rolls."
   },
   {
    "id": "d6556a722ed350edbb18f6cc383b2542",
@@ -1610,36 +3144,36 @@
    "s": 5,
    "need": 2,
    "title": "潜袭",
-   "desc": "敏捷属性值获得 +4 加值，隐匿检定获得 +10 加值，偷袭伤害增加 3d6，武器攻击无视敌方普通隐蔽失手率；在隐匿或隐形状态下发动的每次攻击额外造成 6 点力场伤害。",
+   "desc": "敏捷属性值获得 +4 加值，隐匿检定获得 +10 加值，偷袭伤害增加 3d6，武器攻击无视敌方普通隐蔽失手率；在隐匿或隐形状态下发动的每次攻击额外造成 6 点力场伤害。获得军用武器擅长与「轻松双持」，弯刀可使用敏捷调整值进行攻击与伤害检定。",
    "titleEn": "Ambush",
-   "descEn": "You gain +4 to Dexterity, +10 on Stealth checks and 3d6 sneak attack damage. Your weapons ignore the miss chance from normal concealment. Attacks made while hidden or invisible deal 6 additional points of force damage."
+   "descEn": "You gain +4 to Dexterity, +10 on Stealth checks and 3d6 sneak attack damage. Your weapons ignore the miss chance from normal concealment. Attacks made while hidden or invisible deal 6 additional points of force damage. Gain Martial Weapon Proficiency and Effortless Dual-Wielding. You may use Dexterity for scimitar attacks and damage."
   },
   {
    "id": "d1903bc19caa581fbcbe9dba44c5430f",
    "s": 5,
    "need": 4,
    "title": "暗影猎手",
-   "desc": "先攻检定掷两次取较高结果；每场战斗第 1 轮全部攻击自动按目标措手不及防御等级结算；对生命值低于 50% 的敌人武器伤害提高 30%。",
+   "desc": "先攻检定掷两次取较高结果；每场战斗第 1 轮全部攻击自动按目标措手不及防御等级结算；对生命值低于 50% 的敌人武器伤害提高 30%。获得弯刀的「武器专攻」及「精通重击」。",
    "titleEn": "Shadow Hunter",
-   "descEn": "Roll initiative twice and take the better result. During the first round of combat, your attacks target flat-footed AC. Your weapons deal 30% more damage to enemies below half health."
+   "descEn": "Roll initiative twice and take the better result. During the first round of combat, your attacks target flat-footed AC. Your weapons deal 30% more damage to enemies below half health. Gain Weapon Focus and Improved Critical with scimitars."
   },
   {
    "id": "f5126f9305f75bfc8a871e5df0c3b0b6",
    "s": 5,
    "need": 6,
    "title": "致命标记",
-   "desc": "每轮首次命中措手不及的敌人时，其防御等级降低 3 点，持续 2 轮。",
+   "desc": "每轮首次命中措手不及的敌人时，其防御等级降低 3 点，持续 2 轮。获得弯刀的「武器专精」及「高等武器专攻」。",
    "titleEn": "Death Mark",
-   "descEn": "Your first hit against a flat-footed enemy each round reduces its AC by 3 for 2 rounds."
+   "descEn": "Your first hit against a flat-footed enemy each round reduces its AC by 3 for 2 rounds. Gain Weapon Specialization and Greater Weapon Focus with scimitars."
   },
   {
    "id": "136f3c6e895c532fb8cb228b58039f86",
    "s": 5,
    "need": 8,
    "title": "终结",
-   "desc": "每轮一次，命中生命值低于一半且带有「致命标记」的目标时，额外造成 10d6 点力场伤害。",
+   "desc": "每轮一次，命中生命值低于一半且带有「致命标记」的目标时，额外造成 10d6 点力场伤害。获得弯刀的「高等武器专精」。",
    "titleEn": "Execution",
-   "descEn": "Once per round, hitting a marked enemy below half health deals an additional 10d6 points of force damage."
+   "descEn": "Once per round, hitting a marked enemy below half health deals an additional 10d6 points of force damage. Gain Greater Weapon Specialization with scimitars."
   },
   {
    "id": "9207d995869d514681b09f0c1d0724bd",
@@ -1676,6 +3210,114 @@
    "desc": "每场战斗首次使用雷霆龙息或冥龙吐息后 3 轮内，每轮首次以武器或法术伤害敌人时额外造成 10d6 点对应属性伤害。",
    "titleEn": "Awakening of the Dragons",
    "descEn": "For 3 rounds after your first use of Thunder Breath or Nether Breath each combat, your first damaging weapon hit or spell each round deals an additional 10d6 points of the corresponding damage type."
+  },
+  {
+   "id": "0862964f13d6557c8d61e6e507c413bc",
+   "s": 7,
+   "need": 2,
+   "title": "林间锐眼",
+   "titleEn": "Keen Eye",
+   "desc": "远程攻击检定 +2，伤害 +4。获得「精准射击」与「精通精准射击」。若已具备两者，远程重击确认检定 +4。",
+   "descEn": "Ranged attacks +2 and damage +4. Gain Precise Shot and Improved Precise Shot. If you already have both, gain +4 on ranged critical confirmation."
+  },
+  {
+   "id": "72b3da1429465986b38eb95d97513992",
+   "s": 7,
+   "need": 4,
+   "title": "疾风箭雨",
+   "titleEn": "Windfall",
+   "desc": "先攻 +4。远程攻击视同寒铁与精金，无视 15 点物理伤害减免。每轮首次远程命中施加「猎物印记」，使目标防御等级 -2，持续 2 轮。",
+   "descEn": "Initiative +4. Ranged attacks count as cold iron and adamantine and bypass 15 DR. Your first ranged hit each round marks the prey, reducing AC by 2 for 2 rounds."
+  },
+  {
+   "id": "6ad452c8c862538e9cd8dc15cbf4d10a",
+   "s": 7,
+   "need": 6,
+   "title": "穿云裂甲",
+   "titleEn": "Cloudpiercer",
+   "desc": "远程重击威胁范围扩大 1。远程重击额外造成 6d6 点穿刺伤害，并对 15 英尺内至多 2 名其他敌人各造成 4d6 点穿刺伤害。",
+   "descEn": "Ranged critical threat range increases by 1. Critical hits deal 6d6 extra piercing damage and ricochet to up to 2 other enemies within 15 feet for 4d6 each."
+  },
+  {
+   "id": "7bfbbf215e0c5774ae81cb47012f09ac",
+   "s": 7,
+   "need": 8,
+   "title": "万箭归宗",
+   "titleEn": "Hail of Arrows",
+   "desc": "每轮前 2 次远程攻击以接触防御等级为目标。攻击带有「猎物印记」的目标额外造成 4d6 点力场伤害。每战首次远程击杀后，本轮远程伤害提高 25%。",
+   "descEn": "Your first two ranged attacks each round target touch AC. Deal 4d6 force damage to marked prey. Your first ranged kill each combat increases ranged damage by 25% for the round."
+  },
+  {
+   "id": "29ffcab938ad55859a61f48dd4d8cda2",
+   "s": 8,
+   "need": 2,
+   "title": "神谕启示",
+   "titleEn": "Revelation",
+   "desc": "施法者等级 +2，法术穿透检定 +4。1–9 环范围法术自动获得「法术甄选」。",
+   "descEn": "Caster level +2, spell penetration +4. Area spells of levels 1–9 are Selective."
+  },
+  {
+   "id": "0bdd11871f7f5917abbcfe7e324147e8",
+   "s": 8,
+   "need": 4,
+   "title": "真言共鸣",
+   "titleEn": "Resounding Word",
+   "desc": "真言、音波及阵营法术的施法者等级 +3，豁免难度等级 +2。4–9 环法术位各 +1。",
+   "descEn": "Words of alignment, sonic and alignment spells gain +3 caster level and +2 DC. One extra spell slot per level from 4th to 9th."
+  },
+  {
+   "id": "cb64727d21315034989ed25b9b1ff407",
+   "s": 8,
+   "need": 6,
+   "title": "震天敕令",
+   "titleEn": "Divine Edict",
+   "desc": "每场战斗首次施放 7 环或以上法术时，改用迅捷动作，法术穿透检定 +15，目标豁免 -4。",
+   "descEn": "The first spell of 7th level or higher each combat is a swift action. It gains +15 spell penetration and imposes –4 on saving throws."
+  },
+  {
+   "id": "cd213fbae43d58d0ac4ef73650b6fe59",
+   "s": 8,
+   "need": 8,
+   "title": "神言降世",
+   "titleEn": "The Word Incarnate",
+   "desc": "施法者等级再 +3。每轮首次施放真言或 7 环以上法术时，为 30 英尺内的友军回复 60 点生命值。",
+   "descEn": "Gain another +3 caster level. The first word of alignment or spell of 7th level or higher each round heals allies within 30 feet for 60 HP."
+  },
+  {
+   "id": "89ea321b0391550fb3a9fe1704886c5e",
+   "s": 9,
+   "need": 2,
+   "title": "泰坦体魄",
+   "titleEn": "Titan's Vigor",
+   "desc": "力量、敏捷与体质 +2，生命值上限提高角色等级的 5 倍。近战攻击视同精金与寒铁，无视 15 点物理伤害减免。",
+   "descEn": "Strength, Dexterity and Constitution +2. Gain 5 HP per level. Melee attacks count as adamantine and cold iron and bypass 15 DR."
+  },
+  {
+   "id": "dfe06d73de845dcd99a4a21bdc7ad141",
+   "s": 9,
+   "need": 4,
+   "title": "疾雷连斩",
+   "titleEn": "Rolling Thunder",
+   "desc": "双持时每轮副手以最高基础攻击加值追加 1 击。否则每轮首次近战命中对目标及 10 英尺内敌人造成 2d6 点电击与 2d6 点穿刺伤害。每轮首次受到近战攻击时，15 英尺内敌人受到 2d6 点电击与 2d6 点音波伤害，并战栗 2 轮。",
+   "descEn": "Each round make an extra off-hand attack at full base attack bonus when dual-wielding. Otherwise the first melee hit deals 2d6 electricity and 2d6 piercing damage within 10 feet. The first incoming melee attack each round deals 2d6 electricity and 2d6 sonic damage to enemies within 15 feet and shakes them for 2 rounds."
+  },
+  {
+   "id": "e680688ec2115c65941bf52a9b13bc22",
+   "s": 9,
+   "need": 6,
+   "title": "战神蓄能",
+   "titleEn": "Gathering Storm",
+   "desc": "防御等级 +3，接触防御等级额外 +5。每次近战命中获得 1 层「泰坦蓄能」，非双持时获得 2 层。每层伤害 +2，伤害减免 1/—，持续 2 轮，至多 10 层。",
+   "descEn": "AC +3 and an additional +5 touch AC. Melee hits grant one charge, or two if not dual-wielding. Each charge grants +2 damage and DR 1/— for 2 rounds, up to 10 charges."
+  },
+  {
+   "id": "e527c85f181c59cf9114b312658abf76",
+   "s": 9,
+   "need": 8,
+   "title": "泰坦之雷",
+   "titleEn": "Titan's Thunder",
+   "desc": "每轮每只手首次近战命中造成 3d6 点电击与 3d6 点力场伤害，回复 20 点生命值。非双持时效果翻倍。每战首次受到致命伤害时，保留至少 1 点生命值，持续 1 轮，并回复 120 点生命值。",
+   "descEn": "The first melee hit with each hand each round deals 3d6 electricity and 3d6 force damage and restores 20 HP. Double this effect when not dual-wielding. Once per combat, lethal damage leaves you at 1 HP or more for 1 round and heals 120 HP."
   }
  ],
  "legacy": [
@@ -1696,7 +3338,188 @@
   "Magister and Prophet",
   "Guardians of Heaven and Angelic Alliance",
   "Warlord",
-  "Shadow Assassin and Elven Archer",
-  "Dragon’s Blessing"
- ]
+  "Shadow Assassin",
+  "Dragon’s Blessing",
+  "Elven Archer",
+  "Prophet of the Word",
+  "Shantiri and Titan Regalia"
+ ],
+ "party": {
+  "ac4e81addea85defac0ad544778abced": "2766544625bb582da6c3539712b7163c",
+  "8a9932ed77ed5a74a716ff70144d5d5a": "fe3693d114e45de3b6e0157f7058faf5",
+  "667b964ec4015318aa124c20da0467c3": "fd0dd480e42a59219faa7664b25bfc20",
+  "94c37612c0d959c4b7423ed03f4fc3cd": "99991b62a282541480d156c80b1cb8c4",
+  "e1788749242f5356bf8c837cf9f3f9cb": "4e8cce0f02075609b0345e1ac8aa5cc7",
+  "068483bff9b95b7aa64b05d260cb5401": "1109e3a430ae5145b366cdfeb8280922",
+  "9bbeeae4d0225630a5790a0b6e87e303": "2e89d392eae753c2bc6b4efd59b00e8d",
+  "7533f9dc76265b9b932b44989ffb9a14": "9d8045fbd60c5309a2aff3d92d2f5f06",
+  "5bf686a19db75b4288940e3bf22d55e1": "9d8045fbd60c5309a2aff3d92d2f5f06",
+  "dcc103b926595e44a5238375e876fc77": "9afb90b84bcc5975b43228f6fc7cd9ea",
+  "a0e543e666155a6daeed655ec564976e": "dc54bdcd903f5edbb6fa16c713bc8ebd",
+  "7efa21fc39fa536ea41ebda50681faae": "8ea86dfbf6665f0dafa2fa85a32093e9",
+  "c0689d7c3ec8509f9adf889e4ddaa438": "14404920206d51dabe97583ac7621a92",
+  "5627fcd7dc855ffba968bae990dab62a": "eb69d39ffa97582a9f449375f6e61a8c",
+  "55027dcdc2345c149f0d9b189cdaf7d6": "4f4608bcde405500bab5fe3da4ced64d",
+  "dabca73c7adf5ebf8c62b0ae339f74e4": "38b22e712c6d500db8ad28d9b06fa1ad",
+  "f54eaf215b055c2cbc5b2fbf531db8d5": "6d90035643525a37a30a732e2ca32165",
+  "10d9b53fb0025fef86df0c121ef7fba6": "efcb468bf48d5bc68516041bdea6570e",
+  "5a5439fd318756cc9f49db35cd2d901b": "0e4e77292df754ad8844feca85d3a249",
+  "4a96b3e0e190511aa261514982a466e7": "0cf6312b792c552cbf261f33c7d4a762",
+  "5f09fe9ad3305638aa0dd9bea51b6cd5": "6822e2f19ed3559a91a69d5a4c84ea06",
+  "6b0a1e32b34d50089d73d26765c7dad0": "04af8d5364025c41bef506c4672b468b",
+  "de775e8ba0ca5aa58efcfb1dbce61910": "6d3b26b22d295ab195794a284cdb7891"
+ },
+ "effects": {
+  "Prey": "9f506a5eccb354a8a4db6a89a971b0b8",
+  "ForestBind": "cbc6ef482abe585cb86ba7846a2d454b",
+  "Travel": "0e679a4a665c5cefb040dbd2c1f8a3d0",
+  "Hurry": "d9920eb926ff5099a349da83db454b27",
+  "Moon": "6ff3ee0a1203562bb6897a482ba5c6b1",
+  "Emerald": "7f77668e9f275257900d724e2fd660b8",
+  "Lance": "524baa58341d537796bfdffdefc21099",
+  "Reaper": "bec5a680e19a5243b0c6b7f61cfc1d18",
+  "War": "676588d4a8f5537b9393ba2d8d1b5dc2",
+  "WarFear": "3bddd5ab81a659d98ba707a50fab2510",
+  "TitanCut": "6037140436d558fd93e2cc7a70b855c3",
+  "Shock": "5284d334ab6b5cacb3c5f8c5b97f3480",
+  "TitanGuard": "0e2611db5dd9518284d2c61c329fbb57",
+  "TitanShield": "482ed8c8757b5136b0eeb580c00fe7da",
+  "Lock1": "dfcfdd6c92835073b784cf71ccb7a898",
+  "Lock2": "e0ede6b12b555aeeabea97072021801e",
+  "Lock3": "2d66d5b1d2755262845521073c7054b5",
+  "Lock4": "d87df61841ca5e18aaa6fba0e55a8e66",
+  "Charge1": "77fd66b59c1158a9b6931286b2ebc652",
+  "Charge2": "6f34fd28cfca5cdaa17bbf912968686d",
+  "Charge3": "acb07d2bfeca53f7b2d272fe63d3633a",
+  "Charge4": "e51f1b7c9178538cb1de39b872abe9be",
+  "Charge5": "e2c88ace5419501aaa5ec4bb469a75bf",
+  "Charge6": "3d068ecdf38951f78eb8a5683a874e4d",
+  "Charge7": "46283cbff1ae5c40a162a01c209574cb",
+  "Charge8": "49f63fad96c3560aa49455ca6b695478",
+  "Charge9": "26c239cf2fba5394ab04b851c972d440",
+  "Charge10": "518c9239836f56f588cc2d37ce361a2b",
+  "Veil": "f07712fabc84555bacdba9f29ec1234f",
+  "Forest": "06ffc74ec5285cd89852381074e73c03",
+  "spaulders-of-the-prophet-aura": "4f4608bcde405500bab5fe3da4ced64d",
+  "Word": "0cd004f65537507fa0f976f498ca5b40",
+  "Amber": "151c784b87045b93979d6eb78402c011",
+  "Quick": "490c317864fa5eed85a60461dccfc5bd",
+  "horn-of-plenty-aura": "38b22e712c6d500db8ad28d9b06fa1ad",
+  "Mountain1": "d01a6a2a74e15b3988155668297c8ab7",
+  "Mountain2": "2940f7096f5a56bdb5dc141ba6798d6d",
+  "Mountain3": "5f7830978e2653598b12d378978a47d6",
+  "Mountain4": "f85c41510649561daae4af4b5be35740",
+  "Curse": "229d547879645eb68585358f5e23cc91",
+  "GazeEnemy": "9dac2c5b3305571592e28736d235de0a",
+  "Gaze": "7fb3247121a3589197e951951c323dd5",
+  "Dispel1": "e81383bf9728532dbf1646dfe715fd0e",
+  "Dispel2": "89838960005458acb5c02aa106e02a3d",
+  "Dispel3": "191844e06ece5e8f8ac142d95da2d83a",
+  "Dispel4": "91dbdedfe59052c59c34381dbb399bc0",
+  "BoneBreak": "e146ea8b09c85cb59364039e6f323b28",
+  "ideal-crossbow-aura": "6d90035643525a37a30a732e2ca32165",
+  "Corrode": "643e459fb6745d6b9f539a15db6c1770",
+  "Slow": "6300cf9eb73455698b0fa820d1512f28",
+  "Bleed1": "96523b10a1f054749335363b1664787a",
+  "Bleed2": "ca639552a6ad537980fe8377edaf932a",
+  "Bleed3": "e062e588451d5cc8aa77dd394db3c62c",
+  "Blood": "eb531db814de56d0bea879a76ccbace3",
+  "Burn": "4f5fc80d29e150f894471443f935d53c",
+  "FireWard": "2c5b095792645def8d363173ae9cfdfa",
+  "Storm": "78e672d7438d573eb18094ec604c3f4c",
+  "Mirrors": "b9b23d42e331506c87f9c7c36612fddb",
+  "armor-of-legendary-hero-aura": "efcb468bf48d5bc68516041bdea6570e",
+  "Riposte": "6fcb0c07494f51089dc4a5dc53a2ad38",
+  "Frost": "b7d304fabf875b99ac032812206fd6c7",
+  "FrostSlow": "a5cf154acf7d583fa4ccdac6b0db904f",
+  "Naga": "d6489b0ba5625c87acc92d34b90e4a85",
+  "FlameGuard": "d829928dd8eb5dc780d4bb4a0201197f",
+  "shackles-of-the-last-man-aura": "0e4e77292df754ad8844feca85d3a249",
+  "ShacklesEnemy": "0daeb96bc7dd5a01a98dfd58cbf060a8",
+  "Shackles": "efea32eda3fa5edc8aca8ee06c33feae",
+  "Summoned": "b1431059272c57268496d6e4965824ff",
+  "Fortune": "13c5e67ecbd753958f2f5bfbf2d8ed5c",
+  "crest-of-honor-aura": "0cf6312b792c552cbf261f33c7d4a762",
+  "Lifeblood": "189328c3fc1554a4bdbd153a34a8bd63",
+  "legions-war-drums-aura": "6822e2f19ed3559a91a69d5a4c84ea06",
+  "legions-war-horn-aura": "04af8d5364025c41bef506c4672b468b",
+  "Horn": "998b5ee7e86059eaa1f131240b46093d",
+  "sextant-of-the-sea-elves-aura": "6d3b26b22d295ab195794a284cdb7891",
+  "moonblade": "97afb38aca7955f39f5e40508a8ebe0b",
+  "marksman-crossbow": "61dfc7d1172e5f7fb3dd9be020a65b76",
+  "centaurs-bow": "955e585a413850f2acc058b12ae8f94e",
+  "emerald-yumi-bow": "aa41ff944a505816a3197ae24aae4ee8",
+  "cloak-of-sylanna": "3d22e4a206125b4080a02e4772cee7b1",
+  "all-seeing-crown": "9b025b439b505b069c4503f7fc7dfb57",
+  "boots-of-the-wayfarer": "967676c714b8505d867b3afe2460a6fa",
+  "ring-of-swiftness": "813bb230532e58b480b186d18ea42529",
+  "sea-elfs-charm": "99b9ed9d7f635c46807037ca7e7ed6fe",
+  "winterwind-bracers": "415dc0932cd251b3b4b669f64b8bf22e",
+  "sacred-seed": "dfc91164bab1570589155d8bc376a96c",
+  "armageddons-blade": "97e59c4f43b15c3c92438ad443bb9aa3",
+  "knights-honor-lance": "bd703601aceb59c2941c9ded1d68594c",
+  "hollow-reaper-scythe": "179ae8f30e1a5ad9ac27b0ecc1861fe1",
+  "titan-storm-fauchard": "9b89a1f4cc4d53cc9322e554f177341d",
+  "avatar-of-war-glaive": "4452d5d401385509a3c2fffa867f47b1",
+  "robe-of-the-prophet": "70cc5c7ba3ec5eb4a382338e684ae1e2",
+  "angelic-voice": "4e4bf24d74d25938b3a5815211218c0c",
+  "spaulders-of-the-prophet": "55027dcdc2345c149f0d9b189cdaf7d6",
+  "humble-coif-of-the-prophet": "f0def5c07cb25d43bfe7ddb9b9f55745",
+  "sandals-of-the-blessed": "0f698621a1ba518fbbf45787ad296bdf",
+  "libram-of-the-prophet": "e9be9ce4ed405b35a6445171c722c577",
+  "bracelet-of-the-druid": "2402b48410955705972b084f14fe3ba8",
+  "amber-of-brythigga": "554c3b6bbaf452b2a503fc72b25bcba1",
+  "shantiri-armor": "93bab208b29c55c8ac3cefd54f5ef3b5",
+  "gauntlets-of-giant-slayer": "0fa6c55f8e0f5f9fabb1e95eed0885f4",
+  "thunderblades-helmet": "c44f31ccec3457699fe5351a1087c03d",
+  "ring-of-haste": "0b4eae87df21535b9420746c4dca55b4",
+  "pauldrons-of-the-protector": "f1777f26e5ac52f3a5cf5139731cabcc",
+  "horn-of-plenty": "dabca73c7adf5ebf8c62b0ae339f74e4",
+  "titans-gladius": "a862b7da7f575bd6be31afab5906fb7b",
+  "shantiri-moon-disc": "d0c5c20bf5d25e09acc9051099b931ec",
+  "axe-of-mountain-lords": "67cde6ae60ca5540a72e529b1074f521",
+  "blackshard-dead-knight": "a2b1a0f5295851a2b41b22d1179c1a70",
+  "staff-of-sar-issus": "92dfa3b7fae25a84bc713cfabc1081f6",
+  "sword-of-judgement": "f5f89f967dd15c97bc40914b67cd0ddd",
+  "minotaurs-axe": "69840e68541e5fbd8d150e00c9a0849f",
+  "ideal-crossbow": "f54eaf215b055c2cbc5b2fbf531db8d5",
+  "pirate-crossbow": "b761b9899053565385f3450e41c37d11",
+  "shroomwood-bow": "a839bb1c1dab5b30a194239377ab9b88",
+  "crimson-scythe": "da3080793d4853838102ca70f55b923c",
+  "cloak-of-arkath": "86f833c622da5ec792f60b7d787f686a",
+  "cloak-of-malassa": "95d71127f5e35db98f78bb045fdde9cf",
+  "cloak-of-ylath": "8d57931819bb53778b0eb62876fe71a8",
+  "ribcage-armor": "99480dcc4cbd53e7a54e95700550f5a5",
+  "bone-boots": "9d411164c8fe598cb907a1c79e53675e",
+  "shadow-double-cloak": "2a26caffdb5055a888ffaeb16c17fb8d",
+  "armor-of-legendary-hero": "10d9b53fb0025fef86df0c121ef7fba6",
+  "pirate-armour": "25f20ead6ab9568ca2d94249d0a75e5b",
+  "helmet-of-naga-lord": "86cbc2b3c67b5642a5d28574ea1195ba",
+  "dwarven-shield": "e1923162aba55556a426dbb257b8d7af",
+  "flamegold-shield": "3ceb3121fbf35d48a1212e72a1db7338",
+  "purse-of-endless-gold": "a23ba89aff7253c88f43fafd66374324",
+  "bag-of-endless-gold": "90462609d49356de8d7720349c3b480f",
+  "chest-of-endless-gold": "f2a38b59a02c5e7ca309bf0c49305dc8",
+  "boots-of-the-explorer": "db6755d3cc3856699be3cded0011489d",
+  "dwarven-pickaxe": "ad27c4b0516c59038620ca7f86c4b4b0",
+  "shackles-of-the-last-man": "5a5439fd318756cc9f49db35cd2d901b",
+  "ring-of-conjuring": "e10b41cdb3d35d98bc77b7e2589e9f34",
+  "four-leaf-clover": "ba70940bfad75a8e819a5138a8c4ceff",
+  "golden-horseshoe": "9b35cc6bd14851248a7846de2a577f5f",
+  "crest-of-honor": "4a96b3e0e190511aa261514982a466e7",
+  "lifeblood-pendant": "d091c3cc05415740afee9c413520a8eb",
+  "legions-war-drums": "5f09fe9ad3305638aa0dd9bea51b6cd5",
+  "legions-war-horn": "6b0a1e32b34d50089d73d26765c7dad0",
+  "gauntlets-of-the-minotaur": "ece333e90801593eaa09c6dcd8fcde70",
+  "sextant-of-the-sea-elves": "de775e8ba0ca5aa58efcfb1dbce61910",
+  "assassins-boots": "fd9e0eecb1bd51b9a65611ee6f40bacb",
+  "sacred-seed_Ability": "daec7c01ca1159af93c40ece54bef3f6",
+  "armageddons-blade_Ability": "14ead9fed4b955df9c1da0939a8b2bbf",
+  "libram-of-the-prophet_Ability": "75fac7f32b535889b56c329b7eeb6e0c",
+  "staff-of-sar-issus_Ability": "fcd03b8677835420ab7aa24419871253",
+  "helmet-of-naga-lord_Ability": "a80ef29a6c7e5b718a51b31fd5dc9fd2",
+  "shackles-of-the-last-man_Ability": "18e5d34778da59008d28f00f62910d7a",
+  "four-leaf-clover_Ability": "46f7c0142ed052dc826f800031c7b93b",
+  "legions-war-horn_Ability": "c5f31f69272e5edbb17448ceb79501b8"
+ }
 }

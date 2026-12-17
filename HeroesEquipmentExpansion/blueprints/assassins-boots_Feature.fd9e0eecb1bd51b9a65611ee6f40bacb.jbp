@@ -35,19 +35,6 @@
      "!bp_1533e782fca42b84ea370fc1dcbf4fc1"
     ],
     "name": "$AddFacts$cca6e944-3781-5534-be08-acb2872ca106"
-   },
-   {
-    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
-    "CasterLevel": 0,
-    "DoNotRestoreMissingFacts": false,
-    "Dummy": null,
-    "HasDifficultyRequirements": false,
-    "InvertDifficultyRequirements": false,
-    "MinDifficulty": "Story",
-    "m_Facts": [
-     "!bp_03464790f40c3c24aa684b57155f3280"
-    ],
-    "name": "$AddFacts$f7be2410-893f-5c6b-920b-a97f8125af45"
    }
   ],
   "Comment": "",
@@ -83,8 +70,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "assassins-boots_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

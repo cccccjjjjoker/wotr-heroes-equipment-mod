@@ -4,7 +4,14 @@
   "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
   "PrototypeLink": "",
   "m_Overrides": [],
-  "Components": [],
+  "Components": [
+   {
+    "$type": "ca7d97c55d304a27893e88799caaba17, AddParametrizedFeatures",
+    "m_Flags": 0,
+    "m_Features": [],
+    "name": "$AddParametrizedFeatures$383d986a-8edb-545d-ba84-17cefb32a8bc"
+   }
+  ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {
@@ -41,8 +48,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "Resonance5_8"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

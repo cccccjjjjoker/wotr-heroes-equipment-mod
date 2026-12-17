@@ -1,0 +1,102 @@
+{
+ "AssetId": "99b9ed9d7f635c46807037ca7e7ed6fe",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "NaturalArmorEnhancement",
+    "Stat": "AC",
+    "Value": 6,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$b887d12b-4e7c-5fac-aef6-d4306811e0da"
+   },
+   {
+    "$type": "a1d2cd2c99d5ea2428dfe069d71945b0, AddOutgoingPhysicalDamageProperty",
+    "AddAlignment": true,
+    "Alignment": "Good",
+    "AddForm": false,
+    "Form": 0,
+    "AddMagic": false,
+    "AddMaterial": true,
+    "Material": "ColdIron",
+    "AddReality": false,
+    "Reality": "Ghost",
+    "AffectAnyPhysicalDamage": true,
+    "AgainstFactOwner": false,
+    "CheckRange": true,
+    "CheckWeaponType": false,
+    "IsRanged": true,
+    "MyAlignment": false,
+    "NaturalAttacks": true,
+    "NotUnarmed": false,
+    "m_UnitFact": null,
+    "m_WeaponType": null,
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddOutgoingPhysicalDamageProperty$8b7a7d3e-dc22-5afa-ada3-912f6645008a"
+   },
+   {
+    "$type": "a1d2cd2c99d5ea2428dfe069d71945b0, AddOutgoingPhysicalDamageProperty",
+    "AddAlignment": false,
+    "Alignment": "Good",
+    "AddForm": false,
+    "Form": 0,
+    "AddMagic": false,
+    "AddMaterial": true,
+    "Material": "Silver",
+    "AddReality": false,
+    "Reality": "Ghost",
+    "AffectAnyPhysicalDamage": true,
+    "AgainstFactOwner": false,
+    "CheckRange": true,
+    "CheckWeaponType": false,
+    "IsRanged": true,
+    "MyAlignment": false,
+    "NaturalAttacks": true,
+    "NotUnarmed": false,
+    "m_UnitFact": null,
+    "m_WeaponType": null,
+    "m_Flags": 0,
+    "m_Overrides": [],
+    "name": "$AddOutgoingPhysicalDamageProperty$9c339c09-20a1-5fef-afa0-ffbaaf039df9"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "3a6ba0b2-dbdd-5eb3-938f-5a645ead5cd1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "75839b37-7cd4-549d-806e-d98748a024aa",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "sea-elfs-charm_Feature"
+ }
+}

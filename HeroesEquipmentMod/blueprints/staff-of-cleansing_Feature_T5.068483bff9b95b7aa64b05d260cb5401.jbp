@@ -70,12 +70,6 @@
     "name": "$DispelCasterLevelCheckBonus$6dbf3f16-2688-5033-9af3-d0a757ba63d9"
    },
    {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
-    "m_Buff": "!bp_3f0cb29729dc5380b4f6979ad2c79bac",
-    "name": "$AuraFeatureComponent$e1a5af75-8b3b-52ad-b2e2-7c8e7166f1ab"
-   },
-   {
     "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
     "CasterLevel": 0,
     "DoNotRestoreMissingFacts": false,
@@ -161,8 +155,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "staff-of-cleansing_Feature_T5"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

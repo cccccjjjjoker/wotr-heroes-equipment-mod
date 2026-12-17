@@ -8,12 +8,6 @@
    {
     "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
     "m_Overrides": [],
-    "m_Buff": "!bp_6fe88dc3feb15d1fbbf8607a79abc723",
-    "name": "$AuraFeatureComponent$aab2114b-9d39-5123-bbe3-8ee25b890b03"
-   },
-   {
-    "$type": "33c6c6711d174884ba995663e0f64b63, AuraFeatureComponent",
-    "m_Overrides": [],
     "m_Buff": "!bp_455ae94a27625f09a935f983cdbdc607",
     "name": "$AuraFeatureComponent$d554974d-7e3d-5276-ada8-bc20ed353e1c"
    }
@@ -54,8 +48,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "GuardianAllianceSet_4pc_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

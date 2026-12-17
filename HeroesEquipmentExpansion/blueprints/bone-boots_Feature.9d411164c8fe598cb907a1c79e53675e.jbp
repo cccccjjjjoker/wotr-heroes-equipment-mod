@@ -1,0 +1,98 @@
+{
+ "AssetId": "9d411164c8fe598cb907a1c79e53675e",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Stat": "Speed",
+    "Value": 15,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$b3905a6b-9b8d-5610-9a76-6ff3bc518455"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Dodge",
+    "Stat": "AC",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$aca1b803-2fda-5921-a197-58d7a4002265"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Fatigued",
+    "name": "$AddConditionImmunity$84c6a92f-b4d3-57f8-b1b5-86207c43d5f9"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "Entangled",
+    "name": "$AddConditionImmunity$bf8dfbff-bd7d-5fdc-8056-311cb434bb5d"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "Condition": "DifficultTerrain",
+    "name": "$AddConditionImmunity$3778c8a3-83cb-58f0-a8e2-e7cc29fe3c61"
+   },
+   {
+    "$type": "d756fbdf6d2d4796b9d953fbd4f8047a, AddImmunityToAbilityScoreDamage",
+    "m_Flags": 0,
+    "Drain": true,
+    "StatTypes": [],
+    "name": "$AddImmunityToAbilityScoreDamage$cadff411-b35a-595a-b178-abde7f47dbc2"
+   },
+   {
+    "$type": "d756fbdf6d2d4796b9d953fbd4f8047a, AddImmunityToAbilityScoreDamage",
+    "m_Flags": 0,
+    "Drain": false,
+    "StatTypes": [],
+    "name": "$AddImmunityToAbilityScoreDamage$93bad965-1282-51a5-b62d-1096f738ebff"
+   },
+   {
+    "$type": "88936dcd2e649e6418757b6b0595d16a, AddImmunityToEnergyDrain",
+    "m_Flags": 0,
+    "name": "$AddImmunityToEnergyDrain$65686ac0-2006-5f5c-bef7-bb9090542921"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "21c9cee8-af36-5892-bdae-5e20aac2b985",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "d68020bf-c29f-5b3c-b4d2-575cc4bf7e75",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "bone-boots_Feature"
+ }
+}

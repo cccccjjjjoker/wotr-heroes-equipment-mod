@@ -1,0 +1,176 @@
+{
+ "AssetId": "2402b48410955705972b084f14fe3ba8",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "m_Flags": 0,
+    "Amount": 2,
+    "Levels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "name": "$AddSpellsPerDay$a87afd61-92b4-541e-a198-f992e20953cf"
+   },
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "m_Flags": 0,
+    "Amount": 1,
+    "Levels": [
+     7,
+     8,
+     9
+    ],
+    "name": "$AddSpellsPerDay$0c2ba8e9-4c28-514b-9af8-28908d1a4a79"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_ef768022b0785eb43a18969903c537c4",
+    "Level": 1,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$c70bb767-a383-542f-867e-023231205e1e"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_ce7dad2b25acf85429b6c9550787b2d9",
+    "Level": 2,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$4937672c-20f8-5b77-9cc1-c2edfcc51120"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_486eaff58293f6441a5c2759c4872f98",
+    "Level": 3,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$ea441d9c-aeab-539c-8b32-fa6acf21cd87"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_ecaa0def35b38f949bd1976a6c9539e0",
+    "Level": 4,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$73384e57-8e21-57d9-98ce-e61f563e91ae"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_5bdc37e4acfa209408334326076a43bc",
+    "Level": 4,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$8870eadc-71a9-5511-abca-bf9fbb34e3c3"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_e7c530f8137630f4d9d7ee1aa7b1edc0",
+    "Level": 5,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$8ca05b32-2997-5953-b7d1-c00b976648bd"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_645558d63604747428d55f0dd3a4cb58",
+    "Level": 6,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$6b677363-108c-5737-9fe1-a68b2b43d066"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_700cfcbd0cb2975419bcab7dbb8c6210",
+    "Level": 6,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$b6798927-0bf7-5e96-8ddc-0548207a6383"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_4737294a66c91b844842caee8cf505c8",
+    "Level": 7,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$beb8d53c-1ca9-5b5e-8e8e-a1a7b3988340"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_df2a0ba6b6dcecf429cbb80a56fee5cf",
+    "Level": 8,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$32de999d-7579-527b-b09f-6b3aeddd7185"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_08323922485f7e246acb3d2276515526",
+    "Level": 8,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$8f6bc8c6-cc4d-57ba-acf6-e2f7d6be9073"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_867524328b54f25488d371214eea0d90",
+    "Level": 9,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$d1c69c97-5e4f-5adb-ac8e-e543950fcef2"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9f2dca06-8759-54ae-84d8-4f8ab1c6dc7e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "10b3b27d-07fa-58eb-8e8f-1a66fdbc7ca2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "bracelet-of-the-druid_Feature"
+ }
+}

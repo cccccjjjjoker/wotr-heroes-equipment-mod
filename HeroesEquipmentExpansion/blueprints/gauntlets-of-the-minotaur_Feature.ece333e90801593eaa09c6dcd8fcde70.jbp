@@ -1,0 +1,71 @@
+{
+ "AssetId": "ece333e90801593eaa09c6dcd8fcde70",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Strength",
+    "Value": 4,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$485bfbee-84f0-5bda-8da0-ad72f104f217"
+   },
+   {
+    "$type": "5f3fde81e3ade344391aeeaba35ea731, CMBBonusForManeuver",
+    "m_Flags": 0,
+    "Descriptor": "UntypedStackable",
+    "Value": {
+     "Property": "None",
+     "Value": 4,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Maneuvers": [
+     "BullRush",
+     "SunderArmor"
+    ],
+    "CheckFact": false,
+    "name": "$CMBBonusForManeuver$aab439f8-cb13-5e6e-af59-d1a33cc8aeca"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "7b7e0018-a9e4-5798-8372-6a7f80be2532",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "8bbd801e-8e9c-54d3-ae36-28c99ee6e1bf",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "gauntlets-of-the-minotaur_Feature"
+ }
+}

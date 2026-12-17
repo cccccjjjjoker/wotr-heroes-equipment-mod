@@ -39,6 +39,7 @@ def encode(obj):
 
 def generate(files, game):
     contract = load('tests/contracts.json')
+    contract['items'].update(load('tests/new-items.json'))
     cfg = load(ROOTS[0] / 'data/resonance.json')
     all_bp, loc, gear = {}, {}, {}
     trees = []
@@ -71,12 +72,14 @@ def generate(files, game):
         files[prefix + 'data/vendors.json'] = encode(vendors)
         files[prefix + 'data/manifest.json'] = encode(manifest)
 
-    check(len(gear) == 86 and set(gear) == {x['id'] for x in cfg['items']}, 'item ID drift')
-    digest = hashlib.sha256('\n'.join(sorted(all_bp)).encode()).hexdigest()
+    check(len(gear) == 153 and set(gear) == {x['id'] for x in cfg['items']}, 'item ID drift')
+    frozen = load('tests/legacy035.json')
+    check(len(frozen) == 1471 and all(all_bp.get(k, {}).get('name') == v for k, v in frozen.items()), 'legacy asset drift')
+    digest = hashlib.sha256('\n'.join(sorted(frozen)).encode()).hexdigest()
     check(digest == contract['asset_ids_sha256'], 'existing blueprint ID changed')
     validate_changes(all_bp, contract)
     check(sorted(cfg['legacy']) == contract['legacy'], 'legacy drift')
-    check(len(cfg['sets']) == len(cfg['setsEn']) == 7, 'sets')
+    check(len(cfg['sets']) == len(cfg['setsEn']) == 10, 'sets')
     for t in cfg['tiers']:
         key = str(t['s']) + '/' + str(t['need'])
         check(contract['tiers'][key] == t['id'], key)
@@ -117,13 +120,15 @@ def generate(files, game):
             missing -= load(lang_file)['strings'].keys()
             check(not missing, (lang, missing))
     validate_text(all_bp, loc, gear)
-    print('Verified 356 mechanics, 86 equipment IDs, 1471 blueprint IDs and both locales.')
+    from .release035 import verify
+    verify(all_bp, cfg, loc, gear, frozen)
+    print('Verified 357 manifest mechanics, 153 equipment IDs, 1471 frozen blueprint IDs and both locales.')
 
 
 def validate_mechanics(root, manifest, contract, bp):
     defs = contract[root.name]
     mechanics = manifest['mechanics']
-    check(len(mechanics) == (299 if root == ROOTS[0] else 57), root)
+    check(len(mechanics) == (299 if root == ROOTS[0] else 58), root)
     check(set(defs) == {x['kind'] for x in mechanics}, root)
     code = '\n'.join(read(p) for p in Path('src').rglob('*.cs') if 'obj' not in p.parts)
     # Non-dispatched rows are backed by native components, the cloak hook or resource handling.
@@ -162,8 +167,8 @@ def validate_mechanics(root, manifest, contract, bp):
 
 def validate_changes(bp, contract):
     toggle, buff = contract['cold_toggle']
-    original = sorted(bp.keys() - {toggle, buff})
-    check(len(bp) == 1471 and hashlib.sha256('\n'.join(original).encode()).hexdigest()
+    original = sorted(load('tests/legacy035.json').keys() - {toggle, buff})
+    check(hashlib.sha256('\n'.join(original).encode()).hexdigest()
           == contract['v0311_ids'], 'legacy blueprint drift')
     ability = bp[toggle]
     check(ability['m_Buff'] == '!bp_' + buff and ability['ActivationType'] == 'Immediately'
@@ -215,7 +220,9 @@ def validate_text(bp, loc, gear):
             cards.add(bp[uid]['m_DescriptionText']['m_Key'])
     for key in cards:
         for locale in ('zhCN', 'enGB'):
+            from .glossary import link
             body = loc[key][locale]
+            check(link(body, locale == 'enGB') == body, ('glossary', key))
             check(body.startswith('<b>') and '• ' in body and 'Full effects of this tier' not in body, key)
     for x in loc.values():
         for locale in ('zhCN', 'enGB'):

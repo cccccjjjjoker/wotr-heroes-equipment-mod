@@ -69,6 +69,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     private static Driver _instance;
 
     private ModData _data;
+    private readonly Dictionary<BlueprintGuid, ItemDef> dynastyFeatures = new();
 
     private ModEntry _entry;
 
@@ -146,6 +147,11 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         _instance = this;
         _data = data;
+        dynastyFeatures.Clear();
+        foreach (var item in data.Items)
+            if (!item.IsStatic)
+                foreach (var tier in item.Tiers)
+                    if (tier.FeatureGuid != BlueprintGuid.Empty) dynastyFeatures[tier.FeatureGuid] = item;
         Resonance.BaseFacts.Add(data.Sets.CommanderEnduringT1);
         Resonance.BaseFacts.Add(data.Sets.CommanderEnduringT2);
         _entry = entry;
@@ -544,6 +550,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         _legacyFactsToRemove.Clear();
     }
 
+    private static readonly BlueprintGuid ColdConversion = BlueprintGuid.Parse("7ad83cd9291a56e28d1b8a74fd0070fa");
     private static readonly BlueprintGuid ColdSwitch = BlueprintGuid.Parse("6a1b1e31e0f95e0a8084e0964d362bb2");
 
     private static ActivatableAbility ColdToggle(UnitEntityData unit)
@@ -625,10 +632,13 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
         ReconcileCommanderEnduringSync(unit, dictionary, value);
         ReconcileEnchantments(unit);
+        SweepDynastyFeatures(unit);
         SweepOrphanModAbilities(unit, dictionary, value);
         EquipmentMechanics.SyncUnit(unit);
-        if (restoreCold && ColdToggle(unit) is ActivatableAbility cold && !cold.IsOn)
-            cold.IsOn = true;
+        var cold = ColdToggle(unit);
+        if (restoreCold && cold != null && !cold.IsOn) cold.IsOn = true;
+        if (cold == null && Fact(ColdConversion) is { } conversion && unit.Descriptor.GetFact(conversion) is { } stale)
+            unit.Descriptor.RemoveFact(stale);
     }
 
     private void ReconcileCommanderEnduringSync(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)
@@ -656,6 +666,26 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             }
             applied[carrierGuid] = unit.Descriptor.AddFact(value);
         }
+    }
+
+    private void SweepDynastyFeatures(UnitEntityData unit)
+    {
+        var list = unit.Facts.List;
+        var primary = unit.Body.PrimaryHand.MaybeItem;
+        var secondary = unit.Body.SecondaryHand.MaybeItem;
+        _orphanAbilitiesToRemove.Clear();
+        foreach (var fact in list)
+        {
+            var bp = fact?.Blueprint;
+            if (bp is not BlueprintFeature || !dynastyFeatures.TryGetValue(bp.AssetGuid, out var def)) continue;
+            var item = fact.SourceItem;
+            if (item == null || (item != primary && item != secondary) || item.Blueprint.AssetGuid != def.ItemGuid ||
+                BestTier(def, unit)?.FeatureGuid != bp.AssetGuid)
+                _orphanAbilitiesToRemove.Add(fact);
+        }
+        foreach (var fact in _orphanAbilitiesToRemove)
+            if (!fact.IsDisposed) unit.Descriptor.RemoveFact(fact);
+        _orphanAbilitiesToRemove.Clear();
     }
 
     private void SweepOrphanModAbilities(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)
@@ -713,7 +743,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         for (int l = 0; l < list.Count; l++)
         {
             EntityFact entityFact2 = list[l];
-            if (entityFact2 != null && entityFact2.IsActive && entityFact2.Blueprint != null && (entityFact2 is Ability || entityFact2 is ActivatableAbility) && !IsAbilityTemporarilyDisabled(entityFact2))
+            if (entityFact2 != null && entityFact2.Blueprint != null && (entityFact2 is Ability || entityFact2 is ActivatableAbility) && (entityFact2.Blueprint.AssetGuid == ColdSwitch || (entityFact2.IsActive && !IsAbilityTemporarilyDisabled(entityFact2))))
             {
                 BlueprintGuid assetGuid = entityFact2.Blueprint.AssetGuid;
                 if (Registrar.RegisteredModGuids.Contains(assetGuid) && !_validModAbilitySet.Contains(entityFact2) && (!desired.ContainsKey(assetGuid) || !_seenDesiredDirectGuids.Add(assetGuid)))

@@ -1,0 +1,57 @@
+{
+ "AssetId": "730387ec235851e0836f4690bca10d7c",
+ "Data": {
+  "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "m_Feature": "!bp_25f20ead6ab9568ca2d94249d0a75e5b",
+    "name": "$AddUnitFeatureEquipment$4a7ffeb8-7750-57d2-b71a-ec4f3de1fcc2"
+   },
+   {
+    "$type": "306292a5a570d7d4bb9a3858bcd26869, AdvanceArmorStats",
+    "m_Flags": 0,
+    "MaxDexBonusShift": 24,
+    "ArmorCheckPenaltyShift": 0,
+    "ArcaneSpellFailureShift": -10,
+    "name": "$AdvanceArmorStats$bda6a347-fad3-5c2e-869e-9a94e6a00b01"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 5,
+  "name": "pirate-armour_Enchant"
+ }
+}

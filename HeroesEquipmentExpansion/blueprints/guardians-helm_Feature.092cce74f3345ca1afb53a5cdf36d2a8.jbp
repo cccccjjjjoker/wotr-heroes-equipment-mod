@@ -134,6 +134,33 @@
     "Condition": "Blindness",
     "m_Flags": 0,
     "name": "$AddConditionImmunity$946b54f6-a2c2-5e1d-8698-58ded1d35d5b"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$9df32685-2a0c-5519-bdb8-8d2d8e39c50c"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$5eba38a5-145b-5068-83e3-1691fd7a3c3f"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$09738912-5a33-5fb6-afd6-f161f49be9c9"
    }
   ],
   "Comment": "",
@@ -169,8 +196,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "guardians-helm_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

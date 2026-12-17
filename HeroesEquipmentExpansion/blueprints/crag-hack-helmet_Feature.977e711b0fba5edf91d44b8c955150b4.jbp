@@ -37,6 +37,33 @@
     "Descriptor": "UntypedStackable",
     "m_Flags": 0,
     "name": "$CriticalConfirmationBonus$75e003ca-baad-58dd-b058-030369d2a1c2"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Intelligence",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6ee5d7f3-f4ad-5d8c-844b-6a3b52f84e57"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$6e32eb23-51e6-598f-a35c-520062ae7ebe"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Enhancement",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 8,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$54fef720-47d7-586e-bdb5-eeded92d4f94"
    }
   ],
   "Comment": "",
@@ -72,8 +99,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "crag-hack-helmet_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

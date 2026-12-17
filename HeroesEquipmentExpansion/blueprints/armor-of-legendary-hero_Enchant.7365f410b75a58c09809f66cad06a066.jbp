@@ -1,0 +1,57 @@
+{
+ "AssetId": "7365f410b75a58c09809f66cad06a066",
+ "Data": {
+  "$type": "2319537553c8ab840a343c167b720694, BlueprintArmorEnchantment",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
+    "m_Flags": 0,
+    "m_Feature": "!bp_10d9b53fb0025fef86df0c121ef7fba6",
+    "name": "$AddUnitFeatureEquipment$e0224b30-676a-55d9-ab38-0002ec0fc92f"
+   },
+   {
+    "$type": "306292a5a570d7d4bb9a3858bcd26869, AdvanceArmorStats",
+    "m_Flags": 0,
+    "MaxDexBonusShift": 17,
+    "ArmorCheckPenaltyShift": 3,
+    "ArcaneSpellFailureShift": -25,
+    "name": "$AdvanceArmorStats$260bab0a-6bbd-553e-9e2f-d401296e9b2c"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 10,
+  "m_IdentifyDC": 5,
+  "name": "armor-of-legendary-hero_Enchant"
+ }
+}

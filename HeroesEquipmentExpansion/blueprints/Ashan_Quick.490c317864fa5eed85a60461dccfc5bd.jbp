@@ -1,0 +1,128 @@
+{
+ "AssetId": "490c317864fa5eed85a60461dccfc5bd",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "name": "$AddStatBonus$c548b318-dd4b-5fe3-83cc-915064b26f17",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Descriptor": "Dodge",
+    "Stat": "AC",
+    "Value": 1,
+    "ScaleByBasicAttackBonus": false
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ed3fab4a-40ff-53db-a3c8-36d8b1a10ff1",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Descriptor": "Dodge",
+    "Stat": "SaveReflex",
+    "Value": 1,
+    "ScaleByBasicAttackBonus": false
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "name": "$AddStatBonus$7914b2f5-4376-51ca-b100-288b6296a5f3",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Descriptor": "UntypedStackable",
+    "Stat": "AdditionalAttackBonus",
+    "Value": 1,
+    "ScaleByBasicAttackBonus": false
+   },
+   {
+    "$type": "853cad01823c4104da3a3f14d0f301e4, BuffExtraAttack",
+    "m_Flags": 0,
+    "name": "$BuffExtraAttack$d608892f-3e96-57f0-b459-ae7e35530f34",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Number": 1,
+    "Haste": true,
+    "Penalized": false
+   },
+   {
+    "$type": "cefaecfa273585b4a90126ba985bb9cd, BuffMovementSpeed",
+    "m_Flags": 0,
+    "name": "$BuffMovementSpeed$612e1f59-ab5e-5a32-9b4e-286dddd0b223",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Descriptor": "Enhancement",
+    "Value": 30,
+    "ContextBonus": {
+     "ValueType": "Simple",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    },
+    "CappedOnMultiplier": true,
+    "MultiplierCap": 2.0,
+    "CappedMinimum": false,
+    "MinimumCap": 0
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "8176f299-df9e-5b99-b0a0-df0e1dca719c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "9a8dd82b-0403-5ba9-a25b-2bb3e1d0bc44",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Quick"
+ }
+}

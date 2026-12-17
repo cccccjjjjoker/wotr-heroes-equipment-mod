@@ -1,0 +1,61 @@
+{
+ "AssetId": "04af8d5364025c41bef506c4672b468b",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "m_Flags": 0,
+    "Slot": "PrimaryHand",
+    "m_EnchantmentBlueprint": "!bp_f1c0c50108025d546b2554674ea1c006",
+    "name": "$BuffEnchantAnyWeapon$a5650905-f6b6-55ef-a18b-74712cb41b0d"
+   },
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "m_Flags": 0,
+    "Slot": "SecondaryHand",
+    "m_EnchantmentBlueprint": "!bp_f1c0c50108025d546b2554674ea1c006",
+    "name": "$BuffEnchantAnyWeapon$f9fd8c29-b2e6-5c56-8508-7a6cf6923604"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "16e89a25-9985-5f99-a2fe-63d5ed1257ad",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "4da015c3-d1b6-5f91-be72-f681451bb6f3",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "ebe994d42b2a6ac4297a8cc36c010295",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi",
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_legions-war-horn"
+ }
+}

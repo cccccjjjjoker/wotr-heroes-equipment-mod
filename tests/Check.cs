@@ -20,6 +20,47 @@ class Check
         if (!ok) throw new Exception(reason);
     }
 
+    static void Check035(string path, JObject cfg)
+    {
+        Require(cfg["sets"].Count() == 10 && cfg["tiers"].Count() == 44 && cfg["items"].Count() == 153, "Resonance dimensions");
+        Require(((JObject)cfg["party"]).Properties().Select(p => (string)p.Value).Distinct().Count() == 22, "13 old and 9 new party effects");
+        Require((string)cfg["tiers"][6]["id"] == "7e39bc5bfe2b56ed826802c4c61eb9cd", "Eternal");
+        Require(Enumerable.Range(1, 10).Select(HeroesEquipmentExpansion.ExpansionMechanics.RecoveryLimit)
+            .SequenceEqual(new[] { 4,4,4,3,3,3,2,2,2,2 }), "Eternal limits");
+        Require(new[] { "CureLightWoundsMass", "CureModerateWounds", "CureSeriousWoundsMass", "CureCriticalWounds",
+            "Heal", "HealMass", "ChannelPositiveEnergy", "LayOnHands" }
+            .Select(HeroesEquipmentExpansion.ExpansionMechanics.HealingRank)
+            .SequenceEqual(new[] { 1,2,3,4,4,4,1,1 }), "Healing tiers");
+        Require(HeroesEquipmentExpansion.ExpansionMechanics.GoldAtRest(true,true,true) == 18000 &&
+            HeroesEquipmentExpansion.ExpansionMechanics.GoldAtRest(false,true,false) == 4500 &&
+            HeroesEquipmentExpansion.ExpansionMechanics.GoldAtRest(false,false,false) == 0, "Rest income");
+
+        var images = Directory.GetFiles(path, "*.png", SearchOption.AllDirectories)
+            .Where(x => Path.GetFileName(Path.GetDirectoryName(x)) == "icons").ToArray();
+        Require(images.Length == 153, "Icon coverage");
+        var hashes = new HashSet<string>();
+        using (var sha = System.Security.Cryptography.SHA256.Create())
+        foreach (string file in images)
+        {
+            Require(hashes.Add(Convert.ToBase64String(sha.ComputeHash(File.ReadAllBytes(file)))), "Duplicate icon " + file);
+            using (var bitmap = new System.Drawing.Bitmap(file))
+            {
+                Require(bitmap.Width == 128 && bitmap.Height == 128 && System.Drawing.Image.IsAlphaPixelFormat(bitmap.PixelFormat), file);
+                bool clear = false, visible = false;
+                for (int x = 0; x < 128 && (!clear || !visible); x++)
+                    for (int y = 0; y < 128; y++)
+                    {
+                        var alpha = bitmap.GetPixel(x,y).A;
+                        clear |= alpha == 0;
+                        visible |= alpha > 128;
+                    }
+                Require(clear && visible, "Icon alpha " + file);
+            }
+        }
+        Console.WriteLine("PASS: 153 distinct transparent icons, 10 sets, 44 tiers, 22 party effects, spell recovery, healing and rest income");
+    }
+
+
     static void CheckHooks(Assembly asm)
     {
         int classes = 0, hooks = 0, attach = 0, detach = 0, locale = 0;
@@ -81,12 +122,12 @@ class Check
             classes++;
         }
         Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
-        Require(classes == 38 && hooks == 40 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
+        Require(classes == 39 && hooks == 42 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
         var handlers = asm.GetTypes().Where(t => t.GetInterfaces().Any(i =>
             i.Name.StartsWith("IGlobalRulebookHandler"))).ToArray();
         Require(handlers.Length == 1 && handlers[0] == typeof(EquipmentRules) &&
-            handlers[0].GetInterfaces().Count(i => i.Name.StartsWith("IGlobalRulebookHandler")) == 19,
-            "Expected a single dispatcher for 19 rule types");
+            handlers[0].GetInterfaces().Count(i => i.Name.StartsWith("IGlobalRulebookHandler")) == 20,
+            "Expected a single dispatcher for 20 rule types");
     }
 
     static void CheckEquipmentUpdates()
@@ -343,12 +384,13 @@ class Check
             CheckRules();
             var main = HeroesEquipmentMod.ModData.Load(path);
             var extra = HeroesEquipmentExpansion.ModData.Load(Path.Combine(path,"Expansion"));
-            Require(main.Items.Count == 51 && extra.Items.Count == 35 &&
-                main.Mechanics.Count == 299 && extra.Mechanics.Count == 57, "manifest load");
+            Require(main.Items.Count == 51 && extra.Items.Count == 102 &&
+                main.Mechanics.Count == 299 && extra.Mechanics.Count == 58, "manifest load");
             CheckPerformance(main, extra);
             CheckFields(main.Mechanics);
             CheckFields(extra.Mechanics);
             var cfg = JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));
+            Check035(path, cfg);
             var ids = cfg["items"].Select(i => BlueprintGuid.Parse((string)i["id"])).ToArray();
             var cases = JArray.Parse(File.ReadAllText("tests.json"));
             var scores = new Resonance.Scores();

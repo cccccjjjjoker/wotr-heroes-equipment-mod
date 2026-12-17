@@ -1,0 +1,49 @@
+{
+ "AssetId": "f2a38b59a02c5e7ca309bf0c49305dc8",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "b155ca7d82d896e488ab8e3d9c052dc7, AddPartyEncumbrance",
+    "m_Flags": 0,
+    "Value": 800,
+    "name": "$AddPartyEncumbrance$519caf75-de5e-5ff6-af19-bc2f19997792"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "f305e99d-7fbd-5b27-97f9-18995580ded1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "d7ff01e3-2e1c-5c06-9ae4-51eea7723b3a",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "chest-of-endless-gold_Feature"
+ }
+}

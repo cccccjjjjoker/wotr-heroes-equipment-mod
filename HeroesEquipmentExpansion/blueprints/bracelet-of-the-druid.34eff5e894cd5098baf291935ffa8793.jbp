@@ -1,0 +1,78 @@
+{
+ "AssetId": "34eff5e894cd5098baf291935ffa8793",
+ "Data": {
+  "$type": "387f2ff02380295429678a87bc6c0159, BlueprintItemEquipmentWrist",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_DisplayNameText": {
+   "m_Key": "e0be840c-6531-5c64-aabc-246c41a1a243",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionText": {
+   "m_Key": "10b3b27d-07fa-58eb-8e8f-1a66fdbc7ca2",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_FlavorText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedNameText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_NonIdentifiedDescriptionText": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "39abf156729db5a4bbb972bd7eb27036",
+   "fileid": 21300000
+  },
+  "m_Cost": 48000,
+  "m_Weight": 1.0,
+  "m_IsNotable": false,
+  "m_ForceStackable": false,
+  "m_Destructible": true,
+  "m_ShardItem": "!bp_e6820e62423d4c81a2ba20d236251b67",
+  "m_MiscellaneousType": "None",
+  "m_InventoryPutSound": "ArmorPlatePut",
+  "m_InventoryTakeSound": "ArmorPlateTake",
+  "NeedSkinningForCollect": false,
+  "TrashLootTypes": [],
+  "CR": 24,
+  "m_Ability": null,
+  "m_ActivatableAbility": null,
+  "SpendCharges": false,
+  "Charges": 0,
+  "RestoreChargesOnRest": false,
+  "CasterLevel": 1,
+  "SpellLevel": 1,
+  "DC": 11,
+  "IsNonRemovable": false,
+  "m_EquipmentEntity": "!bp_01860af42e947ce4a8afbf02fb7d3a1c",
+  "m_EquipmentEntityAlternatives": [],
+  "m_ForcedRampColorPresetIndex": 0,
+  "m_Enchantments": [
+   "!bp_94f8fc48eca158b39080872e01e42af8"
+  ],
+  "m_InventoryEquipSound": "ArmorPlateEquip",
+  "name": "bracelet-of-the-druid"
+ }
+}

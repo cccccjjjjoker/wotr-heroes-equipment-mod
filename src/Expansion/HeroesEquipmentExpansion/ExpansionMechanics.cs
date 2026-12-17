@@ -47,7 +47,7 @@ using UnityModManagerNet;
 
 namespace HeroesEquipmentExpansion;
 
-internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscriber, ISubscriber, IPartyCombatHandler, ITurnBasedModeHandler, IUnitRestHandler
+internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscriber, ISubscriber, IPartyCombatHandler, ITurnBasedModeHandler, IUnitRestHandler
 {
     private sealed class FirstHighSpell
     {
@@ -432,11 +432,17 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                 target.Damage = Math.Max(0, target.MaxHP - 1);
                 return;
             }
-            MechanicDef bestActiveMech = GetBestActiveMech(target, "last_stand_guard");
-            (UnitEntityData, string) key = (target, "dragon_last_stand");
-            if (bestActiveMech != null && !PerCombatCounts.ContainsKey(key))
+            MechanicDef bestActiveMech = null;
+            var guards = GetActiveMechs(target, "last_stand_guard");
+            if (guards != null)
+                foreach (var guard in guards)
+                    if (Once(target, guard.Slug == "titan" ? "titan_last_stand" : "dragon_last_stand"))
+                    {
+                        bestActiveMech = guard;
+                        break;
+                    }
+            if (bestActiveMech != null)
             {
-                PerCombatCounts[key] = 1;
                 LastStandActiveUntil[target] = timeSpan + new Rounds(Math.Max(1, bestActiveMech.Int("rounds", 1))).Seconds;
                 damageOutcome.Rescue = bestActiveMech;
                 damageOutcome.Saviour = target;
@@ -1708,6 +1714,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         if (Main.Enabled)
         {
             _combatId++;
+            ResetAshan(inCombat);
             ScarfReady.Clear(); Breath.Clear(); Rally.Clear();
             _tbmRound = (CombatController.IsInTurnBasedCombat() ? 1 : 0);
             _combatStartTime = Game.Instance?.TimeController?.GameTime ?? TimeSpan.Zero;
@@ -1781,10 +1788,12 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
 
     public void HandleUnitRest(UnitEntityData unit)
     {
+        if (unit != null) eternal.Remove(unit);
         if (!Main.Enabled || unit == null)
         {
             return;
         }
+        RestAshan(unit);
         if (DailyCounts.Count > 0)
         {
             List<(UnitEntityData, string)> list = null;
@@ -2209,7 +2218,11 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         return true;
     }
 
-    private static bool RestoreHighestExpendedSpellSlot(UnitEntityData unit, int maxLevel)
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<UnitEntityData, int[]> eternal = new();
+
+    internal static int RecoveryLimit(int level) => level >= 7 ? 2 : level >= 4 ? 3 : 4;
+
+    private static bool RestoreHighestExpendedSpellSlot(UnitEntityData unit, int maxLevel, int[] consumed = null)
     {
         if (unit?.Descriptor?.Spellbooks == null)
         {
@@ -2217,6 +2230,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         }
         for (int num = Math.Min(10, maxLevel); num >= 1; num--)
         {
+            if (consumed != null && consumed[num] >= RecoveryLimit(num)) continue;
             foreach (Spellbook spellbook in unit.Descriptor.Spellbooks)
             {
                 BlueprintSpellbook blueprintSpellbook = spellbook?.Blueprint;
@@ -2229,6 +2243,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                     if (spellbook.GetSpontaneousSlots(num) < spellbook.GetSpellsPerDay(num))
                     {
                         spellbook.RestoreSpontaneousSlots(num, 1);
+                        if (consumed != null) consumed[num]++;
                         return true;
                     }
                 }
@@ -2255,6 +2270,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
                             }
                         }
                     }
+                    if (consumed != null) consumed[num]++;
                     return true;
                 }
             }
@@ -3832,7 +3848,7 @@ internal sealed class ExpansionMechanics : IUnitLifeStateChanged, IGlobalSubscri
         {
             if (Has(u, 6) && Once(u, "eternal"))
             {
-                RestoreHighestExpendedSpellSlot(u, 9);
+                RestoreHighestExpendedSpellSlot(u, 10, eternal.GetValue(u, _ => new int[11]));
                 using (var allies = Allies(u))
                     foreach (var ally in allies.Items) if (HeroesEquipmentMod.EquipmentMechanics.IsUndeadUnit(ally)) GameHelper.HealDamage(u, ally, 80, Source(u, 6));
             }

@@ -1,0 +1,70 @@
+{
+ "AssetId": "f07712fabc84555bacdba9f29ec1234f",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": null,
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "90ad7cd428ee00b40834f378e9613708, BuffInvisibility",
+    "m_Flags": 0,
+    "name": "$BuffInvisibility$b0539195-c96f-5849-be14-7e3a90a575d4",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "NotDispellAfterOffensiveAction": true,
+    "m_StealthBonus": 20,
+    "DispelWithAChance": false,
+    "Chance": {
+     "ValueType": "Simple",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    }
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "fe45b14d-144e-523f-8b40-437288936286",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "60d65c75-57d0-59cc-a00c-06018290752b",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "5ac2b4db004f798458e19515e9740c67",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Ashan_Veil"
+ }
+}

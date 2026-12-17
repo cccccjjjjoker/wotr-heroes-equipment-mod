@@ -1,0 +1,79 @@
+{
+ "AssetId": "4e4bf24d74d25938b3a5815211218c0c",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_4737294a66c91b844842caee8cf505c8",
+    "Level": 7,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$49de8cb5-6f38-536a-a0a3-79891bd4e85d"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_bd10c534a09f44f4ea632c8b8ae97145",
+    "Level": 7,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$fef809f6-9da4-52c9-a491-5478fbd45d57"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_302ab5e241931a94881d323a7844ae8f",
+    "Level": 7,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$2b8b991d-86e1-5f90-849a-b80fab8606df"
+   },
+   {
+    "$type": "fbd8f8d9b3b945579e9d49c74ec5d1dc, AddSpellKnownTemporary",
+    "m_Flags": 0,
+    "m_Spell": "!bp_69f2e7aff2d1cd148b8075ee476515b1",
+    "Level": 7,
+    "OnlySpontaneous": false,
+    "m_CharacterClass": null,
+    "name": "$AddSpellKnownTemporary$223bc5aa-7ca2-542c-a58e-06205d8bbb3f"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "b41b0a04-e5e2-5945-9f38-9c283b92ab4c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "75b39835-ffd0-57e0-b36a-571e7d9da112",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "angelic-voice_Feature"
+ }
+}

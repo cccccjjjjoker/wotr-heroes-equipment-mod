@@ -17,6 +17,20 @@ internal static class PatchAttachModel
         return AccessTools.Method(typeof(UnitViewHandSlotData), "AttachModel", Type.EmptyTypes);
     }
 
+    private static readonly MethodInfo Recreate = AccessTools.Method(typeof(UnitViewHandSlotData), "RecreateModel", Type.EmptyTypes);
+    [ThreadStatic] private static bool rebuilding;
+
+    private static void Prefix(UnitViewHandSlotData __instance)
+    {
+        var slot = __instance;
+        if (rebuilding || !slot.IsInHand || slot.VisualModel != null || slot.VisibleItem == null ||
+            slot.Character == null || !slot.Character.gameObject.activeSelf || slot.Slot.Disabled ||
+            slot.Slot.Owner?.Unit?.IsPlayerFaction != true) return;
+        try { rebuilding = true; Recreate.Invoke(slot, null); }
+        catch (Exception ex) { Bootstrap.Log?.Error("[visuals] RecreateModel: " + ex); }
+        finally { rebuilding = false; }
+    }
+
     private static void Postfix(UnitViewHandSlotData __instance)
     {
         try

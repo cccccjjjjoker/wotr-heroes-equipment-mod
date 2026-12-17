@@ -1,0 +1,178 @@
+{
+ "AssetId": "967676c714b8505d867b3afe2460a6fa",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$4d178d1c-c3b0-5dfd-9b41-111c5916894e",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Paralyzed"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$8536cb70-21ef-53ac-a96f-10265d97cd43",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Entangled"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$0a8c2315-b9aa-5587-919c-10652807b095",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "DifficultTerrain"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$729e2713-588b-5487-a397-26009973134f",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Slowed"
+   },
+   {
+    "$type": "c1736e5a075e99a48b2449d5007cf722, ManeuverImmunity",
+    "m_Flags": 0,
+    "name": "$ManeuverImmunity$57de89cf-2853-5862-b573-87747554ae99",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Type": "Grapple"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$f32f5962-ae8a-5836-8c33-6604c1aa6eb8",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "CantMove"
+   },
+   {
+    "$type": "3577eb7fd5b1caa4ca13855b16201704, BuffDescriptorImmunity",
+    "m_Flags": 0,
+    "name": "$BuffDescriptorImmunity$bf9020b9-c671-5f4a-89b6-eeae1e01125c",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Descriptor": {
+     "m_IntValue": 562949988024320
+    },
+    "m_IgnoreFeature": null,
+    "CheckFact": false,
+    "m_FactToCheck": null
+   },
+   {
+    "$type": "a672a3cd16b6adb46824a887253d88c5, SpecificBuffImmunity",
+    "m_Flags": 0,
+    "name": "$SpecificBuffImmunity$51428251-b8ab-54b4-a055-8e1c8b506409",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Alignment": "None",
+    "m_Buff": "!bp_73b860ae69621ac4fb27d7bbeef914ba"
+   },
+   {
+    "$type": "a672a3cd16b6adb46824a887253d88c5, SpecificBuffImmunity",
+    "m_Flags": 0,
+    "name": "$SpecificBuffImmunity$a189c5fa-7cbc-572d-92f7-12b0661be69d",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Alignment": "None",
+    "m_Buff": "!bp_0bc608c3f2b548b44b7146b7530613ac"
+   },
+   {
+    "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
+    "m_Flags": 0,
+    "name": "$AddConditionImmunity$2a527ab4-7603-57ad-8622-dae93781344d",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Condition": "Staggered"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Enhancement",
+    "Stat": "Speed",
+    "Value": 10,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$1f65f19a-27f6-529d-9c0b-a67adba68ef0"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "m_Flags": 0,
+    "Descriptor": "Dodge",
+    "Stat": "AC",
+    "Value": 3,
+    "ScaleByBasicAttackBonus": false,
+    "name": "$AddStatBonus$b430b23b-9d2f-5e3a-8fbf-4c553b10918e"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "470d951b-f1bd-5ccf-9ecb-c092885b0a43",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "20c44c1d-1f43-5b5b-a180-3e8c27cc47fe",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "boots-of-the-wayfarer_Feature"
+ }
+}

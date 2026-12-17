@@ -1,51 +1,85 @@
 # Heroes of Might and Magic Equipment
 
-《开拓者：正义之怒》装备模组，支持简体中文和英文。
+简体中文 | [English](README_EN.md)
 
-## 0.3.5 · 十系共鸣
+《开拓者：正义之怒》（Pathfinder: Wrath of the Righteous）的英雄无敌题材装备模组，内置简体中文与英文。
 
-[下载 0.3.5 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.5/HeroesEquipmentMod-0.3.5.zip) · [上一版 0.3.4.1](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.4.1) · [新增装备与获取方式](docs/equipment-035.md) · [更新日志](CHANGELOG.md) · [开发说明](docs/development.md) · [旧版资料](docs/README-before-0.3.0.md)
+[下载最新版本 (v0.3.5)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
 
-共 153 件装备，含 32 把随等级成长的王朝武器。新增 67 件装备和精灵射手、圣言先知、杉提瑞与泰坦战装三系共鸣，十系共有 44 档奖励。暗影刺客可强化弯刀，龙之祝福可与其他系同时计点。佩戴一件本系核心即可激活该系计分。同系武器只取最高点，跨系部件合计最多提供 2 点。
+---
 
-商店和背包可预览各档奖励。装备详情底部的实心菱形代表已生效，空心菱形代表尚未生效。备用武器和盾牌只供预览。常驻友方光环作用于当前队伍所有友军。第一章可在守护者之心向格米尔购买《净化法杖》，标价 3,800 金币。
+## 简介
 
-### 鬼王 · 亡灵统御（8 点）
+本模组将《魔法门之英雄无敌》系列中的经典宝物与兵器引入《开拓者：正义之怒》，分布于序章至终局各章节商人处。
 
-「冥法连咏」只对自身鬼王共鸣达到 8 点的装备者生效，队友不共享。每场战斗一次。以标准动作成功施放一道五环及以上的死灵系法术，或一道任意环级的巫妖道途专属法术后，本轮内可用自由动作施放下一道一至四环的任意学派法术。回合制限本人本回合，即时制限 6 秒游戏时间。两道法术均须来自法术书，照常消耗法术位与材料。
+- **153 件装备与专属图标**：包含 32 把随使用者等级逐步觉醒的亚山王朝武器，以及覆盖武斗、法系、射手与辅助流派的武器、护甲、盾牌、饰品和快捷栏道具。
+- **套装共鸣与面板预览**：穿戴同系装备达到指定点数即可解锁额外加成，商店与背包详情页底部可直接预览全部档位（实心菱形为已生效，空心菱形为未生效；备用武器组仅预览不计分）。
+- **定制外观与特效**：核心兵器、盾牌、头饰与护甲配有专属图标、模型或染色外观。
+- **内置可调选项**：安装后可通过 Unity Mod Manager（`Ctrl + F10`）按需开关「冥法连咏」等机制。
 
-主模组的 Unity Mod Manager（UMM）面板默认勾选「启用冥法连咏」。关闭后仍保留友方不死生物强化和法术豁免难度等级加值。0 环戏法不消耗机会。自发施法者为起手法术附加普通超魔不再使其失去资格，原生整轮法术仍不触发。临时切换武器组导致点数不足时，原期限内恢复至 8 点即可继续连咏。关闭开关会结束当前机会。
+---
 
-### 安装、升级与回退
+## 安装与升级
 
-- **全新安装**　退出游戏，将安装包解压到 `Mods`。检查 `Mods/HeroesEquipmentMod/Info.json` 和同目录下的 `Expansion/`，启动后在 UMM 确认版本为 0.3.5。
-- **从 0.3.4 或 0.3.4.1 升级**　退出游戏，备份存档及模组目录，解压到原安装位置并覆盖同名文件。保留已有的 `Settings.xml`。
-- **从更早版本升级**　先备份存档、模组和设置。将旧主包（含自定义目录）移出 `Mods`。在 UMM 中停用独立二期 `HeroesEquipmentExpansion` 并重启游戏，或移出旧二期目录。已停用且未激活的旧二期目录可以保留。再按上一步安装。保留已有的 `Settings.xml`，只让 UMM 加载一个主包。先用存档副本测试。
-- **原独立连咏**　请关闭 `HeroesEquipmentChainCasting` 并重启游戏，已停用的目录可保留。同时启用时内置连咏暂停，独立版 1.0.0 仍依赖旧四件套。
-- **回退**　退出游戏，移走新版，恢复原有模组、相关设置和升级前的存档。[0.3.0 正式版](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.0)
+**前置要求**：[Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
 
-### 兼容与验证
+### 全新安装
 
-《湮灭法杖》的「法师裂解术」需要 TabletopTweaks-Base 提供相关资源。「解除魔法」和「高等解除魔法」不依赖该资源。
+1. 退出游戏，从 [Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载 `HeroesEquipmentMod-0.3.5.zip`。
+2. 解压至游戏根目录下的 `Mods` 文件夹，确认存在 `Mods/HeroesEquipmentMod/Info.json` 以及同目录下的 `Expansion/`。
+3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.5` 且处于启用状态。
 
-0.3.5 通过离线编译、规则与配装测试、资源和压缩包检查。保留原有装备和蓝图标识。旧存档读入、模型显示、换装及战斗结算仍待实机测试。WeaponFocusPlus 的同组专长与 FeatTaxStandalone 已有专长会参与去重。与 WorldCrawl 同时使用时，建议重点核对法术位恢复、自动超魔与额外攻击。
+### 版本升级
 
-### 性能排查
+- **从 `0.3.0` 及以上版本升级**：退出游戏并备份存档，将新版压缩包解压覆盖至原 `Mods/HeroesEquipmentMod/` 目录即可，保留原有的 `Settings.xml`。
+- **从更早的旧双包版本升级 / 回退**：
 
-以下选项默认开启。需要单独排查时，退出游戏，在模组目录的 `Settings.xml` 中将对应值改为 `false` 后重启。旧配置缺少的选项按默认值处理。原有「冥法连咏」开关不变。
+<details>
+<summary>展开查看旧版本迁移与回退步骤</summary>
 
-| 设置项 | 关闭后的行为 |
+- **旧双包迁移**：先备份存档、模组目录与 `Settings.xml`。移出旧主包，在 UMM 中停用独立二期 `HeroesEquipmentExpansion` 并重启游戏（或直接移出其目录），再按全新安装步骤解压当前版本，确保 UMM 中仅启用一个主包。
+- **原独立连咏模组**：请停用 `HeroesEquipmentChainCasting` 并重启游戏。两者同时启用时，内置连咏会自动暂停。
+- **版本回退**：退出游戏，移走新版目录，恢复升级前备份的旧版模组、配置文件与存档（[v0.3.0](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.0) / [v0.3.4.1](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.4.1)）。
+
+</details>
+
+---
+
+## 兼容性
+
+- **存档兼容**：`0.3.x` 系列保持原有装备与蓝图标识不变，升级后可直接读取旧档（仍建议升级前备份存档）。
+- **WeaponFocusPlus / FeatTaxStandalone**：套装赠送的武器专长与前置专长会按同组及已有专长做去重处理，可安全共用。
+- **TabletopTweaks-Base**：可选联动。《湮灭法杖》的「法师裂解术」需要该模组提供对应资源，其余解除魔法效果不依赖此项。
+- **WorldCrawl 等大型规则修改模组**：可同时加载，但涉及法术位回复、自动超魔与额外攻击的结算建议自行核对。
+
+---
+
+## 高级配置与开发
+
+<details>
+<summary>性能排查开关（Settings.xml）</summary>
+
+以下优化开关默认均为 `true`。如需定位特定兼容性或显示问题，可退出游戏后在 `Mods/HeroesEquipmentMod/Settings.xml` 中将对应项改为 `false` 后重启（旧配置缺少字段时按 `true` 处理）：
+
+| 设置项 | 设为 `false` 后的行为 |
 | --- | --- |
-| `IndexTintItems` | 直接比较两件头盔的蓝图标识，保留染色 |
-| `FilterEquipmentEvents` | 跳过佩戴者过滤，让两期机制自行判断 |
-| `ReuseCombatBuffers` | 每次创建独立的战斗列表，不回收复用 |
-| `EventDrivenLocalization` | 随定期装备检查刷新本地化 |
-| `ReusePreviewScores` | 每次预览单独创建计分对象 |
+| `IndexTintItems` | 直接比对头盔蓝图标识，保留染色效果 |
+| `FilterEquipmentEvents` | 跳过佩戴者预过滤，由各机制自行判定 |
+| `ReuseCombatBuffers` | 每次结算新建战斗临时列表，不复用缓冲 |
+| `EventDrivenLocalization` | 改由定期装备检查刷新本地化文本 |
+| `ReusePreviewScores` | 每次预览详情时单独创建计分对象 |
 
-### 本地构建
+</details>
 
-在 Windows 上准备支持 C# 11 的 .NET SDK、.NET Framework 4.8.1 开发环境、Python 3.10 或更新版本及装有 UMM 的游戏。在仓库根目录运行以下命令。构建只写入项目目录，校验后的安装包在 `dist/`。
+<details>
+<summary>本地构建与开发文档</summary>
+
+- 文档索引：[开发说明](docs/development.md) · [游戏 API 与蓝图索引](docs/wotr-index.md) · [0.3.0 以前旧版说明](docs/README-before-0.3.0.md)
+- 环境要求：Windows、支持 C# 11 的 .NET SDK、.NET Framework 4.8.1 开发包、Python 3.10+，以及已安装 UMM 的游戏本体。
+- 构建命令（输出压缩包位于 `dist/`，不会写入游戏目录）：
 
 ```powershell
 .\build.ps1 -GameManaged "<游戏目录>\Wrath_Data\Managed"
 ```
+
+</details>

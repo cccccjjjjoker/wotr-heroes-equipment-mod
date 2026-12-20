@@ -12,8 +12,7 @@ namespace HeroesEquipmentMod;
 
 // Preserve the original expansion-before-primary order. Keep non-rule subscriptions
 // (rest, turn and combat lifecycle) on their original owners.
-internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandler, IHealingHandler, IUnitMoveHandler, IGlobalSubscriber,
-    IGlobalRulebookHandler<RuleCalculateAttackBonusWithoutTarget>,
+internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandler, IHealingHandler, IGlobalSubscriber,
     IGlobalRulebookHandler<RuleApplyMetamagic>,
     IGlobalRulebookHandler<RuleAttackRoll>,
     IGlobalRulebookHandler<RuleAttackWithWeapon>,
@@ -42,22 +41,10 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
         EventBus.Subscribe(instance);
     }
 
-    public void HandleUnitMovement(UnitEntityData unit)
-    {
-        if (Main.Enabled && (EquipmentIndex.Read(unit) & GearMask.Expansion) != 0) ExpansionMechanics.Moved(unit);
-    }
-
     public void HandleHealing(RuleHealDamage evt)
     {
         if (Main.Enabled && evt.Initiator?.IsPlayerFaction == true) ExpansionMechanics.Purify(evt);
     }
-
-    public void OnEventAboutToTrigger(RuleCalculateAttackBonusWithoutTarget evt)
-    {
-        if (Main.Enabled && evt.Initiator?.IsPlayerFaction == true) ExpansionMechanics.AshanBefore(evt);
-    }
-
-    public void OnEventDidTrigger(RuleCalculateAttackBonusWithoutTarget evt) { }
 
     private static GearMask Participants(RulebookEvent evt)
     {

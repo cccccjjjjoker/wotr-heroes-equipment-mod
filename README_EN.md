@@ -4,7 +4,7 @@
 
 An equipment expansion mod for *Pathfinder: Wrath of the Righteous* inspired by the *Heroes of Might and Magic* series. Includes both English and Simplified Chinese localization.
 
-[Download Latest (v0.3.5)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [All Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [Changelog (ZH)](CHANGELOG.md) · [Item List & Vendors (ZH)](docs/equipment-035.md)
+[Download Latest (v0.3.5.4)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [All Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [Changelog (ZH)](CHANGELOG.md) · [Item List & Vendors (ZH)](docs/equipment-035.md)
 
 ---
 
@@ -25,9 +25,9 @@ This mod adds classic artifacts and weapons from *Heroes of Might and Magic* to 
 
 ### Fresh Install
 
-1. Exit the game and download `HeroesEquipmentMod-0.3.5.zip` from [Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest).
+1. Exit the game and download `HeroesEquipmentMod-0.3.5.4.zip` from [Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest).
 2. Extract the archive into your game's `Mods` folder. Verify that `Mods/HeroesEquipmentMod/Info.json` and the `Expansion/` subfolder are present.
-3. Launch the game, open the UMM menu (`Ctrl + F10`), and confirm `Heroes of Might and Magic Equipment` shows version `0.3.5` and is enabled.
+3. Launch the game, open the UMM menu (`Ctrl + F10`), and confirm `Heroes of Might and Magic Equipment` shows version `0.3.5.4` and is enabled.
 
 ### Updating
 

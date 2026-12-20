@@ -5,6 +5,9 @@ using System.Linq;
 using System.IO;
 using System.Reflection;
 using HarmonyLib;
+using Dual = HeroesEquipmentExpansion.ExpansionMechanics;
+using Kingmaker.UI.UnitSettings;
+using Kingmaker.UnitLogic.ActivatableAbilities;
 using Kingmaker.EntitySystem.Stats;
 using HeroesEquipmentMod;
 using Kingmaker.Blueprints;
@@ -18,6 +21,67 @@ class Check
     static void Require(bool ok, string reason)
     {
         if (!ok) throw new Exception(reason);
+    }
+
+    static ActivatableAbility TestToggle()
+    {
+        var ability = (ActivatableAbility)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(ActivatableAbility));
+        typeof(ActivatableAbility).GetProperty("HasActionBarSlot", All).SetValue(ability, new Kingmaker.Utility.CountableFlag(), null);
+        return ability;
+    }
+
+    static void CheckColdBar()
+    {
+        var ui = new UnitUISettings(null);
+        var stale = TestToggle();
+        var live = TestToggle();
+        var other = TestToggle();
+        var old = new MechanicActionBarSlotActivableAbility { ActivatableAbility = stale };
+        var neighbor = new MechanicActionBarSlotActivableAbility { ActivatableAbility = other };
+        ui.SetSlot(old, 30);
+        ui.SetSlot(neighbor, 31);
+        Require(!Driver.RebindColdShortcut(ui, stale, null) && stale.HasActionBarSlot, "Keep backup shortcut");
+        Require(Driver.RebindColdShortcut(ui, stale, live) && !stale.HasActionBarSlot && live.HasActionBarSlot
+            && ReferenceEquals(old.ActivatableAbility, live), "Reconnect disabled shortcut");
+        ui.SetSlot(new MechanicActionBarSlotActivableAbility { ActivatableAbility = stale }, 29);
+        Require(Driver.RebindColdShortcut(ui, stale, live), "Remove stale duplicate");
+        var slots = (MechanicActionBarSlot[])typeof(UnitUISettings).GetField("m_Slots", All).GetValue(ui);
+        Require(slots[29] == null && ReferenceEquals(slots[30], old) && ReferenceEquals(slots[31], neighbor)
+            && !stale.HasActionBarSlot && live.HasActionBarSlot && other.HasActionBarSlot
+            && !Driver.RebindColdShortcut(ui, stale, live), "Preserve neighbor and avoid repeat updates");
+        ui.SetSlot(null, 30);
+        Require(!live.HasActionBarSlot, "Shortcut reference count balanced");
+    }
+
+    static void Check0351()
+    {
+        CheckColdBar();
+        Require(!Driver.LiveColdToggle(true, false, true, false, true), "Disabled shortcut");
+        Require(!Driver.LiveColdToggle(true, false, false, false, true), "Shortcut already off");
+        Require(!Driver.LiveColdToggle(false, false, false, false, false), "Inactive cold toggle");
+        Require(!Driver.LiveColdToggle(true, true, false, true, false), "Disposed cold toggle");
+        Require(Driver.LiveColdToggle(true, false, false, true, true), "Re-equipped cold toggle");
+        Require(Driver.LiveColdToggle(true, false, false, false, false), "Unbound orphan");
+
+        var desc = Kingmaker.Enums.ModifierDescriptor.Profane;
+        var stat = new ModifiableValue(null, StatType.Strength);
+        var old = new ModifiableValue.Modifier { ModValue = 6, ModDescriptor = desc };
+        var foreign = new ModifiableValue.Modifier { ModValue = 6, ModDescriptor = desc, SourceComponent = "other" };
+        typeof(ModifiableValue).GetProperty("PersistentModifierList", All).SetValue(stat,
+            new List<ModifiableValue.Modifier> { old, foreign }, null);
+        EquipmentMechanics.SyncUndeadStat(stat, 6, desc, true);
+        for (int i = 0; i < 10; ++i) EquipmentMechanics.SyncUndeadStat(stat, 6, desc, false);
+        Require(stat.GetModifiers(desc).Count == 2 && old.SourceComponent == EquipmentMechanics.UndeadSource
+            && foreign.SourceComponent == "other", "Reuse existing undead bonus on reload");
+        // Actual removal calls Unity's native profiler. Exercise the decision separately.
+        Require(EquipmentMechanics.OwnedUndeadBonus(old) && !EquipmentMechanics.OwnedUndeadBonus(foreign)
+            && !EquipmentMechanics.KeepUndeadBonus(old, 0, false)
+            && !EquipmentMechanics.KeepUndeadBonus(old, 6, true)
+            && !EquipmentMechanics.KeepUndeadBonus(old, 4, false)
+            && EquipmentMechanics.KeepUndeadBonus(old, 6, false), "Undead cleanup and replacement");
+        var copy = old.GetCopy();
+        Require(EquipmentMechanics.OwnedUndeadBonus(copy), "Preserve origin on copy");
+        Console.WriteLine("PASS: cold shortcut lifecycle and persisted undead bonus reconciliation");
     }
 
     static void Check035(string path, JObject cfg)
@@ -60,6 +124,43 @@ class Check
         Console.WriteLine("PASS: 153 distinct transparent icons, 10 sets, 44 tiers, 22 party effects, spell recovery, healing and rest income");
     }
 
+
+    static void Check0353(string path)
+    {
+        Require(!Dual.ChooseDex(18,19) && Dual.ChooseDex(18,20) && !Dual.ChooseDex(21,18), "route and ties");
+        Require(Dual.ExtraOffhand(-2)==0 && Dual.ExtraOffhand(1)==0 && Dual.ExtraOffhand(7)==3, "off-hand rounding");
+        Require(Dual.PenaltyRefund(0,3)==0 && Dual.PenaltyRefund(-2,3)==2 && Dual.PenaltyRefund(-4,1)==1, "penalty cap");
+        for(int mask=0;mask<65536;mask++)
+        {
+            int missing = Arsinoe.Missing(0,mask);
+            Require(missing==(65535 ^ mask) && Arsinoe.Missing(mask,missing)==0 &&
+                Arsinoe.Missing(mask,0)==missing, "migration retry");
+        }
+        var items = JObject.Parse(File.ReadAllText(Path.Combine(path,"data/resonance.json")))["items"].ToObject<Resonance.Item[]>();
+        foreach(var staff in items.Where(i=>new[]{"悲歌法杖","萨-艾格里忒法杖","净化法杖","天界法杖"}.Contains(i.name)))
+        {
+            foreach(var backup in new[]{true,false})
+            {
+                var tip = string.Join(" ",Resonance.Preview(staff,new int[10],backup,true,true,t=>false));
+                Require(!tip.Contains("圣堂守护与天使联盟") && tip.Contains("魔导师与先知") && tip.Contains("圣言先知"),staff.name);
+            }
+            foreach(int set in new[]{2,3,8})
+            {
+                var ids = new HashSet<BlueprintGuid>();
+                var scores = new Resonance.Scores();
+                foreach(var core in items.Where(i=>i.core==set && i.p[set]>0 && !i.weapon && !i.universal))
+                {
+                    ids.Add(BlueprintGuid.Parse(core.id));
+                    int initial=scores.Calculate(ids)[set];
+                    ids.Add(BlueprintGuid.Parse(staff.id));
+                    Require(scores.Calculate(ids)[set]==initial+(set==3?0:1),staff.name+" core");
+                    ids.Remove(BlueprintGuid.Parse(staff.id));
+                }
+            }
+        }
+        Require(AccessTools.PropertyGetter(typeof(Kingmaker.EntitySystem.EntityFactComponentDelegate<Kingmaker.EntitySystem.Entities.UnitEntityData,Kingmaker.UnitLogic.FactLogic.AddFactsData>),"Runtime")!=null, "legacy component accessor");
+        Console.WriteLine("PASS 0353: dual wield, all 65536 stock masks, staff preview and scores, native migration accessor");
+    }
 
     static void CheckHooks(Assembly asm)
     {
@@ -122,12 +223,12 @@ class Check
             classes++;
         }
         Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
-        Require(classes == 39 && hooks == 42 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
+        Require(classes == 47 && hooks == 50 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
         var handlers = asm.GetTypes().Where(t => t.GetInterfaces().Any(i =>
             i.Name.StartsWith("IGlobalRulebookHandler"))).ToArray();
         Require(handlers.Length == 1 && handlers[0] == typeof(EquipmentRules) &&
-            handlers[0].GetInterfaces().Count(i => i.Name.StartsWith("IGlobalRulebookHandler")) == 20,
-            "Expected a single dispatcher for 20 rule types");
+            handlers[0].GetInterfaces().Count(i => i.Name.StartsWith("IGlobalRulebookHandler")) == 19,
+            "Expected a single dispatcher for 19 rule types");
     }
 
     static void CheckEquipmentUpdates()
@@ -370,6 +471,44 @@ class Check
         Console.WriteLine("PASS: tint delegates, dispatcher, equipment masks, invalidation, nested snapshots and round flags");
     }
 
+    static void CheckLooks(string path)
+    {
+        var ids = new HashSet<BlueprintGuid>();
+        var models = new HashSet<string>();
+        var items = Directory.GetFiles(path, "*.jbp", SearchOption.AllDirectories)
+            .ToDictionary(p => Path.GetFileNameWithoutExtension(p).Split('.').Last());
+        int hands = 0, textures = 0;
+        var painted = new Dictionary<int, int>();
+        foreach (var look in EquipmentLook.All)
+        {
+            Require(ids.Add(look.Item) && EquipmentLook.Find(look.Item) == look, "duplicate or missing dye");
+            models.Add(look.Model);
+            var data = JObject.Parse(File.ReadAllText(items[look.Item.ToString()]))["Data"];
+            if (look.Hand) hands++;
+            string model = look.Hand ? (string)data["m_VisualParameters"]["m_WeaponModel"]["AssetId"] :
+                ((string)data["m_EquipmentEntity"]).Substring(4);
+            Require(model == look.Model, "wrong model " + look.Number);
+            var maps = look.ReadMaps();
+            Require(maps.Count > 0, "missing paint " + look.Number);
+            int fingerprint = 0;
+            foreach (var layer in maps.Values)
+            {
+                textures++;
+                Require(layer.Width > 0 && layer.Height > 0 && layer.Cells.Max() < layer.RecipeBook.Length, "zone range");
+                var pixels = Enumerable.Repeat(new UnityEngine.Color32(80, 130, 180, 71), 119).ToArray();
+                EquipmentLook.Apply(layer, pixels, 17, 7);
+                Require(pixels.All(c => c.a == 71) && pixels.Any(c => c.r != 80 || c.g != 130 || c.b != 180), "alpha or tint");
+                foreach (var c in pixels) fingerprint = unchecked(fingerprint * 31 + c.r * 65536 + c.g * 256 + c.b);
+            }
+            painted.Add(look.Number, fingerprint);
+        }
+        Require(ids.Count == 46 && models.Count == 44 && hands == 21 && textures == 103, "appearance inventory");
+        Require(painted[9] != painted[10] && painted[38] != painted[39], "shared model palettes");
+        Require(EquipmentLook.Find(BlueprintGuid.Empty) == null, "unrelated item tinted");
+        Console.WriteLine("PASS 0354: 46 looks, 21 hand models, 25 outfits, 103 dye maps, shared-model colors and opacity");
+    }
+
+
     static int Main()
     {
         try
@@ -380,6 +519,8 @@ class Check
                 File.ReadAllBytes(Path.Combine(path,"HeroesEquipmentMod.dll"))).ManifestModule.ModuleVersionId, "DLL mismatch");
             CheckHooks(asm);
             Resonance.Load(path);
+            Check0353(path);
+            CheckLooks(path);
             CheckEquipmentUpdates();
             CheckRules();
             var main = HeroesEquipmentMod.ModData.Load(path);
@@ -390,6 +531,7 @@ class Check
             CheckFields(main.Mechanics);
             CheckFields(extra.Mechanics);
             var cfg = JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));
+            Check0351();
             Check035(path, cfg);
             var ids = cfg["items"].Select(i => BlueprintGuid.Parse((string)i["id"])).ToArray();
             var cases = JArray.Parse(File.ReadAllText("tests.json"));

@@ -74,12 +74,12 @@
    "m_WeaponAnimationStyle": "None",
    "m_SpecialAnimation": "None",
    "m_WeaponModel": {
-    "AssetId": "42c36956a214f7d4494c30bc3c0618af"
+    "AssetId": "31ea6435ed756324c97669c6ab3bfa9d"
    },
-   "m_WeaponBeltModelOverride": null,
-   "m_WeaponSheathModelOverride": {
-    "AssetId": "0d2d20e1606e396428e6e9b7f2a5e23f"
+   "m_WeaponBeltModelOverride": {
+    "AssetId": "9d19bf261c459754881f2d48ede31f28"
    },
+   "m_WeaponSheathModelOverride": null,
    "m_OverrideAttachSlots": false,
    "m_PossibleAttachSlots": [],
    "m_ReachFXThresholdBonus": 0.0,

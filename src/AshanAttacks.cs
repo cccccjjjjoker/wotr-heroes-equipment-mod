@@ -35,21 +35,13 @@ internal sealed partial class ExpansionMechanics
 {
     private static bool Judged(Unit t) => IsEvilUnit(t) || Chaotic(t);
     private static bool Chaotic(Unit t) => t.Descriptor.Alignment.ValueRaw.HasComponent(AlignmentComponent.Chaotic);
-    private static bool DexBlade(Unit u, ItemEntityWeapon weapon) =>
-        weapon?.Blueprint.Category == WeaponCategory.Scimitar && Has(u, 24) && u.Stats.Dexterity.Bonus > u.Stats.Strength.Bonus;
     private static bool Crossbow(ItemEntityWeapon w) => w.Blueprint.Category is WeaponCategory.LightCrossbow or WeaponCategory.HeavyCrossbow;
-
-    internal static void AshanBefore(RuleCalculateAttackBonusWithoutTarget e)
-    {
-        if (e.Initiator?.IsPlayerFaction == true && DexBlade(e.Initiator, e.Weapon)) e.AttackBonusStat = StatType.Dexterity;
-    }
 
     internal static void AshanBefore(RuleCalculateWeaponStats e)
     {
         var w = e.Weapon;
         var u = e.Initiator;
         if (w == null || u?.IsPlayerFaction != true) return;
-        if (DexBlade(u, w)) e.OverrideDamageBonusStat(StatType.Dexterity);
         if (w.Blueprint.IsRanged && Has(u, 34)) e.CriticalEdgeBonus++;
         if (W(w, "dwarven-shield")) e.IncreaseWeaponSize(1);
         if (W(w, "hollow-reaper-scythe") || W(w, "crimson-scythe")) e.CriticalEdgeBonus += 2;
@@ -96,17 +88,11 @@ internal sealed partial class ExpansionMechanics
         if (w.Blueprint.IsMelee)
         {
             Bonus("gauntlets-of-giant-slayer", 2, Mod.Circumstance);
-            if (Dual(u)) Bonus("gauntlets-of-giant-slayer", 2, Mod.UntypedStackable);
             if (Shield(u)) Bonus("titans-gladius", 2, Mod.UntypedStackable);
             if (IsCurrentAttackCharge()) Bonus("knights-honor-lance", 4, Mod.Insight);
             if (W(w, "axe-of-mountain-lords") && Turn(u).mountain) Bonus("axe-of-mountain-lords", 8, Mod.Insight);
             if (W(w, "sword-of-judgement") && e.Target != null && Judged(e.Target)) Bonus("sword-of-judgement", 2, Mod.Sacred);
             if (W(w, "crimson-scythe")) Bonus("crimson-scythe", 2, Mod.Competence);
-            if (Gear(u, "bone-boots"))
-            {
-                if (IsCurrentAttackCharge()) Turn(u).moved = true;
-                if (Turn(u).moved) Bonus("bone-boots", 2, Mod.Circumstance);
-            }
         }
     }
 

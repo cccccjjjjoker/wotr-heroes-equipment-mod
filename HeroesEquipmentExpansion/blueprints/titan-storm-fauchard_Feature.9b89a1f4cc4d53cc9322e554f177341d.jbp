@@ -13,9 +13,7 @@
     "HasDifficultyRequirements": false,
     "InvertDifficultyRequirements": false,
     "MinDifficulty": "Story",
-    "m_Facts": [
-     "!bp_b3f41cd91571ba54e8c3b0c5da4a7071"
-    ],
+    "m_Facts": [],
     "name": "$AddFacts$cb530641-9b83-5b1d-9cd2-115532d21536"
    },
    {
@@ -26,6 +24,16 @@
     "Value": 2,
     "ScaleByBasicAttackBonus": false,
     "name": "$AddStatBonus$41973d88-51c3-5229-bdfc-0ef1f3a4d2f3"
+   },
+   {
+    "$type": "5fa95b92f4e484742ad84c926183372c, AddProficiencies",
+    "m_Flags": 0,
+    "name": "$AddProficiencies$fd1d91e9-262a-4a4d-bae8-602162789ad9",
+    "m_RaceRestriction": null,
+    "ArmorProficiencies": [],
+    "WeaponProficiencies": [
+     "Fauchard"
+    ]
    }
   ],
   "Comment": "",

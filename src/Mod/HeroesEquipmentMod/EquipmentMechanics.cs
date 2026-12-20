@@ -238,7 +238,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
 
     private static readonly Dictionary<UnitEntityData, (int bonus, List<TrackedModifier> mods)> SummonModsApplied = new Dictionary<UnitEntityData, (int, List<TrackedModifier>)>();
 
-    private static readonly Dictionary<UnitEntityData, (int sig, List<TrackedModifier> mods)> UndeadPartyModsApplied = new Dictionary<UnitEntityData, (int, List<TrackedModifier>)>();
+    private static readonly Dictionary<UnitEntityData, int> UndeadPartyModsApplied = new();
 
 
     private static readonly Dictionary<UnitEntityData, (int id, int sr)> CleansingSrApplied = new Dictionary<UnitEntityData, (int, int)>();
@@ -439,6 +439,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
         AoOExtraApplied.Clear();
         SummonModsApplied.Clear();
         UndeadPartyModsApplied.Clear();
+        _restoreUndead = true;
         CleansingSrApplied.Clear();
         PendingConsumedDoublePhys.Clear();
         PendingLethalSaveRules.Clear();
@@ -665,7 +666,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
                 SyncCleansingAuraSr();
             }
             bool summons = partyAuraIndex.HasAnySummonAura || SummonModsApplied.Count > 0;
-            bool undead = partyAuraIndex.HasAnyUndeadKing4pc || partyAuraIndex.MaxUndeadSummonAmuletLv > 0 ||
+            bool undead = _restoreUndead || partyAuraIndex.HasAnyUndeadKing4pc || partyAuraIndex.MaxUndeadSummonAmuletLv > 0 ||
                 UndeadPartyModsApplied.Count > 0;
             if (summons || undead) SyncFriendlyUnits(summons, undead);
             PruneStaleUnitReferences();
@@ -2332,55 +2333,89 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
             if (summons) SyncUnitOrSummon(unit);
             if (undead) SyncUndeadUnitBonuses(unit);
         }
+        if (undead) _restoreUndead = false;
+    }
+
+    // The game serializes stat modifiers, but our per-area dictionary is transient.
+    private static bool _restoreUndead = true;
+    internal const string UndeadSource = "HeroesEquipmentMod.UndeadLord";
+
+    private static bool Unowned(ModifiableValue.Modifier mod) =>
+        mod.Source == null && mod.ItemSource == null && mod.SourceComponent == null;
+
+    private static bool LegacyBonus(ModifiableValue stat, int value = 6,
+        ModifierDescriptor descriptor = ModifierDescriptor.Profane)
+    {
+        var mods = stat?.GetModifiers(descriptor);
+        if (mods == null) return false;
+        foreach (var mod in mods)
+            if (Unowned(mod) && mod.ModValue == value) return true;
+        return false;
+    }
+
+    internal static bool OwnedUndeadBonus(ModifiableValue.Modifier mod) =>
+        mod.SourceComponent == UndeadSource && mod.Source == null && mod.ItemSource == null;
+
+    internal static bool KeepUndeadBonus(ModifiableValue.Modifier mod, int amount, bool found) =>
+        amount > 0 && mod.ModValue == amount && !found;
+
+    internal static void SyncUndeadStat(ModifiableValue stat, int amount, ModifierDescriptor descriptor, bool adopt)
+    {
+        if (stat == null) return;
+        var mods = stat.GetModifiers(descriptor);
+        ModifiableValue.Modifier legacy = null;
+        bool found = false;
+        if (mods != null)
+        {
+            for (int i = mods.Count - 1; i >= 0; i--)
+            {
+                var mod = mods[i];
+                if (OwnedUndeadBonus(mod))
+                {
+                    if (KeepUndeadBonus(mod, amount, found)) found = true;
+                    else stat.RemoveModifier(mod);
+                }
+                else if (adopt && mod.ModValue == amount && Unowned(mod)) legacy = mod;
+            }
+        }
+        if (found || amount <= 0) return;
+        if (legacy != null) legacy.SourceComponent = UndeadSource;
+        else stat.AddModifier(new ModifiableValue.Modifier
+        {
+            ModValue = amount, ModDescriptor = descriptor, SourceComponent = UndeadSource
+        });
     }
 
     private static void SyncUndeadUnitBonuses(UnitEntityData unit)
     {
-        if (unit?.Descriptor == null || !unit.IsPlayerFaction || !IsUndeadUnit(unit))
-        {
-            return;
-        }
-        PartyAuraIndex partyAuraIndex = EnsurePartyAuras();
-        int num = (partyAuraIndex.HasAnyUndeadKing4pc ? 1 : 0);
-        int maxUndeadSummonAmuletLv = partyAuraIndex.MaxUndeadSummonAmuletLv;
-        int num3 = (IsFriendlySummon(unit) ? maxUndeadSummonAmuletLv : 0);
-        int num4 = num * 10000 + num3 * 10;
-        if (UndeadPartyModsApplied.TryGetValue(unit, out (int, List<TrackedModifier>) value))
-        {
-            if (value.Item1 == num4)
-            {
-                return;
-            }
-            for (int i = 0; i < value.Item2.Count; i++)
-            {
-                try
-                {
-                    value.Item2[i].Stat.RemoveModifier(value.Item2[i].Mod);
-                }
-                catch
-                {
-                }
-            }
-            UndeadPartyModsApplied.Remove(unit);
-        }
-        if (num4 != 0)
-        {
-            List<TrackedModifier> list = new List<TrackedModifier>(12);
-            AddTrackedStat(list, unit.Stats.Strength, (num > 0) ? 6 : 0, ModifierDescriptor.Profane, "UndeadLord");
-            AddTrackedStat(list, unit.Stats.Dexterity, (num > 0) ? 6 : 0, ModifierDescriptor.Profane, "UndeadLord");
-            AddTrackedStat(list, unit.Stats.Constitution, (num > 0) ? 6 : 0, ModifierDescriptor.Profane, "UndeadLord");
-            AddTrackedStat(list, unit.Stats.Intelligence, (num > 0) ? 6 : 0, ModifierDescriptor.Profane, "UndeadLord");
-            AddTrackedStat(list, unit.Stats.Wisdom, (num > 0) ? 6 : 0, ModifierDescriptor.Profane, "UndeadLord");
-            AddTrackedStat(list, unit.Stats.Charisma, (num > 0) ? 6 : 0, ModifierDescriptor.Profane, "UndeadLord");
-            if (num3 > 0)
-            {
-                int val = 30 + num3 * 2;
-                AddTrackedStat(list, unit.Stats.HitPoints, val, ModifierDescriptor.UntypedStackable, "UndeadLord");
-                AddTrackedStat(list, unit.Stats.AdditionalAttackBonus, 4, ModifierDescriptor.Profane, "UndeadLord");
-                AddTrackedStat(list, unit.Stats.AdditionalDamage, 4, ModifierDescriptor.Profane, "UndeadLord");
-            }
-            UndeadPartyModsApplied[unit] = (num4, list);
-        }
+        if (unit?.Descriptor == null || !unit.IsPlayerFaction || !IsUndeadUnit(unit)) return;
+        var aura = EnsurePartyAuras();
+        int bonus = aura.HasAnyUndeadKing4pc ? 6 : 0;
+        int level = IsFriendlySummon(unit) ? aura.MaxUndeadSummonAmuletLv : 0;
+        int signature = bonus * 10000 + level;
+        bool tracked = UndeadPartyModsApplied.TryGetValue(unit, out var previous);
+        if (tracked && previous == signature) return;
+
+        var stats = unit.Stats;
+        // Pre-0.3.5.1 saves have no source key. Require the whole undead pattern,
+        // never take ownership of an unrelated single +6. Undead may lack CON.
+        bool legacy = !tracked && bonus > 0 && LegacyBonus(stats.Strength) && LegacyBonus(stats.Dexterity)
+            && LegacyBonus(stats.Intelligence) && LegacyBonus(stats.Wisdom) && LegacyBonus(stats.Charisma);
+        int hp = level > 0 ? 30 + level * 2 : 0;
+        bool legacySummon = !tracked && level > 0 && LegacyBonus(stats.AdditionalAttackBonus, 4)
+            && LegacyBonus(stats.AdditionalDamage, 4) && LegacyBonus(stats.HitPoints, hp, ModifierDescriptor.UntypedStackable);
+
+        SyncUndeadStat(stats.Strength, bonus, ModifierDescriptor.Profane, legacy);
+        SyncUndeadStat(stats.Dexterity, bonus, ModifierDescriptor.Profane, legacy);
+        SyncUndeadStat(stats.Constitution, bonus, ModifierDescriptor.Profane, legacy);
+        SyncUndeadStat(stats.Intelligence, bonus, ModifierDescriptor.Profane, legacy);
+        SyncUndeadStat(stats.Wisdom, bonus, ModifierDescriptor.Profane, legacy);
+        SyncUndeadStat(stats.Charisma, bonus, ModifierDescriptor.Profane, legacy);
+        SyncUndeadStat(stats.HitPoints, hp, ModifierDescriptor.UntypedStackable, legacySummon);
+        SyncUndeadStat(stats.AdditionalAttackBonus, level > 0 ? 4 : 0, ModifierDescriptor.Profane, legacySummon);
+        SyncUndeadStat(stats.AdditionalDamage, level > 0 ? 4 : 0, ModifierDescriptor.Profane, legacySummon);
+        if (signature == 0) UndeadPartyModsApplied.Remove(unit);
+        else UndeadPartyModsApplied[unit] = signature;
     }
 
     private static void AddTrackedStat(List<TrackedModifier> list, ModifiableValue s, int val, ModifierDescriptor desc, string tag)

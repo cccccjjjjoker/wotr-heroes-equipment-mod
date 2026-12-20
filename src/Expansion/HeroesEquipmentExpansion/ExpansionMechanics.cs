@@ -591,7 +591,6 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
 
     private static readonly BlueprintGuid UndeadTypeGuid = BlueprintGuid.Parse("734a29b693e9ec346ba2951b27987e33");
 
-    private static readonly BlueprintGuid WeaponTrainingFactGuid = BlueprintGuid.Parse("e26c4738126f772409f4e9214017309e");
 
     private static readonly Dictionary<BlueprintGuid, BlueprintUnitFact> FactCache = new Dictionary<BlueprintGuid, BlueprintUnitFact>();
 
@@ -2536,7 +2535,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
             }
         }
         MechanicDef bestActiveMech2 = GetBestActiveMech(initiator, "non_fighter_weapon_fallback");
-        if (bestActiveMech2 != null && !HasWeaponTraining(initiator))
+        if (bestActiveMech2 != null && ReadHand(initiator, weapon)?.trained != true)
         {
             int num = bestActiveMech2.Int("atk_bonus", bestActiveMech2.Int("atk", 2));
             if (num != 0)
@@ -2582,7 +2581,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
             if (Has(initiator, 10)) evt.CriticalEdgeBonus++;
         }
         MechanicDef bestActiveMech = GetBestActiveMech(initiator, "non_fighter_weapon_fallback");
-        if (bestActiveMech != null && !HasWeaponTraining(initiator))
+        if (bestActiveMech != null && ReadHand(initiator, weapon)?.trained != true)
         {
             int num = bestActiveMech.Int("dmg_bonus", bestActiveMech.Int("dmg", 4));
             if (num != 0)
@@ -3396,7 +3395,6 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
         bool flag = b.Bool("half_on_save", fallback: true);
         BlueprintGuid blueprintGuid = b.GuidField("enemy_buff");
         int rounds = b.Int("enemy_rounds", b.Int("rounds", 2));
-        bool flag2 = b.Bool("prone_on_fail");
         BlueprintGuid blueprintGuid2 = b.GuidField("ally_buff");
         int rounds2 = b.Int("ally_rounds", 2);
         SavingThrowType? savingThrowType = ParseSaveType(s);
@@ -3477,14 +3475,6 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
                     {
                         ApplyTimedBuff(enemy, caster, blueprintGuid, rounds);
                     }
-                    if (flag2 && !enemy.State.Prone.ShouldBeActive && enemy.CanBeKnockedOff())
-                    {
-                        enemy.State.Prone.ShouldBeActive = true;
-                        EventBus.RaiseEvent(delegate (IKnockOffHandler h)
-                        {
-                            h.HandleKnockOff(caster, enemy);
-                        });
-                    }
                 }
                 else if (b.Bool("debuff_even_on_save") && blueprintGuid != BlueprintGuid.Empty && !enemy.Descriptor.State.IsDead)
                 {
@@ -3526,27 +3516,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
         }
     }
 
-    private static bool HasWeaponTraining(UnitEntityData unit)
-    {
-        BlueprintUnitFact factBp = GetFactBp(WeaponTrainingFactGuid);
-        if (factBp != null && unit.HasFact(factBp))
-        {
-            return true;
-        }
-        List<EntityFact> list = unit.Facts?.List;
-        if (list != null)
-        {
-            for (int i = 0; i < list.Count; i++)
-            {
-                string text = list[i]?.Blueprint?.name;
-                if (text != null && text.IndexOf("WeaponTraining", StringComparison.OrdinalIgnoreCase) >= 0)
-                {
-                    return true;
-                }
-            }
-        }
-        return false;
-    }
+
 
     private static bool IsCurrentAttackCharge()
     {

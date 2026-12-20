@@ -663,14 +663,14 @@
   {
    "Key": "eac7256f-5c32-516d-8dc0-8f6a24eec37d",
    "SimpleName": "legions-war-banner.feature.desc",
-   "enGB": "<b>Base Effects</b>\n• +4 Luck {g|Encyclopedia:Attack}attack{/g}/{g|Encyclopedia:Damage}damage{/g}, +6 CMB/CMD.\n\n<b>Special Effects</b>\n• weapon hits deal +3d6 Force damage.\n• up to 5/combat (1/round) on crit or kill triggers 30-ft 15d6 Sonic shockwave (Fort or {g|ConditionProne}Prone{/g} 1 rd) and +4 Competence attack/damage to allies for 2 rds.\n\n<b>Activated Abilities</b>\n• Swift active (1/combat, 3 rds): 30-ft allies gain Fear immunity, +20 ft {g|Encyclopedia:Speed}speed{/g}, and +1 extra full-BAB attack.",
-   "zhCN": "<b>基础效果</b>\n• 这面战旗使穿戴者的武器{g|Encyclopedia:Attack}攻击{/g}与{g|Encyclopedia:Damage}伤害检定{/g}获得 +4 幸运加值，战技检定与战技防御各获得 +6 加值，且武器命中时额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>独特效果</b>\n• 每场战斗至多 5 次（每轮限 1 次），确认{g|Encyclopedia:Critical}重击{/g}或击杀敌人时震荡 30 英尺范围，对敌方造成 15d6 点音波伤害（强韧{g|Encyclopedia:Saving_Throw}豁免{/g}失败则{g|ConditionProne}倒地{/g} 1 轮）并使友军获得 +4 表现攻击与伤害加值，持续 2 轮。\n\n<b>主动能力</b>\n• 「军团总攻」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}），持续 3 轮：使 30 英尺内友军免疫恐惧、{g|Encyclopedia:Speed}移动速度{/g}提高 20 英尺且每轮可按最高基础攻击加值额外攻击 1 次。"
+   "enGB": "<b>Base Effects</b>\n• +4 Luck {g|Encyclopedia:Attack}attack{/g}/{g|Encyclopedia:Damage}damage{/g}, +6 CMB/CMD.\n\n<b>Special Effects</b>\n• weapon hits deal +3d6 Force damage.\n• up to 5/combat (1/round) on crit or kill triggers 30-ft 15d6 Sonic shockwave and +4 Competence attack/damage to allies for 2 rds.\n\n<b>Activated Abilities</b>\n• Swift active (1/combat, 3 rds): 30-ft allies gain Fear immunity, +20 ft {g|Encyclopedia:Speed}speed{/g}, and +1 extra full-BAB attack.",
+   "zhCN": "<b>基础效果</b>\n• 这面战旗使穿戴者的武器{g|Encyclopedia:Attack}攻击{/g}与{g|Encyclopedia:Damage}伤害检定{/g}获得 +4 幸运加值，战技检定与战技防御各获得 +6 加值，且武器命中时额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>独特效果</b>\n• 每场战斗至多 5 次（每轮限 1 次），确认{g|Encyclopedia:Critical}重击{/g}或击杀敌人时震荡 30 英尺范围，对敌方造成 15d6 点音波伤害，并使友军获得 +4 表现攻击与伤害加值，持续 2 轮。\n\n<b>主动能力</b>\n• 「军团总攻」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}），持续 3 轮：使 30 英尺内友军免疫恐惧、{g|Encyclopedia:Speed}移动速度{/g}提高 20 英尺且每轮可按最高基础攻击加值额外攻击 1 次。"
   },
   {
    "Key": "fcd97634-6d3c-540e-8b96-10386e8d8c5e",
    "SimpleName": "legions-war-banner.desc",
-   "enGB": "<b>Base Effects</b>\n• +4 Luck {g|Encyclopedia:Attack}attack{/g}/{g|Encyclopedia:Damage}damage{/g}, +6 CMB/CMD.\n\n<b>Special Effects</b>\n• weapon hits deal +3d6 Force damage.\n• up to 5/combat (1/round) on crit or kill triggers 30-ft 15d6 Sonic shockwave (Fort or {g|ConditionProne}Prone{/g} 1 rd) and +4 Competence attack/damage to allies for 2 rds.\n\n<b>Activated Abilities</b>\n• Swift active (1/combat, 3 rds): 30-ft allies gain Fear immunity, +20 ft {g|Encyclopedia:Speed}speed{/g}, and +1 extra full-BAB attack.",
-   "zhCN": "<b>基础效果</b>\n• 这面战旗使穿戴者的武器{g|Encyclopedia:Attack}攻击{/g}与{g|Encyclopedia:Damage}伤害检定{/g}获得 +4 幸运加值，战技检定与战技防御各获得 +6 加值，且武器命中时额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>独特效果</b>\n• 每场战斗至多 5 次（每轮限 1 次），确认{g|Encyclopedia:Critical}重击{/g}或击杀敌人时震荡 30 英尺范围，对敌方造成 15d6 点音波伤害（强韧{g|Encyclopedia:Saving_Throw}豁免{/g}失败则{g|ConditionProne}倒地{/g} 1 轮）并使友军获得 +4 表现攻击与伤害加值，持续 2 轮。\n\n<b>主动能力</b>\n• 「军团总攻」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}），持续 3 轮：使 30 英尺内友军免疫恐惧、{g|Encyclopedia:Speed}移动速度{/g}提高 20 英尺且每轮可按最高基础攻击加值额外攻击 1 次。"
+   "enGB": "<b>Base Effects</b>\n• +4 Luck {g|Encyclopedia:Attack}attack{/g}/{g|Encyclopedia:Damage}damage{/g}, +6 CMB/CMD.\n\n<b>Special Effects</b>\n• weapon hits deal +3d6 Force damage.\n• up to 5/combat (1/round) on crit or kill triggers 30-ft 15d6 Sonic shockwave and +4 Competence attack/damage to allies for 2 rds.\n\n<b>Activated Abilities</b>\n• Swift active (1/combat, 3 rds): 30-ft allies gain Fear immunity, +20 ft {g|Encyclopedia:Speed}speed{/g}, and +1 extra full-BAB attack.",
+   "zhCN": "<b>基础效果</b>\n• 这面战旗使穿戴者的武器{g|Encyclopedia:Attack}攻击{/g}与{g|Encyclopedia:Damage}伤害检定{/g}获得 +4 幸运加值，战技检定与战技防御各获得 +6 加值，且武器命中时额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>独特效果</b>\n• 每场战斗至多 5 次（每轮限 1 次），确认{g|Encyclopedia:Critical}重击{/g}或击杀敌人时震荡 30 英尺范围，对敌方造成 15d6 点音波伤害，并使友军获得 +4 表现攻击与伤害加值，持续 2 轮。\n\n<b>主动能力</b>\n• 「军团总攻」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}），持续 3 轮：使 30 英尺内友军免疫恐惧、{g|Encyclopedia:Speed}移动速度{/g}提高 20 英尺且每轮可按最高基础攻击加值额外攻击 1 次。"
   },
   {
    "Key": "6a6765f3-d6bc-5083-9b28-06d5366c0959",
@@ -1839,8 +1839,8 @@
   {
    "Key": "11eccf4d-bd3d-52bb-96af-f64c46b2a02b",
    "SimpleName": "Resonance5_2m_Description",
-   "zhCN": "敏捷属性值获得 +4 加值，隐匿检定获得 +10 加值，偷袭伤害增加 3d6，武器攻击无视敌方普通隐蔽失手率；在隐匿或隐形状态下发动的每次攻击额外造成 6 点力场伤害。获得军用武器擅长与「轻松双持」，弯刀可使用敏捷调整值进行攻击与伤害检定。",
-   "enGB": "You gain +4 to Dexterity, +10 on Stealth checks and 3d6 sneak attack damage. Your weapons ignore the miss chance from normal concealment. Attacks made while hidden or invisible deal 6 additional points of force damage. Gain Martial Weapon Proficiency and Effortless Dual-Wielding. You may use Dexterity for scimitar attacks and damage."
+   "zhCN": "敏捷属性值获得 +4 加值，隐匿检定获得 +10 加值，偷袭伤害增加 3d6，武器攻击无视敌方普通隐蔽失手率；在隐匿或隐形状态下发动的每次攻击额外造成 6 点力场伤害。暂时获得军用武器擅长与「轻松双持」的效果，不视为习得专长。\n• 潜袭生效时比较力敏调整值，相同则选力量，持续至共鸣解除。弯刀及暗影斧头、牛头人战斧若已有军用武器擅长，攻击与伤害检定各 +1。已有「轻松双持」时，双持减值降低 1，最低为 0。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。敏捷路线仅限弯刀，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。",
+   "enGB": "You gain +4 to Dexterity, +10 on Stealth checks and 3d6 sneak attack damage. Your weapons ignore the miss chance from normal concealment. Attacks made while hidden or invisible deal 6 additional points of force damage. Gain the benefits of Martial Weapon Proficiency and Effortless Dual-Wielding without learning these feats.\n• When Ambush activates, lock in the higher modifier, favoring Strength on a tie. With scimitars, Shadow Axe and Minotaur’s Axe, prior Martial Weapon Proficiency grants +1 attack and damage. Prior Effortless Dual-Wielding reduces two-weapon penalties by 1, to a minimum of 0. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. Dexterity (scimitars only) — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2."
   },
   {
    "Key": "ee809afa-f28b-5193-9975-53d2e4d23c00",
@@ -2799,8 +2799,8 @@
   {
    "Key": "72d8136e-f8e2-5218-8366-859eea1d6d86",
    "SimpleName": "titan-storm-fauchard_Featurem_Description",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Critical}Critical{/g} profile 18–20\n• ×2. Grants fauchard proficiency and 2 more {g|Encyclopedia:Attack}attacks{/g} of opportunity per round.\n\n<b>Special Effects</b>\n• Hits deal 2d6 penetrating electricity {g|Encyclopedia:Damage}damage{/g}. The first critical hit each round arcs to up to 4 enemies for 3d6 electricity and 3d6 sonic damage each.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Critical}重击威胁范围{/g} 18–20，倍率 ×2。获得长柄刀擅长，每轮{g|Encyclopedia:Attack_Of_Opportunity}借机攻击{/g}次数 +2。\n\n<b>独特效果</b>\n• 命中额外造成 2d6 点穿透电击{g|Encyclopedia:Damage}伤害{/g}。每轮首次重击以连锁闪电对至多 4 名敌人各造成 3d6 点电击及 3d6 点音波伤害。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Critical}Critical{/g} profile 18–20\n• ×2. Grants fauchard proficiency and 2 more {g|Encyclopedia:Attack}attacks{/g} of opportunity per round.\n\n<b>Special Effects</b>\n• Hits deal 2d6 penetrating electricity {g|Encyclopedia:Damage}damage{/g}. The first critical hit each round arcs to up to 4 enemies for 3d6 electricity and 3d6 sonic damage each.\n• If already proficient with fauchards, gain +1 on attack and damage rolls with them.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Critical}重击威胁范围{/g} 18–20，倍率 ×2。获得长柄刀擅长，每轮{g|Encyclopedia:Attack_Of_Opportunity}借机攻击{/g}次数 +2。\n\n<b>独特效果</b>\n• 命中额外造成 2d6 点穿透电击{g|Encyclopedia:Damage}伤害{/g}。每轮首次重击以连锁闪电对至多 4 名敌人各造成 3d6 点电击及 3d6 点音波伤害。\n• 已有长柄刀擅长时，长柄刀{g|Encyclopedia:Attack}攻击{/g}与伤害检定各 +1。"
   },
   {
    "Key": "802cd291-1afe-51ac-8d75-a46c32efcc5c",
@@ -3057,8 +3057,8 @@
   {
    "Key": "8a1f4c63-c8d3-5d5d-8090-dbacc75238f7",
    "SimpleName": "gauntlets-of-giant-slayer_Featurem_Description",
-   "enGB": "<b>Base Effects</b>\n• Melee {g|Encyclopedia:Attack}attacks{/g} +2 circumstance and {g|Encyclopedia:Damage}damage{/g} +4 circumstance.\n\n<b>Special Effects</b>\n• With a two-handed weapon, hits deal 2d6 electricity damage bypassing resistance and immunity. Power Attack bonus damage increases by 25%.\n• Grants Double Slice and Effortless Dual-Wielding. Reduce two-weapon penalties by 2.",
-   "zhCN": "<b>基础效果</b>\n• 近战{g|Encyclopedia:Attack}攻击检定{/g} +2 环境，{g|Encyclopedia:Damage}伤害{/g} +4 环境。\n\n<b>独特效果</b>\n• 使用双手武器时，命中额外造成 2d6 点无视抗性与免疫的电击伤害，猛力攻击的额外伤害提高 25%。\n• 获得「双斩」与「轻松双持」，双持攻击减值再减少 2。"
+   "enGB": "<b>Base Effects</b>\n• Melee {g|Encyclopedia:Attack}attacks{/g} +2 circumstance and {g|Encyclopedia:Damage}damage{/g} +4 circumstance.\n\n<b>Special Effects</b>\n• With a two-handed weapon, hits deal 2d6 electricity damage bypassing resistance and immunity. Power Attack bonus damage increases by 25%.\n• Grants the benefits of Double Slice and Effortless Dual-Wielding. Reduce two-weapon penalties by 2.\n• With Double Slice already learned, add half your positive {g|Encyclopedia:Strength}Strength{/g} bonus to off-hand damage, rounded down. Does not stack with the same effect. Prior Effortless Dual-Wielding reduces two-weapon penalties by 1 more, to a minimum of 0.",
+   "zhCN": "<b>基础效果</b>\n• 近战{g|Encyclopedia:Attack}攻击检定{/g} +2 环境，{g|Encyclopedia:Damage}伤害{/g} +4 环境。\n\n<b>独特效果</b>\n• 使用双手武器时，命中额外造成 2d6 点无视抗性与免疫的电击伤害，猛力攻击的额外伤害提高 25%。\n• 获得「双斩」与「轻松双持」的效果，双持攻击减值再减少 2。\n• 已有「双斩」时，副手额外加上正{g|Encyclopedia:Strength}力量{/g}调整值的一半（向下取整，同类不叠加）。已有「轻松双持」时，双持减值再降低 1，最低为 0。"
   },
   {
    "Key": "425a96aa-1c22-5b74-91d7-bbf82c202bc1",
@@ -3171,8 +3171,8 @@
   {
    "Key": "62d24947-ec6e-5771-bfb6-013b4a34a2f7",
    "SimpleName": "titans-gladius_Featurem_Description",
-   "enGB": "<b>Base Effects</b>\n• With a shield, gain +3 shield {g|Encyclopedia:Armor_Class}AC{/g} and +2 on {g|Encyclopedia:Attack}attacks{/g}. Grants Double Slice.\n\n<b>Special Effects</b>\n• Hits deal 3d6 penetrating electricity {g|Encyclopedia:Damage}damage{/g} and half your level in physical damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}. The first hit each round reduces AC by 2 for 2 rounds.",
-   "zhCN": "<b>基础效果</b>\n• 副手持盾时，盾牌{g|Encyclopedia:Armor_Class}防御等级{/g} +3，{g|Encyclopedia:Attack}攻击检定{/g} +2。获得「双斩」。\n\n<b>独特效果</b>\n• 命中额外造成 3d6 点穿透电击{g|Encyclopedia:Damage}伤害{/g}及相当于角色等级一半的无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的物理伤害。每轮首次命中使目标防御等级 -2，持续 2 轮。"
+   "enGB": "<b>Base Effects</b>\n• With a shield, gain +3 shield {g|Encyclopedia:Armor_Class}AC{/g} and +2 on {g|Encyclopedia:Attack}attacks{/g}. Grants the benefits of Double Slice.\n\n<b>Special Effects</b>\n• Hits deal 3d6 penetrating electricity {g|Encyclopedia:Damage}damage{/g} and half your level in physical damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}. The first hit each round reduces AC by 2 for 2 rounds.\n• With Double Slice already learned, add half your positive {g|Encyclopedia:Strength}Strength{/g} bonus to off-hand damage, rounded down. Does not stack with the same effect.",
+   "zhCN": "<b>基础效果</b>\n• 副手持盾时，盾牌{g|Encyclopedia:Armor_Class}防御等级{/g} +3，{g|Encyclopedia:Attack}攻击检定{/g} +2。获得「双斩」的效果。\n\n<b>独特效果</b>\n• 命中额外造成 3d6 点穿透电击{g|Encyclopedia:Damage}伤害{/g}及相当于角色等级一半的无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的物理伤害。每轮首次命中使目标防御等级 -2，持续 2 轮。\n• 已有「双斩」时，副手额外加上正{g|Encyclopedia:Strength}力量{/g}调整值的一半（向下取整，同类不叠加）。"
   },
   {
    "Key": "f8eb27de-48ba-5ab6-ab69-345b683b9461",
@@ -3777,8 +3777,8 @@
   {
    "Key": "d68020bf-c29f-5b3c-b4d2-575cc4bf7e75",
    "SimpleName": "bone-boots_Featurem_Description",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Speed{/g} +15 feet, {g|Encyclopedia:Armor_Class}AC{/g} +3 dodge. Immune to {g|ConditionFatigued}fatigue{/g}, entanglement, difficult terrain, {g|Encyclopedia:AbilityDamage}ability damage{/g}, ability drain and negative levels.\n\n<b>Special Effects</b>\n• After moving or charging, gain +2 circumstance on melee and {g|Encyclopedia:TouchAttack}touch attacks{/g} this round.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g}提高 15 英尺，{g|Encyclopedia:Armor_Class}防御等级{/g} +3 闪避。免疫{g|ConditionFatigued}疲乏{/g}、{g|ConditionEntangled}纠缠{/g}、困难地形、{g|Encyclopedia:AbilityDamage}属性伤害{/g}、属性吸取与负向等级。\n\n<b>独特效果</b>\n• 每轮移动或冲锋后，本轮近战与{g|Encyclopedia:TouchAttack}接触攻击{/g}检定 +2 环境。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Speed{/g} +15 feet, {g|Encyclopedia:Armor_Class}AC{/g} +3 dodge. Immune to {g|ConditionFatigued}fatigue{/g}, entanglement, difficult terrain, {g|Encyclopedia:AbilityDamage}ability damage{/g}, ability drain and negative levels.\n\n<b>Special Effects</b>\n• {g|Encyclopedia:Caster_Level}Caster level{/g} +2 and {g|Encyclopedia:DC}spell DC{/g} +1 for all schools.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g}提高 15 英尺，{g|Encyclopedia:Armor_Class}防御等级{/g} +3 闪避。免疫{g|ConditionFatigued}疲乏{/g}、{g|ConditionEntangled}纠缠{/g}、困难地形、{g|Encyclopedia:AbilityDamage}属性伤害{/g}、属性吸取与负向等级。\n\n<b>独特效果</b>\n• 所有学派的{g|Encyclopedia:Caster_Level}施法者等级{/g} +2，{g|Encyclopedia:Spell}法术{/g}{g|Encyclopedia:DC}难度等级{/g} +1。"
   },
   {
    "Key": "8af21043-f215-5006-8230-56eaff69ac91",

@@ -14,6 +14,7 @@ using Kingmaker.Items;
 using Kingmaker.Items.Slots;
 using Kingmaker.PubSubSystem;
 using Kingmaker.UI.FullScreenUITypes;
+using Kingmaker.UI.UnitSettings;
 using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Abilities;
 using Kingmaker.UnitLogic.ActivatableAbilities;
@@ -180,6 +181,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
     }
 
+    private void OnApplicationQuit() => EquipmentLook.Release();
+
     private void OnDestroy()
     {
         if (_subscribed)
@@ -200,6 +203,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             StripResonanceEnchantments(previousItem);
             if (previousItem.HoldingSlot == null)
             {
+                ExpansionMechanics.ForgetWeapon(previousItem);
                 ResetUnequippedToBaseTier(previousItem);
             }
         }
@@ -209,6 +213,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     public void HandleUnitChangeActiveEquipmentSet(UnitDescriptor unit) => MarkChanged(unit?.Unit);
 
     public void HandleLevelUpComplete(UnitEntityData unit, bool isChargen) => MarkChanged(unit);
+
+    internal static void QueueHands(UnitEntityData unit) => _instance?.MarkChanged(unit);
 
     private void MarkChanged(UnitEntityData unit)
     {
@@ -228,8 +234,11 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
     }
 
+    private bool checkLoaded;
+
     public void OnAreaActivated()
     {
+        checkLoaded = true;
         EquipmentIndex.Clear();
         ChainCasting.ResetCombat();
         EquipmentMechanics.InvalidateAllCaches();
@@ -245,6 +254,9 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     public void OnAreaBeginUnloading()
     {
+        checkLoaded = false;
+        Arsinoe.Reset();
+        foreach (var unit in _snapshots.Keys) ExpansionMechanics.DropHands(unit);
         _applied.Clear();
         _snapshots.Clear();
         _legacySwept.Clear();
@@ -311,6 +323,12 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             // Keep pending work until the player is available.
             _changes.RefreshAll();
             return;
+        }
+        if (checkLoaded && _bootstrapped && _extraReady)
+        {
+            checkLoaded = false;
+            Arsinoe.Loaded(player);
+            GrantRecovery.Check(player);
         }
         if (periodic && _extraReady) ExpansionMechanics.TickTrackedModifiers();
         if (periodic && !EquipmentLocale.EventDriven) RefreshLocalization();
@@ -395,6 +413,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             EquipmentIndex.Invalidate(unit);
             if (dead)
             {
+                ExpansionMechanics.DropHands(unit);
                 UpdateSnapshot(unit, true);
                 continue;
             }
@@ -407,6 +426,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 if (_bootstrapped) Reconcile(unit, _scores.Points);
                 if (ok)
                 {
+                    if (_extraReady) ExpansionMechanics.RefreshHands(unit);
                     UpdateSnapshot(unit, false);
                     if (_bootstrapped && _extraReady) EquipmentIndex.Publish(unit, Extra.Worn);
                 }
@@ -518,6 +538,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         for (int j = 0; j < _staleUnits.Count; j++)
         {
             EquipmentIndex.Invalidate(_staleUnits[j]);
+            ExpansionMechanics.DropHands(_staleUnits[j]);
             _snapshots.Remove(_staleUnits[j]);
             _legacySwept.Remove(_staleUnits[j]);
         }
@@ -553,10 +574,19 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     private static readonly BlueprintGuid ColdConversion = BlueprintGuid.Parse("7ad83cd9291a56e28d1b8a74fd0070fa");
     private static readonly BlueprintGuid ColdSwitch = BlueprintGuid.Parse("6a1b1e31e0f95e0a8084e0964d362bb2");
 
+    // PrepareFactForDetach keeps a disabled action-bar placeholder for re-equipping.
+    // It cannot own conversion or be detached again while its shortcut is retained.
+    internal static bool LiveColdToggle(bool active, bool disposed, bool disabled, bool turnedOn, bool shortcut)
+        => active && !disposed && !disabled && (turnedOn || !shortcut);
+
+    private static bool LiveColdToggle(ActivatableAbility ability) =>
+        LiveColdToggle(ability.IsActive, ability.IsDisposed, ability.TemporarilyDisabled,
+            ability.IsTurnedOn, ability.HasActionBarSlot);
+
     private static ActivatableAbility ColdToggle(UnitEntityData unit)
     {
         foreach (var fact in unit.Facts.List)
-            if (fact is ActivatableAbility ability && !ability.IsDisposed && ability.Blueprint.AssetGuid == ColdSwitch)
+            if (fact is ActivatableAbility ability && ability.Blueprint?.AssetGuid == ColdSwitch && LiveColdToggle(ability))
                 return ability;
         return null;
     }
@@ -688,6 +718,37 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         _orphanAbilitiesToRemove.Clear();
     }
 
+    // GetSlot can replace unrelated "bad" slots. Inspect the saved array without
+    // side effects, but use SetSlot for writes so the game balances both counters.
+    private static readonly System.Reflection.FieldInfo SavedSlots =
+        typeof(UnitUISettings).GetField("m_Slots", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+
+    internal static bool RebindColdShortcut(UnitUISettings ui, ActivatableAbility stale, ActivatableAbility live)
+    {
+        if (ui == null || stale == null || live == null || ReferenceEquals(stale, live) ||
+            SavedSlots?.GetValue(ui) is not MechanicActionBarSlot[] slots) return false;
+        bool bound = false;
+        foreach (var slot in slots)
+            if (slot is MechanicActionBarSlotActivableAbility key && ReferenceEquals(key.ActivatableAbility, live))
+                bound = true;
+
+        bool changed = false;
+        for (int i = 0; i < slots.Length; i++)
+        {
+            if (slots[i] is not MechanicActionBarSlotActivableAbility key ||
+                !ReferenceEquals(key.ActivatableAbility, stale)) continue;
+            ui.SetSlot(null, i);
+            if (!bound)
+            {
+                key.ActivatableAbility = live;
+                ui.SetSlot(key, i);
+                bound = true;
+            }
+            changed = true;
+        }
+        return changed;
+    }
+
     private void SweepOrphanModAbilities(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)
     {
         if (Registrar.RegisteredModGuids.Count == 0)
@@ -740,24 +801,45 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 _seenDesiredDirectGuids.Add(item.Key);
             }
         }
-        for (int l = 0; l < list.Count; l++)
+        bool shortcutsChanged = false;
+        foreach (var fact in list)
         {
-            EntityFact entityFact2 = list[l];
-            if (entityFact2 != null && entityFact2.Blueprint != null && (entityFact2 is Ability || entityFact2 is ActivatableAbility) && (entityFact2.Blueprint.AssetGuid == ColdSwitch || (entityFact2.IsActive && !IsAbilityTemporarilyDisabled(entityFact2))))
+            if (fact is not (Ability or ActivatableAbility) || fact.IsDisposed || fact.Blueprint == null)
+                continue;
+            var guid = fact.Blueprint.AssetGuid;
+            if (!Registrar.RegisteredModGuids.Contains(guid) || _validModAbilitySet.Contains(fact))
+                continue;
+
+            if (fact is ActivatableAbility stale && guid == ColdSwitch)
             {
-                BlueprintGuid assetGuid = entityFact2.Blueprint.AssetGuid;
-                if (Registrar.RegisteredModGuids.Contains(assetGuid) && !_validModAbilitySet.Contains(entityFact2) && (!desired.ContainsKey(assetGuid) || !_seenDesiredDirectGuids.Add(assetGuid)))
+                // Only search for a replacement if a saved shortcut actually lost its grant.
+                if (stale.HasActionBarSlot)
                 {
-                    _orphanAbilitiesToRemove.Add(entityFact2);
+                    foreach (var granted in _validModAbilitySet)
+                    {
+                        if (granted is not ActivatableAbility live || live.Blueprint?.AssetGuid != ColdSwitch ||
+                            !LiveColdToggle(live)) continue;
+                        shortcutsChanged |= RebindColdShortcut(unit.UISettings, stale, live);
+                        break;
+                    }
+                    // A disabled shortcut without a replacement belongs to the backup set.
+                    if (stale.HasActionBarSlot && !LiveColdToggle(stale)) continue;
                 }
             }
+            else if (!fact.IsActive || IsAbilityTemporarilyDisabled(fact)) continue;
+
+            if (!desired.ContainsKey(guid) || !_seenDesiredDirectGuids.Add(guid))
+                _orphanAbilitiesToRemove.Add(fact);
         }
         for (int m = 0; m < _orphanAbilitiesToRemove.Count; m++)
         {
             EntityFact entityFact3 = _orphanAbilitiesToRemove[m];
+            if (entityFact3.IsDisposed || (entityFact3 is ActivatableAbility toggle &&
+                toggle.Blueprint.AssetGuid == ColdSwitch && toggle.HasActionBarSlot && !LiveColdToggle(toggle))) continue;
             Warn("cleanup", $"removed orphan/duplicate mod ability {entityFact3.Blueprint.name} ({entityFact3.Blueprint.AssetGuid}) from {unit.CharacterName}");
             unit.Descriptor.RemoveFact(entityFact3);
         }
+        if (shortcutsChanged) unit.UISettings.SetDirty();
         _validModAbilitySet.Clear();
         _seenDesiredDirectGuids.Clear();
         _orphanAbilitiesToRemove.Clear();

@@ -62,7 +62,21 @@ def verify(bp, cfg, loc, gear, frozen):
         check(any(c.get('MaxDexBonusShift') == (24 if leather else 17)
                   for c in names[slug + '_Enchant']['Components']), slug)
     check('!bp_ea30c02bc5814d8fb600e66dc9d3d520' in names['shroomwood-bow']['m_Enchantments'], 'acid burst')
-    check('!bp_8a6a1920019c45d40b4561f05dcb3240' in str(names['titans-gladius_Feature']), 'double slice')
+    for key, expected, profs in [('titans-gladius', {'DoubleSlice'}, 0),
+                                 ('gauntlets-of-giant-slayer', {'DoubleSlice','EffortlessDualWielding'}, 0),
+                                 ('ShadowHunterSet_2pc', {'EffortlessDualWielding'}, 6),
+                                 ('titan-storm-fauchard', set(), 1)]:
+        parts = names[key + '_Feature']['Components']
+        check({c['m_Feature'] for c in parts if c['$type'].endswith(', AddMechanicsFeature')} == expected, key)
+        check(sum(c['$type'].endswith(', AddProficiencies') for c in parts) == profs, key)
+        check(any(c.get('m_Facts') == [] for c in parts), 'missing migration component ' + key)
+    staff_ids = {'c6e1f260f4a15ee881632c4e32ee788c','913de4119a935f96b52d816a6d6e916b',
+                 '70627866e1d553618b046fa42b49dea9','860038fabb3c5be6baa88e92c2fc94a6'}
+    check([i['p'] for i in cfg['items'] if i['id'] in staff_ids] == [[0,0,1,0,0,0,0,0,1,0]]*4, 'staff points')
+    check('施法者等级 +2' in re.sub(r'{[^}]+}', '', card('bone-boots')['zhCN']) and 'spell DC +1' in re.sub(r'{[^}]+}', '', card('bone-boots')['enGB']), 'bone boots')
+    batch = sorted(k for k in new.values() if gear[k]['shop'] == 'C3Arsinoe')
+    frozen_batch = re.findall(r'^        "([a-f0-9]{32})", //',read('src/Arsinoe.cs'), re.M)
+    check(len(batch) == 16 and batch == frozen_batch and all(gear[k]['stock'] == 1 for k in batch), 'Arsinoe 035 batch')
 
     # Existing player-activated spells retain their original effects.
     protected = ('03464790f40c3c24aa684b57155f3280','e6b35473a237a6045969253beb09777c')

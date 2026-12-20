@@ -13,11 +13,18 @@
     "HasDifficultyRequirements": false,
     "InvertDifficultyRequirements": false,
     "MinDifficulty": "Story",
-    "m_Facts": [
-     "!bp_8a6a1920019c45d40b4561f05dcb3240",
-     "!bp_0ad7c2825c8504642b571265757d7037"
-    ],
+    "m_Facts": [],
     "name": "$AddFacts$91e6c3ae-255d-5a11-a01b-79b4203bfade"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$356b70cc-49c6-450c-ba1c-0452de9b47f3",
+    "m_Feature": "DoubleSlice"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$62b9d89e-899b-465b-80d8-15135660c5e8",
+    "m_Feature": "EffortlessDualWielding"
    }
   ],
   "Comment": "",

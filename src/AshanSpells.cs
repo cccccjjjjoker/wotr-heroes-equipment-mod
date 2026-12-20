@@ -70,6 +70,7 @@ internal sealed partial class ExpansionMechanics
         bool nature = e.Spellbook?.Blueprint.CharacterClass?.name is "ShamanClass" or "DruidClass" or "HunterClass" or "RangerClass";
         bool word = Word(b);
         int cl = 0, dc = 0;
+        if (Gear(u, "bone-boots")) { cl += 2; dc++; }
         bool selective = Gear(u, "armageddons-blade") && ((desc & SpellDescriptor.Fire) != 0 || b.School == SpellSchool.Evocation);
         if (Has(u, 36))
         {

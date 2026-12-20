@@ -73,7 +73,9 @@
    "m_Projectiles": [],
    "m_WeaponAnimationStyle": "None",
    "m_SpecialAnimation": "None",
-   "m_WeaponModel": null,
+   "m_WeaponModel": {
+    "AssetId": "ffa10853efd32574ab50bff44f9baf85"
+   },
    "m_WeaponBeltModelOverride": null,
    "m_WeaponSheathModelOverride": null,
    "m_OverrideAttachSlots": false,

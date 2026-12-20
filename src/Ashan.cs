@@ -39,7 +39,7 @@ internal sealed partial class ExpansionMechanics
     private sealed class RoundState
     {
         public int combat, round, shots;
-        public bool momentum, firstShot, mountain, moved;
+        public bool momentum, firstShot, mountain;
     }
 
     internal static void LoadAshan(Dictionary<string, string> ids)
@@ -85,14 +85,9 @@ internal sealed partial class ExpansionMechanics
             r.combat = _combatId;
             r.round = now;
             r.shots = 0;
-            r.momentum = r.firstShot = r.mountain = r.moved = false;
+            r.momentum = r.firstShot = r.mountain = false;
         }
         return r;
-    }
-
-    internal static void Moved(Unit u)
-    {
-        if (u?.IsInCombat == true && Gear(u, "bone-boots")) Turn(u).moved = true;
     }
 
     private static bool Gear(Unit u, string key) => u != null && effects.TryGetValue(key, out var id) && Resonance.Live(u, id);

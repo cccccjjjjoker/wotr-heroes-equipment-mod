@@ -29,8 +29,22 @@ internal static class EquipmentVisualTintPatch
 
         private static bool Prefix(ItemEntity item, UnitEntityData unit, Character avatar)
         {
+            if (avatar == null || unit == null || add == null) return true;
+            var look = EquipmentLook.For(item);
+            if (look != null)
+            {
+                if (look.Hand || !Main.Enabled) return true;
+                try
+                {
+                    var entity = item.EquipmentEntity;
+                    if (entity == null) return true;
+                    var pieces = entity.GetLinks(unit.Gender, ResolveRace(unit));
+                    return pieces == null || pieces.Length == 0 || !look.Wear(pieces, avatar, add);
+                }
+                catch (Exception e) { look.Report(e.Message); return true; }
+            }
             var palette = SelectPalette(item);
-            if (palette == null || avatar == null || unit == null || add == null)
+            if (palette == null)
             {
                 return true;
             }
@@ -94,8 +108,22 @@ internal static class EquipmentVisualTintPatch
 
         private static bool Prefix(ItemEntity item, UnitEntityData unit, Character avatar)
         {
+            if (avatar == null || unit == null || remove == null) return true;
+            var look = EquipmentLook.For(item);
+            if (look != null)
+            {
+                if (look.Hand) return true;
+                try
+                {
+                    var entity = item.EquipmentEntity;
+                    if (entity == null) return true;
+                    var pieces = entity.GetLinks(unit.Gender, ResolveRace(unit));
+                    return pieces == null || pieces.Length == 0 || !look.TakeOff(pieces, avatar, remove);
+                }
+                catch (Exception e) { look.Report(e.Message); return true; }
+            }
             var palette = SelectPalette(item);
-            if (palette == null || avatar == null || unit == null || remove == null)
+            if (palette == null)
             {
                 return true;
             }

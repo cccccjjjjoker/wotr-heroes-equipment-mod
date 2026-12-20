@@ -53,11 +53,98 @@
     "HasDifficultyRequirements": false,
     "InvertDifficultyRequirements": false,
     "MinDifficulty": "Story",
-    "m_Facts": [
-     "!bp_203992ef5b35c864390b4e4a1e200629",
-     "!bp_0ad7c2825c8504642b571265757d7037"
-    ],
+    "m_Facts": [],
     "name": "$AddFacts$af65ac8c-2818-511e-be24-df70fbe79a26"
+   },
+   {
+    "$type": "5fa95b92f4e484742ad84c926183372c, AddProficiencies",
+    "m_Flags": 0,
+    "name": "$AddProficiencies$2f57ed58-ebce-4dc4-9743-84409716128e",
+    "m_RaceRestriction": null,
+    "ArmorProficiencies": [],
+    "WeaponProficiencies": [
+     "Handaxe",
+     "Kukri",
+     "LightHammer",
+     "LightPick",
+     "Shortsword",
+     "Starknife",
+     "Battleaxe",
+     "Flail",
+     "HeavyPick",
+     "Longsword",
+     "Rapier",
+     "Scimitar",
+     "Warhammer",
+     "Longbow",
+     "Shortbow",
+     "EarthBreaker",
+     "Falchion",
+     "Glaive",
+     "Greataxe",
+     "Greatsword",
+     "HeavyFlail",
+     "Scythe",
+     "Bardiche",
+     "Trident",
+     "ThrowingAxe"
+    ]
+   },
+   {
+    "$type": "5fa95b92f4e484742ad84c926183372c, AddProficiencies",
+    "m_Flags": 0,
+    "name": "$AddProficiencies$1d6852f4-20bd-4202-afd4-1b458e39c7da",
+    "m_RaceRestriction": "!bp_c4faf439f0e70bd40b5e36ee80d06be7",
+    "ArmorProficiencies": [],
+    "WeaponProficiencies": [
+     "DwarvenWaraxe",
+     "Urgrosh"
+    ]
+   },
+   {
+    "$type": "5fa95b92f4e484742ad84c926183372c, AddProficiencies",
+    "m_Flags": 0,
+    "name": "$AddProficiencies$7450611f-7567-4b2e-834e-e712ccc00fd9",
+    "m_RaceRestriction": "!bp_25a5878d125338244896ebd3238226c8",
+    "ArmorProficiencies": [],
+    "WeaponProficiencies": [
+     "ElvenCurvedBlade"
+    ]
+   },
+   {
+    "$type": "5fa95b92f4e484742ad84c926183372c, AddProficiencies",
+    "m_Flags": 0,
+    "name": "$AddProficiencies$abf37746-6521-43e2-b28b-6a2c18e1ff15",
+    "m_RaceRestriction": "!bp_1dc20e195581a804890ddc74218bfd8e",
+    "ArmorProficiencies": [],
+    "WeaponProficiencies": [
+     "DoubleAxe"
+    ]
+   },
+   {
+    "$type": "5fa95b92f4e484742ad84c926183372c, AddProficiencies",
+    "m_Flags": 0,
+    "name": "$AddProficiencies$c9335adf-120a-4e32-910d-e129c59d4409",
+    "m_RaceRestriction": "!bp_ef35a22c9a27da345a4528f0d5889157",
+    "ArmorProficiencies": [],
+    "WeaponProficiencies": [
+     "HookedHammer"
+    ]
+   },
+   {
+    "$type": "5fa95b92f4e484742ad84c926183372c, AddProficiencies",
+    "m_Flags": 0,
+    "name": "$AddProficiencies$f434ca0b-cbd1-4305-ba59-55fe850d326b",
+    "m_RaceRestriction": "!bp_b0c3ef2729c498f47970bb50fa1acd30",
+    "ArmorProficiencies": [],
+    "WeaponProficiencies": [
+     "SlingStaff"
+    ]
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$62b9d89e-899b-465b-80d8-15135660c5e8",
+    "m_Feature": "EffortlessDualWielding"
    }
   ],
   "Comment": "",

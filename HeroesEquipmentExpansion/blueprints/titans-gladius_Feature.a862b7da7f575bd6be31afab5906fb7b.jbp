@@ -13,10 +13,13 @@
     "HasDifficultyRequirements": false,
     "InvertDifficultyRequirements": false,
     "MinDifficulty": "Story",
-    "m_Facts": [
-     "!bp_8a6a1920019c45d40b4561f05dcb3240"
-    ],
+    "m_Facts": [],
     "name": "$AddFacts$bd4bd2cd-7da9-54e2-b7a4-b08525225897"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$356b70cc-49c6-450c-ba1c-0452de9b47f3",
+    "m_Feature": "DoubleSlice"
    }
   ],
   "Comment": "",

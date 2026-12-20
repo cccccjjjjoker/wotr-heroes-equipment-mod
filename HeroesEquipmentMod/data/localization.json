@@ -7725,8 +7725,8 @@
   {
    "Key": "50fe3a80-2851-56f3-9206-2bdb8777b331",
    "SimpleName": "sword-of-the-pirate-king.tier1.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand {g|Encyclopedia:Damage}damage{/g}, rounded down. Does not stack with the same effect. {g|Encyclopedia:Dexterity}Dexterity{/g} — May use Dexterity instead of Strength for {g|Encyclopedia:Attack}attack{/g} and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。{g|Encyclopedia:Dexterity}敏捷{/g}路线下，可用敏捷代替力量进行{g|Encyclopedia:Attack}攻击{/g}与{g|Encyclopedia:Damage}伤害检定{/g}。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "3847655f-21af-53ec-9e88-0647f8232a13",
@@ -7737,8 +7737,8 @@
   {
    "Key": "ee5971fd-847d-50f7-8363-edb2e3bd6c65",
    "SimpleName": "sword-of-the-pirate-king.enchantT1.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand {g|Encyclopedia:Damage}damage{/g}, rounded down. Does not stack with the same effect. {g|Encyclopedia:Dexterity}Dexterity{/g} — May use Dexterity instead of Strength for {g|Encyclopedia:Attack}attack{/g} and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。{g|Encyclopedia:Dexterity}敏捷{/g}路线下，可用敏捷代替力量进行{g|Encyclopedia:Attack}攻击{/g}与{g|Encyclopedia:Damage}伤害检定{/g}。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "6862c145-27fa-590a-a463-dc72fbfdc1a9",
@@ -7749,8 +7749,8 @@
   {
    "Key": "278a6205-2093-5458-93d3-6d211808e2cf",
    "SimpleName": "sword-of-the-pirate-king.tier2.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. {g|Encyclopedia:Dexterity}Dexterity{/g} — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。{g|Encyclopedia:Dexterity}敏捷{/g}路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "879f804f-ad56-531c-be14-32f8fa5aea02",
@@ -7761,8 +7761,8 @@
   {
    "Key": "126ca90f-0926-5bfd-af57-38043895065d",
    "SimpleName": "sword-of-the-pirate-king.enchantT2.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. {g|Encyclopedia:Dexterity}Dexterity{/g} — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。{g|Encyclopedia:Dexterity}敏捷{/g}路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "f78fa5e1-177a-5b48-8e88-ce53af1b288e",
@@ -7791,8 +7791,8 @@
   {
    "Key": "03d36d4f-4584-5c19-b05c-b8f5b61838dd",
    "SimpleName": "sword-of-the-pirate-king.tier3.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +10 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +10 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +10 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. Dexterity — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +10 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。敏捷路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "f1509fa2-bd1d-57ef-9b65-4ed6fb38fd13",
@@ -7803,8 +7803,8 @@
   {
    "Key": "8b48c0e5-f7c1-5f9f-baa6-bb7bcbf3fc9b",
    "SimpleName": "sword-of-the-pirate-king.enchantT3.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +10 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +10 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +10 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +3 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. Dexterity — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +10 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +3 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。敏捷路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "f95510ab-5a17-5611-af51-1e21849b13d7",
@@ -7833,8 +7833,8 @@
   {
    "Key": "ce20a3ef-1a29-50dc-853b-b267b9a5c503",
    "SimpleName": "sword-of-the-pirate-king.tier4.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. Dexterity — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。敏捷路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "610ca108-a7da-500f-ad24-51fd2e138e9b",
@@ -7845,8 +7845,8 @@
   {
    "Key": "0c0334fb-d7d8-570f-9daa-ee1946805c18",
    "SimpleName": "sword-of-the-pirate-king.enchantT4.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. Dexterity — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。敏捷路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "1b69398e-f18c-53f3-82d5-96e104501238",
@@ -7887,8 +7887,8 @@
   {
    "Key": "0800b3a4-c94c-5a54-be8a-b632d8f940a9",
    "SimpleName": "sword-of-the-pirate-king.tier5.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n• Gain 1 extra attack at full BAB in the first round, stacking with Haste.\n• {g|Encyclopedia:Critical}Critical hits{/g} grant allies within 30 ft. +2 morale to attack and damage for 1 round.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n• 战斗首轮按最高基础攻击加值额外攻击 1 次，可与加速效果叠加。\n• 确认{g|Encyclopedia:Critical}重击{/g}时，30 英尺内友军的攻击与伤害检定获得 +2 士气加值，持续 1 轮。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n• Gain 1 extra attack at full BAB in the first round, stacking with Haste.\n• {g|Encyclopedia:Critical}Critical hits{/g} grant allies within 30 ft. +2 morale to attack and damage for 1 round.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. Dexterity — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n• 战斗首轮按最高基础攻击加值额外攻击 1 次，可与加速效果叠加。\n• 确认{g|Encyclopedia:Critical}重击{/g}时，30 英尺内友军的攻击与伤害检定获得 +2 士气加值，持续 1 轮。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。敏捷路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "1086b9cd-f980-5959-9347-f007a709ff7a",
@@ -7899,8 +7899,8 @@
   {
    "Key": "c6da5f75-59ca-5a32-b952-2d59d3e87912",
    "SimpleName": "sword-of-the-pirate-king.enchantT5.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n• Gain 1 extra attack at full BAB in the first round, stacking with Haste.\n• {g|Encyclopedia:Critical}Critical hits{/g} grant allies within 30 ft. +2 morale to attack and damage for 1 round.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n• 战斗首轮按最高基础攻击加值额外攻击 1 次，可与加速效果叠加。\n• 确认{g|Encyclopedia:Critical}重击{/g}时，30 英尺内友军的攻击与伤害检定获得 +2 士气加值，持续 1 轮。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Speed}Movement speed{/g} +20 ft.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Armor_Class}AC{/g} +2 dodge.\n• {g|Encyclopedia:Initiative}Initiative{/g} +6 insight.\n\n<b>Special Effects</b>\n• While hasted or acting first, gain +2 to attack and bypass 2 dodge or {g|Encyclopedia:Dexterity}Dexterity{/g} AC.\n• Gain 1 extra attack at full BAB in the first round, stacking with Haste.\n• {g|Encyclopedia:Critical}Critical hits{/g} grant allies within 30 ft. +2 morale to attack and damage for 1 round.\n\n<b>Activated Abilities</b>\n• Haste (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• Use the higher modifier when equipped, favoring {g|Encyclopedia:Strength}Strength{/g} on a tie. The choice lasts until unequipped. Strength — With Double Slice already learned, add half your positive Strength bonus to off-hand damage, rounded down. Does not stack with the same effect. Dexterity — May use Dexterity instead of Strength for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Speed}移动速度{/g} +20 英尺。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Armor_Class}防御等级{/g} +2 闪避。\n• {g|Encyclopedia:Initiative}先攻{/g} +6 洞察。\n\n<b>独特效果</b>\n• 处于加速状态或占据先手时，攻击检定 +2，并忽略目标 2 点闪避或{g|Encyclopedia:Dexterity}敏捷{/g}防御加值。\n• 战斗首轮按最高基础攻击加值额外攻击 1 次，可与加速效果叠加。\n• 确认{g|Encyclopedia:Critical}重击{/g}时，30 英尺内友军的攻击与伤害检定获得 +2 士气加值，持续 1 轮。\n\n<b>主动能力</b>\n• 每次休息 3 次「加速术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 生效时比较力敏调整值，{g|Encyclopedia:Strength}力量{/g}优先，卸下前不变。力量路线下，已有「双斩」时，副手额外加上正力量调整值的一半（向下取整，同类不叠加）。敏捷路线下，可用敏捷代替力量进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "92927bba-a225-54fe-8c88-611de90268dc",
@@ -7929,8 +7929,8 @@
   {
    "Key": "15b55623-4f1d-5dfe-92fe-8abe8395f1c1",
    "SimpleName": "silksword-of-the-kirin.tier1.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• Cold resistance 10.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• 寒冷抗性 10。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• Cold resistance 10.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• 寒冷抗性 10。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "ceb2e0d4-feb4-576d-a4be-f56507f41024",
@@ -7941,8 +7941,8 @@
   {
    "Key": "01d1f8d4-3449-5f93-827f-581bdd39c593",
    "SimpleName": "silksword-of-the-kirin.enchantT1.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• Cold resistance 10.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• 寒冷抗性 10。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• Cold resistance 10.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• 寒冷抗性 10。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "3054733f-050a-5d50-bb94-4ac7df2f02a1",
@@ -7965,8 +7965,8 @@
   {
    "Key": "c3adf970-1cbf-5535-b059-7b2a703f9df3",
    "SimpleName": "silksword-of-the-kirin.tier2.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "6b920c7c-5502-52fb-9192-7f8f0352eacd",
@@ -7977,8 +7977,8 @@
   {
    "Key": "ef387b2f-ccc4-5c9d-9b2c-00eaadb32dc6",
    "SimpleName": "silksword-of-the-kirin.enchantT2.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +2。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "8cece420-f6f1-5ebc-982b-6d00a763cd70",
@@ -8019,8 +8019,8 @@
   {
    "Key": "91ad0c4e-4afc-572c-8976-989e23951ede",
    "SimpleName": "silksword-of-the-kirin.tier3.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "feaa4c1c-dfc0-55be-9b6c-2e3c464ad21e",
@@ -8031,8 +8031,8 @@
   {
    "Key": "c3085c09-4bcb-50a3-9ce8-46eb6f296706",
    "SimpleName": "silksword-of-the-kirin.enchantT3.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• Cold resistance 10.\n\n<b>Special Effects</b>\n• Kirin Chill halves {g|Encyclopedia:Speed}speed{/g} and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• 寒冷抗性 10。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标{g|Encyclopedia:Speed}移动速度{/g}减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "774f789a-58ed-5470-b11b-6be15e474e82",
@@ -8073,8 +8073,8 @@
   {
    "Key": "50f92751-1f4f-5f80-aefa-7c784d169e22",
    "SimpleName": "silksword-of-the-kirin.tier4.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "ebae612c-3344-5c9c-a9dc-d518f71404d6",
@@ -8085,8 +8085,8 @@
   {
    "Key": "cbc94c03-5286-52ee-ac3a-4352c2a25fe0",
    "SimpleName": "silksword-of-the-kirin.enchantT4.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "be463213-0f8e-54e2-87d0-ac8dcca8eb55",
@@ -8151,8 +8151,8 @@
   {
    "Key": "5c023956-cbf7-54de-b804-d10d521550c9",
    "SimpleName": "silksword-of-the-kirin.tier5.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n• The first hit of combat or a {g|Encyclopedia:Critical}critical hit{/g} releases an ice burst within 15 ft. (Fortitude {g|Encyclopedia:DC}DC{/g} 32 or be immobilized). A successful save still reduces {g|Encyclopedia:Armor_Class}AC{/g} and abilities by 2.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n• 每场战斗首次命中或确认{g|Encyclopedia:Critical}重击{/g}时，在 15 英尺内触发「冰狱震爆」。目标须通过强韧豁免（{g|Encyclopedia:DC}难度等级{/g} 32），否则陷入僵直。豁免成功时，{g|Encyclopedia:Armor_Class}防御等级{/g}与各项属性仍降低 2 点。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n• The first hit of combat or a {g|Encyclopedia:Critical}critical hit{/g} releases an ice burst within 15 ft. (Fortitude {g|Encyclopedia:DC}DC{/g} 32 or be immobilized). A successful save still reduces {g|Encyclopedia:Armor_Class}AC{/g} and abilities by 2.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n• 每场战斗首次命中或确认{g|Encyclopedia:Critical}重击{/g}时，在 15 英尺内触发「冰狱震爆」。目标须通过强韧豁免（{g|Encyclopedia:DC}难度等级{/g} 32），否则陷入僵直。豁免成功时，{g|Encyclopedia:Armor_Class}防御等级{/g}与各项属性仍降低 2 点。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "f1bef038-fe25-5969-a086-7ad56764c7b4",
@@ -8163,8 +8163,8 @@
   {
    "Key": "1187586a-b6e3-58da-bb60-906cf6a65dad",
    "SimpleName": "silksword-of-the-kirin.enchantT5.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n• The first hit of combat or a {g|Encyclopedia:Critical}critical hit{/g} releases an ice burst within 15 ft. (Fortitude {g|Encyclopedia:DC}DC{/g} 32 or be immobilized). A successful save still reduces {g|Encyclopedia:Armor_Class}AC{/g} and abilities by 2.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n• 每场战斗首次命中或确认{g|Encyclopedia:Critical}重击{/g}时，在 15 英尺内触发「冰狱震爆」。目标须通过强韧豁免（{g|Encyclopedia:DC}难度等级{/g} 32），否则陷入僵直。豁免成功时，{g|Encyclopedia:Armor_Class}防御等级{/g}与各项属性仍降低 2 点。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Speed}Movement speed{/g} +15 ft.\n• Cold resistance 25.\n\n<b>Special Effects</b>\n• Kirin Chill halves speed and reduces Reflex {g|Encyclopedia:Saving_Throw}saves{/g} by 2 on hit for 2 rounds.\n• Cold weapon damage bypasses resistance and immunity.\n• Gain Evasion.\n• The first hit of combat or a {g|Encyclopedia:Critical}critical hit{/g} releases an ice burst within 15 ft. (Fortitude {g|Encyclopedia:DC}DC{/g} 32 or be immobilized). A successful save still reduces {g|Encyclopedia:Armor_Class}AC{/g} and abilities by 2.\n\n<b>Activated Abilities</b>\n• Mass Dimension Door (2/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Speed}移动速度{/g} +15 英尺。\n• 寒冷抗性 25。\n\n<b>独特效果</b>\n• 命中时施加「麒麟冰缓」，目标移动速度减半，反射{g|Encyclopedia:Saving_Throw}豁免{/g} -2，持续 2 轮。\n• 寒冷武器伤害无视抗性与免疫。\n• 常驻反射闪避。\n• 每场战斗首次命中或确认{g|Encyclopedia:Critical}重击{/g}时，在 15 英尺内触发「冰狱震爆」。目标须通过强韧豁免（{g|Encyclopedia:DC}难度等级{/g} 32），否则陷入僵直。豁免成功时，{g|Encyclopedia:Armor_Class}防御等级{/g}与各项属性仍降低 2 点。\n\n<b>主动能力</b>\n• 每次休息 2 次「群体次元门」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "d51a38b5-9912-54c7-a091-be048b43fca4",
@@ -8193,8 +8193,8 @@
   {
    "Key": "4455b155-e68b-5ecb-902a-08ca5e00c59c",
    "SimpleName": "perfect-silksword.tier1.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2 circumstance.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Attack}攻击{/g} +2 环境。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2 circumstance.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Attack}攻击{/g} +2 环境。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "053e31d2-082a-5a4b-8afc-f0f0568e7fdc",
@@ -8205,8 +8205,8 @@
   {
    "Key": "726be5e3-80d3-553e-8f03-240b78440894",
    "SimpleName": "perfect-silksword.enchantT1.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2 circumstance.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Attack}攻击{/g} +2 环境。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +2 circumstance.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n• {g|Encyclopedia:Attack}攻击{/g} +2 环境。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "98003aa7-bedc-572f-ab32-e4dc31010658",
@@ -8229,8 +8229,8 @@
   {
    "Key": "4d27fe57-472e-55c5-ba44-01d8f892177f",
    "SimpleName": "perfect-silksword.tier2.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2, stacking up to 2 times.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 2 层。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2, stacking up to 2 times.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 2 层。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "0a4f1e93-2cdc-5d07-8ca6-0b85ff479c98",
@@ -8241,8 +8241,8 @@
   {
    "Key": "087b939a-f8f8-5516-870b-8cd17f3f7a4c",
    "SimpleName": "perfect-silksword.enchantT2.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2, stacking up to 2 times.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 2 层。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2, stacking up to 2 times.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 2 层。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "7aae0bba-9103-5aa9-8d81-eda265754213",
@@ -8295,8 +8295,8 @@
   {
    "Key": "aa8249b0-0482-55d1-a76a-2d78cb59a244",
    "SimpleName": "perfect-silksword.tier3.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "68dbbb34-76f1-5347-9ce6-2c5f21c1f19d",
@@ -8307,8 +8307,8 @@
   {
    "Key": "3505fb1b-0428-592d-9141-a579749070dd",
    "SimpleName": "perfect-silksword.enchantT3.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "4f1e1b61-fff7-5354-b100-05b4041ce883",
@@ -8373,8 +8373,8 @@
   {
    "Key": "ccecbe82-9d5f-53a8-ac12-2240af3070a9",
    "SimpleName": "perfect-silksword.tier4.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "864ea48e-37a7-573f-81f3-1c113f746861",
@@ -8385,8 +8385,8 @@
   {
    "Key": "7ef0121f-97de-504d-8fb4-27d4d48974cf",
    "SimpleName": "perfect-silksword.enchantT4.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (1/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "98cc6a2c-b287-51b6-abb1-3e35ee567ab4",
@@ -8451,8 +8451,8 @@
   {
    "Key": "4cdaa393-9b40-571d-9d21-89d10c0ba8fa",
    "SimpleName": "perfect-silksword.tier5.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• Roll damage twice and take the higher result.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (2/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds. {g|Encyclopedia:Critical}Critical hits{/g} extend it by 3 round.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 常驻「弱点{g|Encyclopedia:Wisdom}感知{/g}」，伤害骰掷两次取较高结果。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 2 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算，{g|Encyclopedia:Critical}重击{/g}续延 3 轮）。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• Roll damage twice and take the higher result.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (2/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds. {g|Encyclopedia:Critical}Critical hits{/g} extend it by 3 round.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 常驻「弱点{g|Encyclopedia:Wisdom}感知{/g}」，伤害骰掷两次取较高结果。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 2 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算，{g|Encyclopedia:Critical}重击{/g}续延 3 轮）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "75c13554-6d23-515b-b01a-06ec7de21060",
@@ -8463,8 +8463,8 @@
   {
    "Key": "69a9007b-3413-5f89-9278-3112421ad7c1",
    "SimpleName": "perfect-silksword.enchantT5.desc",
-   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• Roll damage twice and take the higher result.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (2/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds. {g|Encyclopedia:Critical}Critical hits{/g} extend it by 3 round.",
-   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 常驻「弱点{g|Encyclopedia:Wisdom}感知{/g}」，伤害骰掷两次取较高结果。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 2 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算，{g|Encyclopedia:Critical}重击{/g}续延 3 轮）。"
+   "enGB": "<b>Base Effects</b>\n• Weapon {g|Encyclopedia:Damage}damage{/g} +10.\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• Attack rolls +2 circumstance.\n\n<b>Special Effects</b>\n• Hits reduce {g|Encyclopedia:Armor_Class}AC{/g} by 2 for all allies, stacking up to 3 times.\n• Roll damage twice and take the higher result.\n• The first hit each round marks a breach. The next allied hit deals +6d6 direct damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Exploit Opening (2/combat, {g|Encyclopedia:Swift_Action}swift action{/g}) targets touch AC for 3 rounds. {g|Encyclopedia:Critical}Critical hits{/g} extend it by 3 round.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• 武器{g|Encyclopedia:Damage}伤害{/g} +10。\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• 攻击 +2 环境。\n\n<b>独特效果</b>\n• 命中时施加「无瑕破绽」，目标对全队的{g|Encyclopedia:Armor_Class}防御等级{/g}降低 2 点，至多叠加 3 层。\n• 常驻「弱点{g|Encyclopedia:Wisdom}感知{/g}」，伤害骰掷两次取较高结果。\n• 每轮首次命中时施加「大破绽」。下一名命中的友军额外造成 6d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的直接伤害。\n\n<b>主动能力</b>\n• 「见隙刺击」（每场战斗 2 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}，3 轮内按接触防御等级结算，{g|Encyclopedia:Critical}重击{/g}续延 3 轮）。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "b580957b-acf9-525d-b884-78f3308545fa",
@@ -8493,8 +8493,8 @@
   {
    "Key": "1f43a3cc-e0f1-51cc-9f89-97f092c028b3",
    "SimpleName": "assassins-blade.tier1.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and {g|Encyclopedia:Damage}damage{/g} rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与{g|Encyclopedia:Damage}伤害检定{/g}。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "2b93a135-74fd-50fe-88b1-eb0e1c7a0049",
@@ -8505,8 +8505,8 @@
   {
    "Key": "5b432de5-d8fd-5bc8-80cb-329b63d0caea",
    "SimpleName": "assassins-blade.enchantT1.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• May use {g|Encyclopedia:Dexterity}Dexterity{/g} instead of {g|Encyclopedia:Strength}Strength{/g} for attack and {g|Encyclopedia:Damage}damage{/g} rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 可用{g|Encyclopedia:Dexterity}敏捷{/g}代替{g|Encyclopedia:Strength}力量{/g}进行攻击与{g|Encyclopedia:Damage}伤害检定{/g}。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "9bfdc61a-18c3-530f-adfd-b1e0f08bf1ba",
@@ -8517,8 +8517,8 @@
   {
    "Key": "7223f9f3-0102-5536-bba2-99ee22bbb5ba",
    "SimpleName": "assassins-blade.tier2.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "a1ed7e8e-6d4e-59ad-9690-119b985e0aef",
@@ -8529,8 +8529,8 @@
   {
    "Key": "30ad347d-19dc-54e8-a766-b05604acf17d",
    "SimpleName": "assassins-blade.enchantT2.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +1.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +2.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +1。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +2。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "f2a03d17-e4bd-54b7-aaf2-ebde1aef5f84",
@@ -8559,8 +8559,8 @@
   {
    "Key": "59557214-77b6-5801-bdeb-2ef6c1acd374",
    "SimpleName": "assassins-blade.tier3.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "70be15d8-496f-55f7-8bad-ca71f16a3a9c",
@@ -8571,8 +8571,8 @@
   {
    "Key": "f212f701-0c03-5283-ae72-a9f3fb80e40b",
    "SimpleName": "assassins-blade.enchantT3.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +3.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +4.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +3。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +4。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "a8c34f98-b93f-59e5-9de7-17d68287303f",
@@ -8601,8 +8601,8 @@
   {
    "Key": "e5ffafee-f492-51b6-bc84-ce18bb6c1b3d",
    "SimpleName": "assassins-blade.tier4.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +3d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +3d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "0df2883f-9e9f-58b2-ad0a-5a476a88dede",
@@ -8613,8 +8613,8 @@
   {
    "Key": "5ddf7aa6-e80d-5878-b466-ef6c47f28632",
    "SimpleName": "assassins-blade.enchantT4.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +3d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +4.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +6.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +3d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +4。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +6。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 3d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等{g|ConditionInvisible}隐形{/g}术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "8458f6c9-0f07-5601-adfc-db749e56e57f",
@@ -8643,8 +8643,8 @@
   {
    "Key": "0e1b2206-7f71-5ce3-a3d2-622fac0aa7c3",
    "SimpleName": "assassins-blade.tier5.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +5d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n• Automatically confirm critical threats in the first round or on the first hit from stealth.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 5d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n• 战斗首轮或脱离{g|ConditionInvisible}隐形{/g}后的首次攻击自动确认重击。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等隐形术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +5d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n• Automatically confirm critical threats in the first round or on the first hit from stealth.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 5d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n• 战斗首轮或脱离{g|ConditionInvisible}隐形{/g}后的首次攻击自动确认重击。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等隐形术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "d0d3153d-6ab2-5fd7-a9f8-2998e1e2b54e",
@@ -8655,8 +8655,8 @@
   {
    "Key": "13df832b-0b7e-5af9-a2be-91ff8daa457a",
    "SimpleName": "assassins-blade.enchantT5.desc",
-   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +5d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n• Automatically confirm critical threats in the first round or on the first hit from stealth.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 5d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n• 战斗首轮或脱离{g|ConditionInvisible}隐形{/g}后的首次攻击自动确认重击。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等隐形术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。"
+   "enGB": "<b>Base Effects</b>\n• {g|Encyclopedia:Attack}Attack rolls{/g} +6.\n• {g|Encyclopedia:Stealth}Stealth{/g} +4.\n• Weapon {g|Encyclopedia:Damage}damage{/g} +8.\n\n<b>Special Effects</b>\n• Gain Weapon Finesse.\n• Use {g|Encyclopedia:Dexterity}Dexterity{/g} for scimitar damage.\n• Sneak attack flanked or impaired targets and bypass 50% of {g|Encyclopedia:Critical}critical{/g} and sneak attack immunity.\n• The first sneak attack each round targets touch {g|Encyclopedia:Armor_Class}AC{/g}.\n• Sneak attacks deal +5d6 force damage bypassing {g|Encyclopedia:Damage_Reduction}DR{/g}.\n• Automatically confirm critical threats in the first round or on the first hit from stealth.\n\n<b>Activated Abilities</b>\n• Greater {g|ConditionInvisible}Invisibility{/g} (3/rest, {g|Encyclopedia:Swift_Action}swift action{/g}, {g|Encyclopedia:Caster_Level}CL{/g} 15).\n• May use Dexterity instead of {g|Encyclopedia:Strength}Strength{/g} for attack and damage rolls. If both already use Dexterity, damage +2.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Attack}攻击{/g} +6。\n• {g|Encyclopedia:Stealth}隐匿{/g} +4。\n• 武器{g|Encyclopedia:Damage}伤害{/g} +8。\n\n<b>独特效果</b>\n• 获得专长「武器娴熟」。\n• 弯刀攻击以{g|Encyclopedia:Dexterity}敏捷{/g}调整值计算伤害。\n• 对被夹击或处于异常状态的目标可发动偷袭，并穿透 50% 的{g|Encyclopedia:Critical}重击{/g}与偷袭免疫。\n• 每轮首次偷袭按接触{g|Encyclopedia:Armor_Class}防御等级{/g}结算。\n• 偷袭额外造成 5d6 点无视{g|Encyclopedia:Damage_Reduction}伤害减免{/g}的力场伤害。\n• 战斗首轮或脱离{g|ConditionInvisible}隐形{/g}后的首次攻击自动确认重击。\n\n<b>主动能力</b>\n• 每次休息 3 次「高等隐形术」（{g|Encyclopedia:Swift_Action}迅捷动作{/g}，{g|Encyclopedia:Caster_Level}施法者等级{/g} 15）。\n• 可用敏捷代替{g|Encyclopedia:Strength}力量{/g}进行攻击与伤害检定。若原本两项均使用敏捷，伤害 +2。"
   },
   {
    "Key": "1e940252-3e4b-57ec-bc4d-8a6f802b6009",

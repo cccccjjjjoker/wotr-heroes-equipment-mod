@@ -2991,10 +2991,7 @@
    "radius": 30,
    "dice": 15,
    "damage_type": "Sonic",
-   "save_type": "Fortitude",
-   "half_on_save": false,
    "evil_only": false,
-   "prone_on_fail": true,
    "ally_buff": "f6051c011dc15fb280a1854314f455e9",
    "ally_rounds": 2
   },

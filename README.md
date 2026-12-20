@@ -4,7 +4,7 @@
 
 《开拓者：正义之怒》（Pathfinder: Wrath of the Righteous）的英雄无敌题材装备模组，内置简体中文与英文。
 
-[下载最新版本 (v0.3.5)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
+[下载最新版本 (v0.3.5.4)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
 
 ---
 
@@ -25,9 +25,9 @@
 
 ### 全新安装
 
-1. 退出游戏，从 [Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载 `HeroesEquipmentMod-0.3.5.zip`。
+1. 退出游戏，从 [Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载 `HeroesEquipmentMod-0.3.5.4.zip`。
 2. 解压至游戏根目录下的 `Mods` 文件夹，确认存在 `Mods/HeroesEquipmentMod/Info.json` 以及同目录下的 `Expansion/`。
-3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.5` 且处于启用状态。
+3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.5.4` 且处于启用状态。
 
 ### 版本升级
 

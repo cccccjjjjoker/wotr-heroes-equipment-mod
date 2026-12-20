@@ -147,6 +147,7 @@ namespace HeroesEquipmentMod
                 : "Only for the wearer with 8 or more points in King of the Undead. Once per combat, until the end of your turn or for 6 seconds in real time. Other benefits are unaffected.");
             if (legacy?.Active == true)
                 UnityEngine.GUILayout.Label(zh ? "请关闭独立版「冥法连咏」并重启游戏。" : "Disable the standalone add-on and restart the game.");
+            Arsinoe.Draw(zh);
             if (next == settings.EnableChainCasting) return;
             settings.EnableChainCasting = next;
             Refresh();

@@ -131,6 +131,7 @@ internal sealed partial class EquipmentLook
     {
         private static void Postfix(UnitViewHandSlotData __instance)
         {
+            StaffEffects.Bind(__instance.VisualModel);
             if (!Main.Enabled) return;
             EquipmentLook look = null;
             try

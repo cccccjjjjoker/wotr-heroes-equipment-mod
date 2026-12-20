@@ -181,7 +181,11 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
     }
 
-    private void OnApplicationQuit() => EquipmentLook.Release();
+    private void OnApplicationQuit()
+    {
+        StaffEffects.Release();
+        EquipmentLook.Release();
+    }
 
     private void OnDestroy()
     {

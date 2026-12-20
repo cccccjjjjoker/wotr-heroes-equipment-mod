@@ -223,7 +223,7 @@ class Check
             classes++;
         }
         Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
-        Require(classes == 47 && hooks == 50 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
+        Require(classes == 48 && hooks == 51 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
         var handlers = asm.GetTypes().Where(t => t.GetInterfaces().Any(i =>
             i.Name.StartsWith("IGlobalRulebookHandler"))).ToArray();
         Require(handlers.Length == 1 && handlers[0] == typeof(EquipmentRules) &&
@@ -509,6 +509,38 @@ class Check
     }
 
 
+    static void CheckStaffs(string path)
+    {
+        var transforms = JObject.Parse(File.ReadAllText(Path.Combine(path, "AssetBundles/weapon-transforms.json")));
+        Require(StaffEffects.All.Length == 15 && StaffEffects.All.Select(p => p.Name).Distinct().Count() == 15,
+            "Staff profile count");
+        foreach (var profile in StaffEffects.All)
+        {
+            var length = (double)transforms[profile.Name]["length"];
+            Require(profile.Y > 0 && profile.Y < length - 1.19557, "Glow beyond tip " + profile.Name);
+            var mask = StaffEffects.ReadMask(profile.Name);
+            Require(mask.Max() > 128 && mask.Count(b => b != 0) < mask.Length/2, "Glow mask " + profile.Name);
+        }
+        Require((double)transforms["DragonboneStaff"]["length"] == 2.24 &&
+                (double)transforms["StaffofCrystalRose"]["length"] == 2.16, "Selected staff lengths");
+        var serializer = new System.Xml.Serialization.XmlSerializer(typeof(Settings));
+        var old = (Settings)serializer.Deserialize(new StringReader("<Settings><EnableChainCasting>false</EnableChainCasting></Settings>"));
+        Require(old.StaffEffects == 2 && !old.EnableChainCasting, "Staff light default on upgrade");
+        for (var level=0;level<=3;level++)
+        {
+            old.StaffEffects = level;
+            var writer = new StringWriter();
+            serializer.Serialize(writer,old);
+            var restored = (Settings)serializer.Deserialize(new StringReader(writer.ToString()));
+            Require(restored.StaffEffects == level && !restored.EnableChainCasting, "Settings round trip");
+            for(int flags=0;flags<8;flags++)
+                Require(StaffEffects.Mode((flags&1)!=0,(flags&2)!=0,(flags&4)!=0,level) == (flags==7?level:0),
+                    "Light while disabled, stowed or hidden");
+        }
+        Require(StaffEffects.Mode(true,true,true,-1)==2 && StaffEffects.Mode(true,true,true,9)==2,"Unknown level");
+        Console.WriteLine("PASS 0355: 15 staff profiles and masks, 32 visibility cases, old and new UMM settings");
+    }
+
     static int Main()
     {
         try
@@ -521,6 +553,7 @@ class Check
             Resonance.Load(path);
             Check0353(path);
             CheckLooks(path);
+            CheckStaffs(path);
             CheckEquipmentUpdates();
             CheckRules();
             var main = HeroesEquipmentMod.ModData.Load(path);

@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <AssemblyName>HeroesEquipmentMod</AssemblyName>
-    <Version>0.3.5.4</Version>
+    <Version>0.3.5.5</Version>
     <Deterministic>true</Deterministic>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <DebugType>none</DebugType>
@@ -14,6 +14,7 @@
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="StaffGlow/*.gz" LogicalName="HEM.Staff.%(Filename)" />
     <EmbeddedResource Include="DyeZones/*.gz" LogicalName="HEM.Dyes.%(Filename)" />
   </ItemGroup>
   <ItemGroup><Reference Include='Owlcat.Runtime.Core'><HintPath>$(GameManaged)\Owlcat.Runtime.Core.dll</HintPath></Reference>
@@ -27,6 +28,7 @@
     <Reference Include='UnityEngine.TextRenderingModule'><HintPath>$(GameManaged)\UnityEngine.TextRenderingModule.dll</HintPath></Reference>
     <Reference Include='Owlcat.Runtime.Visual'><HintPath>$(GameManaged)\Owlcat.Runtime.Visual.dll</HintPath></Reference></ItemGroup>
   <ItemGroup>
+    <Reference Include="UnityEngine.ParticleSystemModule" HintPath="$(GameManaged)\UnityEngine.ParticleSystemModule.dll" />
     <Reference Include="UnityEngine.IMGUIModule" HintPath="$(GameManaged)\UnityEngine.IMGUIModule.dll" />
     <Reference Include="UnityEngine.CoreModule">
       <HintPath>$(GameManaged)\UnityEngine.CoreModule.dll</HintPath>

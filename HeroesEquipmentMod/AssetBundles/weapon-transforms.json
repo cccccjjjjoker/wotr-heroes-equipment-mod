@@ -15,6 +15,48 @@
     ]
   },
   "DragonboneStaff": {
-    "length": 2.28
+    "length": 2.24
+  },
+  "StaffoftheNetherworld": {
+    "length": 2.06
+  },
+  "LivingArtifact_NecromancersStaff": {
+    "length": 2
+  },
+  "LivingArtifact_ThunderStaff": {
+    "length": 2.08
+  },
+  "LivingArtifact_HavenStaff": {
+    "length": 2
+  },
+  "StaffofCrystalRose": {
+    "length": 2.16
+  },
+  "LivingArtifact_WillOfUrgash": {
+    "length": 2
+  },
+  "LivingArtifact_SoulreaverStaff": {
+    "length": 2
+  },
+  "LivingArtifact_StrongholdStaff": {
+    "length": 2
+  },
+  "LivingArtifact_StaffOfTheTides": {
+    "length": 2
+  },
+  "NamelessStaffs": {
+    "length": 2
+  },
+  "LivingArtifact_TheOblivion": {
+    "length": 2
+  },
+  "LivingArtifact_StaffOfSarAggreth": {
+    "length": 2
+  },
+  "Staff_Ashas_Eightfold": {
+    "length": 2
+  },
+  "LivingArtifact_StaffOfCleansing": {
+    "length": 2
   }
 }

@@ -60,6 +60,7 @@ public static class Main
     private static bool OnToggle(ModEntry modEntry, bool value)
     {
         Enabled = value;
+        StaffEffects.Refresh();
         ChainCasting.Refresh();
         HeroesEquipmentExpansion.Main.SetEnabled(value);
         if (value)

@@ -79,14 +79,14 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     private float _nextRosterCheck;
 
     private bool _bootstrapped;
-    private bool _extraReady;
+    private float _iconRetryDelay;
 
     private bool _iconsEnsured;
 
     private readonly EquipmentChanges<UnitEntityData> _changes = new();
     private readonly Resonance.Scores _scores = new();
     private readonly Expansion.Driver.FactOrigins _origins = new();
-    private Expansion.Driver Extra => Expansion.Main.Equipment;
+    private readonly Expansion.Driver Extra = new();
 
     private bool _pendingCombatSettle;
 
@@ -148,6 +148,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         _instance = this;
         _data = data;
+        Extra.Init(data.Ashan, entry);
         dynastyFeatures.Clear();
         foreach (var item in data.Items)
             if (!item.IsStatic)
@@ -168,7 +169,6 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         if (_instance == null || !Main.Enabled) return;
         if (_instance._bootstrapped) Registrar.EnsureLocalizationUpToDate(_instance._data);
-        if (_instance._extraReady) Expansion.Registrar.EnsureLocalizationUpToDate(Expansion.Main.Content);
     }
 
     internal static void NotifyEnabled()
@@ -259,6 +259,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     public void OnAreaBeginUnloading()
     {
         checkLoaded = false;
+        CodexPanel.Reset();
         Arsinoe.Reset();
         foreach (var unit in _snapshots.Keys) ExpansionMechanics.DropHands(unit);
         _applied.Clear();
@@ -309,14 +310,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         {
             return;
         }
-        // Loading one set of blueprints must not block the other set.
-        if ((!_extraReady || !Extra.Initialized) && Extra.Ready() && !_extraReady)
-        {
-            _extraReady = true;
-            _changes.RefreshAll();
-        }
         if (!_bootstrapped || !_iconsEnsured) PrepareMain();
-        if (!_bootstrapped && !_extraReady) return;
+        if (!_bootstrapped) return;
         float now = Time.unscaledTime;
         if (!_changes.Pending && now < _nextRosterCheck) return;
         bool periodic = now >= _nextRosterCheck;
@@ -328,13 +323,15 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             _changes.RefreshAll();
             return;
         }
-        if (checkLoaded && _bootstrapped && _extraReady)
+        if (checkLoaded)
         {
             checkLoaded = false;
+            CodexPanel.Loaded(player);
+            Wilcer.Loaded(player);
             Arsinoe.Loaded(player);
             GrantRecovery.Check(player);
         }
-        if (periodic && _extraReady) ExpansionMechanics.TickTrackedModifiers();
+        if (periodic) ExpansionMechanics.TickTrackedModifiers();
         if (periodic && !EquipmentLocale.EventDriven) RefreshLocalization();
         if (_pendingCombatSettle)
         {
@@ -370,6 +367,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                     return;
                 }
                 _bootstrapped = Registrar.IsBootstrapped;
+                if (_bootstrapped) Extra.VerifyRods();
                 _changes.RefreshAll();
             }
             catch (Exception ex)
@@ -378,12 +376,12 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 return;
             }
         }
-        if (!_iconsEnsured)
+        if (!_iconsEnsured && (_iconRetryDelay -= Time.unscaledDeltaTime) <= 0f)
         {
+            _iconRetryDelay = BootstrapInterval;
             try
             {
-                Icons.Ensure(_data, _entry);
-                _iconsEnsured = true;
+                _iconsEnsured = Icons.Ensure(_data, _entry);
             }
             catch (Exception ex2)
             {
@@ -409,7 +407,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 if (!dead && requested)
                 {
                     if (_bootstrapped) EquipmentMechanics.CleanupExpiredTrackedMods(unit);
-                    if (_extraReady) ExpansionMechanics.CleanupExpiredTrackedMods(unit);
+                    ExpansionMechanics.CleanupExpiredTrackedMods(unit);
                 }
                 continue;
             }
@@ -423,16 +421,16 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             }
             try
             {
-                // Resolve both groups from the same active slots, even when one group is still loading.
+                // Resolve both rule groups from the same active slots.
                 _scores.ReadGear(unit, null, Extra.Worn);
-                bool ok = !_extraReady || Extra.TryReconcile(unit, _scores.Points, _origins);
+                bool ok = Extra.TryReconcile(unit, _scores.Points, _origins);
                 _origins.Clear();
                 if (_bootstrapped) Reconcile(unit, _scores.Points);
                 if (ok)
                 {
-                    if (_extraReady) ExpansionMechanics.RefreshHands(unit);
+                    ExpansionMechanics.RefreshHands(unit);
                     UpdateSnapshot(unit, false);
-                    if (_bootstrapped && _extraReady) EquipmentIndex.Publish(unit, Extra.Worn);
+                    if (_bootstrapped) EquipmentIndex.Publish(unit, Extra.Worn);
                 }
                 else _snapshots.Remove(unit);
             }
@@ -454,7 +452,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             SweepInventoryDynastyWeapons(player);
         }
         PruneStaleUnits(_trackedUnitsSeen);
-        if (_extraReady) Extra.Finish(_trackedUnitsSeen);
+        Extra.Finish(_trackedUnitsSeen);
         if (_bootstrapped) EquipmentMechanics.SyncPartyWide();
     }
 
@@ -475,7 +473,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         if (!_snapshots.TryGetValue(unit, out var snapshot) || snapshot.IsDead != dead) return true;
         if (dead) return false;
-        if (_bootstrapped && _extraReady && unit.IsPlayerFaction && EquipmentIndex.Read(unit) == GearMask.Unknown)
+        if (_bootstrapped && unit.IsPlayerFaction && EquipmentIndex.Read(unit) == GearMask.Unknown)
             return true;
         var progression = unit.Descriptor.Progression;
         var body = unit.Body;
@@ -907,7 +905,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     private void ReconcileSlotEnchantment(UnitEntityData unit, ItemSlot slot, bool allowResonance)
     {
         ItemEntity itemEntity = slot?.MaybeItem;
-        if (itemEntity == null || itemEntity.Blueprint == null || !_visitedItemsBuffer.Add(itemEntity) || !_data.ItemsByGuid.TryGetValue(itemEntity.Blueprint.AssetGuid, out var value))
+        if (itemEntity == null || itemEntity.Blueprint == null || !_visitedItemsBuffer.Add(itemEntity) || !_data.PrimaryItems.TryGetValue(itemEntity.Blueprint.AssetGuid, out var value))
         {
             return;
         }
@@ -994,7 +992,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private void ResetUnequippedToBaseTier(ItemEntity item)
     {
-        if (item == null || item.Blueprint == null || _data == null || !_data.ItemsByGuid.TryGetValue(item.Blueprint.AssetGuid, out var value) || value.IsStatic || value.Tiers.Count == 0)
+        if (item == null || item.Blueprint == null || _data == null || !_data.PrimaryItems.TryGetValue(item.Blueprint.AssetGuid, out var value) || value.IsStatic || value.Tiers.Count == 0)
         {
             return;
         }
@@ -1027,7 +1025,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         for (int i = 0; i < list.Count; i++)
         {
             ItemEntity itemEntity = list[i];
-            if (itemEntity != null && itemEntity.Blueprint != null && itemEntity.HoldingSlot == null && _data.ItemsByGuid.TryGetValue(itemEntity.Blueprint.AssetGuid, out var value) && !value.IsStatic && value.Tiers.Count != 0)
+            if (itemEntity != null && itemEntity.Blueprint != null && itemEntity.HoldingSlot == null && _data.PrimaryItems.TryGetValue(itemEntity.Blueprint.AssetGuid, out var value) && !value.IsStatic && value.Tiers.Count != 0)
             {
                 ResetUnequippedToBaseTier(itemEntity);
             }
@@ -1093,7 +1091,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private void StripResonanceEnchantments(ItemEntity item)
     {
-        if (item == null || item.Blueprint == null || _data == null || !_data.ItemsByGuid.TryGetValue(item.Blueprint.AssetGuid, out var value) || value.ResonanceEnchantGuids.Count == 0)
+        if (item == null || item.Blueprint == null || _data == null || !_data.PrimaryItems.TryGetValue(item.Blueprint.AssetGuid, out var value) || value.ResonanceEnchantGuids.Count == 0)
         {
             return;
         }
@@ -1289,7 +1287,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private void EvaluateEquippedItem(UnitEntityData unit, ItemEntity itemEntity, int level, int mythic)
     {
-        if (itemEntity == null || itemEntity.Blueprint == null || !_data.ItemsByGuid.TryGetValue(itemEntity.Blueprint.AssetGuid, out var value))
+        if (itemEntity == null || itemEntity.Blueprint == null || !_data.PrimaryItems.TryGetValue(itemEntity.Blueprint.AssetGuid, out var value))
         {
             return;
         }

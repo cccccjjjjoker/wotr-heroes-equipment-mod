@@ -8,6 +8,7 @@ using Kingmaker;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Facts;
 using Kingmaker.Blueprints.Items;
+using Kingmaker.Blueprints.Items.Shields;
 using Kingmaker.Blueprints.JsonSystem;
 using Kingmaker.Blueprints.Loot;
 using Kingmaker.Localization;
@@ -29,40 +30,19 @@ internal static class Registrar
         { "C2Wilcer", "5753b6f35e7db234aa44085a358c27af" },
         { "C2Scroll", "cdd7aa16e900b9146bc6963ca53b8e71" },
         { "C3Arsinoe", "d33d4c7396fc1d74c9569bc38e887e86" },
-        { "C3Exotic", "9c597a1f92dde2f4f8adb27ee5730188" }
+        { "C3Exotic", "9c597a1f92dde2f4f8adb27ee5730188" },
+        { "C4Innkeeper", "7b80ddeaf18d5a740bc12e7325044f29" },
+        { "C4Storyteller", "9edaf8d72271d2e45a5f9a4c7362cc1a" }
     };
 
-    private static readonly Dictionary<string, BlueprintGuid> VendorTableGuids = new Dictionary<string, BlueprintGuid>(StringComparer.Ordinal)
-    {
-        {
-            "PrologueVendor",
-            BlueprintGuid.Parse("dec7a716db665ec498134fae15721325")
-        },
-        {
-            "C1Barkeep",
-            BlueprintGuid.Parse("fc312b3b4e355a842815b5c519924ef7")
-        },
-        {
-            "C1Jorum",
-            BlueprintGuid.Parse("a7948df9d37efc34e841284cf883370e")
-        },
-        {
-            "C2Wilcer",
-            BlueprintGuid.Parse("5753b6f35e7db234aa44085a358c27af")
-        },
-        {
-            "C2Scroll",
-            BlueprintGuid.Parse("cdd7aa16e900b9146bc6963ca53b8e71")
-        },
-        {
-            "C3Arsinoe",
-            BlueprintGuid.Parse("d33d4c7396fc1d74c9569bc38e887e86")
-        },
-        {
-            "C3Exotic",
-            BlueprintGuid.Parse("9c597a1f92dde2f4f8adb27ee5730188")
-        }
-    };
+    private static readonly Dictionary<string, BlueprintGuid> VendorTableGuids =
+        VendorTables.ToDictionary(x => x.Key, x => BlueprintGuid.Parse(x.Value), StringComparer.Ordinal);
+
+    // Both equipment reconcilers must keep their own fact and orphan-ability scope.
+    internal static readonly HashSet<BlueprintGuid> AshanGuids = new();
+    private static readonly HashSet<string> LoadedFiles = new(StringComparer.Ordinal);
+    private static readonly Dictionary<BlueprintGuid, SimpleBlueprint> OwnedBlueprints = new();
+    private static readonly List<SimpleBlueprint> PendingEnable = new();
 
     internal static int RegisteredBlueprints;
 
@@ -77,8 +57,6 @@ internal static class Registrar
     private static int _lastRegisteredCount = -1;
 
     private static int _bpAttempts;
-
-    private static bool _staleSwept;
 
     private static LocalizationPack lastPack;
     internal static Locale LastLocale;
@@ -107,46 +85,33 @@ internal static class Registrar
 
     private static readonly FieldInfo PackCountField = typeof(LootItemsPackFixed).GetField("m_Count", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
 
-    internal static bool IsBootstrapped
-    {
-        get
-        {
-            if (_blueprintsReady && _disjunctionDone && LocInjected)
-            {
-                return _vendorsDone;
-            }
-            return false;
-        }
-    }
+    // Optional TTT support cannot gate normal equipment, vendors, or saved-game migrations.
+    internal static bool IsBootstrapped => _blueprintsReady && LocInjected && _vendorsDone;
 
-    internal static void RegisterAll(ModData data, ModEntry entry)
+    internal static T TryGetRegisteredBlueprint<T>(BlueprintGuid guid) where T : SimpleBlueprint
     {
-        RegisterBlueprintsWhenReady(data, entry);
-        InjectLocalization(data);
-        InjectVendors(data, entry);
+        if ((!RegisteredModGuids.Contains(guid) && !AshanGuids.Contains(guid)) || !OwnedBlueprints.TryGetValue(guid, out var value))
+        {
+            return null;
+        }
+        if (ResourcesLibrary.TryGetBlueprint(guid) != value)
+        {
+            return null;
+        }
+        return value as T;
     }
 
     internal static void RegisterBlueprintsWhenReady(ModData data, ModEntry entry)
     {
-        if (_blueprintsReady || data.BlueprintFiles.Count == 0)
+        if (_blueprintsReady || data == null)
         {
             return;
         }
         try
         {
-            string text = data.BlueprintFiles.FirstOrDefault((string f) => data.ExpectedBlueprintFiles.Count == 0 || data.ExpectedBlueprintFiles.Contains(Path.GetFileName(f)));
-            if (text == null || BlueprintJsonWrapper.Load(text)?.Data == null)
-            {
-                return;
-            }
-        }
-        catch (Exception)
-        {
-            return;
-        }
-        try
-        {
-            if (ResourcesLibrary.TryGetBlueprint<BlueprintScriptableObject>(BlueprintGuid.Parse((data.Vendors.Count > 0) ? (VendorTables[data.Vendors[0].Table] ?? "") : "dec7a716db665ec498134fae15721325")) == null)
+            // Wait for the game's type cache before attempting the full catalog.
+            if (data.BlueprintFiles.Count == 0 || BlueprintJsonWrapper.Load(data.BlueprintFiles[0])?.Data == null) return;
+            if (ResourcesLibrary.TryGetBlueprint<BlueprintSharedVendorTable>(VendorTableGuids["C1Jorum"]) == null)
             {
                 return;
             }
@@ -157,98 +122,128 @@ internal static class Registrar
         }
         int num = 0;
         int num2 = 0;
-        int num3 = 0;
-        foreach (string blueprintFile in data.BlueprintFiles)
+        for (int i = 0; i < data.BlueprintFiles.Count; i++)
         {
-            string fileName = Path.GetFileName(blueprintFile);
-            if (data.ExpectedBlueprintFiles.Count > 0 && !data.ExpectedBlueprintFiles.Contains(fileName))
+            string text = data.BlueprintFiles[i];
+            if (LoadedFiles.Contains(text))
             {
-                num3++;
                 continue;
             }
             try
             {
-                SimpleBlueprint simpleBlueprint = BlueprintJsonWrapper.Load(blueprintFile)?.Data;
-                if (simpleBlueprint == null)
+                SimpleBlueprint simpleBlueprint = BlueprintJsonWrapper.Load(text)?.Data;
+                if (simpleBlueprint == null || simpleBlueprint.AssetGuid == BlueprintGuid.Empty)
                 {
                     num++;
+                    continue;
                 }
-                else if (ResourcesLibrary.TryGetBlueprint(simpleBlueprint.AssetGuid) == null)
+                SimpleBlueprint simpleBlueprint2 = ResourcesLibrary.TryGetBlueprint(simpleBlueprint.AssetGuid);
+                if (simpleBlueprint2 != null || OwnedBlueprints.ContainsKey(simpleBlueprint.AssetGuid))
                 {
-                    ResourcesLibrary.BlueprintsCache.AddCachedBlueprint(simpleBlueprint.AssetGuid, simpleBlueprint);
-                    RegisteredModGuids.Add(simpleBlueprint.AssetGuid);
-                    simpleBlueprint.OnEnable();
-                    HeroesWeaponVisuals.Bootstrap.ApplyTo(simpleBlueprint);
-                    num2++;
+                    throw BlueprintCollision(simpleBlueprint, simpleBlueprint2);
                 }
+                OwnedBlueprints.Add(simpleBlueprint.AssetGuid, simpleBlueprint);
+                PendingEnable.Add(simpleBlueprint);
+                LoadedFiles.Add(text);
+                ResourcesLibrary.BlueprintsCache.AddCachedBlueprint(simpleBlueprint.AssetGuid, simpleBlueprint);
+            }
+            catch (Exception ex2)
+            {
+                num++;
+                entry.Logger.Error("blueprint load failed: " + text + " :: " + ex2.Message);
+            }
+        }
+        SimpleBlueprint[] array = PendingEnable.OrderBy((SimpleBlueprint bp) => bp is BlueprintItemShield).ToArray();
+        foreach (SimpleBlueprint simpleBlueprint3 in array)
+        {
+            try
+            {
+                SimpleBlueprint simpleBlueprint4 = ResourcesLibrary.TryGetBlueprint(simpleBlueprint3.AssetGuid);
+                if (simpleBlueprint4 == null)
+                {
+                    simpleBlueprint4 = ResourcesLibrary.BlueprintsCache.AddCachedBlueprint(simpleBlueprint3.AssetGuid, simpleBlueprint3);
+                }
+                if (simpleBlueprint4 != simpleBlueprint3)
+                {
+                    throw BlueprintCollision(simpleBlueprint3, simpleBlueprint4);
+                }
+                if (simpleBlueprint3 is BlueprintItemShield { ArmorComponent: var armorComponent })
+                {
+                    if (armorComponent == null)
+                    {
+                        throw new InvalidOperationException("shield armor component is missing");
+                    }
+                    if (data.ItemsByGuid.TryGetValue(simpleBlueprint3.AssetGuid, out var value) && value.ArmorComponentGuid != BlueprintGuid.Empty && armorComponent != TryGetRegisteredBlueprint<BlueprintItem>(value.ArmorComponentGuid))
+                    {
+                        throw new InvalidOperationException("expected shield armor component is not enabled");
+                    }
+                }
+                simpleBlueprint3.OnEnable();
+                var id = simpleBlueprint3.AssetGuid;
+                if (data.Ashan.Guids.Contains(id)) AshanGuids.Add(id);
+                else
+                {
+                    RegisteredModGuids.Add(id);
+                    HeroesWeaponVisuals.Bootstrap.ApplyTo(simpleBlueprint3);
+                }
+                PendingEnable.Remove(simpleBlueprint3);
+                num2++;
             }
             catch (Exception ex3)
             {
                 num++;
-                entry.Logger.Error("blueprint load failed: " + blueprintFile + " :: " + ex3.Message);
+                ModLogger logger = entry.Logger;
+                string[] obj = new string[6] { "blueprint OnEnable failed: ", simpleBlueprint3.name, " (", null, null, null };
+                BlueprintGuid assetGuid = simpleBlueprint3.AssetGuid;
+                obj[3] = assetGuid.ToString();
+                obj[4] = ") :: ";
+                obj[5] = ex3.Message;
+                logger.Error(string.Concat(obj));
             }
         }
         RegisteredBlueprints += num2;
         if (num2 != _lastRegisteredCount)
         {
-            entry.Logger.Log($"blueprints registered: {RegisteredBlueprints} (shipped {data.ExpectedBlueprintFiles.Count}, " + $"registered {num2}, stale skipped {num3}, failed {num})");
+            entry.Logger.Log($"blueprints registered: {RegisteredBlueprints} (shipped {data.ExpectedBlueprintFiles.Count}, " + $"registered {num2}, failed {num})");
             _lastRegisteredCount = num2;
         }
         if (num == 0)
         {
             _blueprintsReady = true;
         }
-        else if (++_bpAttempts >= 10)
+        else
         {
-            entry.Logger.Error($"blueprint registration still failing after {_bpAttempts} attempts " + $"({num} of {data.BlueprintFiles.Count} files); giving up to avoid per-tick cost");
-            _blueprintsReady = true;
-        }
-        if (_blueprintsReady)
-        {
-            SweepStaleBlueprints(data, entry);
-        }
-    }
-
-    private static void SweepStaleBlueprints(ModData data, ModEntry entry)
-    {
-        if (_staleSwept || data.ExpectedBlueprintFiles.Count == 0)
-        {
-            return;
-        }
-        _staleSwept = true;
-        int num = 0;
-        try
-        {
-            string path = Path.Combine(data.Root, "blueprints");
-            if (!Directory.Exists(path))
+            if (++_bpAttempts < 10)
             {
                 return;
             }
-            string[] files = Directory.GetFiles(path, "*.jbp");
-            foreach (string text in files)
+            entry.Logger.Error($"blueprint registration still failing after {_bpAttempts} attempts " + $"({num} of {data.BlueprintFiles.Count} files); stopping retries");
+            foreach (SimpleBlueprint item in PendingEnable)
             {
-                if (!data.ExpectedBlueprintFiles.Contains(Path.GetFileName(text)))
+                try
                 {
-                    try
+                    if (ResourcesLibrary.TryGetBlueprint(item.AssetGuid) == item)
                     {
-                        File.Delete(text);
-                        num++;
-                    }
-                    catch (Exception ex)
-                    {
-                        entry.Logger.Error("stale blueprint delete failed: " + text + " :: " + ex.Message);
+                        ResourcesLibrary.BlueprintsCache.RemoveCachedBlueprint(item.AssetGuid);
                     }
                 }
+                catch (Exception ex4)
+                {
+                    ModLogger logger2 = entry.Logger;
+                    BlueprintGuid assetGuid = item.AssetGuid;
+                    logger2.Error("blueprint cleanup failed: " + assetGuid.ToString() + " :: " + ex4.Message);
+                }
+                OwnedBlueprints.Remove(item.AssetGuid);
             }
+            PendingEnable.Clear();
+            _blueprintsReady = true;
         }
-        catch (Exception ex2)
-        {
-            entry.Logger.Error("stale blueprint sweep failed: " + ex2.Message);
-        }
-        if (num > 0)
-        {
-            entry.Logger.Log($"stale blueprint files removed: {num} (overwrite-install cleanup)");
-        }
+    }
+
+    private static InvalidOperationException BlueprintCollision(SimpleBlueprint expected, SimpleBlueprint cached)
+    {
+        string text = ((cached == null) ? "another mod file" : (cached.name + " (" + cached.GetType().Name + ")"));
+        return new InvalidOperationException($"blueprint GUID collision {expected.AssetGuid}: expected {expected.name} ({expected.GetType().Name}), found {text}");
     }
 
     internal static void InjectLocalization(ModData data)
@@ -326,11 +321,7 @@ internal static class Registrar
             _vendorLogDone = true;
             entry.Logger.Log($"vendor entries injected: {InjectedVendorEntries}");
         }
-        if (LocInjected)
-        {
-            return _vendorsDone;
-        }
-        return false;
+        return IsBootstrapped;
     }
 
     internal static void EnsureDisjunctionClones(ModData data, ModEntry entry)
@@ -552,6 +543,7 @@ internal static class Registrar
         {
             try
             {
+                if (!data.ItemsByGuid.ContainsKey(vendor.ItemGuid)) continue;
                 if (!VendorTableGuids.TryGetValue(vendor.Table ?? "", out var value))
                 {
                     entry.Logger.Error("unknown vendor table key: " + vendor.Table);
@@ -563,7 +555,7 @@ internal static class Registrar
                     flag = true;
                     continue;
                 }
-                BlueprintItem blueprintItem = ResourcesLibrary.TryGetBlueprint<BlueprintItem>((vendor.ItemGuid != BlueprintGuid.Empty) ? vendor.ItemGuid : BlueprintGuid.Parse(vendor.Item));
+                BlueprintItem blueprintItem = TryGetRegisteredBlueprint<BlueprintItem>(vendor.ItemGuid);
                 if (blueprintItem == null)
                 {
                     flag = true;
@@ -575,9 +567,9 @@ internal static class Registrar
                     BlueprintComponent[] array = blueprintSharedVendorTable.ComponentsArray ?? Array.Empty<BlueprintComponent>();
                     for (int i = 0; i < array.Length; i++)
                     {
-                        if (array[i] is LootItemsPackFixed lootItemsPackFixed && lootItemsPackFixed.Item?.Item != null)
+                        if (array[i] is LootItemsPackFixed { Item: not null } pack && LootItemItemField.GetValue(pack.Item) is BlueprintItemReference reference)
                         {
-                            value2.Add(lootItemsPackFixed.Item.Item.AssetGuid);
+                            value2.Add(reference.Guid);
                         }
                     }
                     dictionary2[blueprintSharedVendorTable] = value2;
@@ -632,7 +624,7 @@ internal static class Registrar
         SetCachedField(lootItem, LootItemLootField, "m_Loot", null);
         LootItemsPackFixed obj = new LootItemsPackFixed
         {
-            name = "$LootItemsPackFixed$HEM_" + item.AssetGuid.ToString(),
+            name = (AshanGuids.Contains(item.AssetGuid) ? "$LootItemsPackFixed$HEE_" : "$LootItemsPackFixed$HEM_") + item.AssetGuid,
             OwnerBlueprint = table
         };
         SetCachedField(obj, PackItemField, "m_Item", lootItem);

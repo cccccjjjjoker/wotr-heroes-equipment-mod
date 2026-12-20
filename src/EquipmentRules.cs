@@ -201,6 +201,8 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
 
     public void OnEventAboutToTrigger(RuleCalculateWeaponStats evt)
     {
+        // Item tooltips use DefaultUnit, and an unequipped weapon is absent from the wearer's index.
+        if (Main.Enabled) ExpansionMechanics.AddWeaponDamage(evt);
         var mask = Participants(evt);
         if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0)

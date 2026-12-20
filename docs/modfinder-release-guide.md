@@ -13,7 +13,7 @@
 | 已同步 | 在 [generated_manifest.json](https://raw.githubusercontent.com/Pathfinder-WOTR-Modding-Community/ModFinder/main/ManifestUpdater/Resources/generated_manifest.json) 查找该 ID，核对 `Version.Latest.Version` 和 `Version.Latest.Url` | 应对应目标版本及其安装 ZIP |
 | 客户端已验证 | 重启 ModFinder，搜索中文名或 `Heroes of Might and Magic`，用旧版副本验证更新 | 在 UMM 确认版本、单一主包和原设置。实测后再记录成功 |
 
-**归档时的快照**　2026-12-14 核对时，#177 为 Open，内部清单未找到该 ID，客户端更新待验。已发布的 [v0.3.2](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.2) 可直接下载。以后接手时按上表重新核实，Issue 关闭本身不能证明收录。
+**收录进度（2026-12-20）**　原申请 [#177](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder/issues/177) 已关闭。社区内部清单已收录 `HeroesEquipmentMod`，条目列出 153 件装备、32 把成长武器与 10 个共鸣系。每次发版后仍需单独核对生成清单与客户端。
 
 ## 2. 固定项目身份与命名
 
@@ -24,19 +24,23 @@
 | 版本号 | `HeroesEquipmentMod/Info.json` 的 `Version` 与 `src/HeroesEquipmentMod.csproj` 的 `Version` 相同，不带 v |
 | 标签 | 在版本号前加小写 v，如 `v0.3.2` 或 `v0.3.2.1`。新版本应高于上一正式版 |
 | 正式附件 | `HeroesEquipmentMod-<版本号>.zip`，例如 `HeroesEquipmentMod-0.3.2.zip`。只让一个附件匹配过滤器，优先将它作为首个附件 |
-| ZIP 结构 | 单一顶层目录 `HeroesEquipmentMod/`，其下有 `Info.json`、`HeroesEquipmentMod.dll`、`data/`、`blueprints/` 和 `Expansion/`。不含个人设置和缓存 |
+| ZIP 结构 | 单一顶层目录 `HeroesEquipmentMod/`，其下有 `Info.json`、`HeroesEquipmentMod.dll`、`data/`、`blueprints/` 和 `AssetBundles/`。从 0.3.6 起不再包含 `Expansion/`。不含个人设置和缓存 |
 | 兼容关系 | 旧二期和独立连咏已合并，不分开收录。TabletopTweaks-Base 只为《湮灭法杖》的「法师裂解术」提供可选资源 |
 
 [版本解析器](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder/blob/main/ModFinderClient/Mod/ModVersion.cs) 支持多段数字并去掉小写 v。[更新程序](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder/blob/main/ManifestUpdater/Program.cs) 优先读取 GitHub Latest。它会选择第一个匹配 `ReleaseFilter` 的附件，无匹配时回退到首个附件。不要让源码包、补丁包或文档抢占首位，也不要给它们使用相同命名。
 
 ## 3. 每次正式发版
 
+### 0.3.6 覆盖升级
+
+发行包只保留一个 HeroesEquipmentMod/ 目录。退出游戏并备份后，将 ZIP 解压到 Mods/，保留原有 Settings.xml 即可。旧主包内残留的 Expansion/ 不会被读取。早期单独安装的 HeroesEquipmentExpansion 仍需停用。覆盖模拟只验证本地加载路径，ModFinder 下载、UMM 加载与库存仍需实测。
+
 ### 构建与提交流程
 
 - [ ] 核对上一正式版、远端 `main` 及目标标签。确认工作区没有误带的个人文件、备份和凭据。
 - [ ] 同步版本号、README 下载链接、更新日志和升级说明。仅在确有变化时更新收录条目的展示信息。
 - [ ] 在仓库根目录运行 `.\build.ps1 -GameManaged "<游戏目录>\Wrath_Data\Managed"`。检查编译、配装、补丁签名、蓝图标识、双语文本、ZIP 目录与 CRC。记录未实测项。
-- [ ] 将验证通过的同一份安装包从 `outputs/` 复制到 `dist/`，保留历史包。仓库默认忽略 ZIP，必要时仅对本次安装包使用 `git add -f -- dist/<实际文件名>`。
+- [ ] 构建脚本会把同一份安装包写入 `outputs/` 和 `dist/`，核对两份哈希并保留历史包。仓库默认忽略 ZIP，必要时仅对本次安装包使用 `git add -f -- dist/<实际文件名>`。
 - [ ] 复核暂存差异，从干净源码复建并比对 SHA-256。确认发布授权后提交，给同一提交打版本标签，推送主分支和标签。不得移动旧版标签或覆盖历史附件。
 
 ### 发布与回查
@@ -73,6 +77,10 @@ try {
         !$zip.GetEntry('HeroesEquipmentMod/HeroesEquipmentMod.dll')) {
         throw '请检查安装包目录和主 DLL'
     }
+    if (@($zip.Entries | Where-Object { $_.FullName -notlike 'HeroesEquipmentMod/*' -or
+        $_.FullName -like 'HeroesEquipmentMod/Expansion/*' }).Count -gt 0 -or
+        !$zip.GetEntry('HeroesEquipmentMod/data/blueprints.lst') -or
+        !$zip.GetEntry('HeroesEquipmentMod/data/vendors.json')) { throw '请检查单目录包结构' }
     $reader = [System.IO.StreamReader]::new($entries[0].Open())
     try { $packed = $reader.ReadToEnd() | ConvertFrom-Json } finally { $reader.Dispose() }
     if ($packed.Id -cne $info.Id -or $packed.Version -ne $v) { throw '包内 ID 或版本不一致' }
@@ -82,11 +90,11 @@ try {
 
 ## 4. 首次收录与条目维护
 
-以下为 [#177 原申请](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder/issues/177) 中的完整条目，供复用或对照。正式收录后以社区合入的条目为准。不要把此 JSON 加入 UMM 的 `Info.json`，也无需作为 Release 附件发布。
+以下为 2026-12-20 核对的社区内部清单条目。后续以社区合入的条目为准。不要把此 JSON 加入 UMM 的 `Info.json`，也无需作为 Release 附件发布。
 
 ```json
 {
-    "Name": "Heroes of Might and Magic Equipment (英雄无敌装备 · 共鸣)",
+    "Name": "Heroes of Might and Magic Equipment",
     "Author": "YG",
     "Id": {
         "Id": "HeroesEquipmentMod",
@@ -95,11 +103,10 @@ try {
     "Service": {
         "GitHub": {
             "Owner": "cccccjjjjoker",
-            "RepoName": "wotr-heroes-equipment-mod",
-            "ReleaseFilter": "^HeroesEquipmentMod-[0-9].*\\.zip$"
+            "RepoName": "wotr-heroes-equipment-mod"
         }
     },
-    "About": "Adds 86 Heroes of Might and Magic items, including 32 level-scaling dynasty weapons and seven equipment resonance sets. Supports English and Simplified Chinese.",
+    "About": "Adds 153 Heroes of Might and Magic items, including 32 level-scaling dynasty weapons and ten equipment resonance sets. Supports English and Simplified Chinese.",
     "HomepageUrl": "https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod",
     "Tags": [
         "Content",

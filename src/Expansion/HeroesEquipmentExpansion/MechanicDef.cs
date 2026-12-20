@@ -90,7 +90,7 @@ internal sealed class MechanicDef
                             _strFields = new Dictionary<string, string>(StringComparer.Ordinal);
                         }
                         _strFields[name] = text2;
-                        if (text2 != null && text2.Length >= 32 && ModData.TryParseGuid(text2, out var guid2))
+                        if (text2 != null && text2.Length >= 32 && HeroesEquipmentMod.ModData.TryParseGuid(text2, out var guid2))
                         {
                             if (_guidFields == null)
                             {
@@ -155,7 +155,7 @@ internal sealed class MechanicDef
                             {
                                 continue;
                             }
-                            string text = ModData.ReadString(item2);
+                            string text = AshanRules.ReadString(item2);
                             if (string.IsNullOrEmpty(text))
                             {
                                 continue;
@@ -165,7 +165,7 @@ internal sealed class MechanicDef
                                 hashSet2 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                             }
                             hashSet2.Add(text);
-                            if (text.Length >= 32 && ModData.TryParseGuid(text, out var guid))
+                            if (text.Length >= 32 && HeroesEquipmentMod.ModData.TryParseGuid(text, out var guid))
                             {
                                 if (hashSet == null)
                                 {

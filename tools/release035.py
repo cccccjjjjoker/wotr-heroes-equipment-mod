@@ -1,7 +1,7 @@
 """Release-specific invariants checked against the content entering the archive."""
 from pathlib import Path
 import re
-from .content import check, load, read, ROOTS
+from .content import check, load, read, ROOT
 
 
 def verify(bp, cfg, loc, gear, frozen):
@@ -61,7 +61,9 @@ def verify(bp, cfg, loc, gear, frozen):
         check(leather or '!bp_7b95a819181574a4799d93939aa99aff' in armor['m_Enchantments'], slug)
         check(any(c.get('MaxDexBonusShift') == (24 if leather else 17)
                   for c in names[slug + '_Enchant']['Components']), slug)
-    check('!bp_ea30c02bc5814d8fb600e66dc9d3d520' in names['shroomwood-bow']['m_Enchantments'], 'acid burst')
+    bow = names['shroomwood-bow']['m_Enchantments']
+    check(bow.count('!bp_ea30c02bc5814d8fb600e66dc9d3d520') == 1 and
+          '!bp_c7fa5c82d5bb4baf8458dd30981908d1' not in bow, 'acid burst without extra 1d6 acid')
     for key, expected, profs in [('titans-gladius', {'DoubleSlice'}, 0),
                                  ('gauntlets-of-giant-slayer', {'DoubleSlice','EffortlessDualWielding'}, 0),
                                  ('ShadowHunterSet_2pc', {'EffortlessDualWielding'}, 6),
@@ -82,7 +84,7 @@ def verify(bp, cfg, loc, gear, frozen):
     protected = ('03464790f40c3c24aa684b57155f3280','e6b35473a237a6045969253beb09777c')
     src = '\n'.join(read(p) for p in Path('src').rglob('*.cs') if 'obj' not in p.parts and 'bin' not in p.parts)
     for uid in protected:
-        check(uid not in src and all(uid not in read(d/'data/manifest.json') for d in ROOTS), 'runtime buff overwrite')
+        check(uid not in src and uid not in read(ROOT/'data/manifest.json'), 'runtime buff overwrite')
         refs = [v['name'] for v in bp.values() if uid in str(v)]
         check(len(refs) == 3 and all(re.fullmatch(r'(assassins-blade_InvisibilityGreater|sword-of-the-pirate-king_Haste)_T[345]_fixed', n)
               and names[n]['$type'].endswith('BlueprintAbility') for n in refs), refs)

@@ -1,3 +1,4 @@
+using Main = HeroesEquipmentMod.Main;
 using System;
 using System.Collections.Generic;
 using HarmonyLib;
@@ -156,14 +157,14 @@ internal static class MetamagicPatches
     {
         private static void Postfix(BlueprintItemWeapon __instance, ref Feet __result)
         {
-            if (Main.Enabled && _data != null && Registrar.RegisteredModGuids.Contains(__instance.AssetGuid) && _data.WeaponRangesFeet.TryGetValue(__instance.AssetGuid, out var value) && value > 0)
+            if (Main.Enabled && _data != null && HeroesEquipmentMod.Registrar.AshanGuids.Contains(__instance.AssetGuid) && _data.WeaponRangesFeet.TryGetValue(__instance.AssetGuid, out var value) && value > 0)
             {
                 __result = value.Feet();
             }
         }
     }
 
-    private static ModData _data;
+    private static AshanRules _data;
 
     private static ModEntry _entry;
 
@@ -171,7 +172,7 @@ internal static class MetamagicPatches
 
     private static readonly Dictionary<BlueprintActivatableAbility, RodInfo> RodCache = new Dictionary<BlueprintActivatableAbility, RodInfo>();
 
-    internal static void Init(ModData data, ModEntry entry)
+    internal static void Init(AshanRules data, ModEntry entry)
     {
         _data = data;
         _entry = entry;
@@ -207,7 +208,7 @@ internal static class MetamagicPatches
         }
     }
 
-    internal static void VerifyCodexMasterpieceBlueprints(ModData data, ModEntry entry)
+    internal static void VerifyCodexMasterpieceBlueprints(AshanRules data, ModEntry entry)
     {
         if (data == null)
         {
@@ -266,7 +267,7 @@ internal static class MetamagicPatches
         {
             return value;
         }
-        bool flag = RegisteredRodAbilityGuids.Contains(rod.AssetGuid) && Registrar.RegisteredModGuids.Contains(rod.AssetGuid);
+        bool flag = RegisteredRodAbilityGuids.Contains(rod.AssetGuid) && HeroesEquipmentMod.Registrar.AshanGuids.Contains(rod.AssetGuid);
         bool flag2 = false;
         int maxSpellLevel = 10;
         BlueprintAbilityResource blueprintAbilityResource = null;

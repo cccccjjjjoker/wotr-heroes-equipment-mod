@@ -24,19 +24,9 @@ internal sealed class Driver
 
     private static readonly BlueprintGuid NativeEnduringSpellsGreaterGuid = BlueprintGuid.Parse("13f9269b3b48ae94c896f0371ce5e23c");
 
-    private ModData _data;
+    private AshanRules _data;
 
     private ModEntry _entry;
-
-    private float _bootstrapTimer;
-
-    private float _iconRetryDelay;
-
-    private bool _bootstrapped;
-
-    private bool _iconsEnsured;
-
-    private bool _codexVerified;
 
     private readonly Dictionary<BlueprintGuid, BlueprintUnitFact> _facts = new Dictionary<BlueprintGuid, BlueprintUnitFact>();
 
@@ -58,7 +48,7 @@ internal sealed class Driver
 
     private readonly List<EntityFact> _orphanAbilitiesToRemove = new List<EntityFact>();
 
-    internal void Init(ModData data, ModEntry entry)
+    internal void Init(AshanRules data, ModEntry entry)
     {
         _data = data;
         _entry = entry;
@@ -86,8 +76,6 @@ internal sealed class Driver
         Worn.Clear();
         ExpansionMechanics.OnAreaUnload();
     }
-
-    internal bool Initialized => _bootstrapped && _iconsEnsured && _codexVerified;
 
     private static bool IsLiveFact(EntityFact fact)
     {
@@ -131,57 +119,10 @@ internal sealed class Driver
         }
     }
 
-    internal bool Ready()
+    internal void VerifyRods()
     {
-        if (!_bootstrapped)
-        {
-            _bootstrapTimer += Time.unscaledDeltaTime;
-            if (_bootstrapTimer < 0.5f)
-            {
-                return false;
-            }
-            _bootstrapTimer = 0f;
-
-            try
-            {
-                if (!Registrar.Bootstrap(_data, _entry))
-                {
-                    return false;
-                }
-                _bootstrapped = Registrar.IsBootstrapped;
-                if (!_bootstrapped) return false;
-            }
-            catch (Exception ex)
-            {
-                Warn("bootstrap", ex.Message);
-                return false;
-            }
-        }
-        if (!_iconsEnsured && (_iconRetryDelay -= Time.unscaledDeltaTime) <= 0f)
-        {
-            _iconRetryDelay = 0.5f;
-            try
-            {
-                _iconsEnsured = Icons.Ensure(_data, _entry);
-            }
-            catch (Exception ex2)
-            {
-                Warn("icons", ex2.Message);
-            }
-        }
-        if (!_codexVerified)
-        {
-            _codexVerified = true;
-            try
-            {
-                MetamagicPatches.VerifyCodexMasterpieceBlueprints(_data, _entry);
-            }
-            catch (Exception ex3)
-            {
-                Warn("codex", ex3.Message);
-            }
-        }
-        return true;
+        try { MetamagicPatches.VerifyCodexMasterpieceBlueprints(_data, _entry); }
+        catch (Exception ex) { Warn("codex", ex.Message); }
     }
 
     internal void Finish(HashSet<UnitEntityData> units)
@@ -225,7 +166,7 @@ internal sealed class Driver
         }
         foreach (BlueprintGuid setFeatureGuid in _setFeatureGuids)
         {
-            if (Registrar.RegisteredModGuids.Contains(setFeatureGuid) && (!value.TryGetValue(setFeatureGuid, out var value2) || !IsLiveFact(value2)))
+            if (HeroesEquipmentMod.Registrar.AshanGuids.Contains(setFeatureGuid) && (!value.TryGetValue(setFeatureGuid, out var value2) || !IsLiveFact(value2)))
             {
                 Feature directSetFact = origins.Direct(unit, setFeatureGuid);
                 if (directSetFact != null)
@@ -307,13 +248,13 @@ internal sealed class Driver
     {
         _desiredBuffer.Clear();
         foreach (var t in Resonance.Tiers)
-            if (t.s >= 2 && points[t.s] >= t.need && Registrar.RegisteredModGuids.Contains(t.guid)) AddDesired(_desiredBuffer, t.guid, null);
+            if (t.s >= 2 && points[t.s] >= t.need && HeroesEquipmentMod.Registrar.AshanGuids.Contains(t.guid)) AddDesired(_desiredBuffer, t.guid, null);
         return _desiredBuffer;
     }
 
     private void SweepOrphanModAbilities(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)
     {
-        if (Registrar.RegisteredModGuids.Count == 0)
+        if (HeroesEquipmentMod.Registrar.AshanGuids.Count == 0)
         {
             return;
         }
@@ -369,7 +310,7 @@ internal sealed class Driver
             if (entityFact2 != null && entityFact2.IsActive && entityFact2.Blueprint != null && (entityFact2 is Ability || entityFact2 is ActivatableAbility) && !IsAbilityTemporarilyDisabled(entityFact2) && entityFact2.SourceAbility == null && (entityFact2.SourceItem == null || !Worn.Contains(entityFact2.SourceItem)))
             {
                 BlueprintGuid assetGuid = entityFact2.Blueprint.AssetGuid;
-                if (Registrar.RegisteredModGuids.Contains(assetGuid) && !_validModAbilitySet.Contains(entityFact2) && (!desired.ContainsKey(assetGuid) || !_seenDesiredDirectGuids.Add(assetGuid)))
+                if (HeroesEquipmentMod.Registrar.AshanGuids.Contains(assetGuid) && !_validModAbilitySet.Contains(entityFact2) && (!desired.ContainsKey(assetGuid) || !_seenDesiredDirectGuids.Add(assetGuid)))
                 {
                     _orphanAbilitiesToRemove.Add(entityFact2);
                 }

@@ -4,7 +4,17 @@
 
 《开拓者：正义之怒》（Pathfinder: Wrath of the Righteous）的英雄无敌题材装备模组，内置简体中文与英文。
 
-[下载最新版本 (v0.3.5.5)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
+**[下载 v0.3.6.1 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.6.1/HeroesEquipmentMod-0.3.6.1.zip)** · [本版更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.6.1)
+
+## 共鸣图鉴与武器修复
+
+补齐《蕈木弓》《末日之刃》《泰坦风暴长柄刀》《泰坦之剑》《黑魔剑》和《审判之剑》的手持附魔特效。伤害、重击与触发条件保持不变。
+
+打开 UMM（Ctrl + F10），在本模组设置中展开「英雄无敌共鸣图鉴与装备出处」。按共鸣系、章节或关键字查找装备。选择具体体系可查看各档效果。主菜单可查出处，读档后可查看穿戴者、背包或仓库状态。换装或购买后点击「刷新持有状态」。
+
+本版还修复了 13 把武器的常驻附伤显示和 3 把成长武器的升阶附魔。净疗术改用原版战斗日志，怀尔瑟不再单独出售《天界壁垒》的防具组件。
+
+[最新正式版](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
 
 ---
 
@@ -13,7 +23,7 @@
 本模组将《魔法门之英雄无敌》系列中的经典宝物与兵器引入《开拓者：正义之怒》，分布于序章至终局各章节商人处。
 
 - **153 件装备与专属图标**：包含 32 把随使用者等级逐步觉醒的亚山王朝武器，以及覆盖武斗、法系、射手与辅助流派的武器、护甲、盾牌、饰品和快捷栏道具。
-- **套装共鸣与面板预览**：穿戴同系装备达到指定点数即可解锁额外加成，商店与背包详情页底部可直接预览全部档位（实心菱形为已生效，空心菱形为未生效；备用武器组仅预览不计分）。
+- **套装共鸣与面板预览**：10 个共鸣系共含 44 档效果。穿戴同系装备达到指定点数即可解锁额外加成，商店与背包详情页底部可直接预览全部档位（实心菱形为已生效，空心菱形为未生效；备用武器组仅预览不计分）。
 - **定制外观与特效**：核心兵器、盾牌、头饰与护甲配有专属图标、模型或染色外观。
 - **内置可调选项**：安装后可通过 Unity Mod Manager（`Ctrl + F10`）按需开关「冥法连咏」等机制。
 
@@ -25,13 +35,13 @@
 
 ### 全新安装
 
-1. 退出游戏，从 [Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载 `HeroesEquipmentMod-0.3.5.5.zip`。
-2. 解压至游戏根目录下的 `Mods` 文件夹，确认存在 `Mods/HeroesEquipmentMod/Info.json` 以及同目录下的 `Expansion/`。
-3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.5.5` 且处于启用状态。
+1. 退出游戏，下载 [HeroesEquipmentMod-0.3.6.1.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.6.1/HeroesEquipmentMod-0.3.6.1.zip)。
+2. 将压缩包解压到游戏的 `Mods/` 目录。单一主目录 `HeroesEquipmentMod/` 下应有 Info.json、HeroesEquipmentMod.dll、blueprints/、data/ 和 AssetBundles/。
+3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.6.1` 且处于启用状态。
 
 ### 版本升级
 
-- **从 `0.3.0` 及以上版本升级**：退出游戏并备份存档，将新版压缩包解压覆盖至原 `Mods/HeroesEquipmentMod/` 目录即可，保留原有的 `Settings.xml`。
+- 从 0.3.x 升级时，退出游戏，备份存档和模组目录，再解压到 Mods/ 覆盖原主包，保留 Settings.xml。旧主包中残留的 Expansion/ 会被忽略，无需手动删除。
 - **从更早的旧双包版本升级 / 回退**：
 
 <details>

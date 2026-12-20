@@ -105,42 +105,27 @@ internal sealed partial class ExpansionMechanics
         }
         if (ranged)
         {
-            if (W(w, "marksman-crossbow")) Precision(1);
-            if (W(w, "emerald-yumi-bow")) e.Add(Physical(2, Form.Piercing, true));
             if (Gear(u, "sea-elfs-charm")) e.Add(Force(2));
             if (Gear(u, "Forest")) e.Add(Physical(1, Form.Piercing));
             if (crit && Has(u, 34)) e.Add(Physical(6, Form.Piercing));
             if (Has(u, 35) && Gear(t, "Prey")) e.Add(Force(4));
             if (W(w, "ideal-crossbow") && Turn(u).firstShot) e.Add(Force(2));
             if (Gear(u, "ideal-crossbow-aura")) e.Add(Physical(0, Form.Piercing, true, DiceType.Zero, 6));
-            if (W(w, "pirate-crossbow"))
-            {
-                Precision(2);
-                if (r.IsTargetFlatFooted || Bleeding(t)) e.Add(Physical(2, Form.Slashing));
-            }
-            if (W(w, "shroomwood-bow")) e.Add(Element(3, Energy.Acid, true));
+            if (W(w, "pirate-crossbow") && (r.IsTargetFlatFooted || Bleeding(t)))
+                e.Add(Physical(2, Form.Slashing));
         }
         else
         {
-            if (W(w, "moonblade")) { e.Add(Force(2)); if (r.IsSneakAttack) Precision(2); }
-            if (W(w, "armageddons-blade")) e.Add(Element(2, Energy.Fire, true));
+            if (r.IsSneakAttack && W(w, "moonblade")) Precision(2);
             if (charge && W(w, "knights-honor-lance")) { e.Add(Physical(4, Form.Piercing)); e.Add(Element(2, Energy.Holy)); }
-            if (W(w, "titan-storm-fauchard")) e.Add(Element(2, Energy.Electricity, true));
-            if (W(w, "titans-gladius"))
-            {
-                e.Add(Element(3, Energy.Electricity, true));
-                e.Add(Physical(0, Form.Slashing, true, DiceType.Zero, u.Descriptor.Progression.CharacterLevel / 2));
-            }
             if (w.HoldInTwoHands && Gear(u, "gauntlets-of-giant-slayer")) e.Add(Element(2, Energy.Electricity, true));
-            if (W(w, "axe-of-mountain-lords")) e.Add(Physical(2, Form.Bludgeoning, true));
-            if (W(w, "blackshard-dead-knight")) e.Add(Element(Cursed(t) ? 6 : 3, Energy.Unholy));
-            if (W(w, "sword-of-judgement")) e.Add(Element(2 + (IsEvilUnit(t) ? 2 : 0) + (Chaotic(t) ? 2 : 0), Energy.Holy));
-            if (W(w, "minotaurs-axe"))
+            if (W(w, "blackshard-dead-knight") && Cursed(t)) e.Add(Element(3, Energy.Unholy));
+            if (W(w, "sword-of-judgement"))
             {
-                e.Add(Physical(4, Form.Slashing, true));
-                if (crit) e.Add(Physical(4, Form.Bludgeoning, true, DiceType.D10));
+                int extra = (IsEvilUnit(t) ? 2 : 0) + (Chaotic(t) ? 2 : 0);
+                if (extra > 0) e.Add(Element(extra, Energy.Holy));
             }
-            if (W(w, "crimson-scythe")) e.Add(Physical(3, Form.Slashing));
+            if (crit && W(w, "minotaurs-axe")) e.Add(Physical(4, Form.Bludgeoning, true, DiceType.D10));
             if (Gear(u, "helmet-of-naga-lord")) e.Add(Element(3, Energy.Cold, true));
         }
         if (Gear(u, "cloak-of-arkath")) e.Add(Element(2, Energy.Fire));
@@ -234,7 +219,7 @@ internal sealed partial class ExpansionMechanics
     {
         var caster = b.Context.MaybeCaster;
         if (!b.Blueprint.Harmful || caster?.IsPlayerFaction != true || !caster.IsEnemy(b.Owner.Unit) ||
-            b.Context.SourceAbility?.Type != AbilityType.Spell || Registrar.RegisteredModGuids.Contains(b.Blueprint.AssetGuid)) return;
+            b.Context.SourceAbility?.Type != AbilityType.Spell || HeroesEquipmentMod.Registrar.AshanGuids.Contains(b.Blueprint.AssetGuid)) return;
         SpellHit(caster, b.Owner.Unit, b.Context.SourceAbility);
     }
 

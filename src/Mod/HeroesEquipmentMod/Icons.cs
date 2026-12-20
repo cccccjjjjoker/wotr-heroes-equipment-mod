@@ -13,86 +13,98 @@ internal static class Icons
 {
     private static readonly Dictionary<string, Sprite> Cache = new Dictionary<string, Sprite>(StringComparer.Ordinal);
 
-    private static bool _done;
+    private static readonly HashSet<BlueprintGuid> Finished = new HashSet<BlueprintGuid>();
 
-    internal static void Ensure(ModData data, ModEntry entry)
+    private static readonly HashSet<string> Reported = new HashSet<string>(StringComparer.Ordinal);
+
+    internal static bool Ensure(ModData data, ModEntry entry)
     {
-        if (_done || data == null)
+        if (data == null)
         {
-            return;
+            return true;
         }
         FieldInfo field = typeof(BlueprintItem).GetField("m_Icon", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
         if (field == null)
         {
             Warn(entry, "icons: BlueprintItem.m_Icon not found");
-            return;
+            return false;
         }
-        int num = 0;
-        foreach (ItemDef item in data.Items)
+        bool flag = false;
+        for (int i = 0; i < data.Items.Count; i++)
         {
-            if (string.IsNullOrEmpty(item.IconFile))
+            ItemDef itemDef = data.Items[i];
+            if (string.IsNullOrEmpty(itemDef.IconFile) || itemDef.ItemGuid == BlueprintGuid.Empty || Finished.Contains(itemDef.ItemGuid))
             {
                 continue;
             }
             try
             {
-                if (string.IsNullOrEmpty(item.Guid))
+                BlueprintItem blueprintItem = Registrar.TryGetRegisteredBlueprint<BlueprintItem>(itemDef.ItemGuid);
+                if (blueprintItem == null)
                 {
+                    flag = true;
                     continue;
                 }
-                BlueprintItem blueprintItem = ResourcesLibrary.TryGetBlueprint<BlueprintItem>(BlueprintGuid.Parse(item.Guid));
-                if (blueprintItem != null)
-                {
-                    Sprite sprite = Load(item.IconFile, item.Slug);
-                    if (!(sprite == null))
-                    {
-                        field.SetValue(blueprintItem, sprite);
-                        num++;
-                    }
-                }
+                Sprite value = Load(itemDef.IconFile, itemDef.Slug);
+                field.SetValue(blueprintItem, value);
+                Finished.Add(itemDef.ItemGuid);
             }
             catch (Exception ex)
             {
-                Warn(entry, "icons: " + item.Slug + ": " + ex.Message);
+                flag = true;
+                Warn(entry, "icons: " + itemDef.Slug + ": " + ex.Message);
             }
         }
-        if (num > 0)
-        {
-            _done = true;
-        }
-        entry.Logger.Log("icon art applied: " + num + " items");
+        return !flag;
     }
 
     private static Sprite Load(string path, string slug)
     {
-        if (Cache.TryGetValue(path, out var value))
+        if (Cache.TryGetValue(path, out var value) && value != null)
         {
             return value;
         }
-        if (!File.Exists(path))
-        {
-            return null;
-        }
         byte[] data = File.ReadAllBytes(path);
         Texture2D texture2D = new Texture2D(2, 2, TextureFormat.RGBA32, mipChain: false);
-        texture2D.name = "heroes-equipment/" + slug;
-        if (!texture2D.LoadImage(data, markNonReadable: false))
+        Sprite sprite = null;
+        try
         {
-            return null;
+            texture2D.name = "heroes-equipment/" + slug;
+            if (!texture2D.LoadImage(data, markNonReadable: true))
+            {
+                throw new InvalidDataException("could not decode " + path);
+            }
+            texture2D.wrapMode = TextureWrapMode.Clamp;
+            texture2D.filterMode = FilterMode.Bilinear;
+            sprite = Sprite.Create(texture2D, new Rect(0f, 0f, texture2D.width, texture2D.height), new Vector2(0.5f, 0.5f), 100f, 0u, SpriteMeshType.FullRect);
+            if (sprite == null)
+            {
+                throw new InvalidOperationException("could not create sprite from " + path);
+            }
+            sprite.name = texture2D.name;
+            Cache[path] = sprite;
+            return sprite;
         }
-        texture2D.wrapMode = TextureWrapMode.Clamp;
-        texture2D.filterMode = FilterMode.Bilinear;
-        Sprite sprite = Sprite.Create(texture2D, new Rect(0f, 0f, texture2D.width, texture2D.height), new Vector2(0.5f, 0.5f), 100f, 0u, SpriteMeshType.FullRect);
-        sprite.name = "heroes-equipment/" + slug;
-        Cache[path] = sprite;
-        return sprite;
+        catch
+        {
+            if (sprite != null)
+            {
+                UnityEngine.Object.Destroy(sprite);
+            }
+            UnityEngine.Object.Destroy(texture2D);
+            throw;
+        }
     }
 
     private static void Warn(ModEntry entry, string message)
     {
-        if (entry != null && entry.Logger != null)
+        if (Reported.Add(message) && entry != null)
         {
-            entry.Logger.Warning(message);
+            ModLogger logger = entry.Logger;
+            if (logger != null)
+            {
+                logger.Warning(message);
+            }
         }
     }
 }

@@ -9,7 +9,9 @@ namespace HeroesEquipmentMod;
 
 internal sealed class ModData
 {
-    public string Root;
+    // Shared objects, indexed separately only where the legacy rule handlers differ.
+    internal readonly HeroesEquipmentExpansion.AshanRules Ashan = new();
+    internal readonly Dictionary<BlueprintGuid, ItemDef> PrimaryItems = new();
 
     public readonly List<string> BlueprintFiles = new List<string>();
 
@@ -60,32 +62,23 @@ internal sealed class ModData
 
     public static ModData Load(string modPath)
     {
-        ModData modData = new ModData
+        var modData = new ModData();
+        // The shipping list is exhaustive. Never enumerate the installation tree.
+        foreach (string file in File.ReadAllLines(Path.Combine(modPath, "data", "blueprints.lst")))
         {
-            Root = modPath
-        };
-        string text = Path.Combine(modPath, "blueprints");
-        if (!Directory.Exists(text))
-        {
-            throw new DirectoryNotFoundException("missing blueprints directory: " + text);
+            if (file != Path.GetFileName(file) || !file.EndsWith(".jbp", StringComparison.Ordinal) ||
+                !modData.ExpectedBlueprintFiles.Add(file))
+                throw new InvalidDataException("Invalid blueprint filename: " + file);
+            modData.BlueprintFiles.Add(Path.Combine(modPath, "blueprints", file));
         }
-        modData.BlueprintFiles.AddRange((from p in Directory.GetFiles(text, "*.jbp")
-                                         orderby (!Path.GetFileName(p).Contains("_WeaponType.")) ? 1 : 0
-                                         select p).ThenBy((string p) => p, StringComparer.Ordinal));
-        string path = Path.Combine(modPath, "data", "blueprints.lst");
-        if (File.Exists(path))
-        {
-            string[] array = File.ReadAllLines(path);
-            for (int i = 0; i < array.Length; i++)
-            {
-                string text2 = array[i].Trim();
-                if (!string.IsNullOrEmpty(text2))
-                {
-                    modData.ExpectedBlueprintFiles.Add(text2);
-                }
-            }
-        }
+        modData.BlueprintFiles.Sort((a, b) => {
+            int order = b.Contains("_WeaponType.").CompareTo(a.Contains("_WeaponType."));
+            return order != 0 ? order : string.CompareOrdinal(a, b);
+        });
         JObject jObject = JObject.Parse(File.ReadAllText(Path.Combine(modPath, "data", "manifest.json")));
+        var ashan = (JObject)jObject["ashan"];
+        foreach (var id in ashan["blueprint_guids"])
+            modData.Ashan.Guids.Add(BlueprintGuid.Parse((string)id));
         modData.ShadowsteelUseFallbackScheme2 = jObject["shadowsteel_scheme2"] != null && (bool)jObject["shadowsteel_scheme2"];
         if (jObject["legacy_stub_guids"] is JArray jArray)
         {
@@ -138,7 +131,10 @@ internal sealed class ModData
             if (item3.ItemGuid != BlueprintGuid.Empty)
             {
                 modData.ItemGuidSet.Add(item3.ItemGuid);
-                modData.ItemsByGuid[item3.ItemGuid] = item3;
+                modData.ItemsByGuid.Add(item3.ItemGuid, item3);
+                if (modData.Ashan.Guids.Contains(item3.ItemGuid))
+                    modData.Ashan.Index(item3);
+                else modData.PrimaryItems.Add(item3.ItemGuid, item3);
             }
             if (item3.Resonances.Count > 0)
             {
@@ -185,6 +181,11 @@ internal sealed class ModData
                 string value = (string)jObject7["buff"];
                 string value2 = (string)jObject7["per_combat_res"];
                 TryParseGuid(text3, out var guid2);
+                if (modData.Ashan.Guids.Contains(guid2))
+                {
+                    modData.Ashan.AddMechanic(jObject7);
+                    continue;
+                }
                 TryParseGuid(text4, out var guid3);
                 TryParseGuid(value, out var guid4);
                 TryParseGuid(value2, out var guid5);
@@ -226,6 +227,11 @@ internal sealed class ModData
                 {
                     string text5 = (string)jObject8["guid"];
                     TryParseGuid(text5, out var guid6);
+                    if (modData.Ashan.Guids.Contains(guid6))
+                    {
+                        modData.Ashan.AddAbility(jObject8, guid6);
+                        continue;
+                    }
                     DynamicAbilityDef dynamicAbilityDef = new DynamicAbilityDef
                     {
                         Guid = text5,
@@ -249,6 +255,7 @@ internal sealed class ModData
                 }
             }
         }
+        modData.Ashan.Configure(ashan, jObject["sets"]);
         foreach (ItemDef item6 in modData.Items)
         {
             string text6 = Path.Combine(modPath, "data", "icons", item6.Slug + ".png");
@@ -298,6 +305,7 @@ internal sealed class ModData
             En = (string)o["en"],
             Shop = (string)o["shop"],
             Kind = (string)o["kind"],
+            Slot = (string)o["slot"],
             Material = (string)o["material"],
             Cost = ((o["cost"] != null) ? ((int)o["cost"]) : 0),
             Stock = ((o["stock"] == null) ? 1 : ((int)o["stock"])),
@@ -381,6 +389,12 @@ internal sealed class ModData
             string text6 = (string)jObject2["enchant"];
             TryParseGuid(text5, out var guid5);
             TryParseGuid(text6, out var guid6);
+            itemDef.FeatureGuid = guid5;
+            itemDef.EnchantGuid = guid6;
+            TryParseGuid((string)jObject2["armor_component"], out itemDef.ArmorComponentGuid);
+            if (jObject2["ability_resources"] is JArray resources)
+                foreach (var id in resources)
+                    if (TryParseGuid((string)id, out var resource)) itemDef.AbilityResourceGuids.Add(resource);
             itemDef.Static = new StaticDef
             {
                 Feature = text5,
@@ -399,6 +413,7 @@ internal sealed class ModData
                 foreach (JToken item7 in jArray7)
                 {
                     itemDef.Static.Abilities.Add((string)item7);
+                    if (TryParseGuid((string)item7, out var ability)) itemDef.AbilityGuids.Add(ability);
                 }
             }
             if (jObject2["ability_modes"] is JArray jArray8)

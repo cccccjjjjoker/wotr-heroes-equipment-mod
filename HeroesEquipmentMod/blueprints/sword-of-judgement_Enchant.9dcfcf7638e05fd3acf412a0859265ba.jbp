@@ -1,5 +1,5 @@
 {
- "AssetId": "5f9a459d23285558a89fed3851065dd2",
+ "AssetId": "9dcfcf7638e05fd3acf412a0859265ba",
  "Data": {
   "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
   "PrototypeLink": null,
@@ -8,21 +8,21 @@
    {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Flags": 0,
-    "m_Feature": "!bp_9b89a1f4cc4d53cc9322e554f177341d",
-    "name": "$AddUnitFeatureEquipment$91b9578e-2cc8-53a6-a9c9-6179f268272d"
+    "m_Feature": "!bp_f5f89f967dd15c97bc40914b67cd0ddd",
+    "name": "$AddUnitFeatureEquipment$5987844e-d402-5afa-a0f2-de47b092342b"
    }
   ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_EnchantName": {
-   "m_Key": "802cd291-1afe-51ac-8d75-a46c32efcc5c",
+   "m_Key": "e1845b67-73ea-51ad-a51c-b88758cd47e5",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_Description": {
-   "m_Key": "72d8136e-f8e2-5218-8366-859eea1d6d86",
+   "m_Key": "59d06497-3b04-514b-9b4f-398d99656452",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
@@ -44,7 +44,9 @@
   },
   "m_EnchantmentCost": 10,
   "m_IdentifyDC": 10,
-  "WeaponFxPrefab": null,
-  "name": "titan-storm-fauchard_Enchant"
+  "WeaponFxPrefab": {
+   "AssetId": "d739a9e236ba6164ab854b356bfb6ed5"
+  },
+  "name": "sword-of-judgement_Enchant"
  }
 }

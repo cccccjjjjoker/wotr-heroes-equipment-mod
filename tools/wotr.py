@@ -19,10 +19,21 @@ ROOT = TOOLS.parent
 CACHE = TOOLS / 'index'
 DB = CACHE / 'wotr.sqlite'
 READER = 'WotrMetadata.exe'
-TREES = [ROOT / 'HeroesEquipmentMod', ROOT / 'HeroesEquipmentExpansion']
-DEFAULT_GAME = Path(os.environ.get('WOTR_GAME', 'D:/Steam/steamapps/common/Pathfinder Second Adventure'))
+CONTENT = ROOT / 'HeroesEquipmentMod'
 LANGS = ('zhCN', 'enGB')
 SCHEMA = 2
+
+
+def default_game():
+    if os.environ.get('WOTR_GAME'):
+        return Path(os.environ['WOTR_GAME'])
+    try:
+        import winreg
+        key = r'SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 1184370'
+        with winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE, key) as handle:
+            return Path(winreg.QueryValueEx(handle, 'InstallLocation')[0])
+    except (ImportError, OSError):
+        return None
 
 
 def load(path):
@@ -165,7 +176,7 @@ def status(db, game, deep):
     print('Assembly-CSharp SHA-256', stamps['assembly'][-1])
     print('blueprints.zip SHA-256', stamps['assets'][-1])
     cfg = resonance()
-    print('当前仓库', load(TREES[0] / 'Info.json')['Version'], len(cfg['items']), '件',
+    print('当前仓库', load(CONTENT / 'Info.json')['Version'], len(cfg['items']), '件',
           len(cfg['sets']), '系', len(cfg['tiers']), '档')
     for name in ('WeaponFocusPlus', 'FeatTaxStandalone', 'WorldCrawl', 'TabletopTweaks-Base'):
         info = game / 'Mods' / name / 'Info.json'
@@ -255,7 +266,7 @@ def read_il(db, game, typ, method, match):
 
 
 def resonance():
-    return load(TREES[0] / 'data/resonance.json')
+    return load(CONTENT / 'data/resonance.json')
 
 
 def matches(key, values):
@@ -290,12 +301,12 @@ def items(key):
     cfg = resonance()
     by_id = {i['id']: i for i in cfg['items']}
     hits = []
-    for tree in TREES:
-        manifest = load(tree / 'data/manifest.json')
-        for i in manifest['items']:
-            names = [i[k] for k in ('cn', 'en', 'slug', 'guid')]
-            if matches(key, names + [i['shop']]):
-                hits.append((key.casefold() not in [s.casefold() for s in names], tree, i, manifest))
+    tree = CONTENT
+    manifest = load(tree / 'data/manifest.json')
+    for i in manifest['items']:
+        names = [i[k] for k in ('cn', 'en', 'slug', 'guid')]
+        if matches(key, names + [i['shop']]):
+            hits.append((key.casefold() not in [s.casefold() for s in names], tree, i, manifest))
     for partial, tree, i, manifest in sorted(hits, key=lambda t: t[0]):
         slug, guid = i['slug'], i['guid']
         yield f'{i["cn"]}  {slug}  {guid}  {i["shop"]}  {i["cost"]} G'
@@ -321,18 +332,18 @@ def items(key):
 
 
 def mod_blueprints(key, match):
-    for tree in TREES:
-        for path in sorted((tree / 'blueprints').glob('*.jbp')):
-            if not matches(key, [path.name]):
+    tree = CONTENT
+    for path in sorted((tree / 'blueprints').glob('*.jbp')):
+        if not matches(key, [path.name]):
+            continue
+        d = load(path)['Data']
+        yield f'{path.relative_to(ROOT).as_posix()}  {d["$type"].split(", ")[-1]}'
+        for c in d.get('Components') or []:
+            if match and not matches(match, [c['$type']]):
                 continue
-            d = load(path)['Data']
-            yield f'{path.relative_to(ROOT).as_posix()}  {d["$type"].split(", ")[-1]}'
-            for c in d.get('Components') or []:
-                if match and not matches(match, [c['$type']]):
-                    continue
-                details = ' '.join(f'{k}={v}' for k, v in c.items()
-                                   if k not in ('$type', 'name', 'm_Flags') and isinstance(v, (str, int)))
-                yield '  ' + c['$type'].split(', ')[-1] + '  ' + details
+            details = ' '.join(f'{k}={v}' for k, v in c.items()
+                               if k not in ('$type', 'name', 'm_Flags') and isinstance(v, (str, int)))
+            yield '  ' + c['$type'].split(', ')[-1] + '  ' + details
 
 
 def topics(key):
@@ -379,7 +390,7 @@ topic [关键词]                            复用笔记与已知陷阱
     parser.add_argument('mode', nargs='?', default='status',
                         choices='status rebuild api member il bp field component term item set mod src topic'.split())
     parser.add_argument('query', nargs='*')
-    parser.add_argument('--game', type=Path, default=DEFAULT_GAME)
+    parser.add_argument('--game', type=Path, default=default_game())
     parser.add_argument('--deep', action='store_true', help='额外核对所有输入文件的 SHA-256')
     parser.add_argument('-n', '--limit', type=int, default=16, help='结果行数，默认 16')
     parser.add_argument('--width', type=int, default=260, help='每行最大字符数，0 表示不限')
@@ -397,6 +408,8 @@ topic [关键词]                            复用笔记与已知陷阱
     if mode in live:
         func, *query = live[mode]
         return display(func(*query), args)
+    if args.game is None:
+        parser.error('请用 --game 或 WOTR_GAME 指定游戏目录')
     game = args.game.resolve()
     if mode == 'rebuild':
         rebuild(game)

@@ -1,3 +1,4 @@
+using Main = HeroesEquipmentMod.Main;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -581,7 +582,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
     private static ExpansionMechanics _instance;
     internal static ExpansionMechanics Handler => _instance;
 
-    private static ModData _data;
+    private static AshanRules _data;
 
     private static ModEntry _entry;
 
@@ -894,7 +895,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
         return baseValue + _durationRank.bonus;
     }
 
-    internal static void Init(ModData data, ModEntry entry)
+    internal static void Init(AshanRules data, ModEntry entry)
     {
         _data = data;
         _entry = entry;
@@ -3242,7 +3243,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
             {
                 int num8 = Math.Min(5, Math.Max(1, bestActiveMech3.Int("max_stacks", 5)));
                 BlueprintBuff buffBp = GetBuffBp(bestActiveMech3.BuffGuid);
-                if (buffBp != null && buffBp.Ranks < num8 && Registrar.RegisteredModGuids.Contains(buffBp.AssetGuid))
+                if (buffBp != null && buffBp.Ranks < num8 && HeroesEquipmentMod.Registrar.AshanGuids.Contains(buffBp.AssetGuid))
                 {
                     buffBp.Ranks = num8;
                 }

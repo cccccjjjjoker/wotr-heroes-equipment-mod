@@ -30,7 +30,9 @@ public static class Main
             ModData modData = ModData.Load(modEntry.Path);
             Resonance.Load(modEntry.Path);
             ChainCasting.Initialize(modEntry);
-            if (!HeroesEquipmentExpansion.Main.Load(modEntry)) return false;
+            HeroesEquipmentExpansion.MetamagicPatches.Init(modData.Ashan, modEntry);
+            HeroesEquipmentExpansion.ExpansionMechanics.Init(modData.Ashan, modEntry);
+            CodexPanel.Init(modData);
             Bootstrap.Init(modEntry.Path, modEntry.Logger);
             SoulreaverRefund.Warn = delegate (string msg)
             {
@@ -38,9 +40,9 @@ public static class Main
             };
             SoulreaverRefund.Init(modData);
             ShadowsteelArmorPatch.Init(modData);
-            EquipmentVisualTintPatch.Init(modData, HeroesEquipmentExpansion.Main.Content);
+            EquipmentVisualTintPatch.Init(modData);
             EquipmentMechanics.Init(modData, modEntry);
-            EquipmentIndex.Init(modData, HeroesEquipmentExpansion.Main.Content);
+            EquipmentIndex.Init(modData);
             EquipmentRules.Subscribe();
             new Harmony("HeroesEquipmentMod.hooks").PatchAll(typeof(Main).Assembly);
             GameObject gameObject = new GameObject("HeroesEquipmentMod.Driver");
@@ -62,7 +64,6 @@ public static class Main
         Enabled = value;
         StaffEffects.Refresh();
         ChainCasting.Refresh();
-        HeroesEquipmentExpansion.Main.SetEnabled(value);
         if (value)
         {
             Driver.NotifyEnabled();

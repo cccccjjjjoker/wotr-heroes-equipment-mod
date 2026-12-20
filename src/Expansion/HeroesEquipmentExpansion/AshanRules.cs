@@ -1,22 +1,16 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
-using System.IO;
-using System.Linq;
+using ItemDef = HeroesEquipmentMod.ItemDef;
+using static HeroesEquipmentMod.ModData;
 using Kingmaker.Blueprints;
-using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
-using UnityModManagerNet;
 
 namespace HeroesEquipmentExpansion;
 
-internal sealed class ModData
+internal sealed class AshanRules
 {
-    public string Root;
-
-    public readonly List<string> BlueprintFiles = new List<string>();
-
-    public readonly HashSet<string> ExpectedBlueprintFiles = new HashSet<string>(StringComparer.Ordinal);
+    internal readonly HashSet<BlueprintGuid> Guids = new();
 
     public readonly List<ItemDef> Items = new List<ItemDef>();
 
@@ -44,24 +38,9 @@ internal sealed class ModData
 
     public readonly List<CodexRodDef> CodexRods = new List<CodexRodDef>();
 
-    public readonly List<LocEntry> Loc = new List<LocEntry>();
-
-    public readonly List<VendorEntry> Vendors = new List<VendorEntry>();
-
     public BlueprintGuid CommanderEnduringT1;
 
     public BlueprintGuid CommanderEnduringT2;
-
-    internal static bool TryParseGuid(string value, out BlueprintGuid guid)
-    {
-        if (!string.IsNullOrEmpty(value) && Guid.TryParse(value, out var result))
-        {
-            guid = new BlueprintGuid(result);
-            return guid != BlueprintGuid.Empty;
-        }
-        guid = BlueprintGuid.Empty;
-        return false;
-    }
 
     internal static string ReadString(JToken token)
     {
@@ -94,162 +73,19 @@ internal sealed class ModData
         return token.Value<bool>();
     }
 
-    private static JToken ReadJson(string path)
+    internal void Index(ItemDef item)
     {
-        if (!File.Exists(path))
-        {
-            return null;
-        }
-        try
-        {
-            return JToken.Parse(File.ReadAllText(path));
-        }
-        catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is JsonException)
-        {
-            ModEntry modEntry = Main.ModEntry;
-            if (modEntry != null)
-            {
-                ModLogger logger = modEntry.Logger;
-                if (logger != null)
-                {
-                    logger.Warning(Path.GetFileName(path) + ": " + ex.Message);
-                }
-            }
-            return null;
-        }
+        Items.Add(item);
+        ItemGuidSet.Add(item.ItemGuid);
+        ItemsByGuid.Add(item.ItemGuid, item);
+        ItemsBySlug.Add(item.Slug, item);
+        if (item.HasTag("UniversalNecroWildcard")) NecroWildcards.ExpansionWildcardGuids.Add(item.ItemGuid);
     }
 
-    private static string FindIcon(string modPath, string relativePath)
+    internal void Configure(JObject manifest, JToken originalSets)
     {
-        if (string.IsNullOrWhiteSpace(relativePath) || Path.IsPathRooted(relativePath))
-        {
-            return null;
-        }
-        try
-        {
-            string text = Path.GetFullPath(modPath).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
-            string fullPath = Path.GetFullPath(Path.Combine(text, relativePath));
-            return (fullPath.StartsWith(text, StringComparison.OrdinalIgnoreCase) && File.Exists(fullPath)) ? fullPath : null;
-        }
-        catch (Exception ex) when (ex is ArgumentException || ex is NotSupportedException || ex is IOException)
-        {
-            return null;
-        }
-    }
-
-    public static ModData Load(string modPath)
-    {
-        ModData modData = new ModData
-        {
-            Root = modPath
-        };
-        string path = Path.Combine(modPath, "blueprints");
-        if (Directory.Exists(path))
-        {
-            modData.BlueprintFiles.AddRange((from p in Directory.GetFiles(path, "*.jbp")
-                                             orderby (!Path.GetFileName(p).Contains("_WeaponType.")) ? 1 : 0
-                                             select p).ThenBy((string p) => p, StringComparer.Ordinal));
-        }
-        string path2 = Path.Combine(modPath, "data", "blueprints.lst");
-        if (File.Exists(path2))
-        {
-            string[] array = File.ReadAllLines(path2);
-            for (int i = 0; i < array.Length; i++)
-            {
-                string text = array[i].Trim();
-                if (!string.IsNullOrEmpty(text))
-                {
-                    modData.ExpectedBlueprintFiles.Add(text);
-                }
-            }
-        }
-        Dictionary<string, string> dictionary = new Dictionary<string, string>(StringComparer.Ordinal);
-        if (ReadJson(Path.Combine(modPath, "data", "icons", "manifest.json")) is JObject jObject && jObject["icons"] is JObject jObject2)
-        {
-            foreach (JProperty item in jObject2.Properties())
-            {
-                string value = (string)item.Value;
-                if (!string.IsNullOrEmpty(value))
-                {
-                    dictionary[item.Name] = value;
-                }
-            }
-        }
-        if (ReadJson(Path.Combine(modPath, "data", "manifest.json")) is JObject manifest)
-        {
-            ParseManifest(modData, manifest, modPath, dictionary);
-        }
-        if (ReadJson(Path.Combine(modPath, "data", "localization.json")) is JObject jObject3 && jObject3["LocalizedStrings"] is JArray jArray)
-        {
-            foreach (JToken item2 in jArray)
-            {
-                if (item2 is JObject jObject4)
-                {
-                    modData.Loc.Add(new LocEntry
-                    {
-                        Key = ReadString(jObject4["Key"]),
-                        SimpleName = ReadString(jObject4["SimpleName"]),
-                        En = ReadString(jObject4["enGB"]),
-                        Zh = ReadString(jObject4["zhCN"])
-                    });
-                }
-            }
-        }
-        if (ReadJson(Path.Combine(modPath, "data", "vendors.json")) is JArray jArray2)
-        {
-            foreach (JToken item3 in jArray2)
-            {
-                if (item3 is JObject jObject5)
-                {
-                    string text2 = ReadString(jObject5["item"]);
-                    if (TryParseGuid(text2, out var guid))
-                    {
-                        modData.Vendors.Add(new VendorEntry
-                        {
-                            Table = ReadString(jObject5["table"]),
-                            Item = text2,
-                            ItemGuid = guid,
-                            Name = ReadString(jObject5["name"]),
-                            Count = ReadInt(jObject5["count"], 1),
-                            Cost = ReadInt(jObject5["cost"])
-                        });
-                    }
-                }
-            }
-        }
-        return modData;
-    }
-
-    private static void ParseManifest(ModData data, JObject manifest, string modPath, Dictionary<string, string> iconMap)
-    {
-        if (manifest["items"] is JArray jArray)
-        {
-            foreach (JToken item in jArray)
-            {
-                if (!(item is JObject o))
-                {
-                    continue;
-                }
-                ItemDef itemDef = ParseItem(o, modPath, iconMap);
-                if (!(itemDef.ItemGuid == BlueprintGuid.Empty) && data.ItemGuidSet.Add(itemDef.ItemGuid))
-                {
-                    data.Items.Add(itemDef);
-                    if (itemDef.ItemGuid != BlueprintGuid.Empty)
-                    {
-                        data.ItemsByGuid[itemDef.ItemGuid] = itemDef;
-                    }
-                    if (!string.IsNullOrEmpty(itemDef.Slug))
-                    {
-                        data.ItemsBySlug[itemDef.Slug] = itemDef;
-                    }
-                    if (itemDef.HasTag("UniversalNecroWildcard") && itemDef.ItemGuid != BlueprintGuid.Empty)
-                    {
-                        data.NecroWildcards.ExpansionWildcardGuids.Add(itemDef.ItemGuid);
-                    }
-                }
-            }
-        }
-        ParseNecroWildcards(manifest["necro_wildcards"], manifest["v1_sets"], data);
+        var data = this;
+        ParseNecroWildcards(manifest["necro_wildcards"], originalSets, data);
         if (manifest["commander_enduring"] is JObject jObject)
         {
             TryParseGuid(ReadString(jObject["t1"]), out data.CommanderEnduringT1);
@@ -272,101 +108,6 @@ internal sealed class ModData
                 if (item3 is JObject jObject3)
                 {
                     data.Sets.Add(ParseSet(ReadString(jObject3["id"]) ?? ReadString(jObject3["name"]) ?? "", jObject3, data));
-                }
-            }
-        }
-        if (manifest["mechanics"] is JArray jArray3)
-        {
-            foreach (JToken item4 in jArray3)
-            {
-                if (!(item4 is JObject jObject4))
-                {
-                    continue;
-                }
-                string text = ReadString(jObject4["feature"]);
-                string text2 = ReadString(jObject4["item"]);
-                string text3 = ReadString(jObject4["weapon"]);
-                string text4 = ReadString(jObject4["buff"]);
-                string text5 = ReadString(jObject4["ability"]);
-                string text6 = ReadString(jObject4["resource"]);
-                string text7 = ReadString(jObject4["per_combat_res"]);
-                TryParseGuid(text, out var guid);
-                TryParseGuid(text2, out var guid2);
-                TryParseGuid(text3, out var guid3);
-                TryParseGuid(text4, out var guid4);
-                TryParseGuid(text5, out var guid5);
-                TryParseGuid(text6, out var guid6);
-                TryParseGuid(text7, out var guid7);
-                MechanicDef mechanicDef = new MechanicDef
-                {
-                    Kind = (ReadString(jObject4["kind"]) ?? ""),
-                    Slug = (ReadString(jObject4["slug"]) ?? ""),
-                    Feature = text,
-                    Item = text2,
-                    Weapon = text3,
-                    Buff = text4,
-                    Ability = text5,
-                    Resource = text6,
-                    PerCombatRes = text7,
-                    FeatureGuid = guid,
-                    ItemGuid = guid2,
-                    WeaponGuid = guid3,
-                    BuffGuid = guid4,
-                    AbilityGuid = guid5,
-                    ResourceGuid = guid6,
-                    PerCombatResGuid = guid7,
-                    Raw = jObject4
-                };
-                if (string.IsNullOrWhiteSpace(mechanicDef.Kind))
-                {
-                    continue;
-                }
-                mechanicDef.Preparse();
-                data.Mechanics.Add(mechanicDef);
-                if (!data.MechanicsByKind.TryGetValue(mechanicDef.Kind, out var value))
-                {
-                    value = (data.MechanicsByKind[mechanicDef.Kind] = new List<MechanicDef>());
-                }
-                value.Add(mechanicDef);
-                if (guid != BlueprintGuid.Empty)
-                {
-                    if (!data.MechanicsByFeatureGuid.TryGetValue(guid, out var value2))
-                    {
-                        value2 = (data.MechanicsByFeatureGuid[guid] = new List<MechanicDef>());
-                    }
-                    value2.Add(mechanicDef);
-                }
-            }
-        }
-        if (manifest["dynamic_abilities"] is JArray jArray4)
-        {
-            foreach (JToken item5 in jArray4)
-            {
-                if (!(item5 is JObject jObject5))
-                {
-                    continue;
-                }
-                string text8 = ReadString(jObject5["guid"]) ?? ReadString(jObject5["ability"]);
-                if (TryParseGuid(text8, out var guid8))
-                {
-                    DynamicAbilityDef dynamicAbilityDef = new DynamicAbilityDef
-                    {
-                        Guid = text8,
-                        ParsedGuid = guid8,
-                        Slug = (ReadString(jObject5["slug"]) ?? ""),
-                        ClMode = (ReadString(jObject5["cl_mode"]) ?? "dyn"),
-                        ClValue = ReadInt(jObject5["cl_value"]),
-                        ClBonus = ReadInt(jObject5["cl_bonus"]),
-                        DcMode = (ReadString(jObject5["dc_mode"]) ?? "dyn"),
-                        DcValue = ReadInt(jObject5["dc_value"]),
-                        DcBonus = ReadInt(jObject5["dc_bonus"]),
-                        SpellLevel = ReadInt(jObject5["spell_level"], -1)
-                    };
-                    data.DynamicAbilities.Add(dynamicAbilityDef);
-                    if (guid8 != BlueprintGuid.Empty)
-                    {
-                        data.DynamicAbilitiesByGuid[guid8] = dynamicAbilityDef;
-                    }
                 }
             }
         }
@@ -446,7 +187,84 @@ internal sealed class ModData
         }
     }
 
-    private static void ParseNecroWildcards(JToken token, JToken topLevelV1Sets, ModData data)
+    internal void AddMechanic(JObject jObject4)
+    {
+        string text = ReadString(jObject4["feature"]);
+        string text2 = ReadString(jObject4["item"]);
+        string text3 = ReadString(jObject4["weapon"]);
+        string text4 = ReadString(jObject4["buff"]);
+        string text5 = ReadString(jObject4["ability"]);
+        string text6 = ReadString(jObject4["resource"]);
+        string text7 = ReadString(jObject4["per_combat_res"]);
+        TryParseGuid(text, out var guid);
+        TryParseGuid(text2, out var guid2);
+        TryParseGuid(text3, out var guid3);
+        TryParseGuid(text4, out var guid4);
+        TryParseGuid(text5, out var guid5);
+        TryParseGuid(text6, out var guid6);
+        TryParseGuid(text7, out var guid7);
+        MechanicDef mechanicDef = new MechanicDef
+        {
+            Kind = (ReadString(jObject4["kind"]) ?? ""),
+            Slug = (ReadString(jObject4["slug"]) ?? ""),
+            Feature = text,
+            Item = text2,
+            Weapon = text3,
+            Buff = text4,
+            Ability = text5,
+            Resource = text6,
+            PerCombatRes = text7,
+            FeatureGuid = guid,
+            ItemGuid = guid2,
+            WeaponGuid = guid3,
+            BuffGuid = guid4,
+            AbilityGuid = guid5,
+            ResourceGuid = guid6,
+            PerCombatResGuid = guid7,
+            Raw = jObject4
+        };
+        if (string.IsNullOrWhiteSpace(mechanicDef.Kind))
+        {
+            return;
+        }
+        mechanicDef.Preparse();
+        Mechanics.Add(mechanicDef);
+        if (!MechanicsByKind.TryGetValue(mechanicDef.Kind, out var value))
+        {
+            value = (MechanicsByKind[mechanicDef.Kind] = new List<MechanicDef>());
+        }
+        value.Add(mechanicDef);
+        if (guid != BlueprintGuid.Empty)
+        {
+            if (!MechanicsByFeatureGuid.TryGetValue(guid, out var value2))
+            {
+                value2 = (MechanicsByFeatureGuid[guid] = new List<MechanicDef>());
+            }
+            value2.Add(mechanicDef);
+        }
+    }
+
+    internal void AddAbility(JObject jObject5, BlueprintGuid guid8)
+    {
+        string text8 = (string)jObject5["guid"];
+        DynamicAbilityDef dynamicAbilityDef = new DynamicAbilityDef
+        {
+            Guid = text8,
+            ParsedGuid = guid8,
+            Slug = (ReadString(jObject5["slug"]) ?? ""),
+            ClMode = (ReadString(jObject5["cl_mode"]) ?? "dyn"),
+            ClValue = ReadInt(jObject5["cl_value"]),
+            ClBonus = ReadInt(jObject5["cl_bonus"]),
+            DcMode = (ReadString(jObject5["dc_mode"]) ?? "dyn"),
+            DcValue = ReadInt(jObject5["dc_value"]),
+            DcBonus = ReadInt(jObject5["dc_bonus"]),
+            SpellLevel = ReadInt(jObject5["spell_level"], -1)
+        };
+        DynamicAbilities.Add(dynamicAbilityDef);
+        DynamicAbilitiesByGuid.Add(guid8, dynamicAbilityDef);
+    }
+
+    private static void ParseNecroWildcards(JToken token, JToken topLevelV1Sets, AshanRules data)
     {
         NecroWildcardConfig necroWildcards = data.NecroWildcards;
         foreach (BlueprintGuid necroWeaponItem in Phase1NecroCatalog.NecroWeaponItems)
@@ -523,80 +341,7 @@ internal sealed class ModData
         }
     }
 
-    private static ItemDef ParseItem(JObject o, string modPath, Dictionary<string, string> iconMap)
-    {
-        string text = ReadString(o["guid"]);
-        TryParseGuid(text, out var guid);
-        JObject jObject = o["static"] as JObject;
-        TryParseGuid(ReadString(o["feature"]) ?? ReadString(jObject?["feature"]), out var guid2);
-        TryParseGuid(ReadString(o["enchant"]) ?? ReadString(jObject?["enchant"]), out var guid3);
-        TryParseGuid(ReadString(o["armor_component"]) ?? ReadString(jObject?["armor_component"]), out var guid4);
-        string text2 = ReadString(o["slug"]) ?? "";
-        string text3 = null;
-        if (!string.IsNullOrEmpty(text2))
-        {
-            if (iconMap.TryGetValue(text2, out var value))
-            {
-                text3 = FindIcon(modPath, value);
-            }
-            if (text3 == null)
-            {
-                text3 = FindIcon(modPath, Path.Combine("data", "icons", text2 + ".png"));
-            }
-        }
-        ItemDef itemDef = new ItemDef
-        {
-            Slug = text2,
-            Name = (ReadString(o["name"]) ?? text2),
-            Guid = text,
-            ItemGuid = guid,
-            Cn = ReadString(o["cn"]),
-            En = ReadString(o["en"]),
-            Shop = ReadString(o["shop"]),
-            Kind = ReadString(o["kind"]),
-            Slot = ReadString(o["slot"]),
-            IconFile = text3,
-            Cost = ReadInt(o["cost"]),
-            Stock = ReadInt(o["stock"], 1),
-            FeatureGuid = guid2,
-            EnchantGuid = guid3,
-            ArmorComponentGuid = guid4
-        };
-        if (o["set_tags"] is JArray jArray)
-        {
-            foreach (JToken item in jArray)
-            {
-                string text4 = ReadString(item);
-                if (!string.IsNullOrEmpty(text4))
-                {
-                    itemDef.SetTags.Add(text4);
-                }
-            }
-        }
-        if (jObject?["abilities"] is JArray jArray2)
-        {
-            foreach (JToken item2 in jArray2)
-            {
-                if (TryParseGuid(ReadString(item2), out var guid5))
-                {
-                    itemDef.AbilityGuids.Add(guid5);
-                }
-            }
-        }
-        if (jObject?["ability_resources"] is JArray jArray3)
-        {
-            foreach (JToken item3 in jArray3)
-            {
-                if (TryParseGuid(ReadString(item3), out var guid6))
-                {
-                    itemDef.AbilityResourceGuids.Add(guid6);
-                }
-            }
-        }
-        return itemDef;
-    }
-
-    private static SetDef ParseSet(string id, JObject so, ModData data)
+    private static SetDef ParseSet(string id, JObject so, AshanRules data)
     {
         SetDef setDef = new SetDef
         {
@@ -684,7 +429,7 @@ internal sealed class ModData
         return setDef;
     }
 
-    private static void AddSetMembers(JToken token, SetDef set, ModData data)
+    private static void AddSetMembers(JToken token, SetDef set, AshanRules data)
     {
         if (!(token is JArray jArray))
         {
@@ -731,7 +476,7 @@ internal sealed class ModData
         }
     }
 
-    private static void AddGuidList(JToken token, HashSet<BlueprintGuid> target, ModData data)
+    private static void AddGuidList(JToken token, HashSet<BlueprintGuid> target, AshanRules data)
     {
         if (!(token is JArray jArray))
         {

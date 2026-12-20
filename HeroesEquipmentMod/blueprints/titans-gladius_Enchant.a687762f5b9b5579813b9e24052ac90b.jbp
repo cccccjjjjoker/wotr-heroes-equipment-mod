@@ -1,5 +1,5 @@
 {
- "AssetId": "fedf1f7ded395eb68163c00814dfa3f3",
+ "AssetId": "a687762f5b9b5579813b9e24052ac90b",
  "Data": {
   "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
   "PrototypeLink": null,
@@ -8,21 +8,21 @@
    {
     "$type": "01f56971790b338448973ff85009d309, AddUnitFeatureEquipment",
     "m_Flags": 0,
-    "m_Feature": "!bp_a839bb1c1dab5b30a194239377ab9b88",
-    "name": "$AddUnitFeatureEquipment$a56c0809-d4f4-526c-ab57-dcd4ce146895"
+    "m_Feature": "!bp_a862b7da7f575bd6be31afab5906fb7b",
+    "name": "$AddUnitFeatureEquipment$0476cc9e-8905-5b6b-9d9e-79150f6c7934"
    }
   ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_EnchantName": {
-   "m_Key": "9a65bbee-a3d1-5d95-b43d-9a3fc53a5c5a",
+   "m_Key": "f8eb27de-48ba-5ab6-ab69-345b683b9461",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
    "Shared": null
   },
   "m_Description": {
-   "m_Key": "16c7624d-afb7-5b3d-a206-547e8432071d",
+   "m_Key": "62d24947-ec6e-5771-bfb6-013b4a34a2f7",
    "m_OwnerString": "",
    "m_OwnerPropertyPath": "",
    "m_JsonPath": "",
@@ -44,7 +44,9 @@
   },
   "m_EnchantmentCost": 10,
   "m_IdentifyDC": 10,
-  "WeaponFxPrefab": null,
-  "name": "shroomwood-bow_Enchant"
+  "WeaponFxPrefab": {
+   "AssetId": "1d1465ffa2699644ba8dfac48cb33195"
+  },
+  "name": "titans-gladius_Enchant"
  }
 }

@@ -52,14 +52,14 @@ internal static class EquipmentIndex
     private static readonly Wearers<UnitEntityData> units = new();
     private static readonly Dictionary<BlueprintGuid, GearMask> features = new();
     private static ModData primary;
-    private static HeroesEquipmentExpansion.ModData expansion;
-    internal static void Init(ModData data, HeroesEquipmentExpansion.ModData extra)
+    private static HeroesEquipmentExpansion.AshanRules expansion;
+    internal static void Init(ModData data)
     {
         primary = data;
-        expansion = extra;
+        expansion = data.Ashan;
         features.Clear();
         foreach (var id in data.MechanicsByFeatureGuid.Keys) features[id] = Classify(id);
-        foreach (var id in extra.MechanicsByFeatureGuid.Keys) features[id] = Classify(id);
+        foreach (var id in expansion.MechanicsByFeatureGuid.Keys) features[id] = Classify(id);
         foreach (var tier in Resonance.Tiers)
             features[tier.guid] = Feature(tier.guid) | GearMask.Expansion | (tier.s < 2 ? GearMask.Main : GearMask.None);
         Clear();
@@ -119,7 +119,7 @@ internal static class EquipmentIndex
         {
             if (item?.Blueprint == null) continue;
             var id = item.Blueprint.AssetGuid;
-            if (primary.ItemsByGuid.ContainsKey(id)) bits |= GearMask.Main;
+            if (primary.PrimaryItems.ContainsKey(id)) bits |= GearMask.Main;
             if (expansion.ItemsByGuid.ContainsKey(id)) bits |= GearMask.Expansion;
         }
         // Inspect only on sync. Include inactive facts conservatively so reactivation
@@ -130,7 +130,7 @@ internal static class EquipmentIndex
             var id = f.Blueprint.AssetGuid;
             bits |= Feature(id);
             if (Registrar.RegisteredModGuids.Contains(id)) bits |= GearMask.Main;
-            if (HeroesEquipmentExpansion.Registrar.RegisteredModGuids.Contains(id)) bits |= GearMask.Expansion;
+            if (Registrar.AshanGuids.Contains(id)) bits |= GearMask.Expansion;
             if (Resonance.BaseFacts.Contains(id) || ExpansionMechanics.IsResonanceSource(id))
                 bits |= GearMask.Expansion;
         }

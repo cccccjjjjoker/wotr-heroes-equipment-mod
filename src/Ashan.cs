@@ -1,3 +1,4 @@
+using Main = HeroesEquipmentMod.Main;
 using System;
 using System.Linq;
 using System.Collections.Generic;
@@ -221,31 +222,80 @@ internal sealed partial class ExpansionMechanics
         return name.Contains("Moderate") ? 2 : 1;
     }
 
+    [ThreadStatic] private static bool purifying;
+
+    internal static bool PassiveHealing(string name) =>
+        name.Contains("Vampiric") || name.Contains("LifeSteal") || name.Contains("FastHealing") || name.Contains("Regeneration");
+
+    internal static bool FullHeal(string name) =>
+        name == "Heal" || name == "HealCast" || name.StartsWith("HealMass", StringComparison.Ordinal) || name.Contains("MassHeal");
+
+    internal static int RestoreAmount(int rank, int lost, bool drain) =>
+        lost <= 0 ? 0 : rank == 4 ? lost : Math.Min(lost, drain ? rank : 2 * rank);
+
+    // The native Count combines both kinds. Match RemoveTemporary's treatment of
+    // SaveOrBecamePermanent without probing the unit with an empty healing event.
+    private static class LevelData
+    {
+        internal static readonly System.Reflection.FieldInfo Rows = HarmonyLib.AccessTools.Field(typeof(UnitPartNegativeLevels), "m_LevelsData");
+        private static readonly Type Row = Rows.FieldType.GetGenericArguments()[0];
+        internal static readonly System.Reflection.FieldInfo Kind = Row.GetField("Type");
+        internal static readonly System.Reflection.FieldInfo Count = Row.GetField("Count");
+    }
+
+    internal static int TemporaryLevels(UnitPartNegativeLevels levels)
+    {
+        int count = 0;
+        foreach (var row in (System.Collections.IEnumerable)LevelData.Rows.GetValue(levels))
+            if ((EnergyDrainType)LevelData.Kind.GetValue(row) != EnergyDrainType.Permanent)
+                count += (int)LevelData.Count.GetValue(row);
+        return count;
+    }
+
+    internal static bool NextDrain(int rank, bool heal, int used, int temporary, int permanent,
+        out EnergyDrainHealType temp, out EnergyDrainHealType perm)
+    {
+        temp = perm = EnergyDrainHealType.None;
+        if (used >= rank) return false;
+        if (temporary > 0) temp = rank == 4 ? EnergyDrainHealType.All : EnergyDrainHealType.One;
+        if (permanent > 0 && (rank == 4 || temporary == 0))
+            perm = rank == 4 && heal ? EnergyDrainHealType.All : EnergyDrainHealType.One;
+        return temp != EnergyDrainHealType.None || perm != EnergyDrainHealType.None;
+    }
+
     internal static void Purify(RuleHealDamage evt)
     {
         var u = evt.Initiator;
         var t = evt.Target;
-        if (evt.IsFake || evt.Interrupted || t == null || (!Gear(u, "libram-of-the-prophet") &&
+        if (purifying || evt.IsFake || evt.Interrupted || u == null || t == null || (!Gear(u, "libram-of-the-prophet") &&
             u.Body.PrimaryHand.MaybeItem?.Blueprint.AssetGuid != Cleansing &&
             u.Body.SecondaryHand.MaybeItem?.Blueprint.AssetGuid != Cleansing)) return;
         var ability = evt.Reason?.Ability?.Blueprint ?? evt.Reason?.Context?.SourceAbility;
         if (ability == null || evt.SourceFact is Buff || evt.Reason?.Context?.AssociatedBlueprint is Kingmaker.UnitLogic.Buffs.Blueprints.BlueprintBuff) return;
-        var name = ability.name;
-        if (name.Contains("Vampiric") || name.Contains("LifeSteal") || name.Contains("FastHealing")) return;
+        string name = ability.name;
+        if (PassiveHealing(name)) return;
         int rank = HealingRank(name);
-        var levels = t.Get<UnitPartNegativeLevels>();
-        if (levels != null)
+        purifying = true;
+        try
         {
-            int left = rank;
-            if (rank == 4) levels.RemoveTemporary(true);
-            else while (left > 0 && levels.RemoveTemporary(false) > 0) left--;
-            while (left-- > 0 && levels.Count > 0) levels.RemovePermanent(false);
+            for (int used = 0; used < rank; used++)
+            {
+                var levels = t.Get<UnitPartNegativeLevels>();
+                if (levels == null || levels.Count == 0) break;
+                int temporary = TemporaryLevels(levels);
+                if (!NextDrain(rank, FullHeal(name), used, temporary, levels.Count - temporary, out var temp, out var perm)) break;
+                var rule = Rulebook.Trigger(new RuleHealEnergyDrain(u, t, temp, perm));
+                if (rule.TemporaryHealed + rule.PermanentHealed == 0) break;
+            }
+            foreach (var stat in t.Stats.Attributes)
+            {
+                int damage = RestoreAmount(rank, stat.Damage, false);
+                if (damage > 0) Rulebook.Trigger(new RuleHealStatDamage(u, t, stat.Type, damage));
+                int drain = RestoreAmount(rank, stat.Drain, true);
+                if (drain > 0) Rulebook.Trigger(new RuleHealStatDamage(u, t, stat.Type, drain) { ShouldHealDrain = true });
+            }
         }
-        foreach (var stat in t.Stats.Attributes)
-        {
-            if (stat.Damage > 0) stat.Damage = rank == 4 ? 0 : Math.Max(0, stat.Damage - rank * 2);
-            if (stat.Drain > 0) stat.Drain = rank == 4 ? 0 : Math.Max(0, stat.Drain - rank);
-        }
+        finally { purifying = false; }
     }
 
     internal static int RangeBonus(Unit u, BlueprintItemWeapon w)

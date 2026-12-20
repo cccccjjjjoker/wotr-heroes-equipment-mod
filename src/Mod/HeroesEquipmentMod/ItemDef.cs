@@ -21,6 +21,13 @@ internal sealed class ItemDef
 
     public string Kind;
 
+    public string Slot;
+    public BlueprintGuid FeatureGuid;
+    public BlueprintGuid EnchantGuid;
+    public BlueprintGuid ArmorComponentGuid;
+    public readonly List<BlueprintGuid> AbilityGuids = new();
+    public readonly List<BlueprintGuid> AbilityResourceGuids = new();
+
     public string Material;
 
     public string IconFile;

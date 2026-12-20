@@ -1,11 +1,11 @@
-"""Compile the unified content trees into the runtime layout. No game writes."""
+"""Compile the unified content tree into the runtime layout. No game writes."""
 from pathlib import Path
 import hashlib
 import json
 import re
 import zipfile
 
-ROOTS = (Path('HeroesEquipmentMod'), Path('HeroesEquipmentExpansion'))
+ROOT = Path('HeroesEquipmentMod')
 CHAIN = '4d9340136b3a5e10840d90ae968f2898'
 BAN = '\u547d\u5323'
 
@@ -40,38 +40,38 @@ def encode(obj):
 def generate(files, game):
     contract = load('tests/contracts.json')
     contract['items'].update(load('tests/new-items.json'))
-    cfg = load(ROOTS[0] / 'data/resonance.json')
+    cfg = load(ROOT / 'data/resonance.json')
     all_bp, loc, gear = {}, {}, {}
-    trees = []
-    for root, prefix in zip(ROOTS, ('', 'Expansion/')):
-        data = root / 'data'
-        manifest = load(data / 'manifest.json')
-        rows = load(data / 'localization.json')
-        trees.append((root, prefix, manifest, rows))
-        for x in rows['LocalizedStrings']:
-            check(x['Key'] and x['Key'] not in loc, x['SimpleName'])
-            loc[x['Key']] = x
-        names = []
-        for path in sorted((root / 'blueprints').glob('*.jbp')):
-            obj = load(path)
-            uid = obj['AssetId']
-            check(uid not in all_bp and uid in path.name, path)
-            all_bp[uid] = obj['Data']
-            files[prefix + 'blueprints/' + path.name] = encode(obj)
-            names.append(path.name)
-        files[prefix + 'data/blueprints.lst'] = ('\n'.join(names) + '\n').encode()
-        items = manifest['items']
-        check(len(items) == manifest['items_count'], root)
-        vendors = []
-        for item in items:
-            uid = item['guid']
-            check(contract['items'][item['slug']] == uid and uid not in gear, item['slug'])
-            gear[uid] = item
-            vendors.append(dict(table=item['shop'], item=uid, count=item['stock'],
-                                cost=item['cost'], name=item['name']))
-        files[prefix + 'data/vendors.json'] = encode(vendors)
-        files[prefix + 'data/manifest.json'] = encode(manifest)
+    data = ROOT / 'data'
+    manifest = load(data / 'manifest.json')
+    rows = load(data / 'localization.json')
+    for x in rows['LocalizedStrings']:
+        check(x['Key'] and x['Key'] not in loc, x['SimpleName'])
+        loc[x['Key']] = x
+    check(len({x['SimpleName'] for x in loc.values()}) == len(loc), 'duplicate localization name')
+    names = []
+    for path in sorted((ROOT / 'blueprints').glob('*.jbp'), key=lambda p: p.name):
+        obj = load(path)
+        uid = obj['AssetId']
+        check(uid not in all_bp and uid in path.name, path)
+        all_bp[uid] = obj['Data']
+        files['blueprints/' + path.name] = encode(obj)
+        names.append(path.name)
+    files['data/blueprints.lst'] = ('\n'.join(names) + '\n').encode()
+    items = manifest['items']
+    check(len(items) == manifest['items_count'], ROOT)
+    vendors = []
+    for item in items:
+        uid = item['guid']
+        check(contract['items'][item['slug']] == uid and uid not in gear, item['slug'])
+        gear[uid] = item
+        vendors.append(dict(table=item['shop'], item=uid, count=item['stock'],
+                            cost=item['cost'], name=item['name']))
+    files['data/vendors.json'] = encode(vendors)
+    files['data/manifest.json'] = encode(manifest)
 
+    check(load(data / 'vendors.json') == vendors, 'vendor index differs from manifest')
+    check(read(data / 'blueprints.lst').splitlines() == names, 'stale blueprint index')
     check(len(gear) == 153 and set(gear) == {x['id'] for x in cfg['items']}, 'item ID drift')
     frozen = load('tests/legacy035.json')
     check(len(frozen) == 1471 and all(all_bp.get(k, {}).get('name') == v for k, v in frozen.items()), 'legacy asset drift')
@@ -93,9 +93,8 @@ def generate(files, game):
             check(desc['Key'] == '8bd66c97-b3de-52e5-aa1e-6a684e33dbd3', key)
             check(t['desc'].startswith(t['baseZh'] + '\n冥法连咏') and
                   t['descEn'].startswith(t['baseEn'] + '\nNecromantic Chain Casting'), key)
-    for root, prefix, manifest, rows in trees:
-        files[prefix + 'data/localization.json'] = encode(rows)
-        validate_mechanics(root, manifest, contract, all_bp)
+    files['data/localization.json'] = encode(rows)
+    validate_mechanics(manifest, contract, all_bp)
     files['data/resonance.json'] = encode(cfg)
 
     refs = {v[4:] for v in walk(all_bp) if isinstance(v, str) and v.startswith('!bp_')}
@@ -119,22 +118,33 @@ def generate(files, game):
             lang_file = game / 'Wrath_Data/StreamingAssets/Localization' / (lang + '.json')
             missing -= load(lang_file)['strings'].keys()
             check(not missing, (lang, missing))
+    for tier in cfg['tiers']:
+        for key in ('title', 'desc', 'baseZh', 'titleEn', 'descEn', 'baseEn'):
+            if key not in tier:
+                continue
+            value = tier[key]
+            validate_markup(value, tier['id'])
+            if not key.endswith('En'):
+                validate_chinese(value, tier['id'])
     validate_text(all_bp, loc, gear)
     from .release035 import verify
     verify(all_bp, cfg, loc, gear, frozen)
     print('Verified 357 manifest mechanics, 153 equipment IDs, 1471 frozen blueprint IDs and both locales.')
 
 
-def validate_mechanics(root, manifest, contract, bp):
-    defs = contract[root.name]
+def validate_mechanics(manifest, contract, bp):
+    owners = set(manifest['ashan']['blueprint_guids'])
+    check(len(owners) == len(manifest['ashan']['blueprint_guids']) == 506 and owners <= bp.keys(), 'rule ownership')
     mechanics = manifest['mechanics']
-    check(len(mechanics) == (299 if root == ROOTS[0] else 58), root)
-    check(set(defs) == {x['kind'] for x in mechanics}, root)
+    for is_ashan, group, count in [(False, 'HeroesEquipmentMod', 299), (True, 'HeroesEquipmentExpansion', 58)]:
+        rows = [r for r in mechanics if (r.get('feature') in owners) == is_ashan]
+        check(len(rows) == count and set(contract[group]) == {x['kind'] for x in rows}, group)
     code = '\n'.join(read(p) for p in Path('src').rglob('*.cs') if 'obj' not in p.parts)
     # Non-dispatched rows are backed by native components, the cloak hook or resource handling.
     for row in mechanics:
         kind = row['kind']
         fields = ' '.join(sorted(k for k, v in row.items() if v not in ('', None)))
+        defs = contract['HeroesEquipmentExpansion' if row.get('feature') in owners else 'HeroesEquipmentMod']
         check(fields in defs[kind], (kind, fields))
         if kind == 'thunder_dual_stack':
             types = [c['$type'].split(', ')[-1] for c in bp[row['feature']]['Components']]
@@ -208,6 +218,12 @@ def validate_markup(value, key):
     check(not opened and '\ufffd' not in value, (key, opened))
 
 
+def validate_chinese(value, label):
+    plain = TAGS.sub('', value)
+    check(not re.search(r'(?<![A-Za-z])(CL|DC|AC|DR|BAB|SR)(?![A-Za-z])', plain), label)
+    check(all(line.count('；') <= 4 for line in plain.splitlines()), label)
+
+
 def validate_text(bp, loc, gear):
     def text(v, prop):
         return loc.get((v.get(prop) or {}).get('m_Key'), {}).get('zhCN', '')
@@ -227,9 +243,7 @@ def validate_text(bp, loc, gear):
     for x in loc.values():
         for locale in ('zhCN', 'enGB'):
             validate_markup(x[locale], x['SimpleName'])
-        plain = TAGS.sub('', x['zhCN'])
-        check(not re.search(r'(?<![A-Za-z])(CL|DC|AC|DR|BAB|SR)(?![A-Za-z])', plain), x['SimpleName'])
-        check(all(line.count('；') <= 4 for line in plain.splitlines()), x['SimpleName'])
+        validate_chinese(x['zhCN'], x['SimpleName'])
         check(x['zhCN'].strip() and x['enGB'].strip() and
               not re.search('[一-鿿]', x['enGB']), x['SimpleName'])
     names = {i['cn'] for i in gear.values()}
@@ -254,7 +268,7 @@ def validate_text(bp, loc, gear):
         if kind == 'BlueprintBuff' and 'HiddenInUi' not in str(v.get('m_Flags')):
             check((v.get('m_Icon') or {}).get('guid') and label and label not in names and
                   len(text(v, 'm_Description')) <= 350, v['name'])
-    for root in [*ROOTS, Path('src'), Path('tests'), Path('docs'), Path('tools')]:
+    for root in [ROOT, Path('src'), Path('tests'), Path('docs'), Path('tools')]:
         for p in root.rglob('*'):
             if p.suffix in ('.cs', '.md', '.py', '.json', '.jbp') and 'obj' not in p.parts:
                 check(BAN not in read(p), p)

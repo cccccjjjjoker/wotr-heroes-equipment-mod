@@ -4,12 +4,25 @@
 
 ## 构建入口
 
-运行根目录的 `build.ps1`。`src/` 是唯一参与编译的源码目录。原一期、二期目录保留装备数据、蓝图和资源。历史生成脚本与独立版源码可在 `v0.3.0` 查阅，旧脚本会覆盖合并后的数据。
+运行根目录的 `build.ps1`。`src/` 是唯一参与编译的源码目录。装备数据、蓝图和资源均位于 `HeroesEquipmentMod/`。历史生成脚本与独立版源码可在 `v0.3.0` 查阅，旧脚本会覆盖合并后的数据。
 
-- `tools/content.py` 读取两组 `blueprints/*.jbp` 模板，序列化蓝图，生成 `blueprints.lst`。商店清单由各自 `data/manifest.json` 中的装备记录生成。修改商人、价格与库存时改对应装备记录。
-- `HeroesEquipmentMod/data/resonance.json` 维护七系点数、32 档标题和正文。构建时按蓝图的本地化键写入两种语言。其余文本取自两组 `data/localization.json`。鬼王 8 点关闭连咏时使用 `baseZh` 和 `baseEn`。
+- `tools/content.py` 读取主目录的 `blueprints/*.jbp` 模板，序列化蓝图，生成 `blueprints.lst`。商店清单由 `data/manifest.json` 中的装备记录生成。修改商人、价格与库存时改对应装备记录。
+- `HeroesEquipmentMod/data/resonance.json` 维护 10 系点数、44 档标题和正文。构建时按蓝图的本地化键写入两种语言。其余文本取自同目录的 `data/localization.json`。鬼王 8 点关闭连咏时使用 `baseZh` 和 `baseEn`。
 - `tests/contracts.json` 记录装备标识、蓝图 ID 集合摘要、旧特性、档位、机制字段组合与原版引用。新增内容时先检查差异，再更新对应约束。原版引用由游戏根目录的 `blueprints.zip` 以及中英文语言包核对。
 - `build.py` 生成并解开安装包，检查 CRC、目录与数据，再运行 `tests/Check.cs`。该检查根据本机游戏程序集解析补丁签名，并运行配装、设置、时限和临时生命值测试。构建通过后再将同一份 ZIP 放入 `dist/`。
+
+## 0.3.6 加载与升级
+
+- `ModData.Load` 只读取主包的 `data/` 与 `blueprints/`。蓝图逐一按 `data/blueprints.lst` 定位。生成包前核对源码中的蓝图清单和商店索引，发现过期即停止。图标以装备 slug 匹配 PNG。
+- `Registrar` 在同一批注册中先缓存蓝图，再启用内部组件和整盾。原有两组规则按 `manifest.json` 中的 `ashan.blueprint_guids` 区分归属，保留各自的能力清理范围。`AshanRules` 只索引内存中的对象，没有独立磁盘入口。主包的 `Icons`、本地化和商店注入各执行一套流程。UMM 图鉴复用商店和共鸣对象。
+- `tools/contract036.py` 从固定哈希的 0.3.5.5 安装包导出 `tests/baseline-0355.json`。正常构建只读取该快照，覆盖 1,782 个蓝图的 GUID、类型和文件名、153 条装备及商店记录、153 张图标以及每种语言的 2,635 个键和内容摘要。
+- `build.py` 需要保留仓库内的 `dist/HeroesEquipmentMod-0.3.5.5.zip`。分别在干净副本、旧包覆盖副本上执行 Check.exe。旧包残留的 Expansion/ 不参与扫描或清理。离线测试不启动 Unity，仍需手动验证存档、商店和战斗。
+- `Wilcer.cs` 仅在原版库存生成前处理特定独立条目。新增的存档键见 [0.3.6 需求单](requirements-036.md)。`Ashan.cs` 的净疗术通过原版规则发出恢复事件。
+
+## 0.3.6.1 武器附魔特效
+
+- `tools/weapon_fx.py` 在解压后的发行包上核对 56 把武器的 184 种配置。原版附魔导出的 `WeaponFxPrefab` 可能使用 `AssetId` 或 `guid`。按资源 ID 检查同阶重复特效。
+- 六把常驻附伤武器复用原版特效，保留已有的专属附魔和伤害来源。`tests/Check.cs` 用游戏的 `PrefabLink` 类型反序列化特效引用。粒子位置和收起行为需在游戏中检查。
 
 ## 文本与显示
 

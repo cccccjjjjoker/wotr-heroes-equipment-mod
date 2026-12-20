@@ -215,14 +215,13 @@ internal static class EquipmentVisualTintPatch
         }
     }
 
-    internal static void Init(ModData data, HeroesEquipmentExpansion.ModData extra)
+    internal static void Init(ModData data)
     {
         spider = BlueprintGuid.Parse("d9c2788a8fc4594b80571a63934fb3e4");
         crag = BlueprintGuid.Parse("1c9941ee972e5143bd7e7b8d21975c2c");
         foreach (var item in data.Items)
             if (item?.Slug == "spiders-helm" && item.ItemGuid != BlueprintGuid.Empty) spider = item.ItemGuid;
-        foreach (var item in extra.Items)
-            if (item?.Slug == "crag-hack-helmet" && item.ItemGuid != BlueprintGuid.Empty) crag = item.ItemGuid;
+            else if (item?.Slug == "crag-hack-helmet" && item.ItemGuid != BlueprintGuid.Empty) crag = item.ItemGuid;
         Targets.Clear();
         Targets.Add(spider);
         Targets.Add(crag);

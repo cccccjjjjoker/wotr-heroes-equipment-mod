@@ -1,3 +1,4 @@
+using ItemDef = HeroesEquipmentMod.ItemDef;
 using System;
 using System.Collections.Generic;
 using HarmonyLib;
@@ -43,7 +44,7 @@ internal static class EquipmentResourcePatches
 
     private static readonly HashSet<BlueprintGuid> EquipmentResourceGuids = new HashSet<BlueprintGuid>();
 
-    internal static void Init(ModData data)
+    internal static void Init(AshanRules data)
     {
         EquipmentResourceGuids.Clear();
         if (data == null)
@@ -60,7 +61,7 @@ internal static class EquipmentResourcePatches
     {
         if (blueprint is BlueprintAbilityResource && EquipmentResourceGuids.Contains(blueprint.AssetGuid))
         {
-            return Registrar.RegisteredModGuids.Contains(blueprint.AssetGuid);
+            return HeroesEquipmentMod.Registrar.AshanGuids.Contains(blueprint.AssetGuid);
         }
         return false;
     }

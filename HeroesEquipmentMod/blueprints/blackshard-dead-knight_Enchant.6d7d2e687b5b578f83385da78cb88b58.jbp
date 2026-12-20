@@ -44,7 +44,9 @@
   },
   "m_EnchantmentCost": 10,
   "m_IdentifyDC": 10,
-  "WeaponFxPrefab": null,
+  "WeaponFxPrefab": {
+   "AssetId": "e098bc50ec458af4cb7c2d828db0ce18"
+  },
   "name": "blackshard-dead-knight_Enchant"
  }
 }

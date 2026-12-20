@@ -48,6 +48,9 @@ internal static class Resonance
     }
     static Dictionary<BlueprintGuid, Item> lookup;
     internal static Tier[] Tiers => data.tiers;
+    internal static Item Membership(BlueprintGuid id) => lookup[id];
+    internal static string[] SetNames(bool zh) => zh ? data.sets : data.setsEn;
+    internal static Tier[] SetTiers(int set) => bySet[set];
     internal static readonly HashSet<BlueprintGuid> BaseFacts = new();
 
     internal static void Load(string root)

@@ -225,7 +225,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "sandro-staff",
@@ -443,7 +444,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "thunder-staff",
@@ -687,7 +689,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "heartrending-song",
@@ -929,7 +932,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "staff-of-crystal-roses",
@@ -1120,7 +1124,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "will-of-urgash",
@@ -1347,7 +1352,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "soulreaver-staff",
@@ -1573,7 +1579,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "dragonbone-staff",
@@ -1829,7 +1836,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "batu-totem",
@@ -2051,7 +2059,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "staff-of-the-tides",
@@ -2260,7 +2269,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "nameless-staff",
@@ -2491,7 +2501,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "the-oblivion",
@@ -3136,7 +3147,8 @@
      "passive": false,
      "kind": "path_resource"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "sword-of-the-griffin",
@@ -3303,7 +3315,8 @@
      "native_guid": "f5f500d6a2a39fc4181af32ad79af488",
      "enchant": "8b91417d8958591d9535d41d786bddff"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "sword-of-the-wolf",
@@ -3463,7 +3476,8 @@
      "native_guid": "36ca5ecd8e755a34f8da6b42ad4c965f",
      "enchant": "bca54cda252958139d2d23e63d1e2cb5"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "iron-feather",
@@ -3606,7 +3620,8 @@
      "blocked": []
     }
    },
-   "material": "ColdIron"
+   "material": "ColdIron",
+   "slot": "weapon"
   },
   {
    "slug": "angelic-alliance",
@@ -3857,7 +3872,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "souldrinker",
@@ -4070,7 +4086,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "blade-of-binding",
@@ -4225,7 +4242,8 @@
      "blocked": []
     }
    },
-   "material": "Adamantine"
+   "material": "Adamantine",
+   "slot": "weapon"
   },
   {
    "slug": "edge-of-chaos",
@@ -4362,7 +4380,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "arachne",
@@ -4510,7 +4529,8 @@
      "blocked": []
     }
    },
-   "material": "ColdIron"
+   "material": "ColdIron",
+   "slot": "weapon"
   },
   {
    "slug": "sword-of-whistlebone",
@@ -4655,7 +4675,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "malathua-cleaver",
@@ -4812,7 +4833,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "sword-of-the-pirate-king",
@@ -4968,7 +4990,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "silksword-of-the-kirin",
@@ -5049,6 +5072,7 @@
      "native_enchants": [
       "bdba267e951851449af552aa9f9e3992",
       "e5990dc76d2a613409916071c898eee8",
+      "c9c2580b9b6c43e992acae157615deb5",
       "3011dd343b1b41c4b49734b65ca26c5d",
       "102a9c8c9b7a75e4fb5844e79deaf4c0",
       "f1c0c50108025d546b2554674ea1c006"
@@ -5076,6 +5100,7 @@
      "native_enchants": [
       "0326d02d2e24d254a9ef626cc7a3850f",
       "e5990dc76d2a613409916071c898eee8",
+      "c9c2580b9b6c43e992acae157615deb5",
       "3011dd343b1b41c4b49734b65ca26c5d",
       "102a9c8c9b7a75e4fb5844e79deaf4c0",
       "f1c0c50108025d546b2554674ea1c006",
@@ -5132,7 +5157,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "perfect-silksword",
@@ -5274,7 +5300,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "assassins-blade",
@@ -5447,7 +5474,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "edge-of-balance",
@@ -5658,7 +5686,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "sword-of-nemesis",
@@ -5731,6 +5760,7 @@
      "native_enchants": [
       "bdba267e951851449af552aa9f9e3992",
       "e5990dc76d2a613409916071c898eee8",
+      "27e28279803f4ef58fdd3ab76e68c376",
       "a30a16ee048e4d1fb186c5cf4a0984b0",
       "102a9c8c9b7a75e4fb5844e79deaf4c0",
       "f1c0c50108025d546b2554674ea1c006"
@@ -5750,6 +5780,7 @@
      "native_enchants": [
       "0326d02d2e24d254a9ef626cc7a3850f",
       "e5990dc76d2a613409916071c898eee8",
+      "27e28279803f4ef58fdd3ab76e68c376",
       "a30a16ee048e4d1fb186c5cf4a0984b0",
       "102a9c8c9b7a75e4fb5844e79deaf4c0",
       "f1c0c50108025d546b2554674ea1c006",
@@ -5826,7 +5857,8 @@
      "feature": "b3a7a267ad3a5b72b24dc16aaddb4783",
      "enchant": "4c8777ba092f58e79178205e0007a5bc"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "dragon-flame-tongue",
@@ -5900,6 +5932,7 @@
       "bdba267e951851449af552aa9f9e3992",
       "e5990dc76d2a613409916071c898eee8",
       "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "1735064e8f614d8ca0a065b5e051dbc1",
       "9ab28e024ad2448f8c76c9f60b398e6a",
       "102a9c8c9b7a75e4fb5844e79deaf4c0"
      ],
@@ -5919,6 +5952,7 @@
       "0326d02d2e24d254a9ef626cc7a3850f",
       "e5990dc76d2a613409916071c898eee8",
       "ab39e7d59dd12f4429ffef5dca88dc7b",
+      "1735064e8f614d8ca0a065b5e051dbc1",
       "9ab28e024ad2448f8c76c9f60b398e6a",
       "102a9c8c9b7a75e4fb5844e79deaf4c0",
       "57b51dd8f352e99409dee709669e164f",
@@ -5971,7 +6005,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "titan-trident",
@@ -6009,7 +6044,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "dwarven-crossbow",
@@ -6042,7 +6078,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "shadow-axe",
@@ -6075,7 +6112,8 @@
      "blocked": []
     }
    },
-   "material": "ColdIron"
+   "material": "ColdIron",
+   "slot": "weapon"
   },
   {
    "slug": "staff-of-sar-aggreth",
@@ -6215,7 +6253,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "staff-of-ashas-eightfold",
@@ -6402,7 +6441,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "staff-of-cleansing",
@@ -6630,7 +6670,8 @@
      "passive": false,
      "kind": "active"
     }
-   ]
+   ],
+   "slot": "weapon"
   },
   {
    "slug": "staff-of-heaven",
@@ -6661,7 +6702,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "weapon"
   },
   {
    "slug": "cloak-of-sandro",
@@ -6696,7 +6738,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "shoulders"
   },
   {
    "slug": "cloak-of-the-lich",
@@ -6729,7 +6772,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "shoulders"
   },
   {
    "slug": "libram-of-last-rites",
@@ -6763,7 +6807,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "belt"
   },
   {
    "slug": "boots-of-the-walking-dead",
@@ -6794,7 +6839,8 @@
      "implemented": [],
      "blocked": []
     }
-   }
+   },
+   "slot": "feet"
   },
   {
    "slug": "hourglass-of-order",
@@ -6827,7 +6873,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "neck"
   },
   {
    "slug": "necromancers-chasuble",
@@ -6861,7 +6908,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "armor"
   },
   {
    "slug": "ring-of-the-unrepentant",
@@ -6902,7 +6950,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "ring"
   },
   {
    "slug": "amulet-of-necromancy",
@@ -6943,7 +6992,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "neck"
   },
   {
    "slug": "heart-of-darkness",
@@ -6976,7 +7026,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "shirt"
   },
   {
    "slug": "blood-scarf",
@@ -7009,7 +7060,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "wrist"
   },
   {
    "slug": "skull-ring",
@@ -7041,7 +7093,8 @@
      "implemented": [],
      "blocked": []
     }
-   }
+   },
+   "slot": "ring"
   },
   {
    "slug": "bone-spaulders",
@@ -7074,7 +7127,8 @@
      ],
      "blocked": []
     }
-   }
+   },
+   "slot": "gloves"
   },
   {
    "slug": "spiders-helm",
@@ -7105,7 +7159,8 @@
      "implemented": [],
      "blocked": []
     }
-   }
+   },
+   "slot": "head"
   },
   {
    "slug": "shadowsteel-armor",
@@ -7136,7 +7191,8 @@
      "implemented": [],
      "blocked": []
     }
-   }
+   },
+   "slot": "armor"
   },
   {
    "slug": "cloak-of-darkness",
@@ -7169,10 +7225,2403 @@
      ],
      "blocked": []
     }
+   },
+   "slot": "shoulders"
+  },
+  {
+   "slug": "crystal-eyeglass",
+   "name": "crystal-eyeglass",
+   "guid": "1b88ddc3bec15d7aaba769a0a52e1475",
+   "cn": "水晶目镜",
+   "en": "Crystal Eyeglass",
+   "shop": "C2Scroll",
+   "cost": 48000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "c5b73fc2d76b535a8bcfa4bbe102e7e3",
+   "enchant": "a1113c8289bf57cbbe1f994f609b14c3",
+   "static": {
+    "feature": "c5b73fc2d76b535a8bcfa4bbe102e7e3",
+    "enchant": "a1113c8289bf57cbbe1f994f609b14c3",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sandals-of-the-prophet",
+   "name": "sandals-of-the-prophet",
+   "guid": "52f4364ec4815c0a9526f47a76b00034",
+   "cn": "先知便鞋",
+   "en": "Sandals of the Prophet",
+   "shop": "C2Scroll",
+   "cost": 45000,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "438ea8794bf55836ab4f29e73bf5a161",
+   "enchant": "7e3a9ddc11b05b7f8745c5fb14fb10df",
+   "static": {
+    "feature": "438ea8794bf55836ab4f29e73bf5a161",
+    "enchant": "7e3a9ddc11b05b7f8745c5fb14fb10df",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "archmage-gauntlets",
+   "name": "archmage-gauntlets",
+   "guid": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "cn": "大法师护手",
+   "en": "Gauntlets of the Archmage",
+   "shop": "C3Arsinoe",
+   "cost": 95000,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "enchant": "08cac2f370895feab217c3392cf66c7a",
+   "static": {
+    "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+    "enchant": "08cac2f370895feab217c3392cf66c7a",
+    "abilities": [
+     "3a65ab069572528cb96ac3c69c98dd9c"
+    ],
+    "ability_resources": [
+     "cb4c5eb7cd4b5f1a9f053341a7b94a65"
+    ]
+   }
+  },
+  {
+   "slug": "archmages-codex",
+   "name": "archmages-codex",
+   "guid": "baa4177aa555582fb856163f550a53ce",
+   "cn": "大法师法典",
+   "en": "Archmage's Codex",
+   "shop": "C3Arsinoe",
+   "cost": 115000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+   "enchant": "54f6b2addd255235814d4f4a3e4690d8",
+   "static": {
+    "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+    "enchant": "54f6b2addd255235814d4f4a3e4690d8",
+    "abilities": [
+     "7bc944c4b58959aabfc5f234e2b38d66",
+     "0f275ef61b7f5a329266e8ada1e802bb",
+     "f4ad72653f89525d97bf1ed204007f6f"
+    ],
+    "ability_resources": [
+     "3c27a674fbfe5ff5a66d3d0ffcd7445d",
+     "2446a2bd3de452d5a5181d5ff1332e55",
+     "f1ba0a8389605498813c73474a8438ed"
+    ]
+   }
+  },
+  {
+   "slug": "supreme-crown-magister",
+   "name": "supreme-crown-magister",
+   "guid": "0708278278fc5283928971ee9c14fe00",
+   "cn": "至高魔导师王冠",
+   "en": "Supreme Crown of the Magister",
+   "shop": "C4Storyteller",
+   "cost": 145000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "5247d0e1887f5a89858048bf0ca88b73",
+   "enchant": "49010d0a4e5b514795a5780b062cad72",
+   "static": {
+    "feature": "5247d0e1887f5a89858048bf0ca88b73",
+    "enchant": "49010d0a4e5b514795a5780b062cad72",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "robe-of-sar-issus",
+   "name": "robe-of-sar-issus",
+   "guid": "0d72cd79f1ae564396d24b32210e8479",
+   "cn": "萨-伊苏斯法袍",
+   "en": "Robe of Sar-Issus",
+   "shop": "C4Storyteller",
+   "cost": 150000,
+   "stock": 1,
+   "kind": "shirt",
+   "slot": "shirt",
+   "is_static": true,
+   "set_tags": [
+    "MagisterSet"
+   ],
+   "feature": "93f3816c84685d92a2015bed37ed44fa",
+   "enchant": "4d257846676551c294e9bc2fe2a19f49",
+   "static": {
+    "feature": "93f3816c84685d92a2015bed37ed44fa",
+    "enchant": "4d257846676551c294e9bc2fe2a19f49",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "crest-of-courage",
+   "name": "crest-of-courage",
+   "guid": "f2330b9091d65b3ca3617fb42757016a",
+   "cn": "勇气徽章",
+   "en": "Crest of Courage",
+   "shop": "C1Jorum",
+   "cost": 24000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "a0e543e666155a6daeed655ec564976e",
+   "enchant": "fd92cb81cae4539a9d5961ab001a321e",
+   "static": {
+    "feature": "a0e543e666155a6daeed655ec564976e",
+    "enchant": "fd92cb81cae4539a9d5961ab001a321e",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "lions-shield",
+   "name": "lions-shield",
+   "guid": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "cn": "雄狮盾",
+   "en": "Lion's Shield",
+   "shop": "C2Wilcer",
+   "cost": 45000,
+   "stock": 1,
+   "kind": "shield",
+   "slot": "shield",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "bfc8a6f413aa58aa9ee6485ce7a4bca6",
+   "enchant": "36d8e7bb640556ed8ea8954ecfbd47a7",
+   "static": {
+    "feature": "bfc8a6f413aa58aa9ee6485ce7a4bca6",
+    "enchant": "36d8e7bb640556ed8ea8954ecfbd47a7",
+    "abilities": [],
+    "ability_resources": [],
+    "armor_component": "addad8eb321451e2be554b1d637b6819"
+   },
+   "armor_component": "addad8eb321451e2be554b1d637b6819"
+  },
+  {
+   "slug": "guardians-helm",
+   "name": "guardians-helm",
+   "guid": "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "cn": "守护者头盔",
+   "en": "Guardian's Helm",
+   "shop": "C2Wilcer",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "092cce74f3345ca1afb53a5cdf36d2a8",
+   "enchant": "2d027067c2ab5ba8b8296ecbc8b43a16",
+   "static": {
+    "feature": "092cce74f3345ca1afb53a5cdf36d2a8",
+    "enchant": "2d027067c2ab5ba8b8296ecbc8b43a16",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-elrath",
+   "name": "cloak-of-elrath",
+   "guid": "d77190ce4f365807b32b2d7d47a7586f",
+   "cn": "艾尔拉思披风",
+   "en": "Cloak of Elrath",
+   "shop": "C3Arsinoe",
+   "cost": 98000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "5755340c8e5359babec41f1b7f64982e",
+   "enchant": "ddebf84f4af5549c899fb6b1338c388c",
+   "static": {
+    "feature": "5755340c8e5359babec41f1b7f64982e",
+    "enchant": "ddebf84f4af5549c899fb6b1338c388c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "celestial-shield",
+   "name": "celestial-shield",
+   "guid": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "cn": "天界壁垒",
+   "en": "Celestial Shield",
+   "shop": "C3Arsinoe",
+   "cost": 115000,
+   "stock": 1,
+   "kind": "shield",
+   "slot": "shield",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "dcc103b926595e44a5238375e876fc77",
+   "enchant": "a89f4afb3e9a56de860f61be4106e176",
+   "static": {
+    "feature": "dcc103b926595e44a5238375e876fc77",
+    "enchant": "a89f4afb3e9a56de860f61be4106e176",
+    "abilities": [
+     "a311a434cb205b9dbef21e1c936fccfd"
+    ],
+    "ability_resources": [
+     "946f7b378e5f540aa5ad5c0bfac674c0"
+    ],
+    "armor_component": "76a1f07a520e5f5296f4a9cbad455426"
+   },
+   "armor_component": "76a1f07a520e5f5296f4a9cbad455426"
+  },
+  {
+   "slug": "guardians-breastplate",
+   "name": "guardians-breastplate",
+   "guid": "5afdc7efdcb75edea1024b5e28082ec4",
+   "cn": "守护者胸甲",
+   "en": "Guardian's Breastplate",
+   "shop": "C4Innkeeper",
+   "cost": 155000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "39f4819e3cac5d4bb00efc28fdb25a82",
+   "enchant": "1492494d377e5e01af6dbe6318a64437",
+   "static": {
+    "feature": "39f4819e3cac5d4bb00efc28fdb25a82",
+    "enchant": "1492494d377e5e01af6dbe6318a64437",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sun-cross",
+   "name": "sun-cross",
+   "guid": "b655cc280bc25b4a814cc87589c21281",
+   "cn": "太阳十字",
+   "en": "Sun Cross",
+   "shop": "C4Storyteller",
+   "cost": 155000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "GuardianAllianceSet"
+   ],
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "enchant": "75cb975134955f64a9e68eaef27763dd",
+   "static": {
+    "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+    "enchant": "75cb975134955f64a9e68eaef27763dd",
+    "abilities": [],
+    "ability_resources": [
+     "664b1122da555f688a928212617a53b2"
+    ]
+   }
+  },
+  {
+   "slug": "amulet-of-the-jaguar",
+   "name": "amulet-of-the-jaguar",
+   "guid": "8cc6cc5b493651529230a54c9fda6803",
+   "cn": "美洲豹护符",
+   "en": "Amulet of the Jaguar",
+   "shop": "C2Wilcer",
+   "cost": 48000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "0a3638f77d84577d9d21549081d63f4e",
+   "enchant": "e85dbdad8cf45083b9fdc5b0c86dffc5",
+   "static": {
+    "feature": "0a3638f77d84577d9d21549081d63f4e",
+    "enchant": "e85dbdad8cf45083b9fdc5b0c86dffc5",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "legions-war-banner",
+   "name": "legions-war-banner",
+   "guid": "0e396b4029775910b7b4ba4a01c1b379",
+   "cn": "军团战旗",
+   "en": "Legion's War Banner",
+   "shop": "C3Exotic",
+   "cost": 105000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "enchant": "cb8bdad76ad15c0f84c18ff542b8075b",
+   "static": {
+    "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+    "enchant": "cb8bdad76ad15c0f84c18ff542b8075b",
+    "abilities": [
+     "ea241b3683635326921e053cc8f08eb2"
+    ],
+    "ability_resources": [
+     "7aca488928d0522da7ca36707276147b"
+    ]
+   }
+  },
+  {
+   "slug": "crag-hack-helmet",
+   "name": "crag-hack-helmet",
+   "guid": "1c9941ee972e5143bd7e7b8d21975c2c",
+   "cn": "克拉格·哈克之盔",
+   "en": "Crag Hack's Helmet",
+   "shop": "C3Exotic",
+   "cost": 108000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "977e711b0fba5edf91d44b8c955150b4",
+   "enchant": "dc6cfd9c2ea257128473c2b3b2d95752",
+   "static": {
+    "feature": "977e711b0fba5edf91d44b8c955150b4",
+    "enchant": "dc6cfd9c2ea257128473c2b3b2d95752",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "primal-rage-belt",
+   "name": "primal-rage-belt",
+   "guid": "10a0ccfc65e35f0d8c9da24f83872265",
+   "cn": "原始狂怒腰链",
+   "en": "Belt of Primal Rage",
+   "shop": "C4Innkeeper",
+   "cost": 140000,
+   "stock": 1,
+   "kind": "belt",
+   "slot": "belt",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "d2e137c45ddf5db6b3309af4a66ca3f4",
+   "enchant": "65ad3b6ebdb05c21b1e3c9649bc9b85a",
+   "static": {
+    "feature": "d2e137c45ddf5db6b3309af4a66ca3f4",
+    "enchant": "65ad3b6ebdb05c21b1e3c9649bc9b85a",
+    "abilities": [
+     "2fac321983e053b1b19f5ce2b91f81c2"
+    ],
+    "ability_resources": [
+     "9ac9f95083a15393807a4bc1db5f3d14"
+    ]
+   }
+  },
+  {
+   "slug": "gauntlets-of-the-cyclops",
+   "name": "gauntlets-of-the-cyclops",
+   "guid": "5f02ace2b5c856219a1903322dfe6ee1",
+   "cn": "独眼巨人护手",
+   "en": "Gauntlets of the Cyclops",
+   "shop": "C4Innkeeper",
+   "cost": 148000,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "c995f7dd784f507ebaf228bf7543189e",
+   "enchant": "d335966541ad574284130f23769dd16c",
+   "static": {
+    "feature": "c995f7dd784f507ebaf228bf7543189e",
+    "enchant": "d335966541ad574284130f23769dd16c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "pauldrons-of-the-avenger",
+   "name": "pauldrons-of-the-avenger",
+   "guid": "6555c82fe3e0564989a805e3d11931ba",
+   "cn": "复仇者护腕",
+   "en": "Bracers of the Avenger",
+   "shop": "C4Innkeeper",
+   "cost": 152000,
+   "stock": 1,
+   "kind": "wrist",
+   "slot": "wrist",
+   "is_static": true,
+   "set_tags": [
+    "WarlordSet"
+   ],
+   "feature": "27a60543faaf59f2b3b07fb32661e175",
+   "enchant": "6b30ae7176c351b297c852fbd7fa80dc",
+   "static": {
+    "feature": "27a60543faaf59f2b3b07fb32661e175",
+    "enchant": "6b30ae7176c351b297c852fbd7fa80dc",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "vial-of-poison",
+   "name": "vial-of-poison",
+   "guid": "f78da19c83cb5008a0468e22a98a0591",
+   "cn": "毒液瓶",
+   "en": "Vial of Poison",
+   "shop": "C2Wilcer",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "850198acf6875a37ab1c9467bf672bed",
+   "enchant": "75ce297871495196b6b27515e4e97880",
+   "static": {
+    "feature": "850198acf6875a37ab1c9467bf672bed",
+    "enchant": "75ce297871495196b6b27515e4e97880",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "assassins-gloves",
+   "name": "assassins-gloves",
+   "guid": "35f5c981fd405a7ebdc1e430b61adfef",
+   "cn": "刺客手套",
+   "en": "Assassin's Gloves",
+   "shop": "C2Wilcer",
+   "cost": 54000,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "53fdcaf3fdcc589cac8b853863bff6a2",
+   "enchant": "611343efd0d053bebfff7357cd6a7402",
+   "static": {
+    "feature": "53fdcaf3fdcc589cac8b853863bff6a2",
+    "enchant": "611343efd0d053bebfff7357cd6a7402",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "assassins-boots",
+   "name": "assassins-boots",
+   "guid": "2c365df3bf985a1395a6402510f651ee",
+   "cn": "刺客战靴",
+   "en": "Assassin's Boots",
+   "shop": "C3Exotic",
+   "cost": 88000,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "fd9e0eecb1bd51b9a65611ee6f40bacb",
+   "enchant": "e22efa465af6557ebca43300f8c9064d",
+   "static": {
+    "feature": "fd9e0eecb1bd51b9a65611ee6f40bacb",
+    "enchant": "e22efa465af6557ebca43300f8c9064d",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "assassins-mask",
+   "name": "assassins-mask",
+   "guid": "ded46df357375bae824336e610494300",
+   "cn": "刺客面具",
+   "en": "Assassin's Mask",
+   "shop": "C3Exotic",
+   "cost": 96000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "e50e438474ba5dd58be27a7a52fad72a",
+   "enchant": "e1ecaf264d9e5eeea16b4512c4f0f39f",
+   "static": {
+    "feature": "e50e438474ba5dd58be27a7a52fad72a",
+    "enchant": "e1ecaf264d9e5eeea16b4512c4f0f39f",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "unicorn-horn-bow",
+   "name": "unicorn-horn-bow",
+   "guid": "f03fd2dc44635fec8f2ed533c39394c0",
+   "cn": "独角兽角弓",
+   "en": "Unicorn Horn Bow",
+   "shop": "C3Exotic",
+   "cost": 105000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "enchant": "39e79c8b1cb759e5b8bd69ba4479ef07",
+   "static": {
+    "feature": "48235920baac54b2b8cd4100a24a96f8",
+    "enchant": "39e79c8b1cb759e5b8bd69ba4479ef07",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "ring-of-celerity",
+   "name": "ring-of-celerity",
+   "guid": "3e3f4614bcfb567ab9f1cc986c360c27",
+   "cn": "迅捷之戒",
+   "en": "Ring of Celerity",
+   "shop": "C4Innkeeper",
+   "cost": 135000,
+   "stock": 1,
+   "kind": "ring",
+   "slot": "ring",
+   "is_static": true,
+   "set_tags": [
+    "ShadowHunterSet"
+   ],
+   "feature": "96d7598b8b635fcaa39010cee9fae296",
+   "enchant": "99e8f7b4337959dbbde795cb04b09acf",
+   "static": {
+    "feature": "96d7598b8b635fcaa39010cee9fae296",
+    "enchant": "99e8f7b4337959dbbde795cb04b09acf",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "dragon-eye-pendant",
+   "name": "dragon-eye-pendant",
+   "guid": "af8934e6efc25aeb9aca610b46ab451b",
+   "cn": "龙眼坠饰",
+   "en": "Dragon Eye Pendant",
+   "shop": "C4Storyteller",
+   "cost": 160000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "360bc79d95bc5dc895f8c198781929eb",
+   "enchant": "4ba176ef9d7b5a5ab9c81c6474675629",
+   "static": {
+    "feature": "360bc79d95bc5dc895f8c198781929eb",
+    "enchant": "4ba176ef9d7b5a5ab9c81c6474675629",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "dragonscale-armor",
+   "name": "dragonscale-armor",
+   "guid": "f73eaf01105b5e6996d905f12a432a54",
+   "cn": "龙鳞甲",
+   "en": "Dragonscale Armor",
+   "shop": "C4Innkeeper",
+   "cost": 165000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "ea92eb82275550559121498efdc52739",
+   "enchant": "19124c73cdc25d858d0c9734533e6660",
+   "static": {
+    "feature": "ea92eb82275550559121498efdc52739",
+    "enchant": "19124c73cdc25d858d0c9734533e6660",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-shalassa",
+   "name": "cloak-of-shalassa",
+   "guid": "2107d2e61d13566b9afc1cfe59c441c1",
+   "cn": "水龙披风",
+   "en": "Cloak of Shalassa",
+   "shop": "C4Storyteller",
+   "cost": 170000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "e9ab6c21818453b5b80d2b208f731353",
+   "enchant": "6a69c9b5e6205dc684fe9a964a39ff2a",
+   "static": {
+    "feature": "e9ab6c21818453b5b80d2b208f731353",
+    "enchant": "6a69c9b5e6205dc684fe9a964a39ff2a",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "elemental-ring",
+   "name": "elemental-ring",
+   "guid": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "cn": "元素龙戒",
+   "en": "Elemental Ring",
+   "shop": "C4Innkeeper",
+   "cost": 172000,
+   "stock": 1,
+   "kind": "ring",
+   "slot": "ring",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "659a206764bd5228a19094cbfcea2161",
+   "enchant": "3fb28dbe3c4a509e9343535419cbe58c",
+   "static": {
+    "feature": "659a206764bd5228a19094cbfcea2161",
+    "enchant": "3fb28dbe3c4a509e9343535419cbe58c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cup-of-thunder",
+   "name": "cup-of-thunder",
+   "guid": "13abbafed6da5b5995ba6c244309f1be",
+   "cn": "雷霆圣杯",
+   "en": "Cup of Thunder",
+   "shop": "C4Innkeeper",
+   "cost": 175000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "DragonBlessingSet"
+   ],
+   "feature": "92347613c4c5541092f11cc07fdaaa5f",
+   "enchant": "48c44d6950d65cecaca6c765a0e6c24a",
+   "static": {
+    "feature": "92347613c4c5541092f11cc07fdaaa5f",
+    "enchant": "48c44d6950d65cecaca6c765a0e6c24a",
+    "abilities": [
+     "65ceb930a2a7546a9e502bf966110f58"
+    ],
+    "ability_resources": [
+     "7a7ba23b18e65b84989cc7d6ec9f2fdc"
+    ]
+   }
+  },
+  {
+   "slug": "tear-of-asha",
+   "name": "tear-of-asha",
+   "guid": "88f3f0e1cd0f58ab8a806c20ae931381",
+   "cn": "亚莎之泪",
+   "en": "Tear of Asha",
+   "shop": "C4Storyteller",
+   "cost": 195000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "5627fcd7dc855ffba968bae990dab62a",
+   "enchant": "324673fffbe55130b29899f2fedaef58",
+   "static": {
+    "feature": "5627fcd7dc855ffba968bae990dab62a",
+    "enchant": "324673fffbe55130b29899f2fedaef58",
+    "abilities": [
+     "de5963f87bef599e92a722e0464896c3"
+    ],
+    "ability_resources": [
+     "dfa63f53778252c286ed22285a3afd74"
+    ]
+   }
+  },
+  {
+   "slug": "dragon-skull",
+   "name": "dragon-skull",
+   "guid": "13190942d47d5162a73633699446efd5",
+   "cn": "亡龙颅骨",
+   "en": "Skull of the Fallen Dragon",
+   "shop": "C3Arsinoe",
+   "cost": 115000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "UniversalNecroWildcard"
+   ],
+   "feature": "0a17f54fc71f5343bd477ff23b73bfc1",
+   "enchant": "6c435e563d2a501ea942aa9981ad3be2",
+   "static": {
+    "feature": "0a17f54fc71f5343bd477ff23b73bfc1",
+    "enchant": "6c435e563d2a501ea942aa9981ad3be2",
+    "abilities": [
+     "7a4d83b55409517c8a77c94741897991"
+    ],
+    "ability_resources": [
+     "3d72245bdfe5507397c7e922a704720c"
+    ]
+   }
+  },
+  {
+   "slug": "tuidhanas-ashes",
+   "name": "tuidhanas-ashes",
+   "guid": "e611992fe940566ba8121877758e6d4b",
+   "cn": "图德哈娜之灰",
+   "en": "Ashes of Tuidhana",
+   "shop": "C4Storyteller",
+   "cost": 158000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [
+    "UniversalNecroWildcard"
+   ],
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "enchant": "e1657c0330c7544d946857b1222a2497",
+   "static": {
+    "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+    "enchant": "e1657c0330c7544d946857b1222a2497",
+    "abilities": [
+     "3c0550a7d68e59369d8ec0fd6be46e4a"
+    ],
+    "ability_resources": [
+     "959b0587d3be5893854cfa6a5bb2bbf4"
+    ]
+   }
+  },
+  {
+   "slug": "madmans-mask",
+   "name": "madmans-mask",
+   "guid": "ad0926ae95bb578ca23591fdeb5f2171",
+   "cn": "疯子面具",
+   "en": "Madman's Mask",
+   "shop": "C3Exotic",
+   "cost": 98000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "7ab475c1ec69559ea69c08f22a22a991",
+   "enchant": "078f33644d6f51949dc962eb0d3796ba",
+   "static": {
+    "feature": "7ab475c1ec69559ea69c08f22a22a991",
+    "enchant": "078f33644d6f51949dc962eb0d3796ba",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "mask-of-false-face",
+   "name": "mask-of-false-face",
+   "guid": "fde2c403ef805606a57f23bff522950d",
+   "cn": "假面面具",
+   "en": "Mask of the False Face",
+   "shop": "C3Arsinoe",
+   "cost": 96000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [
+    "UniversalNecroWildcard"
+   ],
+   "feature": "53a9df9aed3c544a9ed7f8ec6276e8a3",
+   "enchant": "7ae86bbfc413598a93d411e18eb79163",
+   "static": {
+    "feature": "53a9df9aed3c544a9ed7f8ec6276e8a3",
+    "enchant": "7ae86bbfc413598a93d411e18eb79163",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "moonblade",
+   "name": "moonblade",
+   "guid": "1e3c4d5e95b254c18bbbf1ec41442c17",
+   "cn": "月刃",
+   "en": "Moonblade",
+   "shop": "C3Exotic",
+   "cost": 58000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "97afb38aca7955f39f5e40508a8ebe0b",
+   "enchant": "1573f447bc8f5112b1c60325ed4a371d",
+   "static": {
+    "feature": "97afb38aca7955f39f5e40508a8ebe0b",
+    "enchant": "1573f447bc8f5112b1c60325ed4a371d",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "marksman-crossbow",
+   "name": "marksman-crossbow",
+   "guid": "fdf17447438a5d758b1f23e596af7f0a",
+   "cn": "神射手之弩",
+   "en": "Marksman's Crossbow",
+   "shop": "C1Barkeep",
+   "cost": 4200,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "61dfc7d1172e5f7fb3dd9be020a65b76",
+   "enchant": "3d24851b77fd5c16ac7597b188458685",
+   "static": {
+    "feature": "61dfc7d1172e5f7fb3dd9be020a65b76",
+    "enchant": "3d24851b77fd5c16ac7597b188458685",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "centaurs-bow",
+   "name": "centaurs-bow",
+   "guid": "2d13bc96f93c5c208820f0999d60deca",
+   "cn": "半人马之弓",
+   "en": "Centaur's Bow",
+   "shop": "C2Wilcer",
+   "cost": 18000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "955e585a413850f2acc058b12ae8f94e",
+   "enchant": "59629319801353a889836b66d1377bc3",
+   "static": {
+    "feature": "955e585a413850f2acc058b12ae8f94e",
+    "enchant": "59629319801353a889836b66d1377bc3",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "emerald-yumi-bow",
+   "name": "emerald-yumi-bow",
+   "guid": "fed54ca685d1503d8dc3f5e0d2f78451",
+   "cn": "翡翠和弓",
+   "en": "Emerald Yumi",
+   "shop": "C3Exotic",
+   "cost": 68000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "aa41ff944a505816a3197ae24aae4ee8",
+   "enchant": "c1637fefe1b150588208b7f47fd06ecf",
+   "static": {
+    "feature": "aa41ff944a505816a3197ae24aae4ee8",
+    "enchant": "c1637fefe1b150588208b7f47fd06ecf",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-sylanna",
+   "name": "cloak-of-sylanna",
+   "guid": "4223e6b80e955c6380196a90f8c1b696",
+   "cn": "西莱纳风语披风",
+   "en": "Cloak of Sylanna",
+   "shop": "C2Wilcer",
+   "cost": 28000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "3d22e4a206125b4080a02e4772cee7b1",
+   "enchant": "e2cefbeaf2d55bc3b326c8e91b3166ca",
+   "static": {
+    "feature": "3d22e4a206125b4080a02e4772cee7b1",
+    "enchant": "e2cefbeaf2d55bc3b326c8e91b3166ca",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "all-seeing-crown",
+   "name": "all-seeing-crown",
+   "guid": "b72957819a235c76906531c7458bf32b",
+   "cn": "全知之冠",
+   "en": "All-Seeing Crown",
+   "shop": "C3Exotic",
+   "cost": 32000,
+   "stock": 1,
+   "kind": "glasses",
+   "slot": "glasses",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "9b025b439b505b069c4503f7fc7dfb57",
+   "enchant": "7e54813ad0225b4790be65ae0cf6e0f6",
+   "static": {
+    "feature": "9b025b439b505b069c4503f7fc7dfb57",
+    "enchant": "7e54813ad0225b4790be65ae0cf6e0f6",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "boots-of-the-wayfarer",
+   "name": "boots-of-the-wayfarer",
+   "guid": "c1a44ffd8a5a55ff8c56f11cc864e876",
+   "cn": "旅人之靴",
+   "en": "Boots of the Wayfarer",
+   "shop": "C2Wilcer",
+   "cost": 22000,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "967676c714b8505d867b3afe2460a6fa",
+   "enchant": "7f811a51e9ad5d7680456123879eef29",
+   "static": {
+    "feature": "967676c714b8505d867b3afe2460a6fa",
+    "enchant": "7f811a51e9ad5d7680456123879eef29",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "ring-of-swiftness",
+   "name": "ring-of-swiftness",
+   "guid": "4d67a2df09ff5312b60ee042ea941698",
+   "cn": "精灵疾风戒",
+   "en": "Ring of Swiftness",
+   "shop": "C3Exotic",
+   "cost": 38000,
+   "stock": 1,
+   "kind": "ring",
+   "slot": "ring",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "813bb230532e58b480b186d18ea42529",
+   "enchant": "0fe538d83d4f549fb723c36c2b3dc0c1",
+   "static": {
+    "feature": "813bb230532e58b480b186d18ea42529",
+    "enchant": "0fe538d83d4f549fb723c36c2b3dc0c1",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sea-elfs-charm",
+   "name": "sea-elfs-charm",
+   "guid": "a7f3f179eefe5403b6b5e6ddfaf4f970",
+   "cn": "海精灵护符",
+   "en": "Sea Elf's Charm",
+   "shop": "C3Exotic",
+   "cost": 30000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "99b9ed9d7f635c46807037ca7e7ed6fe",
+   "enchant": "8dc874e6a2f5524a837fb355c3e14912",
+   "static": {
+    "feature": "99b9ed9d7f635c46807037ca7e7ed6fe",
+    "enchant": "8dc874e6a2f5524a837fb355c3e14912",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "winterwind-bracers",
+   "name": "winterwind-bracers",
+   "guid": "8b4b3d34b7aa549bbb36bfc05bc695ac",
+   "cn": "冬风稳弦护腕",
+   "en": "Winterwind Bracers",
+   "shop": "C3Exotic",
+   "cost": 28000,
+   "stock": 1,
+   "kind": "wrist",
+   "slot": "wrist",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "415dc0932cd251b3b4b669f64b8bf22e",
+   "enchant": "912f3c3911975553868454cb61413ec2",
+   "static": {
+    "feature": "415dc0932cd251b3b4b669f64b8bf22e",
+    "enchant": "912f3c3911975553868454cb61413ec2",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sacred-seed",
+   "name": "sacred-seed",
+   "guid": "2c044518e11c57119f8d187fc6f58ed8",
+   "cn": "神圣种子",
+   "en": "Sacred Seed",
+   "shop": "C2Wilcer",
+   "cost": 15000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "dfc91164bab1570589155d8bc376a96c",
+   "enchant": "6f237e83df395507a6239adb55ed86b8",
+   "static": {
+    "feature": "dfc91164bab1570589155d8bc376a96c",
+    "enchant": "6f237e83df395507a6239adb55ed86b8",
+    "abilities": [
+     "daec7c01ca1159af93c40ece54bef3f6"
+    ],
+    "ability_resources": [
+     "871e21b3f7f255a1b49ac84bf64fbe3b"
+    ]
+   }
+  },
+  {
+   "slug": "armageddons-blade",
+   "name": "armageddons-blade",
+   "guid": "701c45089c3e56c9807dfc8fab3298e4",
+   "cn": "末日之刃",
+   "en": "Armageddon's Blade",
+   "shop": "C3Exotic",
+   "cost": 78000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "97e59c4f43b15c3c92438ad443bb9aa3",
+   "enchant": "07da7b177e5258909d906161b256aba2",
+   "static": {
+    "feature": "97e59c4f43b15c3c92438ad443bb9aa3",
+    "enchant": "07da7b177e5258909d906161b256aba2",
+    "abilities": [
+     "14ead9fed4b955df9c1da0939a8b2bbf"
+    ],
+    "ability_resources": [
+     "454fa205f5195705919f72b344de545c"
+    ]
+   }
+  },
+  {
+   "slug": "knights-honor-lance",
+   "name": "knights-honor-lance",
+   "guid": "e4cb7420441d5bf2981a5abff5f04981",
+   "cn": "骑士荣耀长枪",
+   "en": "Knight's Honor",
+   "shop": "C3Arsinoe",
+   "cost": 66000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "bd703601aceb59c2941c9ded1d68594c",
+   "enchant": "6a74302cc60b5b6e9b8b7e65e7874165",
+   "static": {
+    "feature": "bd703601aceb59c2941c9ded1d68594c",
+    "enchant": "6a74302cc60b5b6e9b8b7e65e7874165",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "hollow-reaper-scythe",
+   "name": "hollow-reaper-scythe",
+   "guid": "1343a739bc87526d9ad31f8b77be0af3",
+   "cn": "无心死神的镰刀",
+   "en": "Hollow Reaper's Scythe",
+   "shop": "C3Exotic",
+   "cost": 72000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "179ae8f30e1a5ad9ac27b0ecc1861fe1",
+   "enchant": "0333efca1ca55347899172861da36be3",
+   "static": {
+    "feature": "179ae8f30e1a5ad9ac27b0ecc1861fe1",
+    "enchant": "0333efca1ca55347899172861da36be3",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "titan-storm-fauchard",
+   "name": "titan-storm-fauchard",
+   "guid": "22afb764c61c55c591dc1f4cecd41c57",
+   "cn": "泰坦风暴长柄刀",
+   "en": "Titan Storm Fauchard",
+   "shop": "C3Exotic",
+   "cost": 72000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "9b89a1f4cc4d53cc9322e554f177341d",
+   "enchant": "5f9a459d23285558a89fed3851065dd2",
+   "static": {
+    "feature": "9b89a1f4cc4d53cc9322e554f177341d",
+    "enchant": "5f9a459d23285558a89fed3851065dd2",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "avatar-of-war-glaive",
+   "name": "avatar-of-war-glaive",
+   "guid": "7706110b3bed55c985e17eaa02171a9a",
+   "cn": "战争替身战戟",
+   "en": "Avatar of War",
+   "shop": "C3Exotic",
+   "cost": 68000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "4452d5d401385509a3c2fffa867f47b1",
+   "enchant": "7920c844930e517aab291b30bfe70776",
+   "static": {
+    "feature": "4452d5d401385509a3c2fffa867f47b1",
+    "enchant": "7920c844930e517aab291b30bfe70776",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "robe-of-the-prophet",
+   "name": "robe-of-the-prophet",
+   "guid": "28f6d4a706805f63892ef38ec9e09b31",
+   "cn": "先知法袍",
+   "en": "Robe of the Prophet",
+   "shop": "C3Arsinoe",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "shirt",
+   "slot": "shirt",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "70cc5c7ba3ec5eb4a382338e684ae1e2",
+   "enchant": "6f792f36924e50379cf7f82b455ee2ed",
+   "static": {
+    "feature": "70cc5c7ba3ec5eb4a382338e684ae1e2",
+    "enchant": "6f792f36924e50379cf7f82b455ee2ed",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "angelic-voice",
+   "name": "angelic-voice",
+   "guid": "def27ae9de0d574cbe4d9292df4590cc",
+   "cn": "天使之音",
+   "en": "Angelic Voice",
+   "shop": "C3Arsinoe",
+   "cost": 44000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "4e4bf24d74d25938b3a5815211218c0c",
+   "enchant": "777b1c1ee314509cb23d7e607eecda9f",
+   "static": {
+    "feature": "4e4bf24d74d25938b3a5815211218c0c",
+    "enchant": "777b1c1ee314509cb23d7e607eecda9f",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "spaulders-of-the-prophet",
+   "name": "spaulders-of-the-prophet",
+   "guid": "27b757d7731f54c5af1e31636a93b757",
+   "cn": "先知护肩披风",
+   "en": "Spaulders of the Prophet",
+   "shop": "C3Arsinoe",
+   "cost": 42000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "55027dcdc2345c149f0d9b189cdaf7d6",
+   "enchant": "56a4aa42e046505ebd27bd68671b4555",
+   "static": {
+    "feature": "55027dcdc2345c149f0d9b189cdaf7d6",
+    "enchant": "56a4aa42e046505ebd27bd68671b4555",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "humble-coif-of-the-prophet",
+   "name": "humble-coif-of-the-prophet",
+   "guid": "1ccc97d0f67452dabc42b4a5dfd885bf",
+   "cn": "先知谦卑冠巾",
+   "en": "Humble Coif of the Prophet",
+   "shop": "C3Arsinoe",
+   "cost": 38000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "f0def5c07cb25d43bfe7ddb9b9f55745",
+   "enchant": "e74ebfe4f28558a7aefc534520344841",
+   "static": {
+    "feature": "f0def5c07cb25d43bfe7ddb9b9f55745",
+    "enchant": "e74ebfe4f28558a7aefc534520344841",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sandals-of-the-blessed",
+   "name": "sandals-of-the-blessed",
+   "guid": "3ad82d702ce256639ce8d1ff297600cb",
+   "cn": "祝福凉鞋",
+   "en": "Sandals of the Blessed",
+   "shop": "C2Scroll",
+   "cost": 24000,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "0f698621a1ba518fbbf45787ad296bdf",
+   "enchant": "2081b8f8c89055e9ae3f8d0222383264",
+   "static": {
+    "feature": "0f698621a1ba518fbbf45787ad296bdf",
+    "enchant": "2081b8f8c89055e9ae3f8d0222383264",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "libram-of-the-prophet",
+   "name": "libram-of-the-prophet",
+   "guid": "19dcddca213c5f4c90fad8e205561eed",
+   "cn": "先知圣典护腕",
+   "en": "Libram of the Prophet",
+   "shop": "C3Arsinoe",
+   "cost": 36000,
+   "stock": 1,
+   "kind": "wrist",
+   "slot": "wrist",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "e9be9ce4ed405b35a6445171c722c577",
+   "enchant": "5a71b9151ca9500db9de3566c0564ef5",
+   "static": {
+    "feature": "e9be9ce4ed405b35a6445171c722c577",
+    "enchant": "5a71b9151ca9500db9de3566c0564ef5",
+    "abilities": [
+     "75fac7f32b535889b56c329b7eeb6e0c"
+    ],
+    "ability_resources": [
+     "14cecfd7945d51e18066d4952b762adb"
+    ]
+   }
+  },
+  {
+   "slug": "bracelet-of-the-druid",
+   "name": "bracelet-of-the-druid",
+   "guid": "34eff5e894cd5098baf291935ffa8793",
+   "cn": "德鲁伊星语手环",
+   "en": "Bracelet of the Druid",
+   "shop": "C3Arsinoe",
+   "cost": 48000,
+   "stock": 1,
+   "kind": "wrist",
+   "slot": "wrist",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "2402b48410955705972b084f14fe3ba8",
+   "enchant": "94f8fc48eca158b39080872e01e42af8",
+   "static": {
+    "feature": "2402b48410955705972b084f14fe3ba8",
+    "enchant": "94f8fc48eca158b39080872e01e42af8",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "amber-of-brythigga",
+   "name": "amber-of-brythigga",
+   "guid": "f5ce666f65005bf889122a8838ff44b9",
+   "cn": "布里希加琥珀",
+   "en": "Amber of Brythigga",
+   "shop": "C3Arsinoe",
+   "cost": 36000,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "554c3b6bbaf452b2a503fc72b25bcba1",
+   "enchant": "a18723aaecc053daa8f374408decfa70",
+   "static": {
+    "feature": "554c3b6bbaf452b2a503fc72b25bcba1",
+    "enchant": "a18723aaecc053daa8f374408decfa70",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "shantiri-armor",
+   "name": "shantiri-armor",
+   "guid": "2eebbe370877589bbac66de4cff5bf60",
+   "cn": "杉提瑞泰坦秘银甲",
+   "en": "Shantiri Titan Plate",
+   "shop": "C3Exotic",
+   "cost": 96000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "93bab208b29c55c8ac3cefd54f5ef3b5",
+   "enchant": "d4165dcd22be5a938dc3aea318c6d137",
+   "static": {
+    "feature": "93bab208b29c55c8ac3cefd54f5ef3b5",
+    "enchant": "d4165dcd22be5a938dc3aea318c6d137",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "gauntlets-of-giant-slayer",
+   "name": "gauntlets-of-giant-slayer",
+   "guid": "362df6af9a615459bccfc35e5125bfb9",
+   "cn": "巨人杀手双锋护手",
+   "en": "Gauntlets of the Giant Slayer",
+   "shop": "C3Exotic",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "0fa6c55f8e0f5f9fabb1e95eed0885f4",
+   "enchant": "2735146636ca578fbfd8dd7b362b989c",
+   "static": {
+    "feature": "0fa6c55f8e0f5f9fabb1e95eed0885f4",
+    "enchant": "2735146636ca578fbfd8dd7b362b989c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "thunderblades-helmet",
+   "name": "thunderblades-helmet",
+   "guid": "b4c061f3b998564094762c3068033ca1",
+   "cn": "雷刃头盔",
+   "en": "Thunderblade's Helmet",
+   "shop": "C3Exotic",
+   "cost": 54000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "c44f31ccec3457699fe5351a1087c03d",
+   "enchant": "17a75178bc8251cc92ea589826acfb75",
+   "static": {
+    "feature": "c44f31ccec3457699fe5351a1087c03d",
+    "enchant": "17a75178bc8251cc92ea589826acfb75",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "ring-of-haste",
+   "name": "ring-of-haste",
+   "guid": "718ddf8aa9ba5397a58cb5933c0305ba",
+   "cn": "加速之戒",
+   "en": "Ring of Haste",
+   "shop": "C3Exotic",
+   "cost": 32000,
+   "stock": 1,
+   "kind": "ring",
+   "slot": "ring",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "0b4eae87df21535b9420746c4dca55b4",
+   "enchant": "95ba461514fc5f258c55b40fa35b6ff5",
+   "static": {
+    "feature": "0b4eae87df21535b9420746c4dca55b4",
+    "enchant": "95ba461514fc5f258c55b40fa35b6ff5",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "pauldrons-of-the-protector",
+   "name": "pauldrons-of-the-protector",
+   "guid": "7154bb3dc486592985a8fb9eb505ee88",
+   "cn": "泰坦守护护腕",
+   "en": "Titan's Guardian Bracers",
+   "shop": "C3Exotic",
+   "cost": 42000,
+   "stock": 1,
+   "kind": "wrist",
+   "slot": "wrist",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "f1777f26e5ac52f3a5cf5139731cabcc",
+   "enchant": "34fcfa2edd6350f5b6b9aad24d939347",
+   "static": {
+    "feature": "f1777f26e5ac52f3a5cf5139731cabcc",
+    "enchant": "34fcfa2edd6350f5b6b9aad24d939347",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "horn-of-plenty",
+   "name": "horn-of-plenty",
+   "guid": "71250f5ba69a50e9b5d7f7512bccd7ec",
+   "cn": "丰饶之角",
+   "en": "Horn of Plenty",
+   "shop": "C3Arsinoe",
+   "cost": 46000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "dabca73c7adf5ebf8c62b0ae339f74e4",
+   "enchant": "1dde549b42b1577b8a2d9ca390b67d70",
+   "static": {
+    "feature": "dabca73c7adf5ebf8c62b0ae339f74e4",
+    "enchant": "1dde549b42b1577b8a2d9ca390b67d70",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "titans-gladius",
+   "name": "titans-gladius",
+   "guid": "b8c37655f8b950afa87205216dcdc5c2",
+   "cn": "泰坦之剑",
+   "en": "Titan's Gladius",
+   "shop": "C3Exotic",
+   "cost": 74000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "a862b7da7f575bd6be31afab5906fb7b",
+   "enchant": "a687762f5b9b5579813b9e24052ac90b",
+   "static": {
+    "feature": "a862b7da7f575bd6be31afab5906fb7b",
+    "enchant": "a687762f5b9b5579813b9e24052ac90b",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "shantiri-moon-disc",
+   "name": "shantiri-moon-disc",
+   "guid": "dff01227759a5c5cba5a9e10d0802012",
+   "cn": "杉提瑞月盘",
+   "en": "Shantiri Moon Disc",
+   "shop": "C3Arsinoe",
+   "cost": 60000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "d0c5c20bf5d25e09acc9051099b931ec",
+   "enchant": "3a10b8148c2557c184eaf0cb213e7dff",
+   "static": {
+    "feature": "d0c5c20bf5d25e09acc9051099b931ec",
+    "enchant": "3a10b8148c2557c184eaf0cb213e7dff",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "axe-of-mountain-lords",
+   "name": "axe-of-mountain-lords",
+   "guid": "a0361b78c5965098b1ec9569cd06127c",
+   "cn": "山岭王者之斧",
+   "en": "Axe of the Mountain Lords",
+   "shop": "C3Exotic",
+   "cost": 72000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "67cde6ae60ca5540a72e529b1074f521",
+   "enchant": "0cea61ccb7855c2c944fe15da758ff8f",
+   "static": {
+    "feature": "67cde6ae60ca5540a72e529b1074f521",
+    "enchant": "0cea61ccb7855c2c944fe15da758ff8f",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "blackshard-dead-knight",
+   "name": "blackshard-dead-knight",
+   "guid": "ea60b6b1305852de9ba5df14411e30c4",
+   "cn": "黑魔剑",
+   "en": "Blackshard of the Dead Knight",
+   "shop": "C3Exotic",
+   "cost": 78000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "a2b1a0f5295851a2b41b22d1179c1a70",
+   "enchant": "6d7d2e687b5b578f83385da78cb88b58",
+   "static": {
+    "feature": "a2b1a0f5295851a2b41b22d1179c1a70",
+    "enchant": "6d7d2e687b5b578f83385da78cb88b58",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "staff-of-sar-issus",
+   "name": "staff-of-sar-issus",
+   "guid": "29cc668766aa56ea8d95feb49127ec75",
+   "cn": "萨-伊苏斯法杖",
+   "en": "Staff of Sar-Issus",
+   "shop": "C3Arsinoe",
+   "cost": 85000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "92dfa3b7fae25a84bc713cfabc1081f6",
+   "enchant": "0fa7a60665fe5752859dec419627e72c",
+   "static": {
+    "feature": "92dfa3b7fae25a84bc713cfabc1081f6",
+    "enchant": "0fa7a60665fe5752859dec419627e72c",
+    "abilities": [
+     "fcd03b8677835420ab7aa24419871253"
+    ],
+    "ability_resources": [
+     "2b2b64302181503298b439bde7c606fd"
+    ]
+   }
+  },
+  {
+   "slug": "sword-of-judgement",
+   "name": "sword-of-judgement",
+   "guid": "fe39ae9f8b705e29802725637e01539e",
+   "cn": "审判之剑",
+   "en": "Sword of Judgement",
+   "shop": "C3Arsinoe",
+   "cost": 80000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "f5f89f967dd15c97bc40914b67cd0ddd",
+   "enchant": "9dcfcf7638e05fd3acf412a0859265ba",
+   "static": {
+    "feature": "f5f89f967dd15c97bc40914b67cd0ddd",
+    "enchant": "9dcfcf7638e05fd3acf412a0859265ba",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "minotaurs-axe",
+   "name": "minotaurs-axe",
+   "guid": "79e1cf1b10df51198b276513aec5768a",
+   "cn": "牛头人战斧",
+   "en": "Minotaur's Axe",
+   "shop": "C3Exotic",
+   "cost": 68000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "69840e68541e5fbd8d150e00c9a0849f",
+   "enchant": "a96277da4d85569c948b9aaa25febb69",
+   "static": {
+    "feature": "69840e68541e5fbd8d150e00c9a0849f",
+    "enchant": "a96277da4d85569c948b9aaa25febb69",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "ideal-crossbow",
+   "name": "ideal-crossbow",
+   "guid": "93a591e830195b8e9554bb3b9b166a4c",
+   "cn": "理想弩",
+   "en": "Ideal Crossbow",
+   "shop": "C3Exotic",
+   "cost": 68000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "f54eaf215b055c2cbc5b2fbf531db8d5",
+   "enchant": "ea75a706138c502ebd06fab1194c5adb",
+   "static": {
+    "feature": "f54eaf215b055c2cbc5b2fbf531db8d5",
+    "enchant": "ea75a706138c502ebd06fab1194c5adb",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "pirate-crossbow",
+   "name": "pirate-crossbow",
+   "guid": "425caa9eb8f75b0cb87007f25154c36a",
+   "cn": "海盗弩",
+   "en": "Pirate Crossbow",
+   "shop": "C1Barkeep",
+   "cost": 4800,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "b761b9899053565385f3450e41c37d11",
+   "enchant": "b27ed3be2d8e5230a165e70a67841c68",
+   "static": {
+    "feature": "b761b9899053565385f3450e41c37d11",
+    "enchant": "b27ed3be2d8e5230a165e70a67841c68",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "shroomwood-bow",
+   "name": "shroomwood-bow",
+   "guid": "576a7b5b1aae5255b93e5df4e48f416e",
+   "cn": "蕈木弓",
+   "en": "Shroomwood Bow",
+   "shop": "C3Exotic",
+   "cost": 54000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "a839bb1c1dab5b30a194239377ab9b88",
+   "enchant": "fedf1f7ded395eb68163c00814dfa3f3",
+   "static": {
+    "feature": "a839bb1c1dab5b30a194239377ab9b88",
+    "enchant": "fedf1f7ded395eb68163c00814dfa3f3",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "crimson-scythe",
+   "name": "crimson-scythe",
+   "guid": "ae09a142d8f550feab4d2ae446978fe9",
+   "cn": "绯红镰刀",
+   "en": "Crimson Scythe",
+   "shop": "C2Wilcer",
+   "cost": 26000,
+   "stock": 1,
+   "kind": "weapon",
+   "slot": "weapon",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "da3080793d4853838102ca70f55b923c",
+   "enchant": "c2d7820f93795c838f44bc22369f789a",
+   "static": {
+    "feature": "da3080793d4853838102ca70f55b923c",
+    "enchant": "c2d7820f93795c838f44bc22369f789a",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-arkath",
+   "name": "cloak-of-arkath",
+   "guid": "083fbef5375252309ee237ee926fe083",
+   "cn": "阿尔卡斯披风",
+   "en": "Cloak of Arkath",
+   "shop": "C3Arsinoe",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "86f833c622da5ec792f60b7d787f686a",
+   "enchant": "a030c2d113f053ada51b9f7c71ebe501",
+   "static": {
+    "feature": "86f833c622da5ec792f60b7d787f686a",
+    "enchant": "a030c2d113f053ada51b9f7c71ebe501",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-malassa",
+   "name": "cloak-of-malassa",
+   "guid": "28ae3c50705d5be887f6752e1d794740",
+   "cn": "马拉萨披风",
+   "en": "Cloak of Malassa",
+   "shop": "C3Arsinoe",
+   "cost": 48000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "95d71127f5e35db98f78bb045fdde9cf",
+   "enchant": "572254252729504d9e6804bf842e0264",
+   "static": {
+    "feature": "95d71127f5e35db98f78bb045fdde9cf",
+    "enchant": "572254252729504d9e6804bf842e0264",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "cloak-of-ylath",
+   "name": "cloak-of-ylath",
+   "guid": "a71b9195f671545ba496f0d664d04900",
+   "cn": "伊拉斯披风",
+   "en": "Cloak of Ylath",
+   "shop": "C3Arsinoe",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "8d57931819bb53778b0eb62876fe71a8",
+   "enchant": "8e060e6a8cca5cc1a52d36c2cb29c217",
+   "static": {
+    "feature": "8d57931819bb53778b0eb62876fe71a8",
+    "enchant": "8e060e6a8cca5cc1a52d36c2cb29c217",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "ribcage-armor",
+   "name": "ribcage-armor",
+   "guid": "7ea41481381954c987814e460842ec94",
+   "cn": "胸腔盔甲",
+   "en": "Ribcage Armor",
+   "shop": "C3Exotic",
+   "cost": 68000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "99480dcc4cbd53e7a54e95700550f5a5",
+   "enchant": "67e329d9425154928037712360ec5a9e",
+   "static": {
+    "feature": "99480dcc4cbd53e7a54e95700550f5a5",
+    "enchant": "67e329d9425154928037712360ec5a9e",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "bone-boots",
+   "name": "bone-boots",
+   "guid": "527dad42445d54a08979ae2a49e5ae0b",
+   "cn": "白骨靴子",
+   "en": "Bone Boots",
+   "shop": "C3Exotic",
+   "cost": 36000,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "9d411164c8fe598cb907a1c79e53675e",
+   "enchant": "7da0ffa2430b5935b3808030992c1ccd",
+   "static": {
+    "feature": "9d411164c8fe598cb907a1c79e53675e",
+    "enchant": "7da0ffa2430b5935b3808030992c1ccd",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "shadow-double-cloak",
+   "name": "shadow-double-cloak",
+   "guid": "e0a5c314593759498c3f9f4210a82d6a",
+   "cn": "影子替身",
+   "en": "Shadow Double",
+   "shop": "C3Exotic",
+   "cost": 38000,
+   "stock": 1,
+   "kind": "shoulders",
+   "slot": "shoulders",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "2a26caffdb5055a888ffaeb16c17fb8d",
+   "enchant": "9fea32ce04705b18b47b161cca53e734",
+   "static": {
+    "feature": "2a26caffdb5055a888ffaeb16c17fb8d",
+    "enchant": "9fea32ce04705b18b47b161cca53e734",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "armor-of-legendary-hero",
+   "name": "armor-of-legendary-hero",
+   "guid": "d8aea9b25e105d6d9e182635541b8fa2",
+   "cn": "传奇英雄之甲",
+   "en": "Armor of the Legendary Hero",
+   "shop": "C3Exotic",
+   "cost": 98000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "10d9b53fb0025fef86df0c121ef7fba6",
+   "enchant": "7365f410b75a58c09809f66cad06a066",
+   "static": {
+    "feature": "10d9b53fb0025fef86df0c121ef7fba6",
+    "enchant": "7365f410b75a58c09809f66cad06a066",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "pirate-armour",
+   "name": "pirate-armour",
+   "guid": "7677c10d4313591281883ce3870cddbd",
+   "cn": "海盗护甲",
+   "en": "Pirate Armor",
+   "shop": "C3Exotic",
+   "cost": 64000,
+   "stock": 1,
+   "kind": "armor",
+   "slot": "armor",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "25f20ead6ab9568ca2d94249d0a75e5b",
+   "enchant": "730387ec235851e0836f4690bca10d7c",
+   "static": {
+    "feature": "25f20ead6ab9568ca2d94249d0a75e5b",
+    "enchant": "730387ec235851e0836f4690bca10d7c",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "helmet-of-naga-lord",
+   "name": "helmet-of-naga-lord",
+   "guid": "2bd3106fbcb9526db0c5277420b04552",
+   "cn": "娜迦领主之盔",
+   "en": "Helmet of the Naga Lord",
+   "shop": "C3Exotic",
+   "cost": 68000,
+   "stock": 1,
+   "kind": "head",
+   "slot": "head",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "86cbc2b3c67b5642a5d28574ea1195ba",
+   "enchant": "ee896ca0a48157cd85babe8e78d6bdbc",
+   "static": {
+    "feature": "86cbc2b3c67b5642a5d28574ea1195ba",
+    "enchant": "ee896ca0a48157cd85babe8e78d6bdbc",
+    "abilities": [
+     "a80ef29a6c7e5b718a51b31fd5dc9fd2"
+    ],
+    "ability_resources": [
+     "7e97f7144d35545293ad854554133464"
+    ]
+   }
+  },
+  {
+   "slug": "dwarven-shield",
+   "name": "dwarven-shield",
+   "guid": "04f33beb3a885c2280e2a6204d2e0ff3",
+   "cn": "矮人盾",
+   "en": "Dwarven Shield",
+   "shop": "C3Exotic",
+   "cost": 52000,
+   "stock": 1,
+   "kind": "shield",
+   "slot": "shield",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "e1923162aba55556a426dbb257b8d7af",
+   "enchant": "a22ec820bce056b08049a0a4f9fac3a8",
+   "static": {
+    "feature": "e1923162aba55556a426dbb257b8d7af",
+    "enchant": "a22ec820bce056b08049a0a4f9fac3a8",
+    "abilities": [],
+    "ability_resources": [],
+    "armor_component": "31ba0f8c6966570097864b7534e9ce84"
+   },
+   "armor_component": "31ba0f8c6966570097864b7534e9ce84"
+  },
+  {
+   "slug": "flamegold-shield",
+   "name": "flamegold-shield",
+   "guid": "dbdd3573e6a351ad924fea6584a48ce4",
+   "cn": "焰金护盾",
+   "en": "Flamegold Shield",
+   "shop": "C3Arsinoe",
+   "cost": 56000,
+   "stock": 1,
+   "kind": "shield",
+   "slot": "shield",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "3ceb3121fbf35d48a1212e72a1db7338",
+   "enchant": "18f75795b38b5b328661d2fec9e4eb91",
+   "static": {
+    "feature": "3ceb3121fbf35d48a1212e72a1db7338",
+    "enchant": "18f75795b38b5b328661d2fec9e4eb91",
+    "abilities": [],
+    "ability_resources": [],
+    "armor_component": "ceb1bd15f78a524da615462965ef7cc6"
+   },
+   "armor_component": "ceb1bd15f78a524da615462965ef7cc6"
+  },
+  {
+   "slug": "purse-of-endless-gold",
+   "name": "purse-of-endless-gold",
+   "guid": "5357ad257b6c5a70b207da56bd3ccc30",
+   "cn": "无尽金币钱袋",
+   "en": "Purse of Endless Gold",
+   "shop": "PrologueVendor",
+   "cost": 500,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "a23ba89aff7253c88f43fafd66374324",
+   "enchant": "84b58d268c805e509cf8ef8bf1138a58",
+   "static": {
+    "feature": "a23ba89aff7253c88f43fafd66374324",
+    "enchant": "84b58d268c805e509cf8ef8bf1138a58",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "bag-of-endless-gold",
+   "name": "bag-of-endless-gold",
+   "guid": "57e460f0eb435e7b8e64346c1387fe6b",
+   "cn": "无尽金币袋",
+   "en": "Bag of Endless Gold",
+   "shop": "C1Barkeep",
+   "cost": 2500,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "90462609d49356de8d7720349c3b480f",
+   "enchant": "fbe5452ca68d59d6bae323e2cb83f822",
+   "static": {
+    "feature": "90462609d49356de8d7720349c3b480f",
+    "enchant": "fbe5452ca68d59d6bae323e2cb83f822",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "chest-of-endless-gold",
+   "name": "chest-of-endless-gold",
+   "guid": "e0f140788148539c9f3c281c9433eca7",
+   "cn": "无尽金币箱",
+   "en": "Chest of Endless Gold",
+   "shop": "C1Barkeep",
+   "cost": 6000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "f2a38b59a02c5e7ca309bf0c49305dc8",
+   "enchant": "23d3d98d3c8b59acb9d0eadfa815679e",
+   "static": {
+    "feature": "f2a38b59a02c5e7ca309bf0c49305dc8",
+    "enchant": "23d3d98d3c8b59acb9d0eadfa815679e",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "boots-of-the-explorer",
+   "name": "boots-of-the-explorer",
+   "guid": "755184766c2f529fb0f89a38699a18d2",
+   "cn": "探险家之靴",
+   "en": "Boots of the Explorer",
+   "shop": "PrologueVendor",
+   "cost": 1200,
+   "stock": 1,
+   "kind": "feet",
+   "slot": "feet",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "db6755d3cc3856699be3cded0011489d",
+   "enchant": "314b0115de465d0099f72b078b55f044",
+   "static": {
+    "feature": "db6755d3cc3856699be3cded0011489d",
+    "enchant": "314b0115de465d0099f72b078b55f044",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "dwarven-pickaxe",
+   "name": "dwarven-pickaxe",
+   "guid": "63590c3ece9755f6aa58da9c5f8dbf31",
+   "cn": "矮人镐",
+   "en": "Dwarven Pickaxe",
+   "shop": "C1Barkeep",
+   "cost": 2000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "ad27c4b0516c59038620ca7f86c4b4b0",
+   "enchant": "9957a86021b250dc9ca9eb14debe3d3e",
+   "static": {
+    "feature": "ad27c4b0516c59038620ca7f86c4b4b0",
+    "enchant": "9957a86021b250dc9ca9eb14debe3d3e",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "shackles-of-the-last-man",
+   "name": "shackles-of-the-last-man",
+   "guid": "5426f1177ec9512a806095a1d45c4e5b",
+   "cn": "战争枷锁",
+   "en": "Shackles of the Last Man",
+   "shop": "C1Jorum",
+   "cost": 3200,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "5a5439fd318756cc9f49db35cd2d901b",
+   "enchant": "7a3e19bce97255c8953589364a8eb464",
+   "static": {
+    "feature": "5a5439fd318756cc9f49db35cd2d901b",
+    "enchant": "7a3e19bce97255c8953589364a8eb464",
+    "abilities": [
+     "18e5d34778da59008d28f00f62910d7a"
+    ],
+    "ability_resources": [
+     "ee7e9c61aad45449b8434daea238e673"
+    ]
+   }
+  },
+  {
+   "slug": "ring-of-conjuring",
+   "name": "ring-of-conjuring",
+   "guid": "98fea8f8b90a5fdf8c5a7ff164ed32ed",
+   "cn": "召唤戒指",
+   "en": "Ring of Conjuring",
+   "shop": "C1Barkeep",
+   "cost": 4200,
+   "stock": 1,
+   "kind": "ring",
+   "slot": "ring",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "e10b41cdb3d35d98bc77b7e2589e9f34",
+   "enchant": "19cd1590f16a5de99c837cc627a79cb8",
+   "static": {
+    "feature": "e10b41cdb3d35d98bc77b7e2589e9f34",
+    "enchant": "19cd1590f16a5de99c837cc627a79cb8",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "four-leaf-clover",
+   "name": "four-leaf-clover",
+   "guid": "13630b310fb757938524a89465176dcb",
+   "cn": "四叶草",
+   "en": "Four-Leaf Clover",
+   "shop": "PrologueVendor",
+   "cost": 800,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "ba70940bfad75a8e819a5138a8c4ceff",
+   "enchant": "c5d285431fe7576e886f9d3de5efb792",
+   "static": {
+    "feature": "ba70940bfad75a8e819a5138a8c4ceff",
+    "enchant": "c5d285431fe7576e886f9d3de5efb792",
+    "abilities": [
+     "46f7c0142ed052dc826f800031c7b93b"
+    ],
+    "ability_resources": [
+     "12aad59b42a357a9b91e87a7480ac99e"
+    ]
+   }
+  },
+  {
+   "slug": "golden-horseshoe",
+   "name": "golden-horseshoe",
+   "guid": "4ef544f27319510f811ff5b94a980ca5",
+   "cn": "金马蹄",
+   "en": "Golden Horseshoe",
+   "shop": "PrologueVendor",
+   "cost": 1000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "9b35cc6bd14851248a7846de2a577f5f",
+   "enchant": "814e267b8c3359b1b81497ead3414b92",
+   "static": {
+    "feature": "9b35cc6bd14851248a7846de2a577f5f",
+    "enchant": "814e267b8c3359b1b81497ead3414b92",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "crest-of-honor",
+   "name": "crest-of-honor",
+   "guid": "24c49c63c0e1515bba1b3f21d5e7163a",
+   "cn": "荣誉徽章",
+   "en": "Crest of Honor",
+   "shop": "C1Jorum",
+   "cost": 3500,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "4a96b3e0e190511aa261514982a466e7",
+   "enchant": "c37f4e810b965e268e42a8350435ea25",
+   "static": {
+    "feature": "4a96b3e0e190511aa261514982a466e7",
+    "enchant": "c37f4e810b965e268e42a8350435ea25",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "lifeblood-pendant",
+   "name": "lifeblood-pendant",
+   "guid": "8361ef848b9c515ca6b040d78ea674e9",
+   "cn": "生命之血挂坠",
+   "en": "Lifeblood Pendant",
+   "shop": "C1Barkeep",
+   "cost": 4500,
+   "stock": 1,
+   "kind": "neck",
+   "slot": "neck",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "d091c3cc05415740afee9c413520a8eb",
+   "enchant": "7c6b532085cb586e93fd2fa558cbfb68",
+   "static": {
+    "feature": "d091c3cc05415740afee9c413520a8eb",
+    "enchant": "7c6b532085cb586e93fd2fa558cbfb68",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "legions-war-drums",
+   "name": "legions-war-drums",
+   "guid": "3f7f0b0b4705561f865aae825923e5a7",
+   "cn": "军团战鼓",
+   "en": "Legion's War Drums",
+   "shop": "C1Jorum",
+   "cost": 3600,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "5f09fe9ad3305638aa0dd9bea51b6cd5",
+   "enchant": "5b980eca37245fb7a4afad3673752520",
+   "static": {
+    "feature": "5f09fe9ad3305638aa0dd9bea51b6cd5",
+    "enchant": "5b980eca37245fb7a4afad3673752520",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "legions-war-horn",
+   "name": "legions-war-horn",
+   "guid": "19be50e578d75a02b872c1603cd94430",
+   "cn": "军团战角",
+   "en": "Legion's War Horn",
+   "shop": "C1Jorum",
+   "cost": 4800,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "6b0a1e32b34d50089d73d26765c7dad0",
+   "enchant": "dc0deedf16f95fa08104ec8ea8a7f873",
+   "static": {
+    "feature": "6b0a1e32b34d50089d73d26765c7dad0",
+    "enchant": "dc0deedf16f95fa08104ec8ea8a7f873",
+    "abilities": [
+     "c5f31f69272e5edbb17448ceb79501b8"
+    ],
+    "ability_resources": [
+     "e332d40b9db758c6b26efa85b56f3dd2"
+    ]
+   }
+  },
+  {
+   "slug": "gauntlets-of-the-minotaur",
+   "name": "gauntlets-of-the-minotaur",
+   "guid": "8b5b94b0d4685285a8b41c5b69eaec02",
+   "cn": "牛头人护手",
+   "en": "Gauntlets of the Minotaur",
+   "shop": "C1Jorum",
+   "cost": 2400,
+   "stock": 1,
+   "kind": "gloves",
+   "slot": "gloves",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "ece333e90801593eaa09c6dcd8fcde70",
+   "enchant": "f8a65319d6fd5a6eb6a83bef9f9c0691",
+   "static": {
+    "feature": "ece333e90801593eaa09c6dcd8fcde70",
+    "enchant": "f8a65319d6fd5a6eb6a83bef9f9c0691",
+    "abilities": [],
+    "ability_resources": []
+   }
+  },
+  {
+   "slug": "sextant-of-the-sea-elves",
+   "name": "sextant-of-the-sea-elves",
+   "guid": "2fd262f6821c5544b01e1f8dfbbe63fa",
+   "cn": "海精灵六分仪",
+   "en": "Sextant of the Sea Elves",
+   "shop": "PrologueVendor",
+   "cost": 1000,
+   "stock": 1,
+   "kind": "usable",
+   "slot": "usable",
+   "is_static": true,
+   "set_tags": [],
+   "feature": "de775e8ba0ca5aa58efcfb1dbce61910",
+   "enchant": "fe059e49f4c45a9592c578ba59a43b6e",
+   "static": {
+    "feature": "de775e8ba0ca5aa58efcfb1dbce61910",
+    "enchant": "fe059e49f4c45a9592c578ba59a43b6e",
+    "abilities": [],
+    "ability_resources": []
    }
   }
  ],
- "items_count": 51,
+ "items_count": 153,
  "shadowsteel_scheme2": true,
  "sets": {
   "lich": {
@@ -10152,6 +12601,604 @@
    "debuff": "ad33019e88695aa280e093dc935b875d",
    "rounds": 2,
    "buff": "ad33019e88695aa280e093dc935b875d"
+  },
+  {
+   "kind": "cast_no_interrupt",
+   "slug": "sandals-of-the-prophet",
+   "feature": "438ea8794bf55836ab4f29e73bf5a161",
+   "item": "52f4364ec4815c0a9526f47a76b00034",
+   "weapon": "52f4364ec4815c0a9526f47a76b00034"
+  },
+  {
+   "kind": "sr_feedback_empower",
+   "slug": "archmage-gauntlets",
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "item": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "weapon": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "buff": "fcb6fd9c9bb2556690b332dbbcde233f",
+   "rounds": 2,
+   "per_round": 1
+  },
+  {
+   "kind": "spell_damage_pct_buff",
+   "slug": "archmage-gauntlets",
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "item": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "weapon": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "buff": "8d14940e640651e5bbd1287d951a310d",
+   "dmg_pct": 35
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "archmage-gauntlets",
+   "feature": "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "item": "7cc134748e885ad7b9bb9b470cd0ce79",
+   "resource": "cb4c5eb7cd4b5f1a9f053341a7b94a65",
+   "per_combat_res": "cb4c5eb7cd4b5f1a9f053341a7b94a65",
+   "ability": "3a65ab069572528cb96ac3c69c98dd9c"
+  },
+  {
+   "kind": "kill_recharge_resource",
+   "slug": "archmages-codex",
+   "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+   "item": "baa4177aa555582fb856163f550a53ce",
+   "weapon": "baa4177aa555582fb856163f550a53ce",
+   "resource": "2446a2bd3de452d5a5181d5ff1332e55",
+   "max_per_combat": 2,
+   "amount": 1
+  },
+  {
+   "kind": "mana_recall",
+   "slug": "archmages-codex",
+   "feature": "c2bc555aeb62514a926d5a79fedfe71b",
+   "item": "baa4177aa555582fb856163f550a53ce",
+   "weapon": "baa4177aa555582fb856163f550a53ce",
+   "ability": "f4ad72653f89525d97bf1ed204007f6f",
+   "resource": "f1ba0a8389605498813c73474a8438ed",
+   "max_level": 9
+  },
+  {
+   "kind": "spell_duration_cl_bonus",
+   "slug": "supreme-crown-magister",
+   "feature": "5247d0e1887f5a89858048bf0ca88b73",
+   "item": "0708278278fc5283928971ee9c14fe00",
+   "weapon": "0708278278fc5283928971ee9c14fe00",
+   "cl_bonus": 4
+  },
+  {
+   "kind": "spell_heal_holy_pct",
+   "slug": "crest-of-courage",
+   "feature": "a0e543e666155a6daeed655ec564976e",
+   "item": "f2330b9091d65b3ca3617fb42757016a",
+   "weapon": "f2330b9091d65b3ca3617fb42757016a",
+   "pct": 30,
+   "holy_pct": 0
+  },
+  {
+   "kind": "on_being_hit_retaliate",
+   "slug": "lions-shield",
+   "feature": "bfc8a6f413aa58aa9ee6485ce7a4bca6",
+   "item": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "weapon": "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "attacker_buff": "542444754391551386ec3ed22fdb7cdf",
+   "rounds": 2,
+   "melee_only": true
+  },
+  {
+   "kind": "class_ability_level_bonus",
+   "slug": "guardians-helm",
+   "feature": "092cce74f3345ca1afb53a5cdf36d2a8",
+   "item": "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "weapon": "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "bonus": 4
+  },
+  {
+   "kind": "low_hp_heal_wave",
+   "slug": "cloak-of-elrath",
+   "feature": "5755340c8e5359babec41f1b7f64982e",
+   "item": "d77190ce4f365807b32b2d7d47a7586f",
+   "weapon": "d77190ce4f365807b32b2d7d47a7586f",
+   "threshold_pct": 25,
+   "radius": 30,
+   "dice": 10,
+   "flat": 20
+  },
+  {
+   "kind": "on_being_hit_retaliate",
+   "slug": "celestial-shield",
+   "feature": "dcc103b926595e44a5238375e876fc77",
+   "item": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "weapon": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "radius": 15,
+   "dice": 3,
+   "damage_type": "Holy",
+   "evil_only": true
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "celestial-shield",
+   "feature": "dcc103b926595e44a5238375e876fc77",
+   "item": "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "resource": "946f7b378e5f540aa5ad5c0bfac674c0",
+   "per_combat_res": "946f7b378e5f540aa5ad5c0bfac674c0",
+   "ability": "a311a434cb205b9dbef21e1c936fccfd"
+  },
+  {
+   "kind": "spell_heal_holy_pct",
+   "slug": "sun-cross",
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "item": "b655cc280bc25b4a814cc87589c21281",
+   "weapon": "b655cc280bc25b4a814cc87589c21281",
+   "pct": 40,
+   "holy_pct": 40
+  },
+  {
+   "kind": "aura_holy_vs_evil_undead",
+   "slug": "sun-cross",
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "item": "b655cc280bc25b4a814cc87589c21281",
+   "weapon": "b655cc280bc25b4a814cc87589c21281",
+   "buff": "14404920206d51dabe97583ac7621a92",
+   "dice": 2
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "sun-cross",
+   "feature": "c0689d7c3ec8509f9adf889e4ddaa438",
+   "item": "b655cc280bc25b4a814cc87589c21281",
+   "weapon": "b655cc280bc25b4a814cc87589c21281",
+   "trigger": "crit_or_divine_spell",
+   "on_crit": true,
+   "spell_min_level": 6,
+   "holy_or_divine_only": true,
+   "resource": "664b1122da555f688a928212617a53b2",
+   "per_round": true,
+   "radius": 30,
+   "dice": 20,
+   "damage_type": "Holy",
+   "save_type": "Reflex",
+   "half_on_save": true,
+   "evil_only": true,
+   "dc_mode": "dyn",
+   "dc_stat": "mental",
+   "enemy_buff": "62d6e48a11a556b187893e3f4c82085e",
+   "enemy_rounds": 2,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "charge_bonus_extra_attack",
+   "slug": "amulet-of-the-jaguar",
+   "feature": "0a3638f77d84577d9d21549081d63f4e",
+   "item": "8cc6cc5b493651529230a54c9fda6803",
+   "weapon": "8cc6cc5b493651529230a54c9fda6803",
+   "charge_atk": 4,
+   "charge_dice": 3,
+   "damage_type": "Slashing"
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "legions-war-banner",
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "item": "0e396b4029775910b7b4ba4a01c1b379",
+   "weapon": "",
+   "scope": "weapon",
+   "dice": 3,
+   "damage_type": "Force"
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "legions-war-banner",
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "item": "0e396b4029775910b7b4ba4a01c1b379",
+   "weapon": "0e396b4029775910b7b4ba4a01c1b379",
+   "trigger": "crit_or_kill",
+   "on_crit": true,
+   "on_kill": true,
+   "max_per_combat": 5,
+   "per_round": true,
+   "radius": 30,
+   "dice": 15,
+   "damage_type": "Sonic",
+   "evil_only": false,
+   "ally_buff": "f6051c011dc15fb280a1854314f455e9",
+   "ally_rounds": 2
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "legions-war-banner",
+   "feature": "1855a1b7b4315fceac3bd8ce22547a1b",
+   "item": "0e396b4029775910b7b4ba4a01c1b379",
+   "resource": "7aca488928d0522da7ca36707276147b",
+   "per_combat_res": "7aca488928d0522da7ca36707276147b",
+   "ability": "ea241b3683635326921e053cc8f08eb2"
+  },
+  {
+   "kind": "cc_downgrade",
+   "slug": "crag-hack-helmet",
+   "feature": "977e711b0fba5edf91d44b8c955150b4",
+   "item": "1c9941ee972e5143bd7e7b8d21975c2c",
+   "weapon": "1c9941ee972e5143bd7e7b8d21975c2c",
+   "max_per_combat": 2,
+   "staggered_buff": "df3950af5a783bd4d91ab73eb8fa0fd3"
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "primal-rage-belt",
+   "feature": "d2e137c45ddf5db6b3309af4a66ca3f4",
+   "item": "10a0ccfc65e35f0d8c9da24f83872265",
+   "resource": "9ac9f95083a15393807a4bc1db5f3d14",
+   "per_combat_res": "9ac9f95083a15393807a4bc1db5f3d14",
+   "ability": "2fac321983e053b1b19f5ce2b91f81c2"
+  },
+  {
+   "kind": "non_fighter_weapon_fallback",
+   "slug": "gauntlets-of-the-cyclops",
+   "feature": "c995f7dd784f507ebaf228bf7543189e",
+   "item": "5f02ace2b5c856219a1903322dfe6ee1",
+   "weapon": "5f02ace2b5c856219a1903322dfe6ee1",
+   "atk": 2,
+   "dmg": 4,
+   "weapon_training_bonus": 2
+  },
+  {
+   "kind": "ignore_physical_dr",
+   "slug": "gauntlets-of-the-cyclops",
+   "feature": "c995f7dd784f507ebaf228bf7543189e",
+   "item": "5f02ace2b5c856219a1903322dfe6ee1",
+   "weapon": "5f02ace2b5c856219a1903322dfe6ee1",
+   "amount": 10,
+   "melee_only": true
+  },
+  {
+   "kind": "melee_hit_free_riposte",
+   "slug": "pauldrons-of-the-avenger",
+   "feature": "27a60543faaf59f2b3b07fb32661e175",
+   "item": "6555c82fe3e0564989a805e3d11931ba",
+   "weapon": "6555c82fe3e0564989a805e3d11931ba"
+  },
+  {
+   "kind": "corrosive_poison_stack",
+   "slug": "vial-of-poison",
+   "feature": "850198acf6875a37ab1c9467bf672bed",
+   "item": "f78da19c83cb5008a0468e22a98a0591",
+   "weapon": "f78da19c83cb5008a0468e22a98a0591",
+   "buff": "ffd865eae510511bb41993bd2ba0298b",
+   "max_stacks": 5,
+   "rounds": 3,
+   "hit_dice": 3
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "vial-of-poison",
+   "feature": "850198acf6875a37ab1c9467bf672bed",
+   "item": "f78da19c83cb5008a0468e22a98a0591",
+   "weapon": "f78da19c83cb5008a0468e22a98a0591",
+   "trigger": "crit_or_poison_max",
+   "on_crit": true,
+   "on_poison_max": true,
+   "per_round": true,
+   "radius": 15,
+   "dice": 12,
+   "damage_type": "Direct",
+   "ignore_res": true,
+   "ignore_imm": true,
+   "enemy_buff": "4e42460798665fd4cb9173ffa7ada323",
+   "enemy_rounds": 1,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "weapon_category_bonus",
+   "slug": "assassins-gloves",
+   "feature": "53fdcaf3fdcc589cac8b853863bff6a2",
+   "item": "35f5c981fd405a7ebdc1e430b61adfef",
+   "weapon": "35f5c981fd405a7ebdc1e430b61adfef",
+   "finesse_or_ranged": true,
+   "atk_bonus": 3,
+   "dmg_bonus": 4,
+   "descriptor": "Insight"
+  },
+  {
+   "kind": "reflex_evasion_upgrade",
+   "slug": "assassins-boots",
+   "feature": "fd9e0eecb1bd51b9a65611ee6f40bacb",
+   "item": "2c365df3bf985a1395a6402510f651ee",
+   "weapon": "2c365df3bf985a1395a6402510f651ee"
+  },
+  {
+   "kind": "flatfooted_atk_crit_bonus",
+   "slug": "assassins-mask",
+   "feature": "e50e438474ba5dd58be27a7a52fad72a",
+   "item": "ded46df357375bae824336e610494300",
+   "weapon": "ded46df357375bae824336e610494300",
+   "atk_bonus": 4,
+   "crit_range": 1
+  },
+  {
+   "kind": "ignore_concealment",
+   "slug": "unicorn-horn-bow",
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "item": "f03fd2dc44635fec8f2ed533c39394c0",
+   "weapon": "f03fd2dc44635fec8f2ed533c39394c0"
+  },
+  {
+   "kind": "first_shot_extra_arrow",
+   "slug": "unicorn-horn-bow",
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "item": "f03fd2dc44635fec8f2ed533c39394c0",
+   "weapon": "f03fd2dc44635fec8f2ed533c39394c0",
+   "dice": 3,
+   "damage_type": "Force"
+  },
+  {
+   "kind": "weapon_range",
+   "slug": "unicorn-horn-bow",
+   "feature": "48235920baac54b2b8cd4100a24a96f8",
+   "item": "f03fd2dc44635fec8f2ed533c39394c0",
+   "weapon": "f03fd2dc44635fec8f2ed533c39394c0",
+   "range_feet": 100
+  },
+  {
+   "kind": "combat_round1_invis_extra_atk",
+   "slug": "ring-of-celerity",
+   "feature": "96d7598b8b635fcaa39010cee9fae296",
+   "item": "3e3f4614bcfb567ab9f1cc986c360c27",
+   "weapon": "3e3f4614bcfb567ab9f1cc986c360c27",
+   "invis_buff": "f07712fabc84555bacdba9f29ec1234f",
+   "extra_atk": 1
+  },
+  {
+   "kind": "element_absorb_temp_hp",
+   "slug": "cloak-of-shalassa",
+   "feature": "e9ab6c21818453b5b80d2b208f731353",
+   "item": "2107d2e61d13566b9afc1cfe59c441c1",
+   "weapon": "2107d2e61d13566b9afc1cfe59c441c1",
+   "pct": 30
+  },
+  {
+   "kind": "all_spell_die_bonus",
+   "slug": "elemental-ring",
+   "feature": "659a206764bd5228a19094cbfcea2161",
+   "item": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "weapon": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "per_die": 2,
+   "elements": [
+    "Fire",
+    "Cold",
+    "Acid",
+    "Electricity"
+   ]
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "elemental-ring",
+   "feature": "659a206764bd5228a19094cbfcea2161",
+   "item": "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "weapon": "",
+   "scope": "weapon",
+   "dice": 3,
+   "damage_type": "Direct",
+   "ignore_res": true
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "cup-of-thunder",
+   "feature": "92347613c4c5541092f11cc07fdaaa5f",
+   "item": "13abbafed6da5b5995ba6c244309f1be",
+   "weapon": "",
+   "scope": "weapon_or_spell",
+   "dice": 3,
+   "damage_type": "Electricity",
+   "ignore_res": true
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "cup-of-thunder",
+   "feature": "92347613c4c5541092f11cc07fdaaa5f",
+   "item": "13abbafed6da5b5995ba6c244309f1be",
+   "weapon": "13abbafed6da5b5995ba6c244309f1be",
+   "trigger": "crit_or_kill",
+   "on_crit": true,
+   "on_kill": true,
+   "per_round": true,
+   "radius": 30,
+   "max_targets": 3,
+   "dice": 12,
+   "damage_type": "Electricity",
+   "ignore_res": true
+  },
+  {
+   "kind": "custom_active_effect",
+   "slug": "tear-of-asha",
+   "feature": "5627fcd7dc855ffba968bae990dab62a",
+   "item": "88f3f0e1cd0f58ab8a806c20ae931381",
+   "weapon": "88f3f0e1cd0f58ab8a806c20ae931381",
+   "effect": "asha_blessing",
+   "ability": "de5963f87bef599e92a722e0464896c3",
+   "resource": "dfa63f53778252c286ed22285a3afd74",
+   "radius": 30,
+   "heal": 150,
+   "temp_hp": 120,
+   "max_spell_level": 8
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "dragon-skull",
+   "feature": "0a17f54fc71f5343bd477ff23b73bfc1",
+   "item": "13190942d47d5162a73633699446efd5",
+   "weapon": "13190942d47d5162a73633699446efd5",
+   "trigger": "necro_dmg_or_kill",
+   "on_necro_damage": true,
+   "on_kill": true,
+   "per_round": true,
+   "radius": 20,
+   "dice": 6,
+   "damage_type": "Direct",
+   "enemy_buff": "d12de9ff8f025bfdb7714bfc3942c0cb",
+   "enemy_rounds": 2,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "necro_control_kill_temp_hp_pierce",
+   "slug": "tuidhanas-ashes",
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "item": "e611992fe940566ba8121877758e6d4b",
+   "weapon": "e611992fe940566ba8121877758e6d4b",
+   "temp_hp": 30,
+   "pierce_sr_buff": "516e6213d36b5e63ae2f939565bbba56",
+   "rounds": 2
+  },
+  {
+   "kind": "per_combat_resource",
+   "slug": "tuidhanas-ashes",
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "item": "e611992fe940566ba8121877758e6d4b",
+   "resource": "959b0587d3be5893854cfa6a5bb2bbf4",
+   "per_combat_res": "959b0587d3be5893854cfa6a5bb2bbf4",
+   "ability": "3c0550a7d68e59369d8ec0fd6be46e4a"
+  },
+  {
+   "kind": "custom_active_effect",
+   "slug": "tuidhanas-ashes",
+   "feature": "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "item": "e611992fe940566ba8121877758e6d4b",
+   "weapon": "e611992fe940566ba8121877758e6d4b",
+   "effect": "tuidhana_ashes_aura",
+   "ability": "3c0550a7d68e59369d8ec0fd6be46e4a",
+   "enemy_buff": "edec2ff945ef56759973910bceb41a82"
+  },
+  {
+   "kind": "on_hit_extra_damage",
+   "slug": "madmans-mask",
+   "feature": "7ab475c1ec69559ea69c08f22a22a991",
+   "item": "ad0926ae95bb578ca23591fdeb5f2171",
+   "weapon": "",
+   "scope": "weapon",
+   "dice": 2,
+   "damage_type": "Force"
+  },
+  {
+   "kind": "aoe_burst_trigger",
+   "slug": "madmans-mask",
+   "feature": "7ab475c1ec69559ea69c08f22a22a991",
+   "item": "ad0926ae95bb578ca23591fdeb5f2171",
+   "weapon": "ad0926ae95bb578ca23591fdeb5f2171",
+   "trigger": "crit",
+   "on_crit": true,
+   "per_round": true,
+   "radius": 20,
+   "dice": 10,
+   "damage_type": "Sonic",
+   "enemy_buff": "25ec6cb6ab1845c48a95f9c20b034220",
+   "enemy_rounds": 2,
+   "debuff_even_on_save": true
+  },
+  {
+   "kind": "all_spell_die_bonus",
+   "bonus": 2,
+   "damage_type": "Force",
+   "feature": "65a80bb589db51b1883e623aa85ca745",
+   "slug": "set-magisterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "first_high_spell_save_penalty",
+   "min_spell_level": 6,
+   "save_penalty": 3,
+   "feature": "65a80bb589db51b1883e623aa85ca745",
+   "slug": "set-magisterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "arcane_echo_bounce",
+   "radius": 30,
+   "feature": "8d1db70e083c5422a780034e55900029",
+   "slug": "set-magisterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "first_hit_holy_shockwave",
+   "radius": 15,
+   "dice": 6,
+   "heal": 30,
+   "feature": "d6556a722ed350edbb18f6cc383b2542",
+   "slug": "set-guardianallianceset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "party_death_breath_of_life",
+   "radius": 50,
+   "heal_dice": 9,
+   "heal_flat": 45,
+   "feature": "d6556a722ed350edbb18f6cc383b2542",
+   "slug": "set-guardianallianceset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "crit_heal_next_touch_surge",
+   "heal": 40,
+   "dmg_pct": 35,
+   "feature": "ea26ede5d8eb5d8c9ebd92702286af1a",
+   "slug": "set-warlordset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "ignore_concealment",
+   "partial_only": true,
+   "feature": "477082997a2458caa344011e1480c495",
+   "slug": "set-shadowhunterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "combat_round1_flatfooted",
+   "feature": "d1903bc19caa581fbcbe9dba44c5430f",
+   "slug": "set-shadowhunterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "execute_damage_bonus",
+   "hp_threshold_pct": 50,
+   "dmg_pct": 30,
+   "feature": "d1903bc19caa581fbcbe9dba44c5430f",
+   "slug": "set-shadowhunterset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "last_stand_guard",
+   "heal": 120,
+   "rounds": 1,
+   "feature": "63d39d14bfed5076b6f3bd0478323423",
+   "slug": "set-dragonblessingset",
+   "item": "",
+   "weapon": "",
+   "buff": "031fda618a3c573f835841f133e8e4fd",
+   "cd_buff": "552cbc04e2cd5016b4b04a7c2c732c4f"
+  },
+  {
+   "kind": "ignore_elemental_resistance",
+   "feature": "63d39d14bfed5076b6f3bd0478323423",
+   "slug": "set-dragonblessingset",
+   "item": "",
+   "weapon": ""
+  },
+  {
+   "kind": "last_stand_guard",
+   "heal": 120,
+   "rounds": 1,
+   "feature": "e527c85f181c59cf9114b312658abf76",
+   "slug": "titan",
+   "item": "",
+   "weapon": "",
+   "buff": "031fda618a3c573f835841f133e8e4fd",
+   "cd_buff": "552cbc04e2cd5016b4b04a7c2c732c4f"
   }
  ],
  "dynamic_abilities": [
@@ -10804,6 +13851,30 @@
    "dc_value": 0,
    "dc_bonus": 0,
    "spell_level": 3
+  },
+  {
+   "guid": "65ceb930a2a7546a9e502bf966110f58",
+   "slug": "cup-of-thunder",
+   "native": "ConeOfCold",
+   "cl_mode": "dyn",
+   "cl_value": 0,
+   "cl_bonus": 0,
+   "dc_mode": "dyn",
+   "dc_value": 0,
+   "dc_bonus": 0,
+   "spell_level": 8
+  },
+  {
+   "guid": "7a4d83b55409517c8a77c94741897991",
+   "slug": "dragon-skull",
+   "native": "ConeOfCold",
+   "cl_mode": "dyn",
+   "cl_value": 0,
+   "cl_bonus": 0,
+   "dc_mode": "dyn",
+   "dc_value": 0,
+   "dc_bonus": 0,
+   "spell_level": 8
   }
  ],
  "legacy_stub_guids": [
@@ -10924,5 +13995,886 @@
   "fcfe8eaba26d51e5ae4491d20cddf567",
   "fe7fd10e4edd5dee87ad7519dc6bcd39",
   "fec5f1b2388b5f098dcdd78af19c27de"
- ]
+ ],
+ "ashan": {
+  "sets": [
+   {
+    "id": "MagisterSet",
+    "name": "魔导师与先知套装",
+    "cn": "魔导师与先知套装",
+    "en": "Vestments of the Magister and Prophet",
+    "member_slugs": [
+     "crystal-eyeglass",
+     "sandals-of-the-prophet",
+     "archmage-gauntlets",
+     "archmages-codex",
+     "supreme-crown-magister",
+     "robe-of-sar-issus"
+    ],
+    "member_guids": [
+     "1b88ddc3bec15d7aaba769a0a52e1475",
+     "52f4364ec4815c0a9526f47a76b00034",
+     "7cc134748e885ad7b9bb9b470cd0ce79",
+     "baa4177aa555582fb856163f550a53ce",
+     "0708278278fc5283928971ee9c14fe00",
+     "0d72cd79f1ae564396d24b32210e8479"
+    ],
+    "extra_member_guids": [],
+    "weapon_pool_slugs": [
+     "thunder-staff",
+     "staff-of-the-tides",
+     "will-of-urgash",
+     "staff-of-sar-aggreth",
+     "staff-of-ashas-eightfold",
+     "staff-of-cleansing",
+     "nameless-staff",
+     "the-oblivion",
+     "heartrending-song",
+     "staff-of-crystal-roses",
+     "batu-totem",
+     "staff-of-heaven"
+    ],
+    "weapon_pool_guids": [
+     "08413993c4bf5dd7952bce7761e1f160",
+     "b2cfbc25d7e656db9501372edb350ce8",
+     "0f218e5482e65ade96fdf8b53aa4ea30",
+     "913de4119a935f96b52d816a6d6e916b",
+     "e3599597ee705ca5b2acbbfd69646572",
+     "70627866e1d553618b046fa42b49dea9",
+     "f474705c381b5c149cc6cf193204c171",
+     "f94f8254e7b850748d6a0258f3ae41be",
+     "c6e1f260f4a15ee881632c4e32ee788c",
+     "db4e4651df0e56508b3c7670d3abbcbf",
+     "09c667e0838b52b8bbf9244add52d837",
+     "860038fabb3c5be6baa88e92c2fc94a6"
+    ],
+    "resonance_guids": [
+     "08413993c4bf5dd7952bce7761e1f160",
+     "b2cfbc25d7e656db9501372edb350ce8",
+     "0f218e5482e65ade96fdf8b53aa4ea30",
+     "913de4119a935f96b52d816a6d6e916b",
+     "e3599597ee705ca5b2acbbfd69646572",
+     "70627866e1d553618b046fa42b49dea9",
+     "f474705c381b5c149cc6cf193204c171",
+     "f94f8254e7b850748d6a0258f3ae41be",
+     "c6e1f260f4a15ee881632c4e32ee788c",
+     "db4e4651df0e56508b3c7670d3abbcbf",
+     "09c667e0838b52b8bbf9244add52d837",
+     "860038fabb3c5be6baa88e92c2fc94a6"
+    ],
+    "weapon_pool_cap": 1,
+    "resonance_cap": 1,
+    "require_base_member": true,
+    "tiers": [
+     {
+      "count": 2,
+      "feature": "2743ae9f16e75f75a6a4f7ac0016deaa",
+      "name": "魔导师与先知（2 件）"
+     },
+     {
+      "count": 4,
+      "feature": "65a80bb589db51b1883e623aa85ca745",
+      "name": "魔导师与先知（4 件）"
+     },
+     {
+      "count": 6,
+      "feature": "8d1db70e083c5422a780034e55900029",
+      "name": "魔导师与先知（6 件）· 大法师真传"
+     }
+    ]
+   },
+   {
+    "id": "GuardianAllianceSet",
+    "name": "圣堂守护与天使联盟套装",
+    "cn": "圣堂守护与天使联盟套装",
+    "en": "Regalia of the Guardian Alliance",
+    "member_slugs": [
+     "crest-of-courage",
+     "lions-shield",
+     "guardians-helm",
+     "cloak-of-elrath",
+     "celestial-shield",
+     "guardians-breastplate",
+     "sun-cross"
+    ],
+    "member_guids": [
+     "f2330b9091d65b3ca3617fb42757016a",
+     "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+     "8fccbc83ee6153ad8f8e5457b8519ce9",
+     "d77190ce4f365807b32b2d7d47a7586f",
+     "ab1608583aee5c0b8bb14e7b3348b0e4",
+     "5afdc7efdcb75edea1024b5e28082ec4",
+     "b655cc280bc25b4a814cc87589c21281"
+    ],
+    "extra_member_guids": [],
+    "weapon_pool_slugs": [
+     "angelic-alliance",
+     "staff-of-heaven",
+     "sword-of-the-griffin",
+     "staff-of-cleansing"
+    ],
+    "weapon_pool_guids": [
+     "39f6414c886c57c48c249f3746da0055",
+     "860038fabb3c5be6baa88e92c2fc94a6",
+     "85639cfb746756c2ae1ea3dc12a37a97",
+     "70627866e1d553618b046fa42b49dea9"
+    ],
+    "resonance_guids": [
+     "39f6414c886c57c48c249f3746da0055",
+     "860038fabb3c5be6baa88e92c2fc94a6",
+     "85639cfb746756c2ae1ea3dc12a37a97",
+     "70627866e1d553618b046fa42b49dea9"
+    ],
+    "weapon_pool_cap": 1,
+    "resonance_cap": 1,
+    "require_base_member": true,
+    "tiers": [
+     {
+      "count": 2,
+      "feature": "c5a588703e965c24a24af2366d1e39c0",
+      "name": "圣堂守护与天使联盟（2 件）"
+     },
+     {
+      "count": 4,
+      "feature": "7efa21fc39fa536ea41ebda50681faae",
+      "name": "圣堂守护与天使联盟（4 件）"
+     },
+     {
+      "count": 6,
+      "feature": "d6556a722ed350edbb18f6cc383b2542",
+      "name": "圣堂守护与天使联盟（6 件）· 天使联盟降临"
+     }
+    ]
+   },
+   {
+    "id": "WarlordSet",
+    "name": "军阀战神套装",
+    "cn": "军阀战神套装",
+    "en": "Panoply of the Warlord",
+    "member_slugs": [
+     "amulet-of-the-jaguar",
+     "legions-war-banner",
+     "crag-hack-helmet",
+     "primal-rage-belt",
+     "gauntlets-of-the-cyclops",
+     "pauldrons-of-the-avenger"
+    ],
+    "member_guids": [
+     "8cc6cc5b493651529230a54c9fda6803",
+     "0e396b4029775910b7b4ba4a01c1b379",
+     "1c9941ee972e5143bd7e7b8d21975c2c",
+     "10a0ccfc65e35f0d8c9da24f83872265",
+     "5f02ace2b5c856219a1903322dfe6ee1",
+     "6555c82fe3e0564989a805e3d11931ba"
+    ],
+    "extra_member_guids": [],
+    "weapon_pool_slugs": [
+     "sword-of-the-wolf",
+     "iron-feather",
+     "dragon-flame-tongue",
+     "edge-of-chaos",
+     "malathua-cleaver",
+     "sword-of-nemesis",
+     "sword-of-whistlebone",
+     "shadow-axe",
+     "sword-of-the-pirate-king"
+    ],
+    "weapon_pool_guids": [
+     "3a0913fb6e785bc49b58ee204da6a559",
+     "97823967b2df5e8caacade5e594f4937",
+     "2fab2f3bb089590582f4056fecc8676b",
+     "8bf121dad7435190ab0142f54fb1b418",
+     "5ec26e0f4fe153dc8814c065defb1ab5",
+     "3712f5d43a885ccb81e415a1dc21d157",
+     "9e88be5801ce579798fcf99c15d9a598",
+     "8db148b598e6590dad7bf695a386956c",
+     "6fb9c16c5614537eb7c697fd7a46312e"
+    ],
+    "resonance_guids": [
+     "3a0913fb6e785bc49b58ee204da6a559",
+     "97823967b2df5e8caacade5e594f4937",
+     "2fab2f3bb089590582f4056fecc8676b",
+     "8bf121dad7435190ab0142f54fb1b418",
+     "5ec26e0f4fe153dc8814c065defb1ab5",
+     "3712f5d43a885ccb81e415a1dc21d157",
+     "9e88be5801ce579798fcf99c15d9a598",
+     "8db148b598e6590dad7bf695a386956c",
+     "6fb9c16c5614537eb7c697fd7a46312e"
+    ],
+    "weapon_pool_cap": 1,
+    "resonance_cap": 1,
+    "require_base_member": true,
+    "tiers": [
+     {
+      "count": 2,
+      "feature": "fb7c5f5ded725917986acc5c1a783a9e",
+      "name": "军阀战神（2 件）"
+     },
+     {
+      "count": 4,
+      "feature": "ea26ede5d8eb5d8c9ebd92702286af1a",
+      "name": "军阀战神（4 件）· 战神无双"
+     }
+    ]
+   },
+   {
+    "id": "ShadowHunterSet",
+    "name": "暗影刺客与精灵射手套装",
+    "cn": "暗影刺客与精灵射手套装",
+    "en": "Garb of the Shadow Hunter",
+    "member_slugs": [
+     "vial-of-poison",
+     "assassins-gloves",
+     "assassins-boots",
+     "assassins-mask",
+     "unicorn-horn-bow",
+     "ring-of-celerity"
+    ],
+    "member_guids": [
+     "f78da19c83cb5008a0468e22a98a0591",
+     "35f5c981fd405a7ebdc1e430b61adfef",
+     "2c365df3bf985a1395a6402510f651ee",
+     "ded46df357375bae824336e610494300",
+     "f03fd2dc44635fec8f2ed533c39394c0",
+     "3e3f4614bcfb567ab9f1cc986c360c27"
+    ],
+    "extra_member_guids": [],
+    "weapon_pool_slugs": [
+     "cloak-of-darkness",
+     "assassins-blade",
+     "perfect-silksword",
+     "silksword-of-the-kirin",
+     "dwarven-crossbow"
+    ],
+    "weapon_pool_guids": [
+     "2b9ab85e5dbe536b922befde72cffbde",
+     "de8b4c90bc205ee7b603e23da1ac6bba",
+     "ed5257c5600150888e57c55fc98c9a02",
+     "5ffcee527b595371adcc42df09b5981b",
+     "1493644d77cb52bd9e31e8d12b5444ea"
+    ],
+    "resonance_guids": [
+     "2b9ab85e5dbe536b922befde72cffbde",
+     "de8b4c90bc205ee7b603e23da1ac6bba",
+     "ed5257c5600150888e57c55fc98c9a02",
+     "5ffcee527b595371adcc42df09b5981b",
+     "1493644d77cb52bd9e31e8d12b5444ea"
+    ],
+    "weapon_pool_cap": 1,
+    "resonance_cap": 1,
+    "require_base_member": true,
+    "tiers": [
+     {
+      "count": 2,
+      "feature": "477082997a2458caa344011e1480c495",
+      "name": "暗影刺客与精灵射手（2 件）"
+     },
+     {
+      "count": 4,
+      "feature": "d1903bc19caa581fbcbe9dba44c5430f",
+      "name": "暗影刺客与精灵射手（4 件）· 暗影猎手"
+     }
+    ]
+   },
+   {
+    "id": "DragonBlessingSet",
+    "name": "龙之祝福终局套装",
+    "cn": "龙之祝福终局套装",
+    "en": "Blessing of the Dragon Gods",
+    "member_slugs": [
+     "dragon-eye-pendant",
+     "dragonscale-armor",
+     "cloak-of-shalassa",
+     "elemental-ring",
+     "cup-of-thunder"
+    ],
+    "member_guids": [
+     "af8934e6efc25aeb9aca610b46ab451b",
+     "f73eaf01105b5e6996d905f12a432a54",
+     "2107d2e61d13566b9afc1cfe59c441c1",
+     "3e4ac5f5a0ce50d1ae566fad19a8f167",
+     "13abbafed6da5b5995ba6c244309f1be"
+    ],
+    "extra_member_guids": [],
+    "weapon_pool_slugs": [
+     "dragon-flame-tongue",
+     "dragonbone-staff",
+     "titan-trident",
+     "staff-of-ashas-eightfold"
+    ],
+    "weapon_pool_guids": [
+     "2fab2f3bb089590582f4056fecc8676b",
+     "0bcefa933f20511bb4173284cc28aa2a",
+     "0031acc2eb4e5ad29e1f7bb64098a180",
+     "e3599597ee705ca5b2acbbfd69646572"
+    ],
+    "resonance_guids": [
+     "2fab2f3bb089590582f4056fecc8676b",
+     "0bcefa933f20511bb4173284cc28aa2a",
+     "0031acc2eb4e5ad29e1f7bb64098a180",
+     "e3599597ee705ca5b2acbbfd69646572"
+    ],
+    "weapon_pool_cap": 1,
+    "resonance_cap": 1,
+    "require_base_member": true,
+    "tiers": [
+     {
+      "count": 2,
+      "feature": "9207d995869d514681b09f0c1d0724bd",
+      "name": "龙之祝福（2 件）"
+     },
+     {
+      "count": 4,
+      "feature": "63d39d14bfed5076b6f3bd0478323423",
+      "name": "龙之祝福（4 件）· 龙神降福"
+     }
+    ]
+   }
+  ],
+  "commander_enduring": {
+   "t1": "d6ce017325a15d878c067f2a671cd326",
+   "t2": "b43268b4b4375f8bb4cca262f299a26e"
+  },
+  "necro_wildcards": [
+   {
+    "slug": "dragon-skull",
+    "guid": "13190942d47d5162a73633699446efd5"
+   },
+   {
+    "slug": "tuidhanas-ashes",
+    "guid": "e611992fe940566ba8121877758e6d4b"
+   },
+   {
+    "slug": "mask-of-false-face",
+    "guid": "fde2c403ef805606a57f23bff522950d"
+   }
+  ],
+  "codex_rods": [
+   {
+    "mode": "masterpiece",
+    "rod_ability": "7bc944c4b58959aabfc5f234e2b38d66",
+    "buff": "9636132cc8da59c1a4b2fab022d7c5a1",
+    "resource": "3c27a674fbfe5ff5a66d3d0ffcd7445d",
+    "max_spell_level": 10
+   },
+   {
+    "mode": "quicken",
+    "rod_ability": "0f275ef61b7f5a329266e8ada1e802bb",
+    "buff": "23147c0b4252571f949dbbad09ebed05",
+    "resource": "2446a2bd3de452d5a5181d5ff1332e55",
+    "max_spell_level": 10
+   }
+  ],
+  "weapon_ranges": {
+   "f03fd2dc44635fec8f2ed533c39394c0": 100
+  },
+  "blueprint_guids": [
+   "031fda618a3c573f835841f133e8e4fd",
+   "0333efca1ca55347899172861da36be3",
+   "04af8d5364025c41bef506c4672b468b",
+   "04e65dd03bd557ebb5cff11935a3b87d",
+   "04f33beb3a885c2280e2a6204d2e0ff3",
+   "06ffc74ec5285cd89852381074e73c03",
+   "0708278278fc5283928971ee9c14fe00",
+   "074d334f77a452c387e1094c5ad30bcd",
+   "078f33644d6f51949dc962eb0d3796ba",
+   "07da7b177e5258909d906161b256aba2",
+   "083fbef5375252309ee237ee926fe083",
+   "0862964f13d6557c8d61e6e507c413bc",
+   "08b2bf145f705279bc7aa0830606a0f5",
+   "08cac2f370895feab217c3392cf66c7a",
+   "092cce74f3345ca1afb53a5cdf36d2a8",
+   "0a17f54fc71f5343bd477ff23b73bfc1",
+   "0a3638f77d84577d9d21549081d63f4e",
+   "0b4eae87df21535b9420746c4dca55b4",
+   "0bdd11871f7f5917abbcfe7e324147e8",
+   "0cd004f65537507fa0f976f498ca5b40",
+   "0cea61ccb7855c2c944fe15da758ff8f",
+   "0cf6312b792c552cbf261f33c7d4a762",
+   "0d72cd79f1ae564396d24b32210e8479",
+   "0daeb96bc7dd5a01a98dfd58cbf060a8",
+   "0e2611db5dd9518284d2c61c329fbb57",
+   "0e396b4029775910b7b4ba4a01c1b379",
+   "0e4e77292df754ad8844feca85d3a249",
+   "0e679a4a665c5cefb040dbd2c1f8a3d0",
+   "0f275ef61b7f5a329266e8ada1e802bb",
+   "0f698621a1ba518fbbf45787ad296bdf",
+   "0fa6c55f8e0f5f9fabb1e95eed0885f4",
+   "0fa7a60665fe5752859dec419627e72c",
+   "0fe538d83d4f549fb723c36c2b3dc0c1",
+   "10a0ccfc65e35f0d8c9da24f83872265",
+   "10d9b53fb0025fef86df0c121ef7fba6",
+   "12aad59b42a357a9b91e87a7480ac99e",
+   "12b1153aa87a5731beee5e4b7eb9da69",
+   "13190942d47d5162a73633699446efd5",
+   "1343a739bc87526d9ad31f8b77be0af3",
+   "13630b310fb757938524a89465176dcb",
+   "136f3c6e895c532fb8cb228b58039f86",
+   "13abbafed6da5b5995ba6c244309f1be",
+   "13c5e67ecbd753958f2f5bfbf2d8ed5c",
+   "14404920206d51dabe97583ac7621a92",
+   "1492494d377e5e01af6dbe6318a64437",
+   "14cecfd7945d51e18066d4952b762adb",
+   "14ead9fed4b955df9c1da0939a8b2bbf",
+   "14fef421733e5547b29eb2f1ef9c14a9",
+   "151c784b87045b93979d6eb78402c011",
+   "1573f447bc8f5112b1c60325ed4a371d",
+   "179ae8f30e1a5ad9ac27b0ecc1861fe1",
+   "17a75178bc8251cc92ea589826acfb75",
+   "1855a1b7b4315fceac3bd8ce22547a1b",
+   "189328c3fc1554a4bdbd153a34a8bd63",
+   "18e5d34778da59008d28f00f62910d7a",
+   "18f75795b38b5b328661d2fec9e4eb91",
+   "19124c73cdc25d858d0c9734533e6660",
+   "191844e06ece5e8f8ac142d95da2d83a",
+   "19be50e578d75a02b872c1603cd94430",
+   "19cd1590f16a5de99c837cc627a79cb8",
+   "19dcddca213c5f4c90fad8e205561eed",
+   "1b88ddc3bec15d7aaba769a0a52e1475",
+   "1c9941ee972e5143bd7e7b8d21975c2c",
+   "1ccc97d0f67452dabc42b4a5dfd885bf",
+   "1dde549b42b1577b8a2d9ca390b67d70",
+   "1e3c4d5e95b254c18bbbf1ec41442c17",
+   "1f40d88586fd5db3ab5e6ca51c98d5f3",
+   "2081b8f8c89055e9ae3f8d0222383264",
+   "2107d2e61d13566b9afc1cfe59c441c1",
+   "229d547879645eb68585358f5e23cc91",
+   "22afb764c61c55c591dc1f4cecd41c57",
+   "23147c0b4252571f949dbbad09ebed05",
+   "23d3d98d3c8b59acb9d0eadfa815679e",
+   "2402b48410955705972b084f14fe3ba8",
+   "2446a2bd3de452d5a5181d5ff1332e55",
+   "24c49c63c0e1515bba1b3f21d5e7163a",
+   "25f20ead6ab9568ca2d94249d0a75e5b",
+   "2605aef8c84c54c6867348121235be4f",
+   "26c239cf2fba5394ab04b851c972d440",
+   "2735146636ca578fbfd8dd7b362b989c",
+   "2743ae9f16e75f75a6a4f7ac0016deaa",
+   "27a60543faaf59f2b3b07fb32661e175",
+   "27b757d7731f54c5af1e31636a93b757",
+   "28ae3c50705d5be887f6752e1d794740",
+   "28f6d4a706805f63892ef38ec9e09b31",
+   "2940f7096f5a56bdb5dc141ba6798d6d",
+   "29cc668766aa56ea8d95feb49127ec75",
+   "29ffcab938ad55859a61f48dd4d8cda2",
+   "2a26caffdb5055a888ffaeb16c17fb8d",
+   "2b2b64302181503298b439bde7c606fd",
+   "2bd3106fbcb9526db0c5277420b04552",
+   "2c044518e11c57119f8d187fc6f58ed8",
+   "2c365df3bf985a1395a6402510f651ee",
+   "2c5b095792645def8d363173ae9cfdfa",
+   "2d027067c2ab5ba8b8296ecbc8b43a16",
+   "2d13bc96f93c5c208820f0999d60deca",
+   "2d34104cdcf15f7cb33b912fd506970d",
+   "2d66d5b1d2755262845521073c7054b5",
+   "2eebbe370877589bbac66de4cff5bf60",
+   "2fac321983e053b1b19f5ce2b91f81c2",
+   "2fd262f6821c5544b01e1f8dfbbe63fa",
+   "314b0115de465d0099f72b078b55f044",
+   "31ba0f8c6966570097864b7534e9ce84",
+   "324673fffbe55130b29899f2fedaef58",
+   "32c19e98417350469048a4a7c7c8263f",
+   "34eff5e894cd5098baf291935ffa8793",
+   "34fcfa2edd6350f5b6b9aad24d939347",
+   "35f5c981fd405a7ebdc1e430b61adfef",
+   "360bc79d95bc5dc895f8c198781929eb",
+   "362df6af9a615459bccfc35e5125bfb9",
+   "36d8e7bb640556ed8ea8954ecfbd47a7",
+   "38b22e712c6d500db8ad28d9b06fa1ad",
+   "39e79c8b1cb759e5b8bd69ba4479ef07",
+   "39f4819e3cac5d4bb00efc28fdb25a82",
+   "3a10b8148c2557c184eaf0cb213e7dff",
+   "3a65ab069572528cb96ac3c69c98dd9c",
+   "3ad82d702ce256639ce8d1ff297600cb",
+   "3bddd5ab81a659d98ba707a50fab2510",
+   "3c0550a7d68e59369d8ec0fd6be46e4a",
+   "3c27a674fbfe5ff5a66d3d0ffcd7445d",
+   "3ceb3121fbf35d48a1212e72a1db7338",
+   "3d068ecdf38951f78eb8a5683a874e4d",
+   "3d22e4a206125b4080a02e4772cee7b1",
+   "3d24851b77fd5c16ac7597b188458685",
+   "3d72245bdfe5507397c7e922a704720c",
+   "3e3f4614bcfb567ab9f1cc986c360c27",
+   "3e4ac5f5a0ce50d1ae566fad19a8f167",
+   "3e59e0b1bdd954c4a3799cb645eb21ad",
+   "3f7f0b0b4705561f865aae825923e5a7",
+   "3fb28dbe3c4a509e9343535419cbe58c",
+   "4066a532dc0654ccad2876eb53f1a8aa",
+   "415dc0932cd251b3b4b669f64b8bf22e",
+   "4223e6b80e955c6380196a90f8c1b696",
+   "425caa9eb8f75b0cb87007f25154c36a",
+   "431f25ecad4255498323dff428f21418",
+   "438ea8794bf55836ab4f29e73bf5a161",
+   "4452d5d401385509a3c2fffa867f47b1",
+   "454fa205f5195705919f72b344de545c",
+   "455ae94a27625f09a935f983cdbdc607",
+   "46283cbff1ae5c40a162a01c209574cb",
+   "46f7c0142ed052dc826f800031c7b93b",
+   "477082997a2458caa344011e1480c495",
+   "48235920baac54b2b8cd4100a24a96f8",
+   "482ed8c8757b5136b0eeb580c00fe7da",
+   "48c44d6950d65cecaca6c765a0e6c24a",
+   "49010d0a4e5b514795a5780b062cad72",
+   "490c317864fa5eed85a60461dccfc5bd",
+   "49f63fad96c3560aa49455ca6b695478",
+   "4a96b3e0e190511aa261514982a466e7",
+   "4ba176ef9d7b5a5ab9c81c6474675629",
+   "4bd439183f9f5dbcafccdee2fefcfa76",
+   "4d257846676551c294e9bc2fe2a19f49",
+   "4d67a2df09ff5312b60ee042ea941698",
+   "4de0f169a52148b690214acfbed79400",
+   "4de0f169a52148b690214acfbed79401",
+   "4de0f169a52148b690214acfbed79402",
+   "4e4bf24d74d25938b3a5815211218c0c",
+   "4ef544f27319510f811ff5b94a980ca5",
+   "4f4608bcde405500bab5fe3da4ced64d",
+   "4f5fc80d29e150f894471443f935d53c",
+   "516e6213d36b5e63ae2f939565bbba56",
+   "518c9239836f56f588cc2d37ce361a2b",
+   "5247d0e1887f5a89858048bf0ca88b73",
+   "524baa58341d537796bfdffdefc21099",
+   "527dad42445d54a08979ae2a49e5ae0b",
+   "5284d334ab6b5cacb3c5f8c5b97f3480",
+   "52f4364ec4815c0a9526f47a76b00034",
+   "5357ad257b6c5a70b207da56bd3ccc30",
+   "53a9df9aed3c544a9ed7f8ec6276e8a3",
+   "53fdcaf3fdcc589cac8b853863bff6a2",
+   "542444754391551386ec3ed22fdb7cdf",
+   "5426f1177ec9512a806095a1d45c4e5b",
+   "54f6b2addd255235814d4f4a3e4690d8",
+   "55027dcdc2345c149f0d9b189cdaf7d6",
+   "552cbc04e2cd5016b4b04a7c2c732c4f",
+   "554c3b6bbaf452b2a503fc72b25bcba1",
+   "5627fcd7dc855ffba968bae990dab62a",
+   "56a4aa42e046505ebd27bd68671b4555",
+   "572254252729504d9e6804bf842e0264",
+   "5755340c8e5359babec41f1b7f64982e",
+   "576a7b5b1aae5255b93e5df4e48f416e",
+   "57e460f0eb435e7b8e64346c1387fe6b",
+   "59629319801353a889836b66d1377bc3",
+   "5a2cc76a7ffa5a95ad581f75a3971cce",
+   "5a5439fd318756cc9f49db35cd2d901b",
+   "5a71b9151ca9500db9de3566c0564ef5",
+   "5afdc7efdcb75edea1024b5e28082ec4",
+   "5b980eca37245fb7a4afad3673752520",
+   "5e0c1a7cd98c59eb8bf12ef611a5844d",
+   "5f02ace2b5c856219a1903322dfe6ee1",
+   "5f09fe9ad3305638aa0dd9bea51b6cd5",
+   "5f7830978e2653598b12d378978a47d6",
+   "5f9a459d23285558a89fed3851065dd2",
+   "6037140436d558fd93e2cc7a70b855c3",
+   "6096dd920df356fd8bf6150697609391",
+   "611343efd0d053bebfff7357cd6a7402",
+   "61dfc7d1172e5f7fb3dd9be020a65b76",
+   "62d6e48a11a556b187893e3f4c82085e",
+   "6300cf9eb73455698b0fa820d1512f28",
+   "63590c3ece9755f6aa58da9c5f8dbf31",
+   "63d39d14bfed5076b6f3bd0478323423",
+   "643e459fb6745d6b9f539a15db6c1770",
+   "6555c82fe3e0564989a805e3d11931ba",
+   "659a206764bd5228a19094cbfcea2161",
+   "65a80bb589db51b1883e623aa85ca745",
+   "65ad3b6ebdb05c21b1e3c9649bc9b85a",
+   "65ceb930a2a7546a9e502bf966110f58",
+   "664b1122da555f688a928212617a53b2",
+   "676588d4a8f5537b9393ba2d8d1b5dc2",
+   "67cde6ae60ca5540a72e529b1074f521",
+   "67e329d9425154928037712360ec5a9e",
+   "6822e2f19ed3559a91a69d5a4c84ea06",
+   "69840e68541e5fbd8d150e00c9a0849f",
+   "6a69c9b5e6205dc684fe9a964a39ff2a",
+   "6a74302cc60b5b6e9b8b7e65e7874165",
+   "6ad452c8c862538e9cd8dc15cbf4d10a",
+   "6b0a1e32b34d50089d73d26765c7dad0",
+   "6b30ae7176c351b297c852fbd7fa80dc",
+   "6c435e563d2a501ea942aa9981ad3be2",
+   "6d3b26b22d295ab195794a284cdb7891",
+   "6d7d2e687b5b578f83385da78cb88b58",
+   "6d90035643525a37a30a732e2ca32165",
+   "6f237e83df395507a6239adb55ed86b8",
+   "6f34fd28cfca5cdaa17bbf912968686d",
+   "6f792f36924e50379cf7f82b455ee2ed",
+   "6fcb0c07494f51089dc4a5dc53a2ad38",
+   "6fe88dc3feb15d1fbbf8607a79abc723",
+   "6ff3ee0a1203562bb6897a482ba5c6b1",
+   "701c45089c3e56c9807dfc8fab3298e4",
+   "70c71c2bb0b45c7393adf200261d1b60",
+   "70cc5c7ba3ec5eb4a382338e684ae1e2",
+   "71250f5ba69a50e9b5d7f7512bccd7ec",
+   "7154bb3dc486592985a8fb9eb505ee88",
+   "718ddf8aa9ba5397a58cb5933c0305ba",
+   "72b3da1429465986b38eb95d97513992",
+   "730387ec235851e0836f4690bca10d7c",
+   "7365f410b75a58c09809f66cad06a066",
+   "7502878678675507a2075ad76bb51403",
+   "755184766c2f529fb0f89a38699a18d2",
+   "75cb975134955f64a9e68eaef27763dd",
+   "75ce297871495196b6b27515e4e97880",
+   "75fac7f32b535889b56c329b7eeb6e0c",
+   "7677c10d4313591281883ce3870cddbd",
+   "76a1f07a520e5f5296f4a9cbad455426",
+   "7706110b3bed55c985e17eaa02171a9a",
+   "777b1c1ee314509cb23d7e607eecda9f",
+   "77fd66b59c1158a9b6931286b2ebc652",
+   "78e672d7438d573eb18094ec604c3f4c",
+   "79200dbaeb0956db926b99be4ddebd50",
+   "7920c844930e517aab291b30bfe70776",
+   "79e1cf1b10df51198b276513aec5768a",
+   "7a3e19bce97255c8953589364a8eb464",
+   "7a4d83b55409517c8a77c94741897991",
+   "7a7ba23b18e65b84989cc7d6ec9f2fdc",
+   "7ab475c1ec69559ea69c08f22a22a991",
+   "7aca488928d0522da7ca36707276147b",
+   "7ad2bab213f15802a3558e689dd7946a",
+   "7ae86bbfc413598a93d411e18eb79163",
+   "7bc944c4b58959aabfc5f234e2b38d66",
+   "7bfbbf215e0c5774ae81cb47012f09ac",
+   "7c6b532085cb586e93fd2fa558cbfb68",
+   "7cc134748e885ad7b9bb9b470cd0ce79",
+   "7da0ffa2430b5935b3808030992c1ccd",
+   "7e3a9ddc11b05b7f8745c5fb14fb10df",
+   "7e54813ad0225b4790be65ae0cf6e0f6",
+   "7e97f7144d35545293ad854554133464",
+   "7ea41481381954c987814e460842ec94",
+   "7efa21fc39fa536ea41ebda50681faae",
+   "7f77668e9f275257900d724e2fd660b8",
+   "7f811a51e9ad5d7680456123879eef29",
+   "7fb3247121a3589197e951951c323dd5",
+   "8074238e54f152939a0e33fedf7de308",
+   "8109237f66a15db5a3491fc68939a332",
+   "813bb230532e58b480b186d18ea42529",
+   "814e267b8c3359b1b81497ead3414b92",
+   "8361ef848b9c515ca6b040d78ea674e9",
+   "84b58d268c805e509cf8ef8bf1138a58",
+   "850198acf6875a37ab1c9467bf672bed",
+   "86cbc2b3c67b5642a5d28574ea1195ba",
+   "86f833c622da5ec792f60b7d787f686a",
+   "871e21b3f7f255a1b49ac84bf64fbe3b",
+   "88f3f0e1cd0f58ab8a806c20ae931381",
+   "89838960005458acb5c02aa106e02a3d",
+   "89ea321b0391550fb3a9fe1704886c5e",
+   "8b4b3d34b7aa549bbb36bfc05bc695ac",
+   "8b5b94b0d4685285a8b41c5b69eaec02",
+   "8cc6cc5b493651529230a54c9fda6803",
+   "8d14940e640651e5bbd1287d951a310d",
+   "8d1db70e083c5422a780034e55900029",
+   "8d57931819bb53778b0eb62876fe71a8",
+   "8dc874e6a2f5524a837fb355c3e14912",
+   "8e060e6a8cca5cc1a52d36c2cb29c217",
+   "8ea86dfbf6665f0dafa2fa85a32093e9",
+   "8fccbc83ee6153ad8f8e5457b8519ce9",
+   "90462609d49356de8d7720349c3b480f",
+   "912f3c3911975553868454cb61413ec2",
+   "91dbdedfe59052c59c34381dbb399bc0",
+   "9207d995869d514681b09f0c1d0724bd",
+   "92347613c4c5541092f11cc07fdaaa5f",
+   "92a4e7e6776e5b519ac677cf50f8a57b",
+   "92dfa3b7fae25a84bc713cfabc1081f6",
+   "93a591e830195b8e9554bb3b9b166a4c",
+   "93bab208b29c55c8ac3cefd54f5ef3b5",
+   "93f3816c84685d92a2015bed37ed44fa",
+   "946f7b378e5f540aa5ad5c0bfac674c0",
+   "94f8fc48eca158b39080872e01e42af8",
+   "955e585a413850f2acc058b12ae8f94e",
+   "959b0587d3be5893854cfa6a5bb2bbf4",
+   "95ba461514fc5f258c55b40fa35b6ff5",
+   "95d71127f5e35db98f78bb045fdde9cf",
+   "9636132cc8da59c1a4b2fab022d7c5a1",
+   "96523b10a1f054749335363b1664787a",
+   "967676c714b8505d867b3afe2460a6fa",
+   "96d7598b8b635fcaa39010cee9fae296",
+   "977e711b0fba5edf91d44b8c955150b4",
+   "97afb38aca7955f39f5e40508a8ebe0b",
+   "97e59c4f43b15c3c92438ad443bb9aa3",
+   "98fea8f8b90a5fdf8c5a7ff164ed32ed",
+   "99480dcc4cbd53e7a54e95700550f5a5",
+   "9957a86021b250dc9ca9eb14debe3d3e",
+   "995ff2e5121c5d709ed66c4cbcac17f3",
+   "998b5ee7e86059eaa1f131240b46093d",
+   "99b9ed9d7f635c46807037ca7e7ed6fe",
+   "99e8f7b4337959dbbde795cb04b09acf",
+   "9ac9f95083a15393807a4bc1db5f3d14",
+   "9afb90b84bcc5975b43228f6fc7cd9ea",
+   "9b025b439b505b069c4503f7fc7dfb57",
+   "9b35cc6bd14851248a7846de2a577f5f",
+   "9b89a1f4cc4d53cc9322e554f177341d",
+   "9d411164c8fe598cb907a1c79e53675e",
+   "9dac2c5b3305571592e28736d235de0a",
+   "9dcfcf7638e05fd3acf412a0859265ba",
+   "9f506a5eccb354a8a4db6a89a971b0b8",
+   "9fea32ce04705b18b47b161cca53e734",
+   "a030c2d113f053ada51b9f7c71ebe501",
+   "a0361b78c5965098b1ec9569cd06127c",
+   "a0e543e666155a6daeed655ec564976e",
+   "a1113c8289bf57cbbe1f994f609b14c3",
+   "a154b026ebbc56f69b6953b8432ec835",
+   "a18723aaecc053daa8f374408decfa70",
+   "a22ec820bce056b08049a0a4f9fac3a8",
+   "a23ba89aff7253c88f43fafd66374324",
+   "a2b1a0f5295851a2b41b22d1179c1a70",
+   "a311a434cb205b9dbef21e1c936fccfd",
+   "a5cf154acf7d583fa4ccdac6b0db904f",
+   "a687762f5b9b5579813b9e24052ac90b",
+   "a68e2ae9330b58e7b1d81bfc92da027f",
+   "a71b9195f671545ba496f0d664d04900",
+   "a7f3f179eefe5403b6b5e6ddfaf4f970",
+   "a80ef29a6c7e5b718a51b31fd5dc9fd2",
+   "a839bb1c1dab5b30a194239377ab9b88",
+   "a862b7da7f575bd6be31afab5906fb7b",
+   "a89f4afb3e9a56de860f61be4106e176",
+   "a96277da4d85569c948b9aaa25febb69",
+   "aa41ff944a505816a3197ae24aae4ee8",
+   "ab1608583aee5c0b8bb14e7b3348b0e4",
+   "ab9eb12d53db5b1f8d044c4e4fdeaf4f",
+   "acb07d2bfeca53f7b2d272fe63d3633a",
+   "ad0926ae95bb578ca23591fdeb5f2171",
+   "ad27c4b0516c59038620ca7f86c4b4b0",
+   "addad8eb321451e2be554b1d637b6819",
+   "ae09a142d8f550feab4d2ae446978fe9",
+   "af8934e6efc25aeb9aca610b46ab451b",
+   "b1431059272c57268496d6e4965824ff",
+   "b27ed3be2d8e5230a165e70a67841c68",
+   "b43268b4b4375f8bb4cca262f299a26e",
+   "b4c061f3b998564094762c3068033ca1",
+   "b655cc280bc25b4a814cc87589c21281",
+   "b72957819a235c76906531c7458bf32b",
+   "b761b9899053565385f3450e41c37d11",
+   "b7d304fabf875b99ac032812206fd6c7",
+   "b8c37655f8b950afa87205216dcdc5c2",
+   "b9b23d42e331506c87f9c7c36612fddb",
+   "ba70940bfad75a8e819a5138a8c4ceff",
+   "baa4177aa555582fb856163f550a53ce",
+   "bd703601aceb59c2941c9ded1d68594c",
+   "bec5a680e19a5243b0c6b7f61cfc1d18",
+   "bfad11ba06d95aa899239cca1f249bf7",
+   "bfc8a6f413aa58aa9ee6485ce7a4bca6",
+   "c0689d7c3ec8509f9adf889e4ddaa438",
+   "c1637fefe1b150588208b7f47fd06ecf",
+   "c1a44ffd8a5a55ff8c56f11cc864e876",
+   "c2bc555aeb62514a926d5a79fedfe71b",
+   "c2d7820f93795c838f44bc22369f789a",
+   "c37f4e810b965e268e42a8350435ea25",
+   "c44f31ccec3457699fe5351a1087c03d",
+   "c5a588703e965c24a24af2366d1e39c0",
+   "c5b73fc2d76b535a8bcfa4bbe102e7e3",
+   "c5d285431fe7576e886f9d3de5efb792",
+   "c5f31f69272e5edbb17448ceb79501b8",
+   "c93675ce914959afbd87a183b8886f33",
+   "c995f7dd784f507ebaf228bf7543189e",
+   "ca639552a6ad537980fe8377edaf932a",
+   "cb4c5eb7cd4b5f1a9f053341a7b94a65",
+   "cb64727d21315034989ed25b9b1ff407",
+   "cb8bdad76ad15c0f84c18ff542b8075b",
+   "cbc6ef482abe585cb86ba7846a2d454b",
+   "cd213fbae43d58d0ac4ef73650b6fe59",
+   "ceb1bd15f78a524da615462965ef7cc6",
+   "d01a6a2a74e15b3988155668297c8ab7",
+   "d091c3cc05415740afee9c413520a8eb",
+   "d0c5c20bf5d25e09acc9051099b931ec",
+   "d12de9ff8f025bfdb7714bfc3942c0cb",
+   "d1903bc19caa581fbcbe9dba44c5430f",
+   "d2e137c45ddf5db6b3309af4a66ca3f4",
+   "d335966541ad574284130f23769dd16c",
+   "d4165dcd22be5a938dc3aea318c6d137",
+   "d6489b0ba5625c87acc92d34b90e4a85",
+   "d6556a722ed350edbb18f6cc383b2542",
+   "d6ce017325a15d878c067f2a671cd326",
+   "d77190ce4f365807b32b2d7d47a7586f",
+   "d829928dd8eb5dc780d4bb4a0201197f",
+   "d87df61841ca5e18aaa6fba0e55a8e66",
+   "d8aea9b25e105d6d9e182635541b8fa2",
+   "d9920eb926ff5099a349da83db454b27",
+   "da3080793d4853838102ca70f55b923c",
+   "dabca73c7adf5ebf8c62b0ae339f74e4",
+   "daec7c01ca1159af93c40ece54bef3f6",
+   "db6755d3cc3856699be3cded0011489d",
+   "dbdd3573e6a351ad924fea6584a48ce4",
+   "dc0deedf16f95fa08104ec8ea8a7f873",
+   "dc54bdcd903f5edbb6fa16c713bc8ebd",
+   "dc6cfd9c2ea257128473c2b3b2d95752",
+   "dcc103b926595e44a5238375e876fc77",
+   "dcf4aae82cd859f6a2eb1b6d75f43c5c",
+   "dda96d5b1e2350cea677e1c016785cad",
+   "ddebf84f4af5549c899fb6b1338c388c",
+   "de3e2ecc321557fbbb2c09ef14a24ef3",
+   "de5963f87bef599e92a722e0464896c3",
+   "de775e8ba0ca5aa58efcfb1dbce61910",
+   "ded46df357375bae824336e610494300",
+   "def27ae9de0d574cbe4d9292df4590cc",
+   "dfa63f53778252c286ed22285a3afd74",
+   "dfc91164bab1570589155d8bc376a96c",
+   "dfcfdd6c92835073b784cf71ccb7a898",
+   "dfe06d73de845dcd99a4a21bdc7ad141",
+   "dff01227759a5c5cba5a9e10d0802012",
+   "e062e588451d5cc8aa77dd394db3c62c",
+   "e0a5c314593759498c3f9f4210a82d6a",
+   "e0ede6b12b555aeeabea97072021801e",
+   "e0f140788148539c9f3c281c9433eca7",
+   "e10b41cdb3d35d98bc77b7e2589e9f34",
+   "e146ea8b09c85cb59364039e6f323b28",
+   "e1657c0330c7544d946857b1222a2497",
+   "e1923162aba55556a426dbb257b8d7af",
+   "e1ecaf264d9e5eeea16b4512c4f0f39f",
+   "e22efa465af6557ebca43300f8c9064d",
+   "e2c88ace5419501aaa5ec4bb469a75bf",
+   "e2cefbeaf2d55bc3b326c8e91b3166ca",
+   "e332d40b9db758c6b26efa85b56f3dd2",
+   "e4cb7420441d5bf2981a5abff5f04981",
+   "e50e438474ba5dd58be27a7a52fad72a",
+   "e51f1b7c9178538cb1de39b872abe9be",
+   "e527c85f181c59cf9114b312658abf76",
+   "e611992fe940566ba8121877758e6d4b",
+   "e680688ec2115c65941bf52a9b13bc22",
+   "e74ebfe4f28558a7aefc534520344841",
+   "e81383bf9728532dbf1646dfe715fd0e",
+   "e85dbdad8cf45083b9fdc5b0c86dffc5",
+   "e9ab6c21818453b5b80d2b208f731353",
+   "e9be9ce4ed405b35a6445171c722c577",
+   "ea241b3683635326921e053cc8f08eb2",
+   "ea26ede5d8eb5d8c9ebd92702286af1a",
+   "ea60b6b1305852de9ba5df14411e30c4",
+   "ea75a706138c502ebd06fab1194c5adb",
+   "ea92eb82275550559121498efdc52739",
+   "eb531db814de56d0bea879a76ccbace3",
+   "eb69d39ffa97582a9f449375f6e61a8c",
+   "ece333e90801593eaa09c6dcd8fcde70",
+   "ede2e556f3b652b481357f24ba79fc51",
+   "edec2ff945ef56759973910bceb41a82",
+   "ee7e9c61aad45449b8434daea238e673",
+   "ee896ca0a48157cd85babe8e78d6bdbc",
+   "efcb468bf48d5bc68516041bdea6570e",
+   "efea32eda3fa5edc8aca8ee06c33feae",
+   "f03fd2dc44635fec8f2ed533c39394c0",
+   "f07712fabc84555bacdba9f29ec1234f",
+   "f0def5c07cb25d43bfe7ddb9b9f55745",
+   "f1777f26e5ac52f3a5cf5139731cabcc",
+   "f1ba0a8389605498813c73474a8438ed",
+   "f2330b9091d65b3ca3617fb42757016a",
+   "f245f6e322a4525ba17c7c17ca125150",
+   "f2a38b59a02c5e7ca309bf0c49305dc8",
+   "f4ad72653f89525d97bf1ed204007f6f",
+   "f5126f9305f75bfc8a871e5df0c3b0b6",
+   "f54eaf215b055c2cbc5b2fbf531db8d5",
+   "f5ce666f65005bf889122a8838ff44b9",
+   "f5f89f967dd15c97bc40914b67cd0ddd",
+   "f6051c011dc15fb280a1854314f455e9",
+   "f73eaf01105b5e6996d905f12a432a54",
+   "f78da19c83cb5008a0468e22a98a0591",
+   "f85c41510649561daae4af4b5be35740",
+   "f8a65319d6fd5a6eb6a83bef9f9c0691",
+   "fb7c5f5ded725917986acc5c1a783a9e",
+   "fbe5452ca68d59d6bae323e2cb83f822",
+   "fcb6fd9c9bb2556690b332dbbcde233f",
+   "fcd03b8677835420ab7aa24419871253",
+   "fd92cb81cae4539a9d5961ab001a321e",
+   "fd9e0eecb1bd51b9a65611ee6f40bacb",
+   "fde2c403ef805606a57f23bff522950d",
+   "fdf17447438a5d758b1f23e596af7f0a",
+   "fe059e49f4c45a9592c578ba59a43b6e",
+   "fe39ae9f8b705e29802725637e01539e",
+   "fed54ca685d1503d8dc3f5e0d2f78451",
+   "fedf1f7ded395eb68163c00814dfa3f3",
+   "ffd865eae510511bb41993bd2ba0298b"
+  ]
+ }
 }

@@ -9,13 +9,13 @@ import zipfile
 import sys
 from tools.content import generate, check
 from tools.weapon_fx import verify_weapon_fx
-from tools.contract036 import BASELINE, verify
+from tools.contract036 import BASELINE, DELTA, verify
 
 if not __debug__:
     sys.exit("Package verification requires assertions enabled")
 game = Path(sys.argv[1]).resolve().parents[1]
 
-out = Path("outputs")
+out = Path("dist")
 out.mkdir(exist_ok=True)
 name = "HeroesEquipmentMod"
 folder = Path(name)
@@ -70,6 +70,15 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
     manifest = read(data / "manifest.json")
     with zipfile.ZipFile(game / "blueprints.zip") as vanilla:
         verify_weapon_fx(manifest, bp, vanilla)
+        royal = json.loads(vanilla.read("EquipmentEntities/Armor/KEE_Armor_FullplateRoyal.jbp"))
+        assert royal["AssetId"] == "e2be62d89aa0b144daa398cb8e53ef2f"
+        for sex, guid in (("Male", "ae97e7cb49fadc844bfcd893b3d7cd34"),
+                          ("Female", "0aec12428d87d014687589ca57559395")):
+            assert [link["AssetId"] for link in royal["Data"]["m_" + sex + "Array"]] == [guid], sex
+        assert not royal["Data"]["m_RaceDependent"]
+        original = json.loads(vanilla.read("Weapons/Items/UniquePF2/Chapter5/FabledHerosLanceItem.jbp"))
+        lance = bp["e4cb7420441d5bf2981a5abff5f04981"]
+        assert lance["m_VisualParameters"]["m_WeaponModel"] == original["Data"]["m_VisualParameters"]["m_WeaponModel"]
     icons = read(data / "icons/manifest.json")["icons"]
     assert icons == {i["slug"]: "data/icons/" + i["slug"] + ".png" for i in manifest["items"]}
     assert set(icons.values()) == {p.relative_to(pkg).as_posix() for p in (data / "icons").glob("*.png")}
@@ -82,7 +91,7 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
         if m["kind"] == "cursed_sword_strike":
             assert m["buff"] == m["debuff"] and m["buff"] in bp
     cfg = read(pkg / "data/resonance.json")
-    assert len(bp) == 1782 and len(gear) == 153
+    assert len(bp) == 1786 and len(gear) == 153
     assert gear == {i["id"] for i in cfg["items"]} and gear <= bp.keys()
     assert set(cfg["legacy"]) <= bp.keys()
     assert len({t["id"] for t in cfg["tiers"]}) == 44
@@ -93,6 +102,7 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
         assert loc[f["m_Description"]["m_Key"]] == t["desc"]
     shutil.copy("tests/tests.json", tmp / "tests.json")
     shutil.copy(BASELINE, tmp / BASELINE.name)
+    shutil.copy(DELTA, tmp / DELTA.name)
     checker = str((assemblies / "Check.exe").resolve())
     subprocess.run([checker], cwd=tmp, check=True)
     # Actually overlay the two ZIPs in a temporary installation, leaving old files intact.
@@ -101,6 +111,7 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
     overlay.mkdir()
     shutil.copy(tmp / "tests.json", overlay)
     shutil.copy(BASELINE, overlay)
+    shutil.copy(DELTA, overlay)
     with zipfile.ZipFile(old) as z:
         z.extractall(overlay / "package")
     with zipfile.ZipFile(tmp / archive.name) as z:
@@ -108,10 +119,6 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
     assert len(list((overlay / "package" / name / "Expansion/blueprints").glob("*.jbp"))) == 506
     subprocess.run([checker], cwd=overlay, check=True)
     print(f"PASS upgrade: loaded {info['Version']} over 0.3.5.5 with 506 stale expansion files present.")
-    shutil.copyfile(tmp / archive.name, archive)
-    dist = Path('dist')
-    dist.mkdir(exist_ok=True)
-    shutil.copyfile(archive, dist / archive.name)
-    check(archive.read_bytes() == (dist / archive.name).read_bytes(), 'output ZIP mismatch')
+    (tmp / archive.name).replace(archive)
     print(len(bp), "blueprints,", len(loc), "localized entries,", len(gear), "items")
     print(archive, hashlib.sha256(archive.read_bytes()).hexdigest())

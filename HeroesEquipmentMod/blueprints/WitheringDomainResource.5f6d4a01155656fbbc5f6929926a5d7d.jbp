@@ -1,0 +1,45 @@
+{
+ "AssetId": "5f6d4a01155656fbbc5f6929926a5d7d",
+ "Data": {
+  "$type": "973c613b8443cf14495c283e293d35f9, BlueprintAbilityResource",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "LocalizedName": {
+   "m_Key": "e74fc84b-5d25-58f7-8034-6552cf8a9b3e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedDescription": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d5d64933cb961d240ac685f5ae6e976e",
+   "fileid": 21300000
+  },
+  "m_MaxAmount": {
+   "BaseValue": 2,
+   "IncreasedByLevel": false,
+   "m_Class": [],
+   "m_Archetypes": [],
+   "LevelIncrease": 1,
+   "IncreasedByLevelStartPlusDivStep": false,
+   "m_ClassDiv": [],
+   "m_ArchetypesDiv": [],
+   "IncreasedByStat": false
+  },
+  "m_UseMax": false,
+  "m_Min": 0,
+  "name": "WitheringDomainResource"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

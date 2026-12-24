@@ -630,6 +630,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
     private static bool _inExtraAttack;
 
     private static bool _inExtraDamage;
+    internal static bool InExtraDamage => _inExtraDamage;
 
     private static bool _inAutoSpell;
 

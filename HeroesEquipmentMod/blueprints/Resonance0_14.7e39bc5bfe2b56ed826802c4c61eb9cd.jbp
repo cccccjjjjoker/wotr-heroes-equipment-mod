@@ -21,6 +21,27 @@
     "School": "Conjuration",
     "m_Flags": 0,
     "name": "$IncreaseSpellSchoolDC$1d503ebf-24af-5cd6-82bd-6b981168fd51"
+   },
+   {
+    "$type": "6569de6749ae3b749883f9fedbd76ac7, IncreaseResourceAmountBySharedValue",
+    "m_Flags": 0,
+    "name": "$IncreaseResourceAmountBySharedValue$978fcf08-0993-555a-9f79-b339fad94a74",
+    "m_Resource": "!bp_5f6d4a01155656fbbc5f6929926a5d7d",
+    "Value": {
+     "ValueType": "CasterProperty",
+     "Property": "MythicLevel"
+    },
+    "Decrease": false
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "m_Flags": 0,
+    "name": "$AddFacts$0c4c85bb-69a8-5a5a-8e59-7584787b92e0",
+    "m_Facts": [
+     "!bp_072da6f286eb5549b4684d65d5df00e3"
+    ],
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false
    }
   ],
   "Comment": "",

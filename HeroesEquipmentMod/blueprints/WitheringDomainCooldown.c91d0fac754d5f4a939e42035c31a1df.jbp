@@ -1,0 +1,49 @@
+{
+ "AssetId": "c91d0fac754d5f4a939e42035c31a1df",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e74fc84b-5d25-58f7-8034-6552cf8a9b3e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d5d64933cb961d240ac685f5ae6e976e",
+   "fileid": 21300000
+  },
+  "m_Description": {
+   "m_Key": "462f2bfb-665c-52d2-9ec8-7afb51911fc1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "IsClassFeature": true,
+  "m_Flags": "HiddenInUi, RemoveOnRest",
+  "Stacking": "Replace",
+  "Ranks": 1,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "WitheringDomainCooldown"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

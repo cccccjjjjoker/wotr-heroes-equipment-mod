@@ -1,6 +1,6 @@
 namespace HeroesEquipmentMod;
 
-// The first 21 entries are held models. The rest use race-specific equipment entities.
+// IDs 1-21 are held models. ID 8 uses the native lance colors and has no dye resource.
 // Palette order matches the four swatches in the reviewed appearance sheet.
 internal sealed partial class EquipmentLook
 {
@@ -13,7 +13,6 @@ internal sealed partial class EquipmentLook
         new(5, "fe39ae9f8b705e29802725637e01539e", "7ffd2599aa5b3c34c8b34d1028eaa39a", 0xd9dbe0, 0xd8ac58, 0x997046, 0x3453cf), // sword-of-judgement
         new(6, "a0361b78c5965098b1ec9569cd06127c", "d2afdbf1a5d154b47a51542e95e7c498", 0xb3c7d5, 0xb78139, 0x543922, 0x6785b6), // axe-of-mountain-lords
         new(7, "79e1cf1b10df51198b276513aec5768a", "5f84eac63bb5f4846b31d675e1f2b155", 0x545370, 0xb99277, 0x48383d, 0xa9b6cb), // minotaurs-axe
-        new(8, "e4cb7420441d5bf2981a5abff5f04981", "20882006f8f028241b79612be9b87e18", 0xc7d1db, 0xd3a258, 0x63482f, 0x446eb6), // knights-honor-lance
         new(9, "1343a739bc87526d9ad31f8b77be0af3", "ffa10853efd32574ab50bff44f9baf85", 0x829b9e, 0xc2ac83, 0x594032, 0x729aa6), // hollow-reaper-scythe
         new(10, "ae09a142d8f550feab4d2ae446978fe9", "ffa10853efd32574ab50bff44f9baf85", 0xa77e65, 0xffd587, 0x742c2d, 0xf35639), // crimson-scythe
         new(11, "22afb764c61c55c591dc1f4cecd41c57", "6d02fb7459aa98c43b73835110b35230", 0xa3b6c2, 0xb38b54, 0x604634, 0x5ec7f7), // titan-storm-fauchard
@@ -29,7 +28,7 @@ internal sealed partial class EquipmentLook
         new(21, "dbdd3573e6a351ad924fea6584a48ce4", "3261ac644edd06349854355d9c3d223d", 0xb01f0e, 0xffb23a, 0x68150d, 0xffdb71), // flamegold-shield
         new(22, "2eebbe370877589bbac66de4cff5bf60", "4c66bd5edb27a9b48be95e78eabd4bea", 0x78392b, 0xe4a948, 0x38252a, 0xf8c361), // shantiri-armor
         new(23, "7ea41481381954c987814e460842ec94", "d0f5aa77f9fd01e4f89131c32c098465", 0x4a345f, 0xc7a7a4, 0x211b32, 0xc643ed), // ribcage-armor
-        new(24, "d8aea9b25e105d6d9e182635541b8fa2", "549b7ea35bb9d36468cc6591f4bcca05", 0x465a6d, 0xc7d9e6, 0x192736, 0xe6f2fa), // armor-of-legendary-hero
+        new(24, "d8aea9b25e105d6d9e182635541b8fa2", "e2be62d89aa0b144daa398cb8e53ef2f", 0xcfd8e2, 0xedf3f9, 0x4a5564, 0xf7fbff), // armor-of-legendary-hero
         new(25, "7677c10d4313591281883ce3870cddbd", "4a88598470f24270beed96583be23602", 0x69402e, 0xae9576, 0x35231d, 0xc2c6c9), // pirate-armour
         new(26, "28f6d4a706805f63892ef38ec9e09b31", "b1d9b7147de39264dbd5ce54f2257532", 0x249c9c, 0xc0e4e2, 0x10385b, 0x36c79e), // robe-of-the-prophet
         new(27, "1ccc97d0f67452dabc42b4a5dfd885bf", "cd03b62932894cbba70377c6d68618fa", 0x19845e, 0xa4dcd7, 0x0d3536, 0x33cbcd), // humble-coif-of-the-prophet

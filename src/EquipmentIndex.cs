@@ -13,7 +13,7 @@ internal enum GearMask : ulong
 {
     None = 0, Main = 1, Expansion = 2,
     Concentration = 4, FireCost = 8, PirateAttacks = 16, InvisibleAttacks = 32,
-    Reroll = 64, Concealment = 128, FirstRound = 256,
+    Reroll = 64, Concealment = 128, FirstRound = 256, LichDamage = 512,
     Both = Main | Expansion, Unknown = ulong.MaxValue
 }
 
@@ -61,7 +61,8 @@ internal static class EquipmentIndex
         foreach (var id in data.MechanicsByFeatureGuid.Keys) features[id] = Classify(id);
         foreach (var id in expansion.MechanicsByFeatureGuid.Keys) features[id] = Classify(id);
         foreach (var tier in Resonance.Tiers)
-            features[tier.guid] = Feature(tier.guid) | GearMask.Expansion | (tier.s < 2 ? GearMask.Main : GearMask.None);
+            features[tier.guid] = Feature(tier.guid) | GearMask.Expansion | (tier.s < 2 ? GearMask.Main : GearMask.None)
+                | (tier.s == 0 && tier.need >= 10 ? GearMask.LichDamage : GearMask.None);
         Clear();
     }
 

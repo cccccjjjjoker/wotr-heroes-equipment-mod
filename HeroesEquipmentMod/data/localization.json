@@ -11277,8 +11277,8 @@
   {
    "Key": "0a5464ca-6825-59a3-bfcc-2fccf02fd30e",
    "SimpleName": "Resonance0_10m_Description",
-   "zhCN": "智力、感知与魅力各 +4，所有法术豁免难度等级 +3，每次休息已掌握的 1 至 10 环法术位各增加 1 个。免疫流血、毒素、疾病与震慑。",
-   "enGB": "You gain +4 to Intelligence, Wisdom and Charisma, +3 to spell DCs and one additional daily spell slot of each spell level you know from 1st to 10th. You are immune to bleed, poison, disease and stun."
+   "zhCN": "智力、感知与魅力各 +4，所有法术豁免难度等级 +3，每次休息已掌握的 1 至 10 环法术位各增加 1 个。免疫流血、毒素、疾病与震慑。死灵系与巫妖道途专属伤害法术的基础伤害骰数提高 35%（可受法术强效与法术极效加成）。",
+   "enGB": "You gain +4 to Intelligence, Wisdom, and Charisma, +3 to all spell DCs, and +1 spell slot per rest for each spell level you know from 1st to 10th. You are immune to bleed, poison, disease, and stun. The base damage dice of your necromancy and exclusive Lich damage spells increase by 35% (scales with Empower Spell and Maximize Spell)."
   },
   {
    "Key": "b7680f7b-be77-5d21-b511-cd2a82ea5078",
@@ -11289,8 +11289,8 @@
   {
    "Key": "ab6c70dd-e06d-5661-bcc6-7e31798c6745",
    "SimpleName": "Resonance0_12m_Description",
-   "zhCN": "智力、感知与魅力额外各 +4，所有法术豁免难度等级额外 +2。每场战斗一次，受到致命伤害时，生命值至少维持在 1 点，持续 1 轮，并立即回复 100 点生命值。",
-   "enGB": "You gain an additional +4 to Intelligence, Wisdom and Charisma and +2 to spell DCs. Once per combat, lethal damage instead heals you for 100 hit points and prevents your hit points from falling below 1 for 1 round."
+   "zhCN": "智力、感知与魅力额外各 +4，所有法术豁免难度等级额外 +2。死灵系与巫妖道途专属伤害法术的基础伤害骰数再提高 50%（累计提高 85%，可受法术强效与法术极效加成）。每场战斗一次，受到致命伤害时，生命值至少维持在 1 点，持续 1 轮，并立即回复 100 点生命值。",
+   "enGB": "You gain an additional +4 to Intelligence, Wisdom, and Charisma and +2 to all spell DCs. The base damage dice of your necromancy and exclusive Lich damage spells increase by an additional 50% (+85% total, scales with Empower Spell and Maximize Spell). Once per combat, lethal damage instead heals you for 100 hit points and prevents your hit points from falling below 1 for 1 round."
   },
   {
    "Key": "a6ef84a1-0efe-5183-8925-2d98e010ffd4",
@@ -11301,8 +11301,8 @@
   {
    "Key": "48a9560e-7eb1-5ece-8950-68a6aeda8a15",
    "SimpleName": "Resonance0_14m_Description",
-   "zhCN": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复已消耗的最高环级法术位 1 个，自 10 环向下顺延。每次休息，7–10 环每环至多恢复 2 个，4–6 环各 3 个，1–3 环各 4 个。无论能否恢复法术位，均为 30 英尺内友方不死生物回复 80 点生命值。",
-   "enGB": "Caster level +1 and conjuration DC +1. The first non-summoned enemy slain each combat restores your highest expended spell slot, starting at level 10. Per rest, restore up to 2 slots per level at levels 7–10, 3 at 4–6 and 4 at 1–3. Allied undead within 30 feet heal 80 HP even if no slot is restored."
+   "zhCN": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复已消耗的最高环级法术位 1 个，自 10 环向下顺延。每次休息，7–10 环每环至多恢复 2 个，4–6 环各 3 个，1–3 环各 4 个。无论能否恢复法术位，均为 30 英尺内友方不死生物回复 80 点生命值。\n死域凋零。获得同名自由动作主动能力，每次休息可使用 2 + 神话阶层次。开启后 2 轮内，自身施放的死灵系与巫妖道途专属法术伤害提高 40%。",
+   "enGB": "Caster level +1 and conjuration DC +1. The first non-summoned enemy slain each combat restores your highest expended spell slot, starting at level 10. Per rest, restore up to 2 slots per level at levels 7–10, 3 at 4–6, and 4 at 1–3. Allied undead within 30 feet heal 80 HP even if no slot is restored.\nWithering Domain. You gain an active free action ability usable 2 + Mythic Rank times per rest. For 2 rounds, your necromancy and exclusive Lich spells deal 40% increased damage."
   },
   {
    "Key": "3f7c546e-b963-5b47-92b1-d63e151bc30b",
@@ -15809,6 +15809,24 @@
    "SimpleName": "Ashan_sextant-of-the-sea-elvesm_Description",
    "enGB": "All party members gain +6 insight to Perception, +4 on dispel checks and +4 circumstance to initiative. Ignore nonmagical concealment.",
    "zhCN": "当前队伍所有友军的察觉 +6 洞察，解除魔法检定 +4，先攻 +4 环境，无视非魔法隐蔽。"
+  },
+  {
+   "Key": "e74fc84b-5d25-58f7-8034-6552cf8a9b3e",
+   "SimpleName": "withering-domain.name",
+   "enGB": "Withering Domain",
+   "zhCN": "死域凋零"
+  },
+  {
+   "Key": "6356bc71-0c13-50f5-935a-6d862cb638b1",
+   "SimpleName": "withering-domain.ability.desc",
+   "enGB": "As a {g|Encyclopedia:Free_Action}free action{/g}, unleash an overwhelming aura of undeath for 2 {g|Encyclopedia:Combat_Round}rounds{/g}. While active, all necromancy and exclusive Lich {g|Encyclopedia:Spell}spells{/g} you cast deal 40% increased damage. Usable 2 + Mythic Rank times per rest, at most once per round. Reactivating refreshes the duration without stacking.",
+   "zhCN": "以{g|Encyclopedia:Free_Action}自由动作{/g}释放亡者统御的威压，持续 2 {g|Encyclopedia:Combat_Round}轮{/g}。持续期间，你施放的所有死灵系与巫妖道途专属{g|Encyclopedia:Spell}法术{/g}造成的伤害提高 40%。每次休息可使用 2 + 神话阶层次，每轮至多开启一次，重复开启仅刷新持续时间而不叠加。"
+  },
+  {
+   "Key": "462f2bfb-665c-52d2-9ec8-7afb51911fc1",
+   "SimpleName": "withering-domain.buff.desc",
+   "enGB": "Your necromancy and exclusive Lich spells deal 40% increased damage.",
+   "zhCN": "你施放的死灵系与巫妖道途专属法术造成的伤害提高 40%。"
   }
  ]
 }

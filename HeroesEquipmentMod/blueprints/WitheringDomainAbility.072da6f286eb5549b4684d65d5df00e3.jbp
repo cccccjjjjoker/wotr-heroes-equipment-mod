@@ -1,0 +1,178 @@
+{
+ "AssetId": "072da6f286eb5549b4684d65d5df00e3",
+ "Data": {
+  "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "2945aafe5b353dc49b283c982269ade6, AbilityResourceLogic",
+    "m_Flags": 0,
+    "name": "$AbilityResourceLogic$e32bc1fa-ba29-50b4-bbfe-2568f85f9276",
+    "m_RequiredResource": "!bp_5f6d4a01155656fbbc5f6929926a5d7d",
+    "m_IsSpendResource": true,
+    "Amount": 1,
+    "CostIsCustom": false,
+    "ResourceCostDecreasingFacts": [],
+    "ResourceCostIncreasingFacts": []
+   },
+   {
+    "$type": "c53b6a74192ad9d43818c98797b7e0de, AbilityCasterHasNoFacts",
+    "m_Flags": 0,
+    "name": "$AbilityCasterHasNoFacts$39dc1750-f064-5b5e-8db7-5922f4f7b91e",
+    "m_Facts": [
+     "!bp_c91d0fac754d5f4a939e42035c31a1df"
+    ],
+    "m_FactsPets": []
+   },
+   {
+    "$type": "c788cf748ec86bc45b986ac4de28cf45, AbilitySpawnFx",
+    "m_Flags": 0,
+    "name": "$AbilitySpawnFx$d83631cc-24f1-5050-8346-e82d26a43c2a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "PrefabLink": {
+     "AssetId": "d80d51c0a08f35140b10dd1526e540c4"
+    },
+    "Time": "OnApplyEffect",
+    "Anchor": "Caster",
+    "WeaponTarget": "None",
+    "DestroyOnCast": true,
+    "Delay": 0.0,
+    "PositionAnchor": "None",
+    "OrientationAnchor": "None",
+    "OrientationMode": "Copy"
+   },
+   {
+    "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+    "m_Flags": 0,
+    "name": "$AbilityEffectRunAction$84755b4e-9a8e-582a-9bf9-ae75719e0fa5",
+    "SavingThrowType": "Unknown",
+    "IgnoreCaster": false,
+    "Actions": {
+     "Actions": [
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$ContextActionApplyBuff$7e123833-7406-515f-8e43-b793cc0cfef7",
+       "m_Buff": "!bp_c91d0fac754d5f4a939e42035c31a1df",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "Rounds",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 0
+        },
+        "BonusValue": {
+         "ValueType": "Simple",
+         "Value": 1
+        },
+        "m_IsExtendable": false
+       },
+       "IsFromSpell": false,
+       "IsNotDispelable": true,
+       "ToCaster": true,
+       "AsChild": false,
+       "SameDuration": false
+      },
+      {
+       "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+       "name": "$ContextActionApplyBuff$318b2581-93fd-5296-8257-6eaa2862157b",
+       "m_Buff": "!bp_0d6d89569382526c8b32418014e11c84",
+       "Permanent": false,
+       "UseDurationSeconds": false,
+       "DurationValue": {
+        "Rate": "Rounds",
+        "DiceType": "Zero",
+        "DiceCountValue": {
+         "ValueType": "Simple",
+         "Value": 0
+        },
+        "BonusValue": {
+         "ValueType": "Simple",
+         "Value": 2
+        },
+        "m_IsExtendable": false
+       },
+       "IsFromSpell": false,
+       "IsNotDispelable": true,
+       "ToCaster": true,
+       "AsChild": false,
+       "SameDuration": false
+      }
+     ]
+    }
+   },
+   {
+    "$type": "deab922de015406cb077d8be0bbd831d, HideDCFromTooltip",
+    "m_Flags": 0,
+    "name": "$HideDCFromTooltip$46297895-17b8-57f7-a8e4-00fe20419c22"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "e74fc84b-5d25-58f7-8034-6552cf8a9b3e",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "d5d64933cb961d240ac685f5ae6e976e",
+   "fileid": 21300000
+  },
+  "m_Description": {
+   "m_Key": "6356bc71-0c13-50f5-935a-6d862cb638b1",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "Type": "Supernatural",
+  "Range": "Personal",
+  "CanTargetSelf": true,
+  "CanTargetFriends": false,
+  "CanTargetEnemies": false,
+  "CanTargetPoint": false,
+  "ShouldTurnToTarget": false,
+  "SpellResistance": false,
+  "NotOffensive": true,
+  "EffectOnAlly": "Helpful",
+  "EffectOnEnemy": "None",
+  "ActionType": "Free",
+  "HasFastAnimation": true,
+  "m_AutoUseIsForbidden": true,
+  "m_IsFullRoundAction": false,
+  "LocalizedDuration": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedSavingThrow": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "ResourceAssetIds": [],
+  "name": "WitheringDomainAbility"
+ },
+ "Meta": {
+  "ShadowDeleted": false
+ }
+}

@@ -4,6 +4,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.IO;
 using System.Reflection;
+using Kingmaker.Blueprints.Classes.Spells;
+using Kingmaker.Enums.Damage;
+using Metamagic = Kingmaker.UnitLogic.Abilities.Metamagic;
 using HarmonyLib;
 using Dual = HeroesEquipmentExpansion.ExpansionMechanics;
 using Kingmaker.UI.UnitSettings;
@@ -435,7 +438,7 @@ class Check
         foreach (var id in main.MechanicsByFeatureGuid.Keys.Concat(extra.MechanicsByFeatureGuid.Keys))
             all |= EquipmentIndex.Feature(id);
         Require(all == (GearMask.Both | GearMask.Concentration | GearMask.FireCost | GearMask.PirateAttacks |
-            GearMask.InvisibleAttacks | GearMask.Reroll | GearMask.Concealment | GearMask.FirstRound), "flags " + all);
+            GearMask.InvisibleAttacks | GearMask.Reroll | GearMask.Concealment | GearMask.FirstRound | GearMask.LichDamage), "flags " + all);
         var cache = new Wearers<object>();
         var a = new object();
         var b = new object();
@@ -479,12 +482,72 @@ class Check
         Console.WriteLine("PASS: tint delegates, dispatcher, equipment masks, invalidation, nested snapshots and round flags");
     }
 
+    static void CheckRoyalMaps(Dictionary<string, EquipmentLook.Map> maps)
+    {
+        // The two EE_FullplateRoyal variants share these diffuse and active texture keys.
+        var expected = new Dictionary<string, System.Drawing.Size>
+        {
+            { "CF_FullplateRoyal_D", new System.Drawing.Size(360, 244) },
+            { "EC_FullplateRoyal_D", new System.Drawing.Size(396, 284) },
+            { "FA_ChainmailArmyDark_D", new System.Drawing.Size(584, 252) },
+            { "FA_ChainmailArmy_D", new System.Drawing.Size(584, 252) },
+            { "FA_FullplateRoyal_D", new System.Drawing.Size(584, 252) },
+            { "FT_FullplateRoyal_D", new System.Drawing.Size(376, 316) },
+            { "HD_ChainmailArmyDark_D", new System.Drawing.Size(684, 420) },
+            { "HD_ChainmailArmy_D", new System.Drawing.Size(688, 420) },
+            { "HN_FullplateRoyal_D", new System.Drawing.Size(360, 376) },
+            { "LL_FullplateRoyal_D", new System.Drawing.Size(584, 224) },
+            { "SK_FullplateRoyal_D", new System.Drawing.Size(924, 576) },
+            { "SP_FullplateRoyal_D", new System.Drawing.Size(612, 460) },
+            { "TS_ChainmailArmyDark_D", new System.Drawing.Size(780, 420) },
+            { "TS_ChainmailArmy_D", new System.Drawing.Size(780, 420) },
+            { "TS_FullplateRoyal_D", new System.Drawing.Size(780, 420) },
+            { "UA_ChainmailArmyDark_D", new System.Drawing.Size(684, 260) },
+            { "UA_ChainmailArmy_D", new System.Drawing.Size(688, 260) },
+            { "UA_FullplateRoyal_D", new System.Drawing.Size(684, 260) },
+            { "UL_FullplateRoyal_D", new System.Drawing.Size(780, 496) },
+        };
+        Require(maps.Count == expected.Count, "Royal diffuse count");
+        foreach (var pair in expected)
+        {
+            EquipmentLook.Map map;
+            Require(maps.TryGetValue(pair.Key, out map) && map.Width == pair.Value.Width &&
+                    map.Height == pair.Value.Height, "Royal diffuse name or size " + pair.Key);
+        }
+    }
+
+    static void CheckNativeLance(string file)
+    {
+        var item = JObject.Parse(File.ReadAllText(file));
+        var id = BlueprintGuid.Parse((string)item["AssetId"]);
+        Require((string)item["Data"]["m_VisualParameters"]["m_WeaponModel"]["AssetId"] ==
+            "20882006f8f028241b79612be9b87e18", "original Fabled Hero's Lance model");
+        var weapon = (Kingmaker.Items.ItemEntityWeapon)System.Runtime.Serialization.FormatterServices
+            .GetUninitializedObject(typeof(Kingmaker.Items.ItemEntityWeapon));
+        var blueprint = new Kingmaker.Blueprints.Items.Weapons.BlueprintItemWeapon();
+        blueprint.AssetGuid = id;
+        typeof(Kingmaker.Items.ItemEntity).GetField("m_Blueprint", All).SetValue(weapon, blueprint);
+        Require(EquipmentLook.Find(id) == null && EquipmentLook.For(weapon) == null,
+            "lance must keep original held and sheathed materials");
+    }
+
     static void CheckLooks(string path)
     {
         var ids = new HashSet<BlueprintGuid>();
         var models = new HashSet<string>();
         var items = Directory.GetFiles(Path.Combine(path,"blueprints"), "*.jbp")
             .ToDictionary(p => Path.GetFileNameWithoutExtension(p).Split('.').Last());
+        CheckNativeLance(items["e4cb7420441d5bf2981a5abff5f04981"]);
+        var royal = EquipmentLook.Find(BlueprintGuid.Parse("d8aea9b25e105d6d9e182635541b8fa2"));
+        Require(royal != null && royal.Number == 24 && royal.Model == "e2be62d89aa0b144daa398cb8e53ef2f",
+            "A21 FullplateRoyal binding");
+        var numbers = Enumerable.Range(1, 46).Where(n => n != 8).ToArray();
+        Require(EquipmentLook.All.Select(look => look.Number).OrderBy(n => n).SequenceEqual(numbers),
+            "preserve dye IDs with 8 retired");
+        var resources = typeof(EquipmentLook).Assembly.GetManifestResourceNames()
+            .Where(n => n.StartsWith("HEM.Dyes.", StringComparison.Ordinal));
+        Require(new HashSet<string>(resources).SetEquals(numbers.Select(n => "HEM.Dyes." + n)),
+            "missing or orphaned dye resource");
         int hands = 0, textures = 0;
         var painted = new Dictionary<int, int>();
         foreach (var look in EquipmentLook.All)
@@ -496,7 +559,8 @@ class Check
             string model = look.Hand ? (string)data["m_VisualParameters"]["m_WeaponModel"]["AssetId"] :
                 ((string)data["m_EquipmentEntity"]).Substring(4);
             Require(model == look.Model, "wrong model " + look.Number);
-            var maps = look.ReadMaps();
+            var maps = look.ReadMaps(); // Also checks the embedded version and look number.
+            if (look == royal) CheckRoyalMaps(maps);
             Require(maps.Count > 0, "missing paint " + look.Number);
             int fingerprint = 0;
             foreach (var layer in maps.Values)
@@ -510,10 +574,10 @@ class Check
             }
             painted.Add(look.Number, fingerprint);
         }
-        Require(ids.Count == 46 && models.Count == 44 && hands == 21 && textures == 103, "appearance inventory");
+        Require(ids.Count == 45 && models.Count == 43 && hands == 20 && textures == 105, "appearance inventory");
         Require(painted[9] != painted[10] && painted[38] != painted[39], "shared model palettes");
         Require(EquipmentLook.Find(BlueprintGuid.Empty) == null, "unrelated item tinted");
-        Console.WriteLine("PASS 0354: 46 looks, 21 hand models, 25 outfits, 103 dye maps, shared-model colors and opacity");
+        Console.WriteLine("PASS 0.3.6.3: 45 looks, 20 hand models, 25 outfits, 105 maps, Royal 19/19, native lance, shared colors and opacity");
     }
 
 
@@ -607,6 +671,10 @@ class Check
     {
         var baseline = JObject.Parse(File.ReadAllText("baseline-0355.json"));
         var expected = (JObject)baseline["blueprints"];
+        var delta = (JObject)JObject.Parse(File.ReadAllText("delta-0362.json"))["blueprints"];
+        Require(expected.Count == 1782 && delta.Count == 4 && delta.Properties().All(e => expected[e.Name] == null),
+                "original blueprint GUIDs frozen");
+        expected.Merge(delta);
         var found = new HashSet<string>();
         int weaponLinks = 0;
         foreach (string path in data.BlueprintFiles)
@@ -626,7 +694,7 @@ class Check
                 (string)expected[id][1] == Path.GetFileName(path), "blueprint drift " + id);
         }
         Require(weaponLinks == 6, "expected six custom weapon effect links");
-        Require(found.Count == 1782 && expected.Count == found.Count && data.Ashan.Guids.Count == 506, "blueprint coverage");
+        Require(found.Count == 1786 && expected.Count == found.Count && data.Ashan.Guids.Count == 506, "blueprint coverage");
         Require(data.Items.Count == 153 && data.ItemsByGuid.Count == 153 &&
                 data.DynamicAbilities.Count == 50 && data.Ashan.DynamicAbilities.Count == 2 &&
                 data.Ashan.Sets.Count == 5 && data.Ashan.CodexRods.Count == 2, "unified manifest");
@@ -637,12 +705,12 @@ class Check
             Require(data.PrimaryItems.ContainsKey(item.ItemGuid) != data.Ashan.ItemsByGuid.ContainsKey(item.ItemGuid),
                 "ambiguous rule ownership " + item.Slug);
         }
-        Require(data.Loc.Count == 2635 && data.Loc.Select(l => l.Key).Distinct().Count() == 2635, "locale coverage");
+        Require(data.Loc.Count == 2638 && data.Loc.Select(l => l.Key).Distinct().Count() == 2638, "locale coverage");
         Require(data.Vendors.Count == 153 && data.Vendors.Select(v => v.Item).Distinct().Count() == 153 &&
             data.Vendors.All(v => Registrar.VendorTables.ContainsKey(v.Table) && data.ItemsByGuid.ContainsKey(v.ItemGuid) &&
             (string)baseline["vendors"][v.Item][0] == v.Table && (int)baseline["vendors"][v.Item][1] == v.Count &&
             (int)baseline["vendors"][v.Item][2] == v.Cost), "vendor drift");
-        Console.WriteLine("PASS HEM-036-02: {0} installation, one loader, 1782 IDs, 153 items and vendor rows",
+        Console.WriteLine("PASS HEM-036-02: {0} installation, one loader, 1782 + 4 IDs, 153 items and vendor rows",
             Directory.Exists(Path.Combine(root,"Expansion")) ? "overlay" : "clean");
     }
 
@@ -862,6 +930,135 @@ class Check
         }
     }
 
+    static void Check0362(ModData data)
+    {
+        string[] tiers = { "da00a60a835a5de299e16e8829f1191e", "1545eee697df5e01a6289412c8fafade",
+                           "7e39bc5bfe2b56ed826802c4c61eb9cd" };
+        for (int i = 0; i < tiers.Length; i++)
+        {
+            var t = Resonance.Tiers[4+i];
+            Require(t.s == 0 && t.need == 10 + 2*i && t.id == tiers[i], "frozen Lich tier " + i);
+        }
+        foreach (var tier in Resonance.Tiers)
+            Require(((EquipmentIndex.Feature(tier.guid) & GearMask.LichDamage) != 0) ==
+                    (tier.s == 0 && tier.need >= 10), "Lich equipment filter");
+        var feast = BlueprintGuid.Parse("edf6e91ca5a468849b8326bcc9c569b2");
+        var other = BlueprintGuid.Parse("03944622fbe04824684ec29ff2cec6a7");
+        Require(LichDamage.Matches(SpellSchool.Necromancy, other, BlueprintGuid.Empty) &&
+                LichDamage.Matches(SpellSchool.Conjuration, feast, BlueprintGuid.Empty) &&
+                LichDamage.Matches(SpellSchool.None, other, feast) &&
+                !LichDamage.Matches(SpellSchool.Conjuration, other, BlueprintGuid.Empty), "school, Lich and parent");
+        for (int n = 0; n <= 100; n++)
+            Require(LichDamage.ExtraDice(n, false, false) == 0 &&
+                    LichDamage.ExtraDice(n, true, false) == (35*n+99)/100 &&
+                    LichDamage.ExtraDice(n, false, true) == (50*n+99)/100 &&
+                    LichDamage.ExtraDice(n, true, true) == (85*n+99)/100, "single rounding " + n);
+        var dice = new DiceFormula(35, DiceType.D6);
+        var low = new EnergyDamage(dice, DamageEnergyType.Unholy);
+        var lowHit = new RuleDealDamage(null, null, low);
+        var source = new Kingmaker.EntitySystem.EntityFact();
+        LichDamage.Scale(lowHit, true, false, source);
+        Require(low.Dice.ModifiedValue.Rolls == 48, "10 points at CL35");
+        var copied = low.Copy();
+        LichDamage.Scale(new RuleDealDamage(null, null, copied), true, false, source);
+        Require(copied.Dice.ModifiedValue.Rolls == 48 && copied.Dice.Modifications.Count == 1,
+                "native Copy retains the tier modifier");
+        var unholy = new EnergyDamage(dice, 7, DamageEnergyType.Unholy) { BonusPercent = 15 };
+        unholy.EmpowerBonus.Set(1.5f, Metamagic.Empower);
+        unholy.CalculationType.Set(DamageCalculationType.Maximized, Metamagic.Maximize);
+        var physical = new PhysicalDamage(new ModifiableDiceFormula(dice), 0, PhysicalDamageForm.Piercing);
+        var untyped = new UntypedDamage(new DiceFormula(1, DiceType.D8), 0);
+        var negative = new EnergyDamage(dice, DamageEnergyType.NegativeEnergy) { PreRolledValue = 201 };
+        var flat = new DirectDamage(DiceFormula.Zero, 8);
+        var precision = new DirectDamage(dice) { Precision = true };
+        var bundle = new DamageBundle(unholy, physical, negative, untyped, flat, precision);
+        var hit = new RuleDealDamage(null, null, bundle);
+        LichDamage.Scale(hit, true, true, null);
+        var harvest = new EnergyDamage(dice, DamageEnergyType.Unholy);
+        bundle.Add(harvest);
+        LichDamage.Scale(hit, true, true, null);
+        LichDamage.ApplyDomain(hit);
+        LichDamage.ApplyDomain(hit);
+        Require(unholy.Dice.BaseFormula.Rolls == 35 && unholy.Dice.ModifiedValue.Rolls == 65 &&
+                unholy.Dice.ModifiedValue.Dice == DiceType.D6 && unholy.Dice.Modifications.Count == 1 &&
+                unholy.Bonus == 7 && unholy.EmpowerBonus.Value == 1.5f &&
+                unholy.CalculationType.Value == DamageCalculationType.Maximized &&
+                unholy.BonusPercent == 55, "metamagic, bonus and re-entry");
+        Require(physical.Dice.ModifiedValue.Rolls == 65 && negative.Dice.ModifiedValue.Rolls == 65 &&
+                negative.PreRolledValue == 201 && untyped.Dice.ModifiedValue == new DiceFormula(2, DiceType.D8) &&
+                !flat.Dice.HasModifications && flat.Bonus == 8 &&
+                new BaseDamage[]{flat,physical,negative,untyped}.All(d => d.BonusPercent == 40), "damage types and AoE");
+        var separate = new EnergyDamage(dice, DamageEnergyType.Unholy);
+        var secondary = new RuleDealDamage(null, null, separate);
+        LichDamage.Prepare(secondary);
+        LichDamage.ApplyDomain(secondary);
+        secondary.IsFake = true;
+        LichDamage.Prepare(secondary);
+        Require(new BaseDamage[]{precision,harvest,separate}.All(d => !d.Dice.HasModifications && d.BonusPercent == 0),
+                "precision and both Soul Harvest paths");
+        Console.WriteLine("PASS 0.3.6.2: CL35 35/48/65, single rounding, parent, 4 damage types, metamagic, +40 once, Soul Harvest");
+
+        const string ability = "072da6f286eb5549b4684d65d5df00e3";
+        const string pool = "5f6d4a01155656fbbc5f6929926a5d7d";
+        const string buff = "0d6d89569382526c8b32418014e11c84";
+        const string gate = "c91d0fac754d5f4a939e42035c31a1df";
+        Func<string,JToken> read = id => JObject.Parse(File.ReadAllText(
+            data.BlueprintFiles.Single(f => f.EndsWith("." + id + ".jbp"))))["Data"];
+        Func<JToken,string,JToken> component = (bp, type) => bp["Components"].Single(
+            c => ((string)c["$type"]).EndsWith(", " + type));
+        var eternal = read(tiers[2]);
+        var skill = read(ability);
+        var resource = read(pool);
+        var bonus = component(eternal, "IncreaseResourceAmountBySharedValue");
+        Require(WitheringDomain.Tier.ToString() == tiers[2] && WitheringDomain.Buff.ToString() == buff &&
+                (string)component(eternal, "AddFacts")["m_Facts"].Single() == "!bp_" + ability &&
+                !(bool)component(eternal, "AddFacts")["DoNotRestoreMissingFacts"], "tier grant on load");
+        int baseUses = (int)resource["m_MaxAmount"]["BaseValue"];
+        Require(baseUses == 2 && !(bool)resource["m_UseMax"] && !(bool)resource["m_MaxAmount"]["IncreasedByLevel"] &&
+                (string)bonus["m_Resource"] == "!bp_" + pool && !(bool)bonus["Decrease"] &&
+                (string)bonus["Value"]["ValueType"] == "CasterProperty" &&
+                (string)bonus["Value"]["Property"] == "MythicLevel" &&
+                new[]{3,5,8,10}.Select(rank => baseUses + rank).SequenceEqual(new[]{5,7,10,12}), "2 + MythicLevel");
+        var cost = component(skill, "AbilityResourceLogic");
+        var fx = component(skill, "AbilitySpawnFx");
+        Require((string)skill["ActionType"] == "Free" && (string)skill["Range"] == "Personal" &&
+                (string)skill["Type"] == "Supernatural" && (bool)skill["CanTargetSelf"] && (bool)skill["NotOffensive"] &&
+                !(bool)skill["CanTargetEnemies"] && !(bool)skill["CanTargetPoint"] && !(bool)skill["m_IsFullRoundAction"] &&
+                (bool)cost["m_IsSpendResource"] && (int)cost["Amount"] == 1 &&
+                (string)cost["m_RequiredResource"] == "!bp_" + pool, "free personal resource spend");
+        Require((string)fx["$type"] == "c788cf748ec86bc45b986ac4de28cf45, AbilitySpawnFx" &&
+                (string)fx["Time"] == "OnApplyEffect" && (string)fx["Anchor"] == "Caster" &&
+                fx["PrefabLink"].ToObject<Kingmaker.ResourceLinks.PrefabLink>().AssetId == "d80d51c0a08f35140b10dd1526e540c4",
+                "Dazzling Display FX");
+        var actions = component(skill, "AbilityEffectRunAction")["Actions"]["Actions"];
+        Require((string)component(skill, "AbilityCasterHasNoFacts")["m_Facts"].Single() == "!bp_" + gate &&
+                actions.Count() == 2 && ((string)read(gate)["m_Flags"]).Contains("HiddenInUi"), "round lockout");
+        foreach (string id in new[]{gate,buff})
+        {
+            var action = actions.Single(a => (string)a["m_Buff"] == "!bp_" + id);
+            var duration = action["DurationValue"];
+            Require((bool)action["ToCaster"] && !(bool)action["Permanent"] && !(bool)action["UseDurationSeconds"] &&
+                    (string)duration["Rate"] == "Rounds" && !(bool)duration["m_IsExtendable"] &&
+                    (int)duration["BonusValue"]["Value"] == (id == gate ? 1 : 2) &&
+                    (string)read(id)["Stacking"] == "Replace", "refresh without stacking " + id);
+        }
+        var loc = data.Loc.ToDictionary(l => l.Key);
+        foreach (var t in Resonance.Tiers.Skip(4).Take(3))
+        {
+            var row = loc[(string)read(t.id)["m_Description"]["m_Key"]];
+            Require(row.Zh == t.desc && row.En == t.descEn, "bilingual preview " + t.id);
+        }
+        string banned = "\u547d\u5323";
+        Require(data.Loc.All(l => !l.Zh.Contains(banned) && !l.En.Contains(banned)), "forbidden term");
+        Require((string)skill["m_Icon"]["guid"] == "d5d64933cb961d240ac685f5ae6e976e" &&
+                JToken.DeepEquals(skill["m_Icon"], read(buff)["m_Icon"]) &&
+                JToken.DeepEquals(skill["m_DisplayName"], read(buff)["m_DisplayName"]) &&
+                (string)skill["m_DisplayName"]["m_Key"] == "e74fc84b-5d25-58f7-8034-6552cf8a9b3e" &&
+                (string)skill["m_Description"]["m_Key"] == "6356bc71-0c13-50f5-935a-6d862cb638b1" &&
+                (string)read(buff)["m_Description"]["m_Key"] == "462f2bfb-665c-52d2-9ec8-7afb51911fc1", "skill and buff text");
+        Console.WriteLine("PASS 0.3.6.2: frozen GUIDs, free action, 2 + MythicLevel, 1/2 rounds, FX, locales and previews");
+    }
+
     static int Main()
     {
         try
@@ -888,6 +1085,7 @@ class Check
             CodexPanel.Init(main);
             CheckCodex();
             CheckPerformance(main, extra);
+            Check0362(main);
             CheckFields(main.Mechanics);
             CheckFields(extra.Mechanics);
             var cfg = JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));

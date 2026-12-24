@@ -201,6 +201,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
     private static bool _inExtraAttack;
 
     private static bool _inExtraDamage;
+    internal static bool InExtraDamage => _inExtraDamage;
 
     private static bool _inAutoSpell;
 
@@ -1343,6 +1344,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
         {
             return;
         }
+        WitheringDomain.Rest(unit);
         if (DailyCounts.Count > 0)
         {
             List<(UnitEntityData, string)> list = null;

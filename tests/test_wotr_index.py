@@ -16,7 +16,7 @@ import wotr
 class LocalIndex(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.game = wotr.DEFAULT_GAME.resolve()
+        cls.game = wotr.default_game().resolve()
         cls.db = sqlite3.connect(wotr.DB.as_uri() + '?mode=ro', uri=True)
         wotr.check_cache(cls.db, cls.game, True)
 
@@ -57,12 +57,11 @@ class LocalIndex(unittest.TestCase):
         self.assertIn('Driver.cs:', next(wotr.sources('SweepDynastyFeatures', 'Driver.cs')))
         self.assertIn('圣言先知', next(wotr.sets('圣言先知')))
         self.assertIn('T5 ', '\n'.join(wotr.items('潮汐法杖')))
-        for tree in wotr.TREES:
-            for item in wotr.load(tree / 'data/manifest.json')['items']:
-                with self.subTest(slug=item['slug']):
-                    rows = wotr.items(item['guid'])
-                    self.assertIn(item['cn'], next(rows))
-                    self.assertTrue((ROOT / next(rows).strip()).is_file())
+        for item in wotr.load(wotr.CONTENT / 'data/manifest.json')['items']:
+            with self.subTest(slug=item['slug']):
+                rows = wotr.items(item['guid'])
+                self.assertIn(item['cn'], next(rows))
+                self.assertTrue((ROOT / next(rows).strip()).is_file())
 
     def test_stale_cache(self):
         before = json.loads(self.db.execute('SELECT inputs FROM meta').fetchone()[0])

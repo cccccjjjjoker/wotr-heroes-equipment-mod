@@ -5,6 +5,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 BASELINE = Path("tests/baseline-0355.json")
+DELTA = Path("tests/delta-0362.json")
 
 
 def snapshot(files):
@@ -48,11 +49,45 @@ def verify(files):
     if len(expected["blueprints"]) != 1782 or len(expected["items"]) != 153:
         raise ValueError("incomplete 0.3.5.5 baseline")
     actual["ashan"] = dict.fromkeys(json.loads(files["data/manifest.json"])["ashan"]["blueprint_guids"], True)
+    # The baseline stays immutable. Pin each new asset and the exact bilingual sign-off.
+    delta = json.loads(DELTA.read_text("utf8"))
+    if len(delta["blueprints"]) != 4 or delta["blueprints"].keys() & expected["blueprints"].keys():
+        raise ValueError("unexpected Withering Domain blueprints")
+    expected["blueprints"].update(delta["blueprints"])
+    descriptions = {"0a5464ca-6825-59a3-bfcc-2fccf02fd30e", "ab6c70dd-e06d-5661-bcc6-7e31798c6745",
+                    "48a9560e-7eb1-5ece-8950-68a6aeda8a15"}
+    for lang in ("zhCN", "enGB"):
+        if len(delta[lang]) != 6 or delta[lang].keys() & expected[lang].keys() != descriptions:
+            raise ValueError("unexpected locale changes " + lang)
+        expected[lang].update(delta[lang])
     for group, entries in expected.items():
         diff = [k for k in entries.keys() | actual[group].keys() if entries.get(k) != actual[group].get(k)]
         if diff:
-            raise ValueError(f"0.3.5.5 {group} drift: {diff[:10]}")
-    print("PASS HEM-036-02: 1782 blueprint GUID/type/file triples, 153 items, vendors, icons and both locales match 0.3.5.5")
+            raise ValueError(f"0.3.6.2 {group} drift: {diff[:10]}")
+    # Compare the actual 0fabe62 release, including asset contents beyond GUIDs.
+    base = Path("dist/HeroesEquipmentMod-0.3.6.1.zip")
+    if hashlib.sha256(base.read_bytes()).hexdigest() != "4e15c5075e0c84428288c7616080f7b1911b6be292aff97ee8dd1a9acc638121":
+        raise ValueError("unexpected 0.3.6.1 archive")
+    with ZipFile(base) as old:
+        for name in old.namelist():
+            path = name.split("/", 1)[1]
+            if not path.endswith(".jbp"):
+                continue
+            before, after = old.read(name), files[path]
+            if "7e39bc5bfe2b56ed826802c4c61eb9cd" in path:
+                original, updated = json.loads(before), json.loads(after)
+                del updated["Data"]["Components"][-2:]
+                if original != updated:
+                    raise ValueError("existing Eternal effects changed")
+            elif path == "blueprints/armor-of-legendary-hero.d8aea9b25e105d6d9e182635541b8fa2.jbp":
+                # Only the external model reference may change in 0.3.6.3.
+                old_model = b'"m_EquipmentEntity": "!bp_549b7ea35bb9d36468cc6591f4bcca05"'
+                royal = b'"m_EquipmentEntity": "!bp_e2be62d89aa0b144daa398cb8e53ef2f"'
+                if before.count(old_model) != 1 or before.replace(old_model, royal) != after:
+                    raise ValueError("unexpected Legendary Hero armor change")
+            elif before != after:
+                raise ValueError("0.3.6.1 blueprint changed " + path)
+    print("PASS HEM-036-02: 1782 original blueprints + 4 additions, 153 items, vendors, icons and both locales")
 
 
 if __name__ == "__main__":

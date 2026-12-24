@@ -52,7 +52,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
         if (!ChainCasting.Options.FilterEquipmentEvents) return GearMask.Unknown;
         var mask = EquipmentIndex.Read(evt.Initiator);
         if (evt is RulebookTargetEvent target && target.Target != evt.Initiator)
-            mask |= EquipmentIndex.Read(target.Target);
+            mask |= EquipmentIndex.Read(target.Target) & ~GearMask.LichDamage; // caster-only bonus
         // Saves and their D20 roll can have an unequipped victim and a separate caster.
         var save = evt as RuleSavingThrow;
         if (evt is RuleRollD20) save = Rulebook.CurrentContext?.PreviousEvent as RuleSavingThrow;
@@ -183,6 +183,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCalculateDamage evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.LichDamage) != 0) LichDamage.Calculate(evt.ParentRule);
         if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
@@ -286,6 +287,8 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RulePrepareDamage evt)
     {
         var mask = Participants(evt);
+        // Capture spell chunks before either equipment handler appends its own damage.
+        if ((mask & GearMask.LichDamage) != 0) LichDamage.Prepare(evt.ParentRule);
         if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);

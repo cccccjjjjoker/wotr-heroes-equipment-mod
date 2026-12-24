@@ -135,12 +135,13 @@ internal static class Resonance
         return bp;
     }
 
-    internal static bool Live(UnitEntityData u, BlueprintGuid id)
+    internal static EntityFact LiveFact(UnitEntityData u, BlueprintGuid id)
     {
         var bp = FactType(id);
         var f = bp == null ? null : u.Descriptor.GetFact(bp);
-        return f != null && f.IsActive && !f.IsDisposed;
+        return f != null && f.IsActive && !f.IsDisposed ? f : null;
     }
+    internal static bool Live(UnitEntityData u, BlueprintGuid id) => LiveFact(u, id) != null;
     internal static bool Has(UnitEntityData u, int tier) => u != null && u.IsPlayerFaction && Live(u, Tiers[tier].guid);
     internal static bool HasPoints(int[] points, int except = -1)
     {

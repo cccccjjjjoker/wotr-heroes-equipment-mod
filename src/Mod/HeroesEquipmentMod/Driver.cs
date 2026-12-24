@@ -620,6 +620,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         for (int i = 0; i < _removeFactKeys.Count; i++)
         {
             BlueprintGuid key = _removeFactKeys[i];
+            if (key == WitheringDomain.Tier) WitheringDomain.Withdraw(unit);
             EntityFact entityFact = value[key];
             value.Remove(key);
             if (entityFact != null)
@@ -662,6 +663,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 Warn("grant", "AddFact returned null for " + item.Value.name);
             }
         }
+        if (points[0] >= 14 && Resonance.Live(unit, WitheringDomain.Tier)) WitheringDomain.Grant(unit);
         ReconcileCommanderEnduringSync(unit, dictionary, value);
         ReconcileEnchantments(unit);
         SweepDynastyFeatures(unit);

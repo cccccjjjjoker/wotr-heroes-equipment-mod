@@ -1,0 +1,79 @@
+{
+ "AssetId": "5121fc2e27e050bcbdcdbec488a435c4",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "name": "$AddSpellsPerDay$e62dbe67-e1db-5a82-a51b-0a94b10b9bec",
+    "m_Overrides": [],
+    "Amount": 5,
+    "Levels": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "name": "$AddSpellsPerDay$a40b5c0e-e19e-507d-a9a4-89eec093e28c",
+    "m_Overrides": [],
+    "Amount": 2,
+    "Levels": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "$type": "d8fc340040314c9b96485a91f9d68d54, AddSpellsPerDay",
+    "name": "$AddSpellsPerDay$14109242-d5c4-5ff6-91d3-922e8dbdcd78",
+    "m_Overrides": [],
+    "Amount": -1,
+    "Levels": [
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "364f6eca-6fb5-5004-9271-8a2ea81bbe2c",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "0b4f9573-b16a-53c2-9da2-5de449fc2cbb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1081f51087f27eb40b1469a7beb2c892",
+   "fileid": 21300000
+  },
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "ProphetSlots4"
+ }
+}

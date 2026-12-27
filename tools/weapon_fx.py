@@ -50,7 +50,7 @@ def verify_weapon_fx(manifest, bp, vanilla):
             donors[Path(name).stem] = obj['AssetId']
 
     weapons = [i for i in manifest['items'] if i['slot'] == 'weapon']
-    assert len(weapons) == 56 and (SCRIPTED.keys() | NATIVE.keys()) <= {i['slug'] for i in weapons}
+    assert len(weapons) == 57 and (SCRIPTED.keys() | NATIVE.keys()) <= {i['slug'] for i in weapons}
     stages = 0
     for item in weapons:
         slug = item['slug']
@@ -80,5 +80,5 @@ def verify_weapon_fx(manifest, bp, vanilla):
                 expected = visual(native[donors[element]])
                 stage = tier.get('stage', 1)
                 assert expected and effects.count(expected) == int(stage >= start), (slug, stage)
-    assert stages == 184
-    print('PASS HEM-036-04: 56 weapons, 184 configurations, six visual links, no duplicate effects')
+    assert stages == 185
+    print('PASS HEM-036-04: 57 weapons, 185 configurations, six visual links, no duplicate effects')

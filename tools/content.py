@@ -40,6 +40,10 @@ def encode(obj):
 def generate(files, game):
     contract = load('tests/contracts.json')
     contract['items'].update(load('tests/new-items.json'))
+    upgrade = load('tests/delta-037.json')
+    for k in ('tiers', 'vanilla'):
+        contract[k].update(upgrade[k])
+    contract['items'].update(upgrade['gear'])
     cfg = load(ROOT / 'data/resonance.json')
     all_bp, loc, gear = {}, {}, {}
     data = ROOT / 'data'
@@ -72,7 +76,7 @@ def generate(files, game):
 
     check(load(data / 'vendors.json') == vendors, 'vendor index differs from manifest')
     check(read(data / 'blueprints.lst').splitlines() == names, 'stale blueprint index')
-    check(len(gear) == 153 and set(gear) == {x['id'] for x in cfg['items']}, 'item ID drift')
+    check(len(gear) == 158 and set(gear) == {x['id'] for x in cfg['items']}, 'item ID drift')
     frozen = load('tests/legacy035.json')
     check(len(frozen) == 1471 and all(all_bp.get(k, {}).get('name') == v for k, v in frozen.items()), 'legacy asset drift')
     digest = hashlib.sha256('\n'.join(sorted(frozen)).encode()).hexdigest()
@@ -129,12 +133,12 @@ def generate(files, game):
     validate_text(all_bp, loc, gear)
     from .release035 import verify
     verify(all_bp, cfg, loc, gear, frozen)
-    print('Verified 357 manifest mechanics, 153 equipment IDs, 1471 frozen blueprint IDs and both locales.')
+    print('Verified 357 manifest mechanics, 158 equipment IDs, 1471 frozen blueprint IDs and both locales.')
 
 
 def validate_mechanics(manifest, contract, bp):
     owners = set(manifest['ashan']['blueprint_guids'])
-    check(len(owners) == len(manifest['ashan']['blueprint_guids']) == 506 and owners <= bp.keys(), 'rule ownership')
+    check(len(owners) == len(manifest['ashan']['blueprint_guids']) == 569 and owners <= bp.keys(), 'rule ownership')
     mechanics = manifest['mechanics']
     for is_ashan, group, count in [(False, 'HeroesEquipmentMod', 299), (True, 'HeroesEquipmentExpansion', 58)]:
         rows = [r for r in mechanics if (r.get('feature') in owners) == is_ashan]

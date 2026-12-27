@@ -1,0 +1,42 @@
+{
+ "AssetId": "092eec78c4a15d6ca13563329c6c766a",
+ "Data": {
+  "$type": "973c613b8443cf14495c283e293d35f9, BlueprintAbilityResource",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "LocalizedName": {
+   "m_Key": "7a6ae224-e065-56c5-86d4-709747323730",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedDescription": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1081f51087f27eb40b1469a7beb2c892",
+   "fileid": 21300000
+  },
+  "m_MaxAmount": {
+   "BaseValue": 3,
+   "IncreasedByLevel": false,
+   "m_Class": [],
+   "m_Archetypes": [],
+   "LevelIncrease": 1,
+   "IncreasedByLevelStartPlusDivStep": false,
+   "m_ClassDiv": [],
+   "m_ArchetypesDiv": [],
+   "IncreasedByStat": false
+  },
+  "m_UseMax": false,
+  "m_Min": 0,
+  "name": "DivineChainPool"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "AssetId": "80c3ad6a42e2501d817b8f9df68f5408",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "UntypedStackable",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Constitution",
+    "Value": 6,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$2da68d1a-c976-5c83-bf28-961ae8f00ed7"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "9214dec8-a502-5f81-9cce-db8d6d97de93",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "36884189-b65e-5d71-9318-1ee9d71af897",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1081f51087f27eb40b1469a7beb2c892",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "DragonConstitution"
+ }
+}

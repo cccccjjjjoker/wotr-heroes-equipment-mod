@@ -1,0 +1,71 @@
+{
+ "AssetId": "99020f2a2449504c8036d7ffd1f5af4f",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "m_Flags": 0,
+    "name": "$BuffEnchantAnyWeapon$3d49e5bf-415b-543d-a9a2-0e19922e9dbc",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_EnchantmentBlueprint": "!bp_4165f3f6fa315169bab6375f8cf3530f",
+    "Slot": "PrimaryHand"
+   },
+   {
+    "$type": "46d5d055b1ea8b14eb95c5032ade308c, BuffEnchantAnyWeapon",
+    "m_Flags": 0,
+    "name": "$BuffEnchantAnyWeapon$362a1475-9f48-55c1-a90b-e0731a2fcdbb",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_EnchantmentBlueprint": "!bp_4165f3f6fa315169bab6375f8cf3530f",
+    "Slot": "SecondaryHand"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "5a8ddf9f-8000-5286-a69a-913facd0a03d",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "61cb1e20-d931-5c0d-b5d1-1bc53ebedbc6",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1081f51087f27eb40b1469a7beb2c892",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "PrimalEdgeBuff"
+ }
+}

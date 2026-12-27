@@ -4,7 +4,29 @@
   "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
   "PrototypeLink": "",
   "m_Overrides": [],
-  "Components": [],
+  "Components": [
+   {
+    "$type": "6569de6749ae3b749883f9fedbd76ac7, IncreaseResourceAmountBySharedValue",
+    "m_Flags": 0,
+    "name": "$IncreaseResourceAmountBySharedValue$22fb8e2b-34ee-51bd-9119-3acfc7670c00",
+    "m_Resource": "!bp_092eec78c4a15d6ca13563329c6c766a",
+    "Value": {
+     "ValueType": "CasterProperty",
+     "Property": "MythicLevel"
+    },
+    "Decrease": false
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "m_Flags": 0,
+    "name": "$AddFacts$a683aad3-0fc3-5378-ae60-c35437797d62",
+    "m_Facts": [
+     "!bp_4644109bfcda5153a40fb44f51d721c7"
+    ],
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false
+   }
+  ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {

@@ -4,7 +4,18 @@
   "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
   "PrototypeLink": "",
   "m_Overrides": [],
-  "Components": [],
+  "Components": [
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$297a4f24-fde0-5d73-a420-d01873850f5c",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicEmpower"
+   }
+  ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {
@@ -41,8 +52,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "Resonance6_6"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

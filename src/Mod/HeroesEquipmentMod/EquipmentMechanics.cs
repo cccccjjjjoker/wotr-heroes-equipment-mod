@@ -1345,6 +1345,7 @@ internal sealed class EquipmentMechanics : ISubscriber, ICalculateSummonUnitsCou
             return;
         }
         WitheringDomain.Rest(unit);
+        ChainCasting.Rest(unit);
         if (DailyCounts.Count > 0)
         {
             List<(UnitEntityData, string)> list = null;

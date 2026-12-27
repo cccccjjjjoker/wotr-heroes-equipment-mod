@@ -22,10 +22,15 @@ using System.Linq;
 
 internal static class Resonance
 {
-    internal sealed class Item { public string id, name; public bool weapon, universal; public int core; public int[] p; }
+    internal sealed class Item { public string id, name; public bool weapon, universal, divineWeaponOnly; public int core; public int[] p; }
     internal sealed class Tier { public string id, title, desc, titleEn, descEn, baseZh, baseEn; public int s, need; public BlueprintGuid guid; }
-    sealed class Config { public Dictionary<string,string> party, effects; public string[] sets, setsEn, legacy; public Item[] items; public Tier[] tiers; }
+    sealed class Config { public Dictionary<string,string> party, effects; public Dictionary<string,Dictionary<string,int>> divineSpells; public string[] sets, setsEn, legacy; public Item[] items; public Tier[] tiers; }
     static Config data;
+    internal static Dictionary<string,Dictionary<string,int>> Spells => data.divineSpells;
+    internal static bool Divine(UnitEntityData u) => u?.Descriptor?.Spellbooks?.Any(book => SacredArms.Divine(book)) == true;
+    internal static bool At(UnitEntityData u, int set, int need) =>
+        bySet != null && u?.IsPlayerFaction == true && Live(u, bySet[set][need/2-1].guid);
+    internal static BlueprintGuid Effect(string key) => BlueprintGuid.Parse(data.effects[key]);
     private static Tier[][] bySet;
     internal const string ChainDescriptionKey = "8bd66c97-b3de-52e5-aa1e-6a684e33dbd3";
     private static Tier chainTier;
@@ -48,6 +53,7 @@ internal static class Resonance
     }
     static Dictionary<BlueprintGuid, Item> lookup;
     internal static Tier[] Tiers => data.tiers;
+    internal static bool Restricted(BlueprintGuid id) => lookup != null && lookup.TryGetValue(id, out var item) && item.divineWeaponOnly;
     internal static Item Membership(BlueprintGuid id) => lookup[id];
     internal static string[] SetNames(bool zh) => zh ? data.sets : data.setsEn;
     internal static Tier[] SetTiers(int set) => bySet[set];
@@ -57,8 +63,8 @@ internal static class Resonance
     {
         data = JsonConvert.DeserializeObject<Config>(File.ReadAllText(Path.Combine(root, "data", "resonance.json")));
         // Keep the compiled combat hooks synchronized with the table, even if the JSON is reordered.
-        data.tiers = data.tiers.OrderBy(t => t.s).ThenBy(t => t.need).ToArray();
-        if (data.tiers.Length != 44 || data.items.Length != 153 || data.items.Any(x => x.p.Length != 10))
+        data.tiers = data.tiers.OrderBy(t => t.need > (t.s == 0 ? 14 : t.s == 1 ? 10 : 8)).ThenBy(t => t.s).ThenBy(t => t.need).ToArray();
+        if (data.tiers.Length != 61 || data.items.Length != 158 || data.items.Any(x => x.p.Length != 10))
             throw new InvalidDataException("Incomplete resonance data");
         bySet = Enumerable.Range(0, 10).Select(i => Tiers.Where(t => t.s == i).ToArray()).ToArray();
         chainTier = Tiers.Single(t => t.s == 0 && t.need == 8 && t.id == ChainCasting.TierId);
@@ -92,11 +98,11 @@ internal static class Resonance
                 worn?.Add(item);
                 ids.Add(item.Blueprint.AssetGuid);
             }
-            if (!backup) Calculate(ids);
+            if (!backup) Calculate(ids, Divine(unit));
             return backup;
         }
 
-        internal int[] Calculate(HashSet<BlueprintGuid> equipped)
+        internal int[] Calculate(HashSet<BlueprintGuid> equipped, bool divine = false)
         {
             Array.Clear(Points, 0, 10);
             Array.Clear(weapon, 0, 10);
@@ -109,6 +115,7 @@ internal static class Resonance
                 if (item.core >= 0 && item.p[item.core] > 0) unlocked |= 1 << item.core;
                 for (int s = 0; s < 10; s++)
                 {
+                    if (s == 8 && item.divineWeaponOnly && !divine) continue;
                     int p = item.p[s];
                     if (item.weapon) weapon[s] = Math.Max(weapon[s], p);
                     else if (item.core == s) Points[s] += p;
@@ -116,7 +123,7 @@ internal static class Resonance
                 }
             }
             for (int s = 0; s < 10; s++)
-                Points[s] = (unlocked & (1 << s)) == 0 ? 0 : Points[s] + weapon[s] + Math.Min(2, link[s]) + universal;
+                Points[s] = (unlocked & (1 << s)) == 0 ? 0 : Points[s] + weapon[s] + Math.Min(3, link[s]) + universal;
             return Points;
         }
     }
@@ -170,6 +177,8 @@ internal static class Resonance
             string label = item.universal ? L("全系通用", "Universal") :
                 item.weapon ? L("共鸣武器（同系取高）", "Weapon (highest counts)") :
                 item.core == s ? L("核心部件", "Core") : L("跨系联动", "Linked");
+            if (s == 8 && item.divineWeaponOnly)
+                label += L("（仅限拥有神术法术书者）", " (requires a divine spellbook)");
             string heading = L($"【套装共鸣 · {data.sets[s]}】", $"[Resonance · {data.setsEn[s]}]");
             string header = $"<b><color=#5C2A14>{heading}</color></b>  <color=#6B4E2E>{label} +{points}" +
                 L(" 点", points == 1 ? " pt" : " pts") + "</color>";
@@ -192,8 +201,8 @@ internal static class Resonance
         }
         if (!worn || item.core < 0 || HasPoints(item.p, item.core))
             yield return "<size=85%><color=#7A7168>" +
-                L("每系需至少 1 件核心部件。共鸣武器同系取最高值，跨系联动合计至多 +2 点。",
-                  "Requires a core item. Only the highest weapon bonus counts. Linked items grant up to +2 pts per set.") +
+                L("每系需至少 1 件核心部件。共鸣武器同系取最高值，跨系联动合计至多 +3 点。",
+                  "Requires a core item. Only the highest weapon bonus counts. Linked items grant up to +3 pts per set.") +
                 "</color></size>";
     }
 

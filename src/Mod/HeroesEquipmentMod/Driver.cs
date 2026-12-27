@@ -154,6 +154,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             if (!item.IsStatic)
                 foreach (var tier in item.Tiers)
                     if (tier.FeatureGuid != BlueprintGuid.Empty) dynastyFeatures[tier.FeatureGuid] = item;
+        Resonance.BaseFacts.Add(SacredArms.Feature);
         Resonance.BaseFacts.Add(data.Sets.CommanderEnduringT1);
         Resonance.BaseFacts.Add(data.Sets.CommanderEnduringT2);
         _entry = entry;
@@ -329,6 +330,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             CodexPanel.Loaded(player);
             Wilcer.Loaded(player);
             Arsinoe.Loaded(player);
+            Stock037.Loaded(player);
             GrantRecovery.Check(player);
         }
         if (periodic) ExpansionMechanics.TickTrackedModifiers();
@@ -665,6 +667,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
         if (points[0] >= 14 && Resonance.Live(unit, WitheringDomain.Tier)) WitheringDomain.Grant(unit);
         ReconcileCommanderEnduringSync(unit, dictionary, value);
+        SacredArms.Sync(unit);
+        ChainCasting.Sync(unit);
         ReconcileEnchantments(unit);
         SweepDynastyFeatures(unit);
         SweepOrphanModAbilities(unit, dictionary, value);
@@ -678,7 +682,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     private void ReconcileCommanderEnduringSync(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)
     {
         SetFeaturesDef setFeaturesDef = _data?.Sets;
-        if (setFeaturesDef != null && !(unit == null) && unit.IsMainCharacter)
+        if (setFeaturesDef != null && !(unit == null))
         {
             EnsureNativeFactBacked(unit, desired, applied, setFeaturesDef.CommanderEnduringT1, NativeEnduringSpellsGuid);
             EnsureNativeFactBacked(unit, desired, applied, setFeaturesDef.CommanderEnduringT2, NativeEnduringSpellsGreaterGuid);
@@ -1278,12 +1282,13 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
         foreach (var t in Resonance.Tiers)
             if (t.s < 2 && points[t.s] >= t.need) Add(_desiredBuffer, t.guid, null);
-        if (unit.IsMainCharacter)
+        if (unit.IsMainCharacter || points[1] >= 4 || points[3] >= 4 || points[7] >= 4 || points[8] >= 4 || points[9] >= 4)
         {
             int max = 0; foreach (var n in points) max = Math.Max(max, n);
             if (max >= 2) Add(_desiredBuffer, _data.Sets.CommanderEnduringT1, null);
             if (max >= 4) Add(_desiredBuffer, _data.Sets.CommanderEnduringT2, null);
         }
+        if (SacredArms.FullAttackBonus(unit)) Add(_desiredBuffer, SacredArms.Feature, null);
         return _desiredBuffer;
     }
 

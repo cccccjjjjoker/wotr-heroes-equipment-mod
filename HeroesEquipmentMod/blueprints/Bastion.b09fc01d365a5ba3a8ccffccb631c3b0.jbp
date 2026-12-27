@@ -1,0 +1,79 @@
+{
+ "AssetId": "b09fc01d365a5ba3a8ccffccb631c3b0",
+ "Data": {
+  "$type": "618a7e0d54149064ab3ffa5d9057362c, BlueprintBuff",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "c4475440f92900445aefbb18cfd9215e, AddDamageResistancePhysical",
+    "Alignment": "Evil",
+    "BypassedByAlignment": true,
+    "BypassedByEpic": false,
+    "BypassedByForm": false,
+    "BypassedByMagic": false,
+    "BypassedByMaterial": false,
+    "BypassedByMeleeWeapon": false,
+    "BypassedByReality": false,
+    "BypassedByWeaponType": false,
+    "Material": "Adamantite",
+    "Value": {
+     "Property": "None",
+     "Value": 10,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "Pool": {
+     "Property": "None",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "ValueType": "Simple",
+     "m_CustomProperty": null
+    },
+    "UsePool": false,
+    "m_Flags": 0,
+    "name": "$AddDamageResistancePhysical$4c4c45ad-b9b7-5c2c-9904-42056b57243d"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "7d8f80ef-48b5-53e0-9900-50077d8ba5eb",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "854438f2-ea32-567d-86f6-cd2e82b2e1f9",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1081f51087f27eb40b1469a7beb2c892",
+   "fileid": 21300000
+  },
+  "IsClassFeature": true,
+  "m_Flags": 0,
+  "Stacking": "Replace",
+  "Ranks": 0,
+  "TickEachSecond": false,
+  "Frequency": "Rounds",
+  "FxOnStart": null,
+  "FxOnRemove": null,
+  "ResourceAssetIds": [],
+  "name": "Bastion"
+ }
+}

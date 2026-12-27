@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using HarmonyLib;
 using Kingmaker;
+using Kingmaker.UnitLogic;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.EntitySystem.Entities;
@@ -11,6 +12,7 @@ using Kingmaker.Localization.Shared;
 using Kingmaker.RuleSystem.Rules.Abilities;
 using Kingmaker.UnitLogic.Abilities;
 using Kingmaker.UnitLogic.Abilities.Blueprints;
+using Kingmaker.UnitLogic.ActivatableAbilities;
 using Kingmaker.UnitLogic.Commands;
 using Kingmaker.UnitLogic.Commands.Base;
 using Kingmaker.Utility;
@@ -98,16 +100,96 @@ namespace HeroesEquipmentMod
 
         internal static bool IsLichSpell(BlueprintGuid id) => LichSpells.Contains(id);
 
-        internal static bool CanPrime(int level, bool necromancy, bool lich, bool standard, bool nativeFullRound) =>
-            standard && !nativeFullRound && ((necromancy && level >= 5) || lich);
+        internal static bool Eligible(int channel, bool divine) => channel is 0 or 1 || (channel == 2 && divine);
 
-        private static bool CanPrime(AbilityData spell, CommandType action) =>
-            CanPrime(spell.SpellLevel, spell.Blueprint.School == SpellSchool.Necromancy,
-                IsLichSpell(spell.Blueprint.AssetGuid) ||
-                (spell.Blueprint.Parent != null && IsLichSpell(spell.Blueprint.Parent.AssetGuid)),
-                action == CommandType.Standard, spell.Blueprint.IsFullRoundAction);
+        // Active charges always belong to the native pool. Save only spent uses while unequipped.
+        private static readonly BlueprintGuid[] Pools = Array.ConvertAll(new[] {
+            "8d8a8e7b0698518ea78a74160269a618", "00e6e11c10d95075b552be9a70cd1298",
+            "092eec78c4a15d6ca13563329c6c766a" }, id => BlueprintGuid.Parse(id));
+        private static readonly BlueprintGuid[] Abilities = Array.ConvertAll(new[] {
+            "6b68cd04982f59c3acb2f0f2fa8509e3", "87561d0584fc5618b3afa2781067ba4c",
+            "4644109bfcda5153a40fb44f51d721c7" }, id => BlueprintGuid.Parse(id));
+        private static readonly string[] Toggles = { "GraveChainBuff", "ArcaneChainBuff", "DivineChainBuff" };
 
-        internal static bool CanFollow(int level) => level >= 1 && level <= 4;
+        internal static int Channel(BlueprintGuid ability)
+        {
+            for (int i = 0; i < Abilities.Length; i++)
+                if (Abilities[i] == ability) return i;
+            return -1;
+        }
+        private static string SpentKey(UnitEntityData unit, int i) =>
+            $"HeroesEquipmentMod.037.chain.{unit.UniqueId}.{i}";
+
+        internal static void Rest(UnitEntityData unit)
+        {
+            if (Game.Instance?.Player?.SettingsList is not { } settings) return;
+            for (int i = 0; i < Pools.Length; i++) settings.Remove(SpentKey(unit,i));
+        }
+        private static bool Qualified(UnitEntityData unit, int i) => i switch
+        {
+            0 => Resonance.Live(unit, SetFeature),
+            1 => Resonance.At(unit, 2, 10),
+            _ => Resonance.At(unit, 8, 6)
+        };
+
+        internal static void Sync(UnitEntityData unit)
+        {
+            for (int i = 0; i < 3; ++i)
+            {
+                var pool = ResourcesLibrary.TryGetBlueprint<BlueprintAbilityResource>(Pools[i]);
+                if (pool == null) continue;
+                bool has = unit.Resources.ContainsResource(pool);
+                if (Qualified(unit, i))
+                {
+                    if (has) continue;
+                    unit.Resources.Add(pool, true);
+                    var settings = Game.Instance.Player.SettingsList;
+                    var key = SpentKey(unit,i);
+                    if (settings.TryGetValue(key, out var saved) && int.TryParse(saved?.ToString(), out int spent) && spent > 0)
+                        unit.Resources.Spend(pool, Math.Min(spent, unit.Resources.GetResourceAmount(pool)));
+                    settings.Remove(key);
+                }
+                else
+                {
+                    if (Windows.TryGetValue(unit, out var window) && window.Channel == i) window.Expire();
+                    if (has)
+                    {
+                        // The tier's bonus is already detached when reconciling a downgrade.
+                        int spent = Math.Max(0, 3 + unit.Progression.MythicLevel - unit.Resources.GetResourceAmount(pool));
+                        if (spent > 0) Game.Instance.Player.SettingsList[SpentKey(unit,i)] = spent;
+                        unit.Resources.Remove(pool);
+                    }
+                    if (Resonance.LiveFact(unit, Resonance.Effect(Toggles[i])) is { } buff)
+                        unit.Descriptor.RemoveFact(buff);
+                }
+            }
+        }
+
+        private static bool Active(UnitEntityData unit, int channel, AbilityData spell) =>
+            Eligible(channel, SacredArms.Divine(spell.Spellbook)) && Qualified(unit, channel)
+            && Resonance.Live(unit, Resonance.Effect(Toggles[channel]));
+
+        internal static bool DivineFollow(AbilityData spell) =>
+            currentCast?.Reservation?.Channel == 2 && currentCast.Spell == spell && Resonance.At(spell.Caster.Unit, 8, 10);
+
+        private static void Prime(UnitEntityData unit, AbilityData spell, object turn, TimeSpan now)
+        {
+            Windows.TryGetValue(unit, out var window);
+            // Prefer the restricted divine toggle on divine spells. All channels share one round lock.
+            for (int i = 2; i >= 0; --i)
+            {
+                if (!Active(unit, i, spell)) continue;
+                var pool = ResourcesLibrary.TryGetBlueprint<BlueprintAbilityResource>(Pools[i]);
+                bool free = i == 1 && window?.ArcaneUsed != true && Resonance.At(unit, 2, 12);
+                if (pool == null || !unit.Resources.ContainsResource(pool) || !free && unit.Resources.GetResourceAmount(pool) < 1) continue;
+                window ??= Windows[unit] = new ChainWindow();
+                if (!window.Offer(turn, now)) return;
+                window.Channel = i;
+                if (i == 1) window.ArcaneUsed = true;
+                if (!free) unit.Resources.Spend(pool, 1);
+                return;
+            }
+        }
 
         internal static void Initialize(ModEntry entry)
         {
@@ -142,10 +224,10 @@ namespace HeroesEquipmentMod
         {
             bool zh = LocalizationManager.CurrentPack?.Locale == Locale.zhCN;
             bool next = UnityEngine.GUILayout.Toggle(settings.EnableChainCasting,
-                zh ? "启用冥法连咏" : "Enable Necromantic Chain Casting");
+                zh ? "启用三系连咏" : "Enable Chain Casting");
             UnityEngine.GUILayout.Label(zh
-                ? "仅限鬼王共鸣达到8点的装备者本人。每场战斗一次，限当前回合或即时制下6秒内。关闭后保留「亡灵统御」的其他效果。"
-                : "Only for the wearer with 8 or more points in King of the Undead. Once per combat, until the end of your turn or for 6 seconds in real time. Other benefits are unaffected.");
+                ? "在角色能力栏开启冥法、奥术或神谕连咏。三系共用每轮一次的限制，神术优先使用神谕连咏。"
+                : "Enable a toggle on the action bar. All three share one use per round. Divine spells prefer Divine Chain Casting.");
             if (legacy?.Active == true)
                 UnityEngine.GUILayout.Label(zh ? "请关闭独立版「冥法连咏」并重启游戏。" : "Disable the standalone add-on and restart the game.");
             StaffEffects.Draw(settings, entry, zh);
@@ -158,8 +240,6 @@ namespace HeroesEquipmentMod
         }
 
         internal static void ResetCombat() => Windows.Clear();
-
-        private static bool Equipped(UnitEntityData unit) => Resonance.Live(unit, SetFeature);
 
         private static bool SpellbookSpell(AbilityData spell)
         {
@@ -196,8 +276,8 @@ namespace HeroesEquipmentMod
             if (Windows.Count == 0 || !Enabled || spell == null) return null;
             var unit = spell.Caster?.Unit;
             if (unit == null || !Windows.TryGetValue(unit, out var window) || !window.Pending || !SpellbookSpell(spell)
-                || !CanFollow(spell.SpellLevel) || !CombatMoment(unit, out var turn, out var now)
-                || !window.IsAvailable(turn, now) || !Equipped(unit))
+                || !CombatMoment(unit, out var turn, out var now)
+                || !window.IsAvailable(turn, now) || !Active(unit, window.Channel, spell))
                 return null;
 
             return window;
@@ -248,8 +328,8 @@ namespace HeroesEquipmentMod
                 __state = new CastAttempt { Parent = currentCast, Spell = spell, Reservation = window };
             }
             else if (Enabled && !__instance.Cutscene && SpellbookSpell(spell)
-                && ReferenceEquals(unit, spell.Caster?.Unit) && CanPrime(spell, __instance.Type)
-                && CombatMoment(unit, out _, out _) && Equipped(unit))
+                && ReferenceEquals(unit, spell.Caster?.Unit) && !spell.IsChildSpell
+                && CombatMoment(unit, out _, out _))
             {
                 __state = new CastAttempt { Parent = currentCast, Spell = spell, Priming = true };
             }
@@ -278,14 +358,9 @@ namespace HeroesEquipmentMod
             __state.Reservation?.Finish(__state.Spent);
             var unit = __instance.Executor;
             if (__exception == null && __state.Priming && __state.Succeeded
-                && CombatMoment(unit, out var turn, out var now) && Equipped(unit))
+                && CombatMoment(unit, out var turn, out var now))
             {
-                if (!Windows.TryGetValue(unit, out var window))
-                {
-                    window = new ChainWindow();
-                    Windows.Add(unit, window);
-                }
-                window.Offer(turn, now);
+                Prime(unit, __state.Spell, turn, now);
             }
             return __exception;
         }
@@ -321,6 +396,25 @@ namespace HeroesEquipmentMod
         private static class CastResult
         {
             static void Postfix(RuleCastSpell __instance) => RecordCast(__instance);
+        }
+
+        // SpendType.None suppresses automatic charge consumption on toggle-on, which also makes
+        // vanilla ActivatableAbility.ResourceCount return null; expose the live pool count for UI badges.
+        [HarmonyPatch(typeof(ActivatableAbility), nameof(ActivatableAbility.ResourceCount), MethodType.Getter)]
+        private static class ResourceBadge
+        {
+            static void Postfix(ActivatableAbility __instance, ref int? __result)
+            {
+                if (__result != null || !Main.Enabled || __instance?.Blueprint == null) return;
+                int i = Channel(__instance.Blueprint.AssetGuid);
+                if (i < 0) return;
+                var unit = __instance.Owner?.Unit;
+                var pool = unit == null ? null : ResourcesLibrary.TryGetBlueprint<BlueprintAbilityResource>(Pools[i]);
+                if (pool == null) return;
+                if (!unit.Resources.ContainsResource(pool) && Qualified(unit, i)) Sync(unit);
+                if (unit.Resources.ContainsResource(pool))
+                    __result = Math.Max(0, unit.Resources.GetResourceAmount(pool));
+            }
         }
     }
 }

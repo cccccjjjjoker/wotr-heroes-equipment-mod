@@ -4,26 +4,28 @@ namespace HeroesEquipmentMod
 {
     internal sealed class ChainWindow
     {
+        internal int Channel;
+        internal bool ArcaneUsed;
         private bool offered;
         private bool reserved;
         private bool spent;
         private object turn;
         private TimeSpan openedAt;
 
-        // Preserve the per-combat limit when equipment or settings change.
+        // Preserve the round lock when equipment or settings change.
         public void Expire()
         {
             spent = true;
             reserved = false;
-            turn = null;
         }
 
         public bool Offer(object currentTurn, TimeSpan now)
         {
-            if (offered)
+            if (offered && (reserved || SameRound(currentTurn, now)))
                 return false;
 
             offered = true;
+            spent = false;
             turn = currentTurn;
             openedAt = now;
             return true;
@@ -31,9 +33,11 @@ namespace HeroesEquipmentMod
 
         internal bool Pending => offered && !reserved && !spent;
 
-        public bool IsAvailable(object currentTurn, TimeSpan now)
+        public bool IsAvailable(object currentTurn, TimeSpan now) => Pending && SameRound(currentTurn, now);
+
+        private bool SameRound(object currentTurn, TimeSpan now)
         {
-            return Pending && ReferenceEquals(turn, currentTurn)
+            return ReferenceEquals(turn, currentTurn)
                 && (turn != null || (now >= openedAt && now - openedAt < TimeSpan.FromSeconds(6)));
         }
 

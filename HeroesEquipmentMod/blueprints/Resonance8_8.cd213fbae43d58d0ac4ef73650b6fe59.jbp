@@ -4,7 +4,18 @@
   "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
   "PrototypeLink": "",
   "m_Overrides": [],
-  "Components": [],
+  "Components": [
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "m_Flags": 0,
+    "name": "$AddFacts$2b6d2547-db0a-58d0-944b-c0e7740bc660",
+    "m_Facts": [
+     "!bp_4644756399e95f18be78b4ed18a34087"
+    ],
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false
+   }
+  ],
   "Comment": "",
   "m_AllowNonContextActions": false,
   "m_DisplayName": {

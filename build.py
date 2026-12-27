@@ -91,16 +91,18 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
         if m["kind"] == "cursed_sword_strike":
             assert m["buff"] == m["debuff"] and m["buff"] in bp
     cfg = read(pkg / "data/resonance.json")
-    assert len(bp) == 1786 and len(gear) == 153
+    assert len(bp) == 1861 and len(gear) == 158
     assert gear == {i["id"] for i in cfg["items"]} and gear <= bp.keys()
     assert set(cfg["legacy"]) <= bp.keys()
-    assert len({t["id"] for t in cfg["tiers"]}) == 44
+    assert len({t["id"] for t in cfg["tiers"]}) == 61
     for t in cfg["tiers"]:
         f = bp[t["id"]]
         assert not f["HideInCharacterSheetAndLevelUp"] and not f["HideInUI"]
         assert t["title"] in loc[f["m_DisplayName"]["m_Key"]]
         assert loc[f["m_Description"]["m_Key"]] == t["desc"]
     shutil.copy("tests/tests.json", tmp / "tests.json")
+    shutil.copy("tests/contracts.json", tmp)
+    shutil.copy("tests/delta-037.json", tmp)
     shutil.copy(BASELINE, tmp / BASELINE.name)
     shutil.copy(DELTA, tmp / DELTA.name)
     checker = str((assemblies / "Check.exe").resolve())
@@ -110,6 +112,8 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
     overlay = tmp / "upgrade"
     overlay.mkdir()
     shutil.copy(tmp / "tests.json", overlay)
+    shutil.copy("tests/contracts.json", overlay)
+    shutil.copy("tests/delta-037.json", overlay)
     shutil.copy(BASELINE, overlay)
     shutil.copy(DELTA, overlay)
     with zipfile.ZipFile(old) as z:

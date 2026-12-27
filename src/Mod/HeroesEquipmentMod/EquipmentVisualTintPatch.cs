@@ -315,7 +315,7 @@ internal static class EquipmentVisualTintPatch
             texture2D = new Texture2D(width, height, TextureFormat.RGBA32, mipChain: true, linear: false)
             {
                 hideFlags = HideFlags.HideAndDontSave,
-                name = src.name + (palette.Bronze ? "_HEE_Bronze" : "_HEM_DarkCyan"),
+                name = EquipmentLook.TintedTextureName(src.name, palette.Bronze ? "_HEE_Bronze" : "_HEM_DarkCyan"),
                 wrapMode = src.wrapMode,
                 filterMode = src.filterMode,
                 anisoLevel = src.anisoLevel

@@ -94,6 +94,7 @@ internal static class CodexPanel
                 if (item.p[s] <= 0) continue;
                 string role = item.weapon ? (zh ? "共鸣武器" : "Weapon") :
                     item.core == s ? (zh ? "核心部件" : "Core") : (zh ? "跨系联动" : "Linked");
+                if (s == 8 && item.divineWeaponOnly) role += zh ? "（需神术法术书）" : " (divine spellbook required)";
                 roles.Add($"{sets[s]} · {role} +{item.p[s]}");
             }
             return new Row {

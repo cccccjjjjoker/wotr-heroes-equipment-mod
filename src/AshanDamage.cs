@@ -96,6 +96,7 @@ internal sealed partial class ExpansionMechanics
         var w = r?.Weapon;
         if (_inExtraDamage || e.ParentRule?.IsFake != false || r == null || r.IsFake || !r.IsHit || w == null ||
             u?.IsPlayerFaction != true || t == null || !u.IsEnemy(t)) return;
+        WeaponExtras(e,r,w);
         bool crit = r.IsCriticalConfirmed;
         bool charge = r.RuleAttackWithWeapon?.IsCharge == true;
         bool ranged = r.AttackType is AttackType.Ranged or AttackType.RangedTouch;
@@ -191,6 +192,7 @@ internal sealed partial class ExpansionMechanics
         if (spell?.Type == AbilityType.Spell)
         {
             SpellHit(u, t, spell);
+            SpellAftermath(e,u,t,spell);
         }
         if (w == null) return;
         if (Gear(u, "ribcage-armor") && e.ResultList != null)

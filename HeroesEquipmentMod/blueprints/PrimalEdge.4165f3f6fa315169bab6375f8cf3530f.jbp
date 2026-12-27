@@ -1,0 +1,56 @@
+{
+ "AssetId": "4165f3f6fa315169bab6375f8cf3530f",
+ "Data": {
+  "$type": "ea93079875e0ccc4d89c634346321dd6, BlueprintEquipmentEnchantment",
+  "PrototypeLink": "",
+  "m_Overrides": [
+   "$WeaponGroupDamageBonus$31fb1850-03e5-41fa-82b3-20cd43f71120"
+  ],
+  "Components": [
+   {
+    "$type": "d95867e576054e34cb04096800feceed, WeaponCriticalEdgeStackable",
+    "m_Flags": 0,
+    "name": "$WeaponCriticalEdgeStackable$4e6fa1a8-b0d8-5d13-a1c4-55a8906552db",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Bonus": 1
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_EnchantName": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Prefix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Suffix": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_EnchantmentCost": 0,
+  "m_IdentifyDC": 15,
+  "name": "PrimalEdge"
+ }
+}

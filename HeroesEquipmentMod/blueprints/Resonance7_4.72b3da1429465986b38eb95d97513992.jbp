@@ -63,6 +63,16 @@
     "m_Flags": 0,
     "m_Overrides": [],
     "name": "$AddOutgoingPhysicalDamageProperty$2f37d28c-ba7a-5106-bcb1-2ebd8727239e"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$a61adccd-8b81-5d2a-8ebc-d3da2f4af784",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicExtend"
    }
   ],
   "Comment": "",

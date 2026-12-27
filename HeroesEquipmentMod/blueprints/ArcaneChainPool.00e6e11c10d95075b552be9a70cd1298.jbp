@@ -1,0 +1,42 @@
+{
+ "AssetId": "00e6e11c10d95075b552be9a70cd1298",
+ "Data": {
+  "$type": "973c613b8443cf14495c283e293d35f9, BlueprintAbilityResource",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [],
+  "Comment": "",
+  "LocalizedName": {
+   "m_Key": "f4d4af8f-e961-555b-8560-d2ca49ed9910",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "LocalizedDescription": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "efdb8e3899fcdd044bc3eeab8e127ee6",
+   "fileid": 21300000
+  },
+  "m_MaxAmount": {
+   "BaseValue": 3,
+   "IncreasedByLevel": false,
+   "m_Class": [],
+   "m_Archetypes": [],
+   "LevelIncrease": 1,
+   "IncreasedByLevelStartPlusDivStep": false,
+   "m_ClassDiv": [],
+   "m_ArchetypesDiv": [],
+   "IncreasedByStat": false
+  },
+  "m_UseMax": false,
+  "m_Min": 0,
+  "name": "ArcaneChainPool"
+ }
+}

@@ -26,7 +26,7 @@ internal sealed partial class EquipmentLook
         new(19, "425caa9eb8f75b0cb87007f25154c36a", "6cecca0fc5425e444b09aba4d342be33", 0x685044, 0x8694a1, 0x312321, 0xb02f38), // pirate-crossbow
         new(20, "04f33beb3a885c2280e2a6204d2e0ff3", "dd0db33de69744442ad232d1dfa02af4", 0x714431, 0xb9b6b3, 0x3d2b25, 0xdbd0b0), // dwarven-shield
         new(21, "dbdd3573e6a351ad924fea6584a48ce4", "3261ac644edd06349854355d9c3d223d", 0xb01f0e, 0xffb23a, 0x68150d, 0xffdb71), // flamegold-shield
-        new(22, "2eebbe370877589bbac66de4cff5bf60", "4c66bd5edb27a9b48be95e78eabd4bea", 0x78392b, 0xe4a948, 0x38252a, 0xf8c361), // shantiri-armor
+        new(22, "2eebbe370877589bbac66de4cff5bf60", "4c66bd5edb27a9b48be95e78eabd4bea", 0x3e4c5e, 0xe6bc5c, 0x1f2733, 0x64c8ff), // shantiri-armor
         new(23, "7ea41481381954c987814e460842ec94", "d0f5aa77f9fd01e4f89131c32c098465", 0x4a345f, 0xc7a7a4, 0x211b32, 0xc643ed), // ribcage-armor
         new(24, "d8aea9b25e105d6d9e182635541b8fa2", "e2be62d89aa0b144daa398cb8e53ef2f", 0xcfd8e2, 0xedf3f9, 0x4a5564, 0xf7fbff), // armor-of-legendary-hero
         new(25, "7677c10d4313591281883ce3870cddbd", "4a88598470f24270beed96583be23602", 0x69402e, 0xae9576, 0x35231d, 0xc2c6c9), // pirate-armour
@@ -51,5 +51,6 @@ internal sealed partial class EquipmentLook
         new(44, "3ad82d702ce256639ce8d1ff297600cb", "c626ba023aac4716963d0ec4fc413258", 0x884624, 0xe4a525, 0x4a2619, 0x2898d6), // sandals-of-the-blessed
         new(45, "527dad42445d54a08979ae2a49e5ae0b", "c86976decf4e439d8f8fae4bb9bbd594", 0x674783, 0xd6bca1, 0x34233c, 0xd433ea), // bone-boots
         new(46, "755184766c2f529fb0f89a38699a18d2", "e696aee7ab8c45a3835727a17281206c", 0x714930, 0xb28a5a, 0x37261e, 0x96918b), // boots-of-the-explorer
+        new(47, "8fccbc83ee6153ad8f8e5457b8519ce9", "dbdac8824f516d647816bb2a353ed311", 0xcfd8e2, 0xedf3f9, 0x4a5564, 0xf7fbff), // guardians-helm
     };
 }

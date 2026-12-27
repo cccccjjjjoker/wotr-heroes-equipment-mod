@@ -1,0 +1,211 @@
+{
+ "AssetId": "6f0789e31f2054e09d27c48aeb33924c",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$2452c668-00a0-59ba-933b-d57199cb1d83",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Restrictions": {
+     "Property": {
+      "Operation": "Sum",
+      "TargetType": "CurrentEntity",
+      "Getters": []
+     }
+    },
+    "Descriptor": "Luck",
+    "Stat": "AdditionalAttackBonus",
+    "Multiplier": 1,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    },
+    "HasMinimal": false,
+    "Minimal": 0
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$1eac6d8f-ec2b-54df-9ad3-add811f14a4c",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Restrictions": {
+     "Property": {
+      "Operation": "Sum",
+      "TargetType": "CurrentEntity",
+      "Getters": []
+     }
+    },
+    "Descriptor": "Luck",
+    "Stat": "SaveFortitude",
+    "Multiplier": 1,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    },
+    "HasMinimal": false,
+    "Minimal": 0
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$439a857d-ea9a-50c8-bd87-9b36ce50c609",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Restrictions": {
+     "Property": {
+      "Operation": "Sum",
+      "TargetType": "CurrentEntity",
+      "Getters": []
+     }
+    },
+    "Descriptor": "Luck",
+    "Stat": "SaveReflex",
+    "Multiplier": 1,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    },
+    "HasMinimal": false,
+    "Minimal": 0
+   },
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$11d0ea98-e302-5bc0-bbe7-67bcfde2355a",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Restrictions": {
+     "Property": {
+      "Operation": "Sum",
+      "TargetType": "CurrentEntity",
+      "Getters": []
+     }
+    },
+    "Descriptor": "Luck",
+    "Stat": "SaveWill",
+    "Multiplier": 1,
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    },
+    "HasMinimal": false,
+    "Minimal": 0
+   },
+   {
+    "$type": "08137319680ee4b4b876e93e04fd3595, IncreaseAllSpellsDC",
+    "m_Flags": 0,
+    "name": "$IncreaseAllSpellsDC$3b4bd6b6-8092-5da5-aca3-9c6d4240d196",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Value": {
+     "ValueType": "Simple",
+     "Value": 2,
+     "ValueRank": "Default",
+     "ValueShared": "Damage",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    },
+    "Descriptor": "Luck",
+    "SpellsOnly": false
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Wisdom",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$e39535b5-f925-5e6c-998d-f9d8c79b9caf"
+   },
+   {
+    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
+    "Descriptor": "Sacred",
+    "ScaleByBasicAttackBonus": false,
+    "Stat": "Charisma",
+    "Value": 4,
+    "m_Flags": 0,
+    "name": "$AddStatBonus$ffb1b80d-5f74-512b-a411-9f47bff0b033"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "da5903bd-c66b-588e-a8bb-4bb8cdc29d19",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": null,
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "elraths-judgment-glaive_Feature"
+ }
+}

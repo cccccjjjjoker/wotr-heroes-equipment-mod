@@ -58,6 +58,16 @@
     "Value": 4,
     "m_Flags": 0,
     "name": "$AddStatBonus$488af1b1-d898-55a6-b2bc-f82c95737ea8"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$e61c411a-ceed-557a-be5d-d58df0079451",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicBolstered"
    }
   ],
   "Comment": "",
@@ -96,8 +106,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "DragonBlessingSet_4pc_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

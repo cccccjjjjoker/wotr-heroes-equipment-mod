@@ -18,6 +18,26 @@
      9
     ],
     "name": "$AddSpellsPerDay$8b161dcc-a096-558b-b29a-e31c3e16f8da"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$1d7d021d-3e50-58b0-a1e9-c9e4fc649c92",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicExtend"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "m_Flags": 0,
+    "name": "$AddFacts$05eabb4b-a812-5eb2-a43c-1fd149e46b2c",
+    "m_Facts": [
+     "!bp_5121fc2e27e050bcbdcdbec488a435c4"
+    ],
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false
    }
   ],
   "Comment": "",

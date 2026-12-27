@@ -11265,8 +11265,8 @@
   {
    "Key": "8bd66c97-b3de-52e5-aa1e-6a684e33dbd3",
    "SimpleName": "Resonance0_8m_Description",
-   "zhCN": "友方不死生物的全部属性获得 +6 污邪加值和伤害减免 10/善良。死灵系法术豁免难度等级 +2，心智影响法术豁免难度等级 +3。\n冥法连咏。仅限装备者本人，每场战斗一次。以标准动作成功施放一道五环及以上的死灵系法术，或一道任意环级的巫妖道途专属法术后，本轮内可用自由动作施放下一道一至四环的任意学派法术。两道法术均须来自法术书，照常消耗法术位和材料。",
-   "enGB": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. Once per combat, after successfully casting a necromancy spell of 5th level or higher or an exclusive Lich spell of any level as a standard action, the wearer can cast their next spell of 1st to 4th level from any school as a free action this round. Both spells must come from your spellbook and consume spell slots and material components as usual."
+   "zhCN": "友方不死生物的全部属性获得 +6 污邪加值和伤害减免 10/善良。死灵系法术豁免难度等级 +2，心智影响法术豁免难度等级 +3。\n冥法连咏。获得同名主动开关能力，每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放法术书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为自由动作（不限环级，照常消耗法术位，每轮至多触发一次）。",
+   "enGB": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a spell from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a free action this round (consumes spell slots as usual, once per round)."
   },
   {
    "Key": "9b5da210-d6fa-5866-93af-60ffb56b4abe",
@@ -11277,8 +11277,8 @@
   {
    "Key": "0a5464ca-6825-59a3-bfcc-2fccf02fd30e",
    "SimpleName": "Resonance0_10m_Description",
-   "zhCN": "智力、感知与魅力各 +4，所有法术豁免难度等级 +3，每次休息已掌握的 1 至 10 环法术位各增加 1 个。免疫流血、毒素、疾病与震慑。死灵系与巫妖道途专属伤害法术的基础伤害骰数提高 35%（可受法术强效与法术极效加成）。",
-   "enGB": "You gain +4 to Intelligence, Wisdom, and Charisma, +3 to all spell DCs, and +1 spell slot per rest for each spell level you know from 1st to 10th. You are immune to bleed, poison, disease, and stun. The base damage dice of your necromancy and exclusive Lich damage spells increase by 35% (scales with Empower Spell and Maximize Spell)."
+   "zhCN": "智力、感知与魅力各 +4，所有法术豁免难度等级 +3，每次休息已掌握的 1 至 10 环法术位各增加 1 个。免疫流血、毒素、疾病与震慑。死灵系与巫妖道途专属伤害法术的基础伤害骰数提高 35%（可受「法术强效」与「法术极效」加成）。所有超魔专长应用时的环级消耗降低 1 级（单项最低为 +0 环，视同拥有全部「偏好超魔」，同类不叠加）。",
+   "enGB": "You gain +4 to Intelligence, Wisdom, and Charisma, +3 to all spell DCs, and +1 spell slot per rest for each spell level you know from 1st to 10th. You are immune to bleed, poison, disease, and stun. The base damage dice of your necromancy and exclusive Lich damage spells increase by 35% (scales with Empower Spell and Maximize Spell). All metamagic feats cost 1 fewer spell level to apply (minimum +0 per metamagic; counts as Favorite Metamagic and does not stack with the same benefit)."
   },
   {
    "Key": "b7680f7b-be77-5d21-b511-cd2a82ea5078",
@@ -11301,8 +11301,8 @@
   {
    "Key": "48a9560e-7eb1-5ece-8950-68a6aeda8a15",
    "SimpleName": "Resonance0_14m_Description",
-   "zhCN": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复已消耗的最高环级法术位 1 个，自 10 环向下顺延。每次休息，7–10 环每环至多恢复 2 个，4–6 环各 3 个，1–3 环各 4 个。无论能否恢复法术位，均为 30 英尺内友方不死生物回复 80 点生命值。\n死域凋零。获得同名自由动作主动能力，每次休息可使用 2 + 神话阶层次。开启后 2 轮内，自身施放的死灵系与巫妖道途专属法术伤害提高 40%。",
-   "enGB": "Caster level +1 and conjuration DC +1. The first non-summoned enemy slain each combat restores your highest expended spell slot, starting at level 10. Per rest, restore up to 2 slots per level at levels 7–10, 3 at 4–6, and 4 at 1–3. Allied undead within 30 feet heal 80 HP even if no slot is restored.\nWithering Domain. You gain an active free action ability usable 2 + Mythic Rank times per rest. For 2 rounds, your necromancy and exclusive Lich spells deal 40% increased damage."
+   "zhCN": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复已消耗的最高环级法术位 1 个，自 10 环向下顺延。每次休息，7–10 环每环至多恢复 2 个，4–6 环各 3 个，1–3 环各 4 个。无论能否恢复法术位，均为 30 英尺内友方不死生物回复 80 点生命值。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。\n死域凋零。获得同名自由动作主动能力，每次休息可使用 2 + 神话阶层次。开启后 2 轮内，自身施放的死灵系与巫妖道途专属法术伤害提高 40%。",
+   "enGB": "Caster level +1 and conjuration DC +1. The first non-summoned enemy slain each combat restores your highest expended spell slot, starting at level 10. Per rest, restore up to 2 slots per level at levels 7–10, 3 at 4–6, and 4 at 1–3. Allied undead within 30 feet heal 80 HP even if no slot is restored. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost.\nWithering Domain. You gain an active free action ability usable 2 + Mythic Rank times per rest. For 2 rounds, your necromancy and exclusive Lich spells deal 40% increased damage."
   },
   {
    "Key": "3f7c546e-b963-5b47-92b1-d63e151bc30b",
@@ -11325,8 +11325,8 @@
   {
    "Key": "276cbeb5-91fe-5528-af11-4bd8c97be9a4",
    "SimpleName": "Resonance1_4m_Description",
-   "zhCN": "30 英尺内敌人陷入迟缓与战栗，力量和敏捷 -4，攻击和豁免检定 -2。自身近战伤害 +6。",
-   "enGB": "Enemies within 30 feet are slowed and shaken and take a –4 penalty to Strength and Dexterity and a –2 penalty on attack rolls and saving throws. You gain +6 to melee damage."
+   "zhCN": "30 英尺内敌人陷入迟缓与战栗，力量和敏捷 -4，攻击和豁免检定 -2。自身近战伤害 +6。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。",
+   "enGB": "Enemies within 30 feet are slowed and shaken and take a –4 penalty to Strength and Dexterity and a –2 penalty on attack rolls and saving throws. You gain +6 to melee damage. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells."
   },
   {
    "Key": "a6c869a4-cafe-5706-be00-e873e660aea6",
@@ -12147,8 +12147,8 @@
   {
    "Key": "b6836ca1-0e61-56c8-b36c-7d62e8c9d277",
    "SimpleName": "primal-rage-belt.desc",
-   "enGB": "<b>Base Effects</b>\n• +8 enhancement bonus to {g|Encyclopedia:Strength}Strength{/g}, {g|Encyclopedia:Dexterity}Dexterity{/g} and {g|Encyclopedia:Constitution}Constitution{/g}.\n• Str/Dex/Con +8.\n• Rage/Bloodrage rounds +6.\n\n<b>Special Effects</b>\n• immunity to {g|ConditionFatigued}Fatigue{/g} and {g|ConditionExhausted}Exhaustion{/g}.\n\n<b>Activated Abilities</b>\n• Swift active Bloodsurge (1/combat, 3 rounds) for non-ragers.",
-   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}与{g|Encyclopedia:Constitution}体质{/g}各获得 +8 增强加值。\n• 这条腰链使穿戴者的力量、敏捷与体质属性值各获得 +8 加值，免疫{g|ConditionFatigued}疲劳{/g}与{g|ConditionExhausted}力竭{/g}，并使狂暴与血怒的每次休息可用轮数提高 6 轮。\n\n<b>主动能力</b>\n• 若穿戴者不具备狂暴能力，可开启「狂战血涌」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}），持续 3 轮：力量与体质获得 +4 士气加值、意志{g|Encyclopedia:Saving_Throw}豁免{/g}获得 +2 士气加值、{g|Encyclopedia:Speed}移动速度{/g}提高 10 英尺且每轮可按最高基础{g|Encyclopedia:Attack}攻击加值{/g}额外攻击 1 次。"
+   "enGB": "<b>Base Effects</b>\n• +8 enhancement bonus to {g|Encyclopedia:Strength}Strength{/g}, {g|Encyclopedia:Dexterity}Dexterity{/g} and {g|Encyclopedia:Constitution}Constitution{/g}.\n• Rage/Bloodrage rounds +6.\n\n<b>Special Effects</b>\n• Both weapons gain +1 {g|Encyclopedia:Critical}critical{/g} threat range, stacking with keen and Improved Critical.\n• Immunity to {g|ConditionFatigued}Fatigue{/g} and {g|ConditionExhausted}Exhaustion{/g}.\n\n<b>Activated Abilities</b>\n• Swift active Bloodsurge (1/combat, 3 rounds) for non-ragers.",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Strength}力量{/g}、{g|Encyclopedia:Dexterity}敏捷{/g}与{g|Encyclopedia:Constitution}体质{/g}各获得 +8 增强加值。\n• 狂暴与血怒每次休息可用轮数提高 6 轮。\n\n<b>独特效果</b>\n• 免疫{g|ConditionFatigued}疲劳{/g}与{g|ConditionExhausted}力竭{/g}。\n• 主手与副手武器的{g|Encyclopedia:Critical}重击威胁范围{/g}提高 1 点，可与锐锋和「精通重击」叠加。\n\n<b>主动能力</b>\n• 若穿戴者不具备狂暴能力，可开启「狂战血涌」（每场战斗 1 次，{g|Encyclopedia:Swift_Action}迅捷动作{/g}），持续 3 轮：力量与体质获得 +4 士气加值、意志{g|Encyclopedia:Saving_Throw}豁免{/g}获得 +2 士气加值、{g|Encyclopedia:Speed}移动速度{/g}提高 10 英尺且每轮可按最高基础{g|Encyclopedia:Attack}攻击加值{/g}额外攻击 1 次。"
   },
   {
    "Key": "3d7d938e-dd52-5861-8d60-5a0bb8eb27a2",
@@ -13083,8 +13083,8 @@
   {
    "Key": "95ec2eab-919c-5833-b001-9c8a327158fc",
    "SimpleName": "Resonance2_2m_Description",
-   "zhCN": "法术穿透检定获得 +4 加值，所有法术的施法者等级获得 +2 加值、豁免难度等级获得 +1 加值。",
-   "enGB": "You gain +4 on checks to overcome spell resistance, +2 to caster level and +1 to spell DCs."
+   "zhCN": "法术穿透检定获得 +4 加值，所有法术的施法者等级获得 +2 加值、豁免难度等级获得 +1 加值。自发施法者应用超魔时不再将施法时间延长为整轮动作。",
+   "enGB": "You gain +4 on checks to overcome spell resistance, +2 to caster level and +1 to spell DCs. Spontaneous casters no longer increase casting time to a full-round action when applying metamagic."
   },
   {
    "Key": "1d064966-8b32-50cd-ae1a-f4087b09c2b4",
@@ -13095,8 +13095,8 @@
   {
    "Key": "6a2bfb02-9572-5120-936b-9ed8d70c6651",
    "SimpleName": "Resonance2_4m_Description",
-   "zhCN": "所有法术的每个伤害骰额外造成 2 点力场伤害；免疫心智影响效应与麻痹状态；每场战斗首次施放 6 环及以上法术时，目标在该次法术的豁免检定承受 -3 减值。",
-   "enGB": "Your spells deal 2 additional points of force damage per damage die. You are immune to mind-affecting effects and paralysis. Each combat, targets take a –3 penalty on saves against your first spell of 6th level or higher."
+   "zhCN": "所有法术的每个伤害骰额外造成 2 点力场伤害；免疫心智影响效应与麻痹状态；每场战斗首次施放 6 环及以上法术时，目标在该次法术的豁免检定承受 -3 减值。获得「偏好超魔（增效）」。",
+   "enGB": "Your spells deal 2 additional points of force damage per damage die. You are immune to mind-affecting effects and paralysis. Each combat, targets take a –3 penalty on saves against your first spell of 6th level or higher. You gain Favorite Metamagic (Bolstered)."
   },
   {
    "Key": "7b687320-917b-5dc3-8e8f-c1dd27ebcbe3",
@@ -13107,8 +13107,8 @@
   {
    "Key": "2d5ff65b-9854-5794-b46f-3eb872d0800f",
    "SimpleName": "Resonance2_6m_Description",
-   "zhCN": "智力、感知与魅力属性值各获得 +4 加值，每次休息 6 至 9 环法术位各增加 1 个。每轮限 1 次，施放单体伤害或控制法术时自动向 30 英尺内另一名敌人弹射一次。",
-   "enGB": "You gain +4 to Intelligence, Wisdom and Charisma and one additional daily spell slot of each level from 6th to 9th. Once per round, a single-target damage or control spell also strikes another enemy within 30 feet."
+   "zhCN": "智力、感知与魅力属性值各获得 +4 加值，每次休息 6 至 9 环法术位各增加 1 个。每轮限 1 次，施放单体伤害或控制法术时自动向 30 英尺内另一名敌人弹射一次。获得「偏好超魔（强效）」。",
+   "enGB": "You gain +4 to Intelligence, Wisdom and Charisma and one additional daily spell slot of each level from 6th to 9th. Once per round, a single-target damage or control spell also strikes another enemy within 30 feet. You gain Favorite Metamagic (Empower)."
   },
   {
    "Key": "c4f68fec-4cdf-544f-a415-94236a073ca4",
@@ -13119,8 +13119,8 @@
   {
    "Key": "8ebf09bb-8694-55bc-b12a-cb0e94551881",
    "SimpleName": "Resonance2_8m_Description",
-   "zhCN": "每场战斗首次弹射法术使目标进行豁免检定时，掷两次并取较低结果。",
-   "enGB": "The first time each combat a target saves against a bouncing spell, it rolls twice and takes the worse result."
+   "zhCN": "每场战斗首次弹射法术使目标进行豁免检定时，掷两次并取较低结果。获得「偏好超魔（加剧）」。",
+   "enGB": "The first time each combat a target saves against a bouncing spell, it rolls twice and takes the worse result. You gain Favorite Metamagic (Intensified)."
   },
   {
    "Key": "d72692c2-131d-56a0-8746-3639bebbe5dc",
@@ -13143,8 +13143,8 @@
   {
    "Key": "03e688a1-a827-52e4-9eba-47a11294645c",
    "SimpleName": "Resonance3_4m_Description",
-   "zhCN": "当前队伍所有友军的攻击检定与所有豁免检定 +3，武器视同善良阵营与寒铁材质。30 英尺内邪恶敌人的攻击检定 -2。",
-   "enGB": "All party members gain +3 on attack rolls and saving throws. Their weapons count as good-aligned and cold iron. Evil enemies within 30 feet take a –2 penalty on attack rolls."
+   "zhCN": "当前队伍所有友军的攻击检定与所有豁免检定 +3，武器视同善良阵营与寒铁材质。30 英尺内邪恶敌人的攻击检定 -2。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。",
+   "enGB": "All party members gain +3 on attack rolls and saving throws. Their weapons count as good-aligned and cold iron. Evil enemies within 30 feet take a –2 penalty on attack rolls. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells."
   },
   {
    "Key": "4bd28127-4cf3-54c9-a2b4-83c2428641ec",
@@ -13275,8 +13275,8 @@
   {
    "Key": "e42b5dfc-2981-5e2e-b5de-d4651049fc0a",
    "SimpleName": "Resonance6_2m_Description",
-   "zhCN": "最大生命值提高角色等级×5，所有豁免检定获得 +3 加值，并免疫眩晕与恐惧效应。",
-   "enGB": "Your maximum hit points increase by 5 per character level. You gain +3 on saving throws and immunity to daze and fear."
+   "zhCN": "最大生命值提高角色等级×5，所有豁免检定获得 +3 加值，并免疫眩晕与恐惧效应。自发施法者应用超魔时不再将施法时间延长为整轮动作。",
+   "enGB": "Your maximum hit points increase by 5 per character level. You gain +3 on saving throws and immunity to daze and fear. Spontaneous casters no longer increase casting time to a full-round action when applying metamagic."
   },
   {
    "Key": "5e10ad6b-4f17-5300-9f9c-a41d7a63c5e6",
@@ -13287,8 +13287,8 @@
   {
    "Key": "b3316cbf-fb62-57f4-8919-21dc9710b60b",
    "SimpleName": "Resonance6_4m_Description",
-   "zhCN": "所有属性各获得 +4 加值，攻击与施法无视常规元素抗性。每场战斗 1 次，承受致命伤害时保留 1 点生命值持续 1 轮并回复 120 点生命值。",
-   "enGB": "You gain +4 to all ability scores. Your attacks and spells ignore ordinary elemental resistances. Once per combat, lethal damage instead heals you for 120 hit points and prevents your hit points from falling below 1 for 1 round."
+   "zhCN": "所有属性各获得 +4 加值，攻击与施法无视常规元素抗性。每场战斗 1 次，承受致命伤害时保留 1 点生命值持续 1 轮并回复 120 点生命值。获得「偏好超魔（增效）」。",
+   "enGB": "You gain +4 to all ability scores. Your attacks and spells ignore ordinary elemental resistances. Once per combat, lethal damage instead heals you for 120 hit points and prevents your hit points from falling below 1 for 1 round. You gain Favorite Metamagic (Bolstered)."
   },
   {
    "Key": "a7e64971-e4dc-598a-97f9-24875dbb240b",
@@ -13299,8 +13299,8 @@
   {
    "Key": "909dbadd-6851-5ba1-997b-5b92e676cb33",
    "SimpleName": "Resonance6_6m_Description",
-   "zhCN": "首次元素伤害在目标周围 10 英尺对敌方附加同属性 6d6 伤害。每轮一次。",
-   "enGB": "Once per round, dealing elemental damage deals another 6d6 points of the same type to enemies within 10 feet of the target."
+   "zhCN": "首次元素伤害在目标周围 10 英尺对敌方附加同属性 6d6 伤害。每轮一次。获得「偏好超魔（强效）」。",
+   "enGB": "Once per round, dealing elemental damage deals another 6d6 points of the same type to enemies within 10 feet of the target. You gain Favorite Metamagic (Empower)."
   },
   {
    "Key": "1956ede6-7d3e-5bef-8478-b2bc50949bd5",
@@ -13311,8 +13311,8 @@
   {
    "Key": "30cf5d8c-655b-5a4c-b1ee-038f9bdc7625",
    "SimpleName": "Resonance6_8m_Description",
-   "zhCN": "每场战斗首次使用雷霆龙息或冥龙吐息后 3 轮内，每轮首次以武器或法术伤害敌人时额外造成 10d6 点对应属性伤害。",
-   "enGB": "For 3 rounds after your first use of Thunder Breath or Nether Breath each combat, your first damaging weapon hit or spell each round deals an additional 10d6 points of the corresponding damage type."
+   "zhCN": "每场战斗首次使用雷霆龙息或冥龙吐息后 3 轮内，每轮首次以武器或法术伤害敌人时额外造成 10d6 点对应属性伤害。获得「偏好超魔（加剧）」。",
+   "enGB": "For 3 rounds after your first use of Thunder Breath or Nether Breath each combat, your first damaging weapon hit or spell each round deals an additional 10d6 points of the corresponding damage type. You gain Favorite Metamagic (Intensified)."
   },
   {
    "Key": "42e114ae-730e-569a-b1e3-629e1a86a023",
@@ -13371,8 +13371,8 @@
   {
    "Key": "e8130522-37c4-5e81-8e9f-b072dbfe4ef7",
    "SimpleName": "Resonance7_4m_Description",
-   "enGB": "Initiative +4. Ranged attacks count as cold iron and adamantine and bypass 15 DR. Your first ranged hit each round marks the prey, reducing AC by 2 for 2 rounds.",
-   "zhCN": "先攻 +4。远程攻击视同寒铁与精金，无视 15 点物理伤害减免。每轮首次远程命中施加「猎物印记」，使目标防御等级 -2，持续 2 轮。"
+   "enGB": "Initiative +4. Ranged attacks count as cold iron and adamantine and bypass 15 DR. Your first ranged hit each round marks the prey, reducing AC by 2 for 2 rounds. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells.",
+   "zhCN": "先攻 +4。远程攻击视同寒铁与精金，无视 15 点物理伤害减免。每轮首次远程命中施加「猎物印记」，使目标防御等级 -2，持续 2 轮。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。"
   },
   {
    "Key": "ec4ab83b-b63b-5881-89bb-8b2db32553eb",
@@ -13407,8 +13407,8 @@
   {
    "Key": "ee41b6d4-709c-5d71-b236-19706dda636e",
    "SimpleName": "Resonance8_2m_Description",
-   "enGB": "Caster level +2, spell penetration +4. Area spells of levels 1–9 are Selective.",
-   "zhCN": "施法者等级 +2，法术穿透检定 +4。1–9 环范围法术自动获得「法术甄选」。"
+   "enGB": "Caster level +2, spell penetration +4, and initiative +6. Area spells of levels 1–9 are automatically Selective, and you gain Favorite Metamagic (Selective).",
+   "zhCN": "施法者等级 +2，法术穿透检定 +4，先攻检定 +6。1–9 环范围法术自动获得「法术甄选」，并获得「偏好超魔（甄选）」。"
   },
   {
    "Key": "364f6eca-6fb5-5004-9271-8a2ea81bbe2c",
@@ -13419,8 +13419,8 @@
   {
    "Key": "0b4f9573-b16a-53c2-9da2-5de449fc2cbb",
    "SimpleName": "Resonance8_4m_Description",
-   "enGB": "Words of alignment, sonic and alignment spells gain +3 caster level and +2 DC. One extra spell slot per level from 4th to 9th.",
-   "zhCN": "真言、音波及阵营法术的施法者等级 +3，豁免难度等级 +2。4–9 环法术位各 +1。"
+   "enGB": "Words of alignment, sonic, and alignment spells gain +3 caster level and +2 DC. Gain +5 daily spell slots of levels 1–3 and +3 of levels 4–6. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells.",
+   "zhCN": "真言、音波及阵营法术的施法者等级 +3，豁免难度等级 +2。每次休息 1–3 环法术位各增加 5 个，4–6 环法术位各增加 3 个。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。"
   },
   {
    "Key": "de5750fd-0bea-5c9f-a322-2140d541382c",
@@ -13431,8 +13431,8 @@
   {
    "Key": "85d5503c-4ff1-56cc-9486-ea8fcaf29348",
    "SimpleName": "Resonance8_6m_Description",
-   "enGB": "The first spell of 7th level or higher each combat is a swift action. It gains +15 spell penetration and imposes –4 on saving throws.",
-   "zhCN": "每场战斗首次施放 7 环或以上法术时，改用迅捷动作，法术穿透检定 +15，目标豁免 -4。"
+   "enGB": "The first spell of 7th level or higher each combat is a swift action, gains +15 spell penetration, and imposes –4 on saving throws.\nDivine Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a divine spell expends 1 use and lets you cast your next divine spell of any level as a free action this round (consumes spell slots as usual, once per round).",
+   "zhCN": "每场战斗首次施放 7 环或以上法术时，改用迅捷动作，法术穿透检定 +15，目标豁免 -4。\n神谕连咏。获得同名主动开关能力，每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放一道神术时消耗 1 次，使本轮内施放的下一道神术改为自由动作（不限环级，照常消耗法术位，每轮至多触发一次）。"
   },
   {
    "Key": "54782c0f-4edc-5991-a9fd-646f86332972",
@@ -13443,8 +13443,8 @@
   {
    "Key": "37aed4d2-3bc7-542c-9927-cacd94766871",
    "SimpleName": "Resonance8_8m_Description",
-   "enGB": "Gain another +3 caster level. The first word of alignment or spell of 7th level or higher each round heals allies within 30 feet for 60 HP.",
-   "zhCN": "施法者等级再 +3。每轮首次施放真言或 7 环以上法术时，为 30 英尺内的友军回复 60 点生命值。"
+   "enGB": "Gain another +3 caster level. Gain an additional +2 daily spell slots of levels 4–6 (+5 total) and +4 of levels 7–9. The first word of alignment or spell of 7th level or higher each round heals allies within 30 feet for 60 HP. Your word, sonic, and alignment damage spells bypass sonic/elemental resistances and immunities and alignment restrictions; targets immune to blindness, deafness, paralysis, or mind-affecting effects instead take 1d6 holy damage per caster level and –3 to AC and saving throws for 2 rounds.",
+   "zhCN": "施法者等级再 +3。每次休息 4–6 环法术位再各增加 2 个（累计 +5），7–9 环法术位各增加 4 个。每轮首次施放真言或 7 环以上法术时，为 30 英尺内的友军回复 60 点生命值。你的真言、音波与阵营伤害法术无视常规音波/元素抗性与免疫并穿透阵营限制；对免疫目盲、耳聋、麻痹或心智影响的目标额外造成每施法者等级 1d6 点神圣伤害，并使其防御等级与豁免检定 -3，持续 2 轮。"
   },
   {
    "Key": "f0830981-bf05-5741-a354-677d27791d25",
@@ -13467,8 +13467,8 @@
   {
    "Key": "53dbec72-e6b3-57d9-b36d-92db6acf8eb7",
    "SimpleName": "Resonance9_4m_Description",
-   "enGB": "Each round make an extra off-hand attack at full base attack bonus when dual-wielding. Otherwise the first melee hit deals 2d6 electricity and 2d6 piercing damage within 10 feet. The first incoming melee attack each round deals 2d6 electricity and 2d6 sonic damage to enemies within 15 feet and shakes them for 2 rounds.",
-   "zhCN": "双持时每轮副手以最高基础攻击加值追加 1 击。否则每轮首次近战命中对目标及 10 英尺内敌人造成 2d6 点电击与 2d6 点穿刺伤害。每轮首次受到近战攻击时，15 英尺内敌人受到 2d6 点电击与 2d6 点音波伤害，并战栗 2 轮。"
+   "enGB": "Each round make an extra off-hand attack at full base attack bonus when dual-wielding. Otherwise the first melee hit deals 2d6 electricity and 2d6 piercing damage within 10 feet. The first incoming melee attack each round deals 2d6 electricity and 2d6 sonic damage to enemies within 15 feet and shakes them for 2 rounds. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells.",
+   "zhCN": "双持时每轮副手以最高基础攻击加值追加 1 击。否则每轮首次近战命中对目标及 10 英尺内敌人造成 2d6 点电击与 2d6 点穿刺伤害。每轮首次受到近战攻击时，15 英尺内敌人受到 2d6 点电击与 2d6 点音波伤害，并战栗 2 轮。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。"
   },
   {
    "Key": "301d2138-9539-592f-8339-f6b9ca5ab472",
@@ -15827,6 +15827,732 @@
    "SimpleName": "withering-domain.buff.desc",
    "enGB": "Your necromancy and exclusive Lich spells deal 40% increased damage.",
    "zhCN": "你施放的死灵系与巫妖道途专属法术造成的伤害提高 40%。"
+  },
+  {
+   "Key": "75ba2f13-161f-5482-94b8-aff91b47db4e",
+   "SimpleName": "037.Resonance1_12.name",
+   "zhCN": "诅咒铠甲 · 永夜死骑（12 点）",
+   "enGB": "Armor of the Damned · Eternal Death Knight (12 points)"
+  },
+  {
+   "Key": "eceaaa54-eeaa-577b-8906-b042739c5224",
+   "SimpleName": "037.Resonance1_12.desc",
+   "zhCN": "近战攻击命中时使目标所有豁免检定与防御等级降低 2 点（可叠加至 6 点，持续 2 轮）。每轮首次近战重击或击杀敌人时，获得持续 1 轮的 80 点临时生命值并立即以最高基础攻击加值对 15 英尺内一名敌人追加一次近战攻击。免疫即死效应、能量吸取与麻痹。",
+   "enGB": "Melee hits reduce the target’s saving throws and AC by 2 (stacking up to 6 for 2 rounds). Once per round on a melee critical hit or kill, gain 80 temporary HP for 1 round and make an extra melee attack at full BAB against an enemy within 15 feet. You are immune to death effects, energy drain, and paralysis."
+  },
+  {
+   "Key": "22e46229-7f45-5250-a931-067c520119bc",
+   "SimpleName": "037.Resonance2_10.name",
+   "zhCN": "魔导师与先知 · 奥术分流（10 点）",
+   "enGB": "Magister and Prophet · Arcane Convergence (10 points)"
+  },
+  {
+   "Key": "6627db0d-3063-5569-8d72-a88ef2d894da",
+   "SimpleName": "037.Resonance2_10.desc",
+   "zhCN": "施放单体伤害或控制法术时，在《亚莎八蛇杖》与「大法师真传」弹射之外，再额外向 30 英尺内一名尚未受击的敌人分裂施放一次（完整保留超魔与豁免难度等级）；若范围内无其他合法目标，改为对主目标追加一次 50% 威力的奥术回响直击。\n奥术连咏。获得同名主动开关能力，每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放法术书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为自由动作（每轮至多触发一次）。",
+   "enGB": "Single-target damage or control spells split to an additional unhit enemy within 30 feet independently of Staff of Asha’s Eightfold and Archmage’s Legacy (preserving metamagic and DC); if no other valid target exists, the primary target instead suffers an arcane echo for 50% power.\nArcane Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a spell from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a free action this round (once per round)."
+  },
+  {
+   "Key": "716b6474-1235-5f63-92c0-65a141de762e",
+   "SimpleName": "037.Resonance2_12.name",
+   "zhCN": "魔导师与先知 · 至高奥秘（12 点）",
+   "enGB": "Magister and Prophet · Supreme Arcana (12 points)"
+  },
+  {
+   "Key": "62e0e936-1014-519d-a6f3-147e0a1d4da7",
+   "SimpleName": "037.Resonance2_12.desc",
+   "zhCN": "施法者等级 +2，所有法术豁免难度等级 +2，法术穿透检定 +8。被你法术命中或豁免失败的敌人陷入「奥术易伤」，承受的法术伤害提高 20%，持续 2 轮。每场战斗首次触发「奥术连咏」不消耗使用次数。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。",
+   "enGB": "Caster level +2, all spell DCs +2, and spell penetration +8. Enemies hit by or failing a save against your spells become Arcanely Vulnerable, taking 20% increased spell damage for 2 rounds. Your first Arcane Chain Casting each combat does not expend a use. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost."
+  },
+  {
+   "Key": "a2793b33-99a8-5b1f-9afd-c9cb09874899",
+   "SimpleName": "037.Resonance3_10.name",
+   "zhCN": "圣堂守护与天使联盟 · 圣城壁垒（10 点）",
+   "enGB": "Guardians of Heaven and Angelic Alliance · Bastion of Heaven (10 points)"
+  },
+  {
+   "Key": "4c2d8cd1-b546-5622-8346-71c0a4f6852b",
+   "SimpleName": "037.Resonance3_10.desc",
+   "zhCN": "防御等级额外 +4，所有豁免检定掷两次取较高结果。每轮首次受到近战攻击时，对攻击者触发一次 8d6 点神圣伤害的圣光反击，并使 30 英尺内友军获得伤害减免 10/邪恶，持续 1 轮。",
+   "enGB": "Gain an additional +4 to AC and roll all saving throws twice, taking the better result. Once per round when attacked in melee, retaliate for 8d6 holy damage and grant allies within 30 feet DR 10/evil for 1 round."
+  },
+  {
+   "Key": "a6755f15-e283-5bb4-baf3-4728bdf6db67",
+   "SimpleName": "037.Resonance3_12.name",
+   "zhCN": "圣堂守护与天使联盟 · 天界化身（12 点）",
+   "enGB": "Guardians of Heaven and Angelic Alliance · Celestial Avatar (12 points)"
+  },
+  {
+   "Key": "236ae2f7-b425-5fe8-bdcb-a35c6b70e23d",
+   "SimpleName": "037.Resonance3_12.desc",
+   "zhCN": "30 英尺内友军的武器与伤害法术额外附加 4d6 点神圣伤害。每场战斗「天使降临」的濒死救援可额外触发 1 次（每战合计 2 次），且你自身每场战斗首次承受致命伤害时保留 1 点生命值持续 1 轮并立即回复 150 点生命值。",
+   "enGB": "Allies within 30 feet deal an additional 4d6 holy damage with weapons and damaging spells. Angelic Descent’s dying-ally rescue can trigger once more per combat (twice total), and once per combat lethal damage to you leaves you at 1 HP for 1 round and heals 150 HP."
+  },
+  {
+   "Key": "836c7063-4847-594f-bb9c-0bbc53ee7769",
+   "SimpleName": "037.Resonance4_10.name",
+   "zhCN": "军阀战神 · 百战破军（10 点）",
+   "enGB": "Warlord · Breaker of Armies (10 points)"
+  },
+  {
+   "Key": "b32a4320-f0eb-54e1-b90e-c81f708cc0d4",
+   "SimpleName": "037.Resonance4_10.desc",
+   "zhCN": "武器攻击无视敌方全部物理伤害减免。每轮首次冲锋或全力攻击的首击自动按目标接触防御等级结算，并使目标在 2 轮内无法触发借机攻击。",
+   "enGB": "Weapon attacks ignore all physical damage reduction. Your first attack on a charge or full attack each round targets touch AC and prevents the target from making attacks of opportunity for 2 rounds."
+  },
+  {
+   "Key": "6adaaa06-5870-51e9-a153-671e5af4f4cf",
+   "SimpleName": "037.Resonance4_12.name",
+   "zhCN": "军阀战神 · 战神降世（12 点）",
+   "enGB": "Warlord · Avatar of War (12 points)"
+  },
+  {
+   "Key": "9ccc4f47-b848-5c76-9bf8-9aeb189b70af",
+   "SimpleName": "037.Resonance4_12.desc",
+   "zhCN": "近战武器重击倍率提高 1 倍。每轮首次近战击杀敌人后，立即以最高基础攻击加值对攻击范围内另一名敌人追加一次斩击，并使 30 英尺内友军在 1 轮内攻击检定 +4、武器伤害提高 20%。",
+   "enGB": "Your melee weapons gain +1 to critical multiplier. Once per round on a melee kill, immediately make an extra melee attack at full BAB against another enemy within reach, and allies within 30 feet gain +4 on attack rolls and 20% increased weapon damage for 1 round."
+  },
+  {
+   "Key": "9cfa1907-4ec8-5a2f-ad22-f6864ecf1a4e",
+   "SimpleName": "037.Resonance5_10.name",
+   "zhCN": "暗影刺客 · 无影绝杀（10 点）",
+   "enGB": "Shadow Assassin · Phantom Lethality (10 points)"
+  },
+  {
+   "Key": "51439493-5f77-5e9e-a9d0-f6ed1242e21e",
+   "SimpleName": "037.Resonance5_10.desc",
+   "zhCN": "你的偷袭攻击无视敌人的偷袭免疫与精准伤害免疫，所有武器重击确认检定自动成功。偷袭伤害额外增加 4d6。",
+   "enGB": "Your sneak attacks bypass immunity to sneak attacks and precision damage, and all weapon critical threats automatically confirm. Gain an additional 4d6 sneak attack damage."
+  },
+  {
+   "Key": "6dfdbe83-ad6d-5bd8-8555-e7d836027493",
+   "SimpleName": "037.Resonance5_12.name",
+   "zhCN": "暗影刺客 · 暗影君王（12 点）",
+   "enGB": "Shadow Assassin · Sovereign of Shadows (12 points)"
+  },
+  {
+   "Key": "9f25ff7c-581d-5b1e-b8c3-7ad60b31c64c",
+   "SimpleName": "037.Resonance5_12.desc",
+   "zhCN": "每轮全力攻击时，主手与副手武器各以最高基础攻击加值额外追加 1 次攻击（单持武器时主手追加 1 次）。攻击带有「致命标记」的敌人时武器伤害提高 25%，且你常驻获得 50% 暗影闪避隐蔽（不受普通真实视觉以外的常规反隐破除）。",
+   "enGB": "During a full attack each round, gain 1 extra attack at full BAB with both main-hand and off-hand weapons (1 main-hand extra attack if not dual-wielding). Deal 25% increased weapon damage to enemies with Death Mark, and gain a permanent 50% shadow concealment."
+  },
+  {
+   "Key": "f6174291-9df8-5203-93df-652c17c90c23",
+   "SimpleName": "037.Resonance6_10.name",
+   "zhCN": "龙之祝福 · 真龙蜕变（10 点）",
+   "enGB": "Dragon’s Blessing · Draconic Ascension (10 points)"
+  },
+  {
+   "Key": "92c9281e-24ea-5210-abf7-8f875175ee1d",
+   "SimpleName": "037.Resonance6_10.desc",
+   "zhCN": "你施放的所有伤害法术中，基础伤害骰低于 d8 者直接升级为 d8；已为 d8 或更高者改为每个伤害骰额外造成 1 点伤害。\n圣焰转化。获得同名自由切换开关，开启后你造成的全部元素与法术伤害转化为无视抗性与免疫的神圣伤害（邪恶阵营改为污邪伤害）。",
+   "enGB": "Any damaging spell you cast with a damage die lower than d8 upgrades to d8; spells already using d8 or higher instead deal +1 damage per die.\nSacred Flame Conversion. You gain a toggle that converts all elemental and spell damage you deal into holy damage (unholy if evil), bypassing resistances and immunities."
+  },
+  {
+   "Key": "4a883031-8f56-5246-97a8-00ff0541feff",
+   "SimpleName": "037.Resonance6_12.name",
+   "zhCN": "龙之祝福 · 始祖金龙（12 点）",
+   "enGB": "Dragon’s Blessing · Progenitor Gold Dragon (12 points)"
+  },
+  {
+   "Key": "1f109dd4-86f1-5c51-ba4a-4be5ca93b084",
+   "SimpleName": "037.Resonance6_12.desc",
+   "zhCN": "伤害法术的基础伤害骰进一步升级：低于 d10 者升级为 d10，已为 d10 或更高者再使每个伤害骰额外造成 1 点伤害（武器附带的元素伤害骰同步享受 d10 升级）。你最高的属性值额外获得 +6 加值；免疫酸蚀、寒冷、电击、火焰、负能量与能量吸取。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。",
+   "enGB": "Damaging spells further upgrade: dice below d10 become d10, and dice already d10 or higher gain an additional +1 damage per die (elemental dice on weapon hits also upgrade to d10). Your highest ability score gains an additional +6 bonus. You are immune to acid, cold, electricity, fire, negative energy, and energy drain. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost."
+  },
+  {
+   "Key": "ad9989b7-c23f-5630-b8b4-dc7626749ad9",
+   "SimpleName": "037.Resonance7_10.name",
+   "zhCN": "精灵射手 · 破风贯穹（10 点）",
+   "enGB": "Elven Archer · Skybreaker (10 points)"
+  },
+  {
+   "Key": "f7fbf494-dd9a-5a80-a679-1e64b5e3caf8",
+   "SimpleName": "037.Resonance7_10.desc",
+   "zhCN": "远程武器攻击无视敌方全部物理伤害减免以及常规与高等隐蔽，远程重击倍率提高 1 倍。每轮以接触防御等级结算的远程攻击次数提高至前 4 次。",
+   "enGB": "Ranged weapon attacks ignore all physical DR as well as normal and total concealment, and gain +1 critical multiplier. Your first 4 ranged attacks each round target touch AC."
+  },
+  {
+   "Key": "6f23b1ac-b157-5f27-8232-6cad2d352535",
+   "SimpleName": "037.Resonance7_12.name",
+   "zhCN": "精灵射手 · 神射绝响（12 点）",
+   "enGB": "Elven Archer · Pinnacle of Archery (12 points)"
+  },
+  {
+   "Key": "a7aa731b-a07d-5b11-a470-b24fde24db71",
+   "SimpleName": "037.Resonance7_12.desc",
+   "zhCN": "依据当前主手武器类型自动激活对应终极技巧：\n• 持弓（风语千弦）：每轮全力攻击额外获得 2 次最高基础攻击加值的射击；同轮内每次远程命中使本轮后续箭矢额外附加 +8 点可叠加穿刺与力场伤害。\n• 持弩（穿云裂城）：弩类重击确认自动成功且重击倍率再提高 1 倍；每次弩矢命中额外造成 4d6 点穿刺伤害，并对目标周围 15 英尺内敌人触发等额穿甲溅射冲击。",
+   "enGB": "Automatically activates the matching mastery based on your equipped ranged weapon:\n• Bow (Thousand-String Gale): Gain 2 extra attacks at full BAB during a full attack; each ranged hit grants a stacking +8 piercing and force damage bonus to subsequent arrows this round.\n• Crossbow (Siegebreaker Bolt): Crossbow critical threats automatically confirm and gain an additional +1 critical multiplier; each hit deals an extra 4d6 piercing damage and triggers an armor-piercing shockwave for matching damage to enemies within 15 feet."
+  },
+  {
+   "Key": "f5a82440-0229-5af2-8520-b158adec06db",
+   "SimpleName": "037.Resonance8_10.name",
+   "zhCN": "圣言先知 · 天律先知（10 点）",
+   "enGB": "Prophet of the Word · Prophet of Heaven’s Law (10 points)"
+  },
+  {
+   "Key": "83909e48-ee3b-5c4d-a4d0-87df59da0dd4",
+   "SimpleName": "037.Resonance8_10.desc",
+   "zhCN": "先攻检定再 +4 且先攻检定掷两次取较高结果。感知与魅力各 +4，神术豁免难度等级 +2。通过「神谕连咏」施放的自由动作神术额外获得豁免难度等级 +2 且法术穿透检定双骰取高。",
+   "enGB": "Gain an additional +4 initiative and roll initiative twice, taking the better result. Wisdom and Charisma +4, and divine spell DC +2. Free-action spells cast via Divine Chain Casting gain +2 DC and roll spell penetration twice, taking the better result."
+  },
+  {
+   "Key": "bf5db62d-eedc-55a7-a67f-c63d1aad5c57",
+   "SimpleName": "037.Resonance8_12.name",
+   "zhCN": "圣言先知 · 神权圣域（12 点）",
+   "enGB": "Prophet of the Word · Sanctum of Divine Authority (12 points)"
+  },
+  {
+   "Key": "88712d3d-c182-5077-8a1f-f154407170be",
+   "SimpleName": "037.Resonance8_12.desc",
+   "zhCN": "你施放的所有真言、音波与神术伤害法术全部转化为无视抗性与免疫的神圣伤害，并将造成伤害的 50% 转化为 30 英尺内友军的生命回复（溢出部分转为持续 1 分钟的临时生命值）。你施放的所有治疗法术自动获得「法术极效」，并同步清除目标身上的麻痹、震慑、困惑、恐惧、失明与临时属性伤害。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。",
+   "enGB": "All your word, sonic, and damaging divine spells convert to holy damage bypassing resistances and immunities, healing allies within 30 feet for 50% of the damage dealt (overhealing converts to temporary HP for 1 minute). Your healing spells are automatically Maximized and cleanse paralysis, stun, confusion, fear, blindness, and temporary ability damage. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost."
+  },
+  {
+   "Key": "4dffc2d3-f61d-5435-b5ce-ccf079b5a5da",
+   "SimpleName": "037.Resonance9_10.name",
+   "zhCN": "杉提瑞与泰坦战装 · 雷霆过载（10 点）",
+   "enGB": "Shantiri and Titan Regalia · Thunder Overload (10 points)"
+  },
+  {
+   "Key": "6f3b867a-ff7b-5c53-ac73-45a2609d7e04",
+   "SimpleName": "037.Resonance9_10.desc",
+   "zhCN": "「泰坦蓄能」上限提高至 20 层，每层额外附加 2 点电击与力场伤害并无视电击抗性。达到 20 层时，每轮首次近战命中释放 20 英尺雷霆震荡，对范围内敌人造成 12d6 点电击与力场伤害。",
+   "enGB": "Titan Charge maximum increases to 20 stacks, each granting an additional +2 electricity and force damage and bypassing electricity resistance. At 20 stacks, your first melee hit each round unleashes a 20-foot thunder shockwave dealing 12d6 electricity and force damage."
+  },
+  {
+   "Key": "d6918b7d-3362-5dc0-9d84-1b445db94131",
+   "SimpleName": "037.Resonance9_12.name",
+   "zhCN": "杉提瑞与泰坦战装 · 泰坦神躯（12 点）",
+   "enGB": "Shantiri and Titan Regalia · Titan’s Apotheosis (12 points)"
+  },
+  {
+   "Key": "99a5a45f-1cae-50fc-b605-17e804f4ed5f",
+   "SimpleName": "037.Resonance9_12.desc",
+   "zhCN": "力量、敏捷与体质额外各 +4，所有电击伤害无视电击免疫。处于 10 层及以上「泰坦蓄能」时，近战重击倍率提高 1 倍，且每轮每只手首次命中触发的「泰坦之雷」伤害再提高 50% 并使目标震慑 1 轮（强韧豁免，难度等级为 15 + 角色等级的一半 + 最高属性调整值）。",
+   "enGB": "Gain an additional +4 Strength, Dexterity, and Constitution, and your electricity damage bypasses electricity immunity. At 10 or more Titan Charge stacks, gain +1 melee critical multiplier, and Titan’s Thunder deals 50% increased damage and stuns targets for 1 round (Fortitude DC 15 + half character level + highest ability modifier)."
+  },
+  {
+   "Key": "12b3a94d-7413-54a7-8711-16de08ae7973",
+   "SimpleName": "037.GraveChain.resource",
+   "zhCN": "冥法连咏",
+   "enGB": "Necromantic Chain Casting"
+  },
+  {
+   "Key": "321c6d79-267d-5230-a6d9-c01d2e189db2",
+   "SimpleName": "037.GraveChainBuff.name",
+   "zhCN": "冥法连咏",
+   "enGB": "Necromantic Chain Casting"
+  },
+  {
+   "Key": "ceb27e6c-97b5-52c2-8ee6-ebf3ee0b7944",
+   "SimpleName": "037.GraveChainBuff.desc",
+   "zhCN": "每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放{g|Encyclopedia:Spell}法术{/g}书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为{g|Encyclopedia:Free_Action}自由动作{/g}（不限环级，照常消耗法术位，每轮至多触发一次）。",
+   "enGB": "Necromantic Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a {g|Encyclopedia:Spell}spell{/g} from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a {g|Encyclopedia:Free_Action}free action{/g} this round (consumes spell slots as usual, once per round)."
+  },
+  {
+   "Key": "52327aa0-3454-548d-9ce7-daee0903aa9c",
+   "SimpleName": "037.GraveChain.name",
+   "zhCN": "冥法连咏",
+   "enGB": "Necromantic Chain Casting"
+  },
+  {
+   "Key": "56b509f5-90ba-5664-ab4d-bb554c357dbf",
+   "SimpleName": "037.GraveChain.desc",
+   "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}。每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放{g|Encyclopedia:Spell}法术{/g}书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为自由动作（不限环级，照常消耗法术位，每轮至多触发一次）。",
+   "enGB": "{g|Encyclopedia:Free_Action}Free action{/g}. Necromantic Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a {g|Encyclopedia:Spell}spell{/g} from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a free action this round (consumes spell slots as usual, once per round)."
+  },
+  {
+   "Key": "f4d4af8f-e961-555b-8560-d2ca49ed9910",
+   "SimpleName": "037.ArcaneChain.resource",
+   "zhCN": "奥术连咏",
+   "enGB": "Arcane Chain Casting"
+  },
+  {
+   "Key": "77376b8d-df1a-577f-93ef-f22d7613d6c9",
+   "SimpleName": "037.ArcaneChainBuff.name",
+   "zhCN": "奥术连咏",
+   "enGB": "Arcane Chain Casting"
+  },
+  {
+   "Key": "d42f5755-852f-5196-af44-11c002d03e94",
+   "SimpleName": "037.ArcaneChainBuff.desc",
+   "zhCN": "每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放{g|Encyclopedia:Spell}法术{/g}书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为{g|Encyclopedia:Free_Action}自由动作{/g}（每轮至多触发一次）。",
+   "enGB": "Arcane Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a {g|Encyclopedia:Spell}spell{/g} from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a {g|Encyclopedia:Free_Action}free action{/g} this round (once per round)."
+  },
+  {
+   "Key": "90843500-18da-5c25-a2c0-6a9bc8fae6e7",
+   "SimpleName": "037.ArcaneChain.name",
+   "zhCN": "奥术连咏",
+   "enGB": "Arcane Chain Casting"
+  },
+  {
+   "Key": "5c3d9f04-6d8d-5ae7-8434-50e7456687ca",
+   "SimpleName": "037.ArcaneChain.desc",
+   "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}。每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放{g|Encyclopedia:Spell}法术{/g}书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为自由动作（每轮至多触发一次）。",
+   "enGB": "{g|Encyclopedia:Free_Action}Free action{/g}. Arcane Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a {g|Encyclopedia:Spell}spell{/g} from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a free action this round (once per round)."
+  },
+  {
+   "Key": "7a6ae224-e065-56c5-86d4-709747323730",
+   "SimpleName": "037.DivineChain.resource",
+   "zhCN": "神谕连咏",
+   "enGB": "Divine Chain Casting"
+  },
+  {
+   "Key": "d9af74a1-e56d-58e9-b639-470045f5c933",
+   "SimpleName": "037.DivineChainBuff.name",
+   "zhCN": "神谕连咏",
+   "enGB": "Divine Chain Casting"
+  },
+  {
+   "Key": "695c6a4b-b94a-50e3-b67a-4ef237809039",
+   "SimpleName": "037.DivineChainBuff.desc",
+   "zhCN": "每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放一道神术时消耗 1 次，使本轮内施放的下一道神术改为{g|Encyclopedia:Free_Action}自由动作{/g}（不限环级，照常消耗{g|Encyclopedia:Spell}法术{/g}位，每轮至多触发一次）。",
+   "enGB": "Divine Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a divine {g|Encyclopedia:Spell}spell{/g} expends 1 use and lets you cast your next divine spell of any level as a {g|Encyclopedia:Free_Action}free action{/g} this round (consumes spell slots as usual, once per round)."
+  },
+  {
+   "Key": "ec9edd5d-b9e8-50bb-89db-02bd8331d5d8",
+   "SimpleName": "037.DivineChain.name",
+   "zhCN": "神谕连咏",
+   "enGB": "Divine Chain Casting"
+  },
+  {
+   "Key": "af16d58c-9f0b-5f82-8e72-19f9e07683f6",
+   "SimpleName": "037.DivineChain.desc",
+   "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}。每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放一道神术时消耗 1 次，使本轮内施放的下一道神术改为自由动作（不限环级，照常消耗{g|Encyclopedia:Spell}法术{/g}位，每轮至多触发一次）。",
+   "enGB": "{g|Encyclopedia:Free_Action}Free action{/g}. Divine Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a divine {g|Encyclopedia:Spell}spell{/g} expends 1 use and lets you cast your next divine spell of any level as a free action this round (consumes spell slots as usual, once per round)."
+  },
+  {
+   "Key": "493d841e-987f-55cd-b686-236630833df5",
+   "SimpleName": "037.HolyFlameBuff.name",
+   "zhCN": "圣焰转化",
+   "enGB": "Sacred Flame"
+  },
+  {
+   "Key": "5f30b509-ccd4-507f-ae46-8621dd104779",
+   "SimpleName": "037.HolyFlameBuff.desc",
+   "zhCN": "你造成的全部元素与{g|Encyclopedia:Spell}法术{/g}{g|Encyclopedia:Damage}伤害{/g}转化为无视抗性与免疫的神圣伤害（邪恶阵营改为污邪伤害）。",
+   "enGB": "Sacred Flame Conversion. You gain a toggle that converts all elemental and {g|Encyclopedia:Spell}spell{/g} {g|Encyclopedia:Damage}damage{/g} you deal into holy damage (unholy if evil), bypassing resistances and immunities."
+  },
+  {
+   "Key": "a5b609ee-2ea0-58c2-8ce8-d744e92d5ca1",
+   "SimpleName": "037.HolyFlame.name",
+   "zhCN": "圣焰转化",
+   "enGB": "Sacred Flame"
+  },
+  {
+   "Key": "8880e562-0aba-5939-97b7-4b427dd4ffe8",
+   "SimpleName": "037.HolyFlame.desc",
+   "zhCN": "{g|Encyclopedia:Free_Action}自由动作{/g}。你造成的全部元素与{g|Encyclopedia:Spell}法术{/g}{g|Encyclopedia:Damage}伤害{/g}转化为无视抗性与免疫的神圣伤害（邪恶阵营改为污邪伤害）。",
+   "enGB": "{g|Encyclopedia:Free_Action}Free action{/g}. Sacred Flame Conversion. You gain a toggle that converts all elemental and {g|Encyclopedia:Spell}spell{/g} {g|Encyclopedia:Damage}damage{/g} you deal into holy damage (unholy if evil), bypassing resistances and immunities."
+  },
+  {
+   "Key": "5a8ddf9f-8000-5286-a69a-913facd0a03d",
+   "SimpleName": "037.PrimalEdgeBuff.name",
+   "zhCN": "原始锋芒",
+   "enGB": "Primal Edge"
+  },
+  {
+   "Key": "61cb1e20-d931-5c0d-b5d1-1bc53ebedbc6",
+   "SimpleName": "037.PrimalEdgeBuff.desc",
+   "zhCN": "主手与副手武器的{g|Encyclopedia:Critical}重击威胁范围{/g}提高 1 点，可与锐锋和「精通重击」叠加。",
+   "enGB": "Both weapons gain +1 {g|Encyclopedia:Critical}critical{/g} threat range, stacking with keen and Improved Critical."
+  },
+  {
+   "Key": "815034ff-6e06-5739-ab74-344a243fc503",
+   "SimpleName": "037.BAB.name",
+   "zhCN": "圣武精通",
+   "enGB": "Sacred Arms"
+  },
+  {
+   "Key": "290b5e7f-36ae-5893-9c5d-cae1e19d08e5",
+   "SimpleName": "037.BAB.desc",
+   "zhCN": "基础攻击加值等同于角色等级。",
+   "enGB": "Base attack bonus equals character level."
+  },
+  {
+   "Key": "ab04585f-5023-5cad-b289-2d8e473320e3",
+   "SimpleName": "037.kierans-armor.name",
+   "zhCN": "基兰之甲",
+   "enGB": "Kieran's Armor"
+  },
+  {
+   "Key": "0b135eea-e077-5b66-b58c-568f94b46ab6",
+   "SimpleName": "037.kierans-armor.desc",
+   "zhCN": "<b>基础效果</b>\n• 这件 +5 秘银链甲衫的{g|Encyclopedia:Max_Dex_Bonus}最大敏捷加值{/g}为 +10，奥术施法失败率为 0%。\n• {g|Encyclopedia:Speed}移动速度{/g}提高 10 英尺，{g|Encyclopedia:Initiative}先攻{/g}检定获得 +4 加值。\n\n<b>独特效果</b>\n• 远程{g|Encyclopedia:Attack}攻击{/g}命中后，穿戴者的{g|Encyclopedia:Armor_Class}防御等级{/g}获得 +3 闪避加值，持续至本轮结束。",
+   "enGB": "<b>Base Effects</b>\n• This +5 mithral chain shirt has a {g|Encyclopedia:Max_Dex_Bonus}maximum Dexterity bonus{/g} of +10 and a 0% arcane {g|Encyclopedia:Spell}spell{/g} failure chance.\n• {g|Encyclopedia:Speed}Movement speed{/g} increases by 10 feet. {g|Encyclopedia:Initiative}Initiative{/g} increases by 4.\n\n<b>Special Effects</b>\n• A ranged hit grants a +3 dodge bonus to {g|Encyclopedia:Armor_Class}Armor Class{/g} until the end of the round."
+  },
+  {
+   "Key": "c70021b8-8b37-5682-9e86-768e77c792e0",
+   "SimpleName": "037.captains-hat.name",
+   "zhCN": "船长帽",
+   "enGB": "Captain's Hat"
+  },
+  {
+   "Key": "addce244-2f25-50bf-9ee0-79d8d75d773b",
+   "SimpleName": "037.captains-hat.desc",
+   "zhCN": "<b>基础效果</b>\n• {g|Encyclopedia:Perception}察觉{/g}检定获得 +6 加值，{g|Encyclopedia:Initiative}先攻{/g}检定获得 +4 加值。\n• 远程{g|Encyclopedia:Attack}攻击检定{/g}获得 +3 洞察加值，远程{g|Encyclopedia:Critical}重击{/g}确认检定获得 +4 加值。\n\n<b>独特效果</b>\n• 持弩时，穿戴者免疫恐惧，远程偷袭的有效距离延长至 60 英尺。",
+   "enGB": "<b>Base Effects</b>\n• Gain +6 to {g|Encyclopedia:Perception}Perception{/g}, +4 to {g|Encyclopedia:Initiative}initiative{/g}, a +3 insight bonus on ranged {g|Encyclopedia:Attack}attack rolls{/g} and +4 on ranged {g|Encyclopedia:Critical}critical{/g} confirmation rolls.\n\n<b>Special Effects</b>\n• While wielding a crossbow, you are immune to fear and can make ranged sneak attacks within 60 feet."
+  },
+  {
+   "Key": "a26628e5-78a3-5f90-8945-d820386a4253",
+   "SimpleName": "037.snatching-gloves.name",
+   "zhCN": "迅掠手套",
+   "enGB": "Snatching Gloves"
+  },
+  {
+   "Key": "77cc47ac-9110-5f9a-a00a-828a225883ea",
+   "SimpleName": "037.snatching-gloves.desc",
+   "zhCN": "<b>基础效果</b>\n• 远程{g|Encyclopedia:Attack}攻击检定{/g}获得 +4 表现加值，远程{g|Encyclopedia:Damage}伤害检定{/g}获得 +6 加值。\n\n<b>独特效果</b>\n• 远程偷袭额外造成 2d6 点伤害。\n• 远程攻击不会引发{g|Encyclopedia:Attack_Of_Opportunity}借机攻击{/g}。",
+   "enGB": "<b>Base Effects</b>\n• Gain a +4 competence bonus on ranged {g|Encyclopedia:Attack}attack rolls{/g} and +6 on ranged {g|Encyclopedia:Damage}damage{/g} rolls.\n\n<b>Special Effects</b>\n• Ranged sneak attacks deal an additional 2d6 damage.\n• Ranged attacks do not provoke attacks of opportunity."
+  },
+  {
+   "Key": "669d8c4d-bef1-5850-b3ea-0c4a8ac2fdce",
+   "SimpleName": "037.treeborn-quiver.name",
+   "zhCN": "树生箭袋",
+   "enGB": "Treeborn Quiver"
+  },
+  {
+   "Key": "7a70616b-9308-5040-9804-9c96f5a2fab2",
+   "SimpleName": "037.treeborn-quiver.desc",
+   "zhCN": "<b>基础效果</b>\n• 置于快捷栏时，弓与弩的{g|Encyclopedia:Attack}攻击检定{/g}获得 +2 加值。\n\n<b>独特效果</b>\n• 弓与弩命中时额外造成 4 点穿刺{g|Encyclopedia:Damage}伤害{/g}与 2d6 点酸蚀伤害。\n• 弓与弩的攻击无视射程减值与普通{g|Encyclopedia:Concealment}隐蔽{/g}。",
+   "enGB": "<b>Base Effects</b>\n• While in a quick slot, this quiver grants +2 on {g|Encyclopedia:Attack}attack rolls{/g} with bows and crossbows.\n\n<b>Special Effects</b>\n• Bows and crossbows deal 4 additional piercing {g|Encyclopedia:Damage}damage{/g} and 2d6 acid damage.\n• These attacks ignore range penalties and ordinary {g|Encyclopedia:Concealment}concealment{/g}."
+  },
+  {
+   "Key": "da5903bd-c66b-588e-a8bb-4bb8cdc29d19",
+   "SimpleName": "037.elraths-judgment-glaive.name",
+   "zhCN": "艾尔拉思圣裁大砍刀",
+   "enGB": "Elrath's Judgment Glaive"
+  },
+  {
+   "Key": "6c1bb686-cb8c-581a-acf2-ecec55c867e5",
+   "SimpleName": "037.elraths-judgment-glaive.desc",
+   "zhCN": "<b>基础效果</b>\n• +5 精金锐锋神圣大砍刀。\n• {g|Encyclopedia:Wisdom}感知{/g}与{g|Encyclopedia:Charisma}魅力{/g}各获得 +4 圣洁加值。\n• {g|Encyclopedia:Caster_Level}施法者等级{/g}提高 4 级，{g|Encyclopedia:Spell}法术{/g}穿透检定获得 +8 加值，所有法术的{g|Encyclopedia:DC}豁免难度等级{/g}提高 3 点。\n\n<b>独特效果</b>\n• 持握时，基础{g|Encyclopedia:Attack}攻击加值{/g}等同于角色总等级，攻击检定、所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}与法术豁免难度等级均获得 +2 幸运加值。\n• 神术法术书临时获得当前可施放环级的「护盾术」「重压之刃」「镜影术」「识破命门」「加速术」「移位术」「圣剑术」「高等{g|ConditionInvisible}隐形{/g}术」「高等英雄气概」「伟岸雄姿」「共用心灵屏障」「火焰之躯」与「英雄祈神」。",
+   "enGB": "<b>Base Effects</b>\n• +5 adamantine keen holy glaive.\n• Gain a +4 sacred bonus to {g|Encyclopedia:Wisdom}Wisdom{/g} and {g|Encyclopedia:Charisma}Charisma{/g}, +4 {g|Encyclopedia:Caster_Level}caster level{/g}, +8 on {g|Encyclopedia:Spell}spell{/g} penetration checks and +3 to all spell {g|Encyclopedia:DC}DCs{/g}.\n\n<b>Special Effects</b>\n• While wielded, base {g|Encyclopedia:Attack}attack{/g} bonus equals character level. Gain a +2 luck bonus on attack rolls, {g|Encyclopedia:Saving_Throw}saving throws{/g} and spell DCs.\n• Divine spellbooks temporarily gain Shield, Lead Blades, Mirror Image, Sense Vitals, Haste, Displacement, Holy Sword, Greater {g|ConditionInvisible}Invisibility{/g}, Greater Heroism, Legendary Proportions, Communal Mind Blank, Fiery Body and Heroic Invocation at castable levels."
+  },
+  {
+   "Key": "a2fb772c-f70d-5f4c-a6cc-9c7b6a5ee973",
+   "SimpleName": "037.Charge11.name",
+   "zhCN": "泰坦蓄能（11 层）",
+   "enGB": "Titan Charge (11)"
+  },
+  {
+   "Key": "56da7512-7ba3-5a30-ac69-52e6f955ff47",
+   "SimpleName": "037.Charge11.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 11/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +22 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 11/— and +22 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "c46210bc-5b45-5645-8564-76ed724af746",
+   "SimpleName": "037.Charge12.name",
+   "zhCN": "泰坦蓄能（12 层）",
+   "enGB": "Titan Charge (12)"
+  },
+  {
+   "Key": "c23d7708-36f9-58c8-a9f3-194980e90c8b",
+   "SimpleName": "037.Charge12.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 12/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +24 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 12/— and +24 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "ac63be1d-e0fe-57d3-b8e8-65b4b18f0f94",
+   "SimpleName": "037.Charge13.name",
+   "zhCN": "泰坦蓄能（13 层）",
+   "enGB": "Titan Charge (13)"
+  },
+  {
+   "Key": "c2128bc7-1814-5ba4-b943-638f167c8d4d",
+   "SimpleName": "037.Charge13.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 13/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +26 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 13/— and +26 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "2ad9a091-fd95-5855-bfa9-bb5ede0d1851",
+   "SimpleName": "037.Charge14.name",
+   "zhCN": "泰坦蓄能（14 层）",
+   "enGB": "Titan Charge (14)"
+  },
+  {
+   "Key": "0bf1ed9e-a3f6-5cd3-a7d6-657397611fd2",
+   "SimpleName": "037.Charge14.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 14/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +28 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 14/— and +28 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "e08eef5f-aec1-589f-9dcf-c39f35760e3f",
+   "SimpleName": "037.Charge15.name",
+   "zhCN": "泰坦蓄能（15 层）",
+   "enGB": "Titan Charge (15)"
+  },
+  {
+   "Key": "e803a5d2-56f0-589b-a457-1755b060a1c5",
+   "SimpleName": "037.Charge15.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 15/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +30 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 15/— and +30 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "4c22a49c-a90e-5d8e-88b2-2adfa448dace",
+   "SimpleName": "037.Charge16.name",
+   "zhCN": "泰坦蓄能（16 层）",
+   "enGB": "Titan Charge (16)"
+  },
+  {
+   "Key": "b9331ff7-5d27-5a3c-bb8a-e9a497af451f",
+   "SimpleName": "037.Charge16.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 16/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +32 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 16/— and +32 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "01ceca10-e0d1-5314-b510-ad9d7e68a913",
+   "SimpleName": "037.Charge17.name",
+   "zhCN": "泰坦蓄能（17 层）",
+   "enGB": "Titan Charge (17)"
+  },
+  {
+   "Key": "c529704e-27ed-59ea-979a-ab6e8a10615e",
+   "SimpleName": "037.Charge17.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 17/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +34 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 17/— and +34 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "d77ec12f-5702-5520-802b-69a9c65681e5",
+   "SimpleName": "037.Charge18.name",
+   "zhCN": "泰坦蓄能（18 层）",
+   "enGB": "Titan Charge (18)"
+  },
+  {
+   "Key": "4d566e17-722d-50f9-b102-3039dc730cc2",
+   "SimpleName": "037.Charge18.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 18/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +36 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 18/— and +36 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "228a46fa-bedb-51b6-8b3a-cebf5d622e53",
+   "SimpleName": "037.Charge19.name",
+   "zhCN": "泰坦蓄能（19 层）",
+   "enGB": "Titan Charge (19)"
+  },
+  {
+   "Key": "8c64d5e2-cb3b-587f-b55e-341f6751619b",
+   "SimpleName": "037.Charge19.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 19/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +38 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 19/— and +38 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "51a90c9c-3d16-560f-b422-fbbed9f495f3",
+   "SimpleName": "037.Charge20.name",
+   "zhCN": "泰坦蓄能（20 层）",
+   "enGB": "Titan Charge (20)"
+  },
+  {
+   "Key": "5d9e251d-1256-5a86-8724-292cce43d6f6",
+   "SimpleName": "037.Charge20.desc",
+   "zhCN": "{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 20/—，武器{g|Encyclopedia:Damage}伤害检定{/g}获得 +40 加值。",
+   "enGB": "{g|Encyclopedia:Damage_Reduction}DR{/g} 20/— and +40 to weapon {g|Encyclopedia:Damage}damage{/g} rolls."
+  },
+  {
+   "Key": "16ce7736-9122-5056-9b9c-1081e331576a",
+   "SimpleName": "037.Doom1.name",
+   "zhCN": "永夜侵蚀",
+   "enGB": "Evernight"
+  },
+  {
+   "Key": "6ba3df75-d546-5013-8386-d71d945bdd4c",
+   "SimpleName": "037.Doom1.desc",
+   "zhCN": "{g|Encyclopedia:Armor_Class}防御等级{/g}与所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}受到 −2 减值。",
+   "enGB": "−2 to {g|Encyclopedia:Armor_Class}Armor Class{/g} and all {g|Encyclopedia:Saving_Throw}saving throws{/g}."
+  },
+  {
+   "Key": "7361e934-4b6f-500f-8aae-7306375607df",
+   "SimpleName": "037.Doom2.name",
+   "zhCN": "永夜侵蚀",
+   "enGB": "Evernight"
+  },
+  {
+   "Key": "936c5086-1876-53b6-960c-703c61259017",
+   "SimpleName": "037.Doom2.desc",
+   "zhCN": "{g|Encyclopedia:Armor_Class}防御等级{/g}与所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}受到 −4 减值。",
+   "enGB": "−4 to {g|Encyclopedia:Armor_Class}Armor Class{/g} and all {g|Encyclopedia:Saving_Throw}saving throws{/g}."
+  },
+  {
+   "Key": "d29a00f6-9443-50c6-a1cd-595221a90fa1",
+   "SimpleName": "037.Doom3.name",
+   "zhCN": "永夜侵蚀",
+   "enGB": "Evernight"
+  },
+  {
+   "Key": "4cadd6e9-310a-55d0-b9e2-40ee0e737ebe",
+   "SimpleName": "037.Doom3.desc",
+   "zhCN": "{g|Encyclopedia:Armor_Class}防御等级{/g}与所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}受到 −6 减值。",
+   "enGB": "−6 to {g|Encyclopedia:Armor_Class}Armor Class{/g} and all {g|Encyclopedia:Saving_Throw}saving throws{/g}."
+  },
+  {
+   "Key": "01722fc1-55cc-5763-b83b-2e4647ad505b",
+   "SimpleName": "037.Judgment.name",
+   "zhCN": "神言裁决",
+   "enGB": "Divine Verdict"
+  },
+  {
+   "Key": "abe0ccfe-9090-5d8f-acc1-2e7dff13631d",
+   "SimpleName": "037.Judgment.desc",
+   "zhCN": "{g|Encyclopedia:Armor_Class}防御等级{/g}与所有{g|Encyclopedia:Saving_Throw}豁免检定{/g}受到 −3 减值。",
+   "enGB": "−3 to {g|Encyclopedia:Armor_Class}Armor Class{/g} and all {g|Encyclopedia:Saving_Throw}saving throws{/g}."
+  },
+  {
+   "Key": "543d0449-9c78-521b-912a-3fc4e3cf92cd",
+   "SimpleName": "037.ArcaneExposure.name",
+   "zhCN": "奥术易伤",
+   "enGB": "Arcane Vulnerability"
+  },
+  {
+   "Key": "835878dd-1cfa-5ffa-bf13-4320d959c2fe",
+   "SimpleName": "037.ArcaneExposure.desc",
+   "zhCN": "承受的{g|Encyclopedia:Spell}法术{/g}{g|Encyclopedia:Damage}伤害{/g}提高 20%。",
+   "enGB": "Take 20% more {g|Encyclopedia:Damage}damage{/g} from {g|Encyclopedia:Spell}spells{/g}."
+  },
+  {
+   "Key": "d59b616a-eca7-59d9-86ca-f7ffda0db397",
+   "SimpleName": "037.KieranDodge.name",
+   "zhCN": "风行",
+   "enGB": "Windstride"
+  },
+  {
+   "Key": "26f40e37-215e-552a-ba66-808761365856",
+   "SimpleName": "037.KieranDodge.desc",
+   "zhCN": "{g|Encyclopedia:Armor_Class}防御等级{/g}获得 +3 闪避加值。",
+   "enGB": "Gain a +3 dodge bonus to {g|Encyclopedia:Armor_Class}Armor Class{/g}."
+  },
+  {
+   "Key": "6bc45bbe-ef68-5622-825b-a9aff94379ad",
+   "SimpleName": "037.CaptainFear.name",
+   "zhCN": "无畏船长",
+   "enGB": "Fearless Captain"
+  },
+  {
+   "Key": "19f9b0ad-6490-562e-a464-45f6a27986a3",
+   "SimpleName": "037.CaptainFear.desc",
+   "zhCN": "持弩时免疫恐惧。",
+   "enGB": "Immune to fear while wielding a crossbow."
+  },
+  {
+   "Key": "7c6cb187-9b92-5115-b629-0f39e8df4f69",
+   "SimpleName": "037.Rout.name",
+   "zhCN": "破军",
+   "enGB": "Rout"
+  },
+  {
+   "Key": "3589d377-b6e6-55b9-b6a3-647eea5fd0d9",
+   "SimpleName": "037.Rout.desc",
+   "zhCN": "无法进行{g|Encyclopedia:Attack_Of_Opportunity}借机攻击{/g}。",
+   "enGB": "Cannot make {g|Encyclopedia:Attack}attacks{/g} of opportunity."
+  },
+  {
+   "Key": "81a75987-2062-593e-a839-0b795bf64744",
+   "SimpleName": "037.WarCry.name",
+   "zhCN": "战神号令",
+   "enGB": "War Cry"
+  },
+  {
+   "Key": "3dcd15f0-0180-54ea-b01a-6e69ea561012",
+   "SimpleName": "037.WarCry.desc",
+   "zhCN": "{g|Encyclopedia:Attack}攻击检定{/g}获得 +4 加值，武器{g|Encyclopedia:Damage}伤害{/g}提高 20%。",
+   "enGB": "Gain +4 to {g|Encyclopedia:Attack}attack rolls{/g} and deal 20% more weapon {g|Encyclopedia:Damage}damage{/g}."
+  },
+  {
+   "Key": "7d8f80ef-48b5-53e0-9900-50077d8ba5eb",
+   "SimpleName": "037.Bastion.name",
+   "zhCN": "圣光庇护",
+   "enGB": "Shelter of Light"
+  },
+  {
+   "Key": "854438f2-ea32-567d-86f6-cd2e82b2e1f9",
+   "SimpleName": "037.Bastion.desc",
+   "zhCN": "获得{g|Encyclopedia:Damage_Reduction}伤害减免{/g} 10/邪恶。",
+   "enGB": "Gain {g|Encyclopedia:Damage_Reduction}DR{/g} 10/evil."
+  },
+  {
+   "Key": "7ad18648-3a56-5862-ba73-9a4bf20a1cb9",
+   "SimpleName": "037.LastLight.name",
+   "zhCN": "天界庇佑",
+   "enGB": "Celestial Protection"
+  },
+  {
+   "Key": "59ec1b49-0ecf-54c5-9435-1104dd5a0933",
+   "SimpleName": "037.LastLight.desc",
+   "zhCN": "{g|Encyclopedia:HP}生命值{/g}不会降至 1 点以下。",
+   "enGB": "{g|Encyclopedia:HP}Hit points{/g} cannot fall below 1."
+  },
+  {
+   "Key": "0beb9f3d-e42c-5ac4-8e04-393f1df741f0",
+   "SimpleName": "037.DragonStrength.name",
+   "zhCN": "始祖之力",
+   "enGB": "Progenitor’s Might"
+  },
+  {
+   "Key": "0fd3c179-1b7a-5489-84c0-f4e793687677",
+   "SimpleName": "037.DragonStrength.desc",
+   "zhCN": "最高属性值获得 +6 加值。",
+   "enGB": "Your highest ability score increases by 6."
+  },
+  {
+   "Key": "fe54af63-3c60-5362-87a5-b9ccfb0a202c",
+   "SimpleName": "037.DragonDexterity.name",
+   "zhCN": "始祖之力",
+   "enGB": "Progenitor’s Might"
+  },
+  {
+   "Key": "d9edbdcc-d234-54c0-89bb-ab74e2fbbfa1",
+   "SimpleName": "037.DragonDexterity.desc",
+   "zhCN": "最高属性值获得 +6 加值。",
+   "enGB": "Your highest ability score increases by 6."
+  },
+  {
+   "Key": "9214dec8-a502-5f81-9cce-db8d6d97de93",
+   "SimpleName": "037.DragonConstitution.name",
+   "zhCN": "始祖之力",
+   "enGB": "Progenitor’s Might"
+  },
+  {
+   "Key": "36884189-b65e-5d71-9318-1ee9d71af897",
+   "SimpleName": "037.DragonConstitution.desc",
+   "zhCN": "最高属性值获得 +6 加值。",
+   "enGB": "Your highest ability score increases by 6."
+  },
+  {
+   "Key": "aedef112-0c5c-5e68-a3fe-e770f5b6a78b",
+   "SimpleName": "037.DragonIntelligence.name",
+   "zhCN": "始祖之力",
+   "enGB": "Progenitor’s Might"
+  },
+  {
+   "Key": "02f73b37-f020-57bb-b77f-28c62676be02",
+   "SimpleName": "037.DragonIntelligence.desc",
+   "zhCN": "最高属性值获得 +6 加值。",
+   "enGB": "Your highest ability score increases by 6."
+  },
+  {
+   "Key": "9da23680-10f8-5350-9410-c1312a46565d",
+   "SimpleName": "037.DragonWisdom.name",
+   "zhCN": "始祖之力",
+   "enGB": "Progenitor’s Might"
+  },
+  {
+   "Key": "03995605-5639-5440-88e6-1a30711afc99",
+   "SimpleName": "037.DragonWisdom.desc",
+   "zhCN": "最高属性值获得 +6 加值。",
+   "enGB": "Your highest ability score increases by 6."
+  },
+  {
+   "Key": "0f4afc3f-349f-508c-8e71-30ee20129a64",
+   "SimpleName": "037.DragonCharisma.name",
+   "zhCN": "始祖之力",
+   "enGB": "Progenitor’s Might"
+  },
+  {
+   "Key": "93f3754f-1fe7-50c7-b93d-32af6917f4fd",
+   "SimpleName": "037.DragonCharisma.desc",
+   "zhCN": "最高属性值获得 +6 加值。",
+   "enGB": "Your highest ability score increases by 6."
   }
  ]
 }

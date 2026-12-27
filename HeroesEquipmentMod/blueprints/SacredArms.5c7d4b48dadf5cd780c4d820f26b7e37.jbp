@@ -1,0 +1,139 @@
+{
+ "AssetId": "5c7d4b48dadf5cd780c4d820f26b7e37",
+ "Data": {
+  "$type": "cb208b98ceacca84baee15dba53b1979, BlueprintFeature",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "f08844ce14d498a45a9fc64582489a2a, AddContextStatBonus",
+    "m_Flags": 0,
+    "name": "$AddContextStatBonus$1dec5d2e-4598-563b-93ea-a15cbc0fe055",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Restrictions": {
+     "Property": {
+      "Operation": "Sum",
+      "TargetType": "CurrentEntity",
+      "Getters": []
+     }
+    },
+    "Descriptor": "UntypedStackable",
+    "Stat": "BaseAttackBonus",
+    "Multiplier": 1,
+    "Value": {
+     "ValueType": "CasterNamedProperty",
+     "Value": 0,
+     "ValueRank": "Default",
+     "ValueShared": "Heal",
+     "Property": "None",
+     "m_CustomProperty": null,
+     "m_AbilityParameter": "Level",
+     "PropertyName": "Value1"
+    },
+    "HasMinimal": true,
+    "Minimal": 0
+   },
+   {
+    "$type": "3c72f93c0cb3fb948a136c6e36f9531e, PropertyCalculatorComponent",
+    "m_Flags": 0,
+    "name": "$PropertyCalculatorComponent$3456caba-6077-5bc7-9f62-2ba77c5c39dd",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "Name": "Value1",
+    "SaveToContext": "No",
+    "Value": {
+     "Operation": "Sum",
+     "TargetType": "CurrentEntity",
+     "Getters": [
+      {
+       "$type": "5bb6087af8bc42deb4b2ead62d3f5bf5, StatGetter",
+       "name": "$StatGetter$be3fce26-3b43-488c-bb32-5914e15cfa20",
+       "Settings": {
+        "Progression": "AsIs",
+        "m_CustomProgression": [],
+        "m_StartLevel": 0,
+        "m_StepLevel": 0,
+        "Negate": true,
+        "Limit": "None",
+        "Min": 0,
+        "Max": 0
+       },
+       "m_Stat": "BaseAttackBonus",
+       "m_StatValueType": "ModifiedValue",
+       "m_SpecificModifier": "None"
+      },
+      {
+       "$type": "2e3008414505429ebdacfc8e0b871d7b, CharacterLevelGetter",
+       "name": "$CharacterLevelGetter$a164f738-4c04-4a48-ae49-04501a00152a",
+       "Settings": {
+        "Progression": "AsIs",
+        "m_CustomProgression": [],
+        "m_StartLevel": 0,
+        "m_StepLevel": 0,
+        "Negate": false,
+        "Limit": "None",
+        "Min": 0,
+        "Max": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$type": "018ffdf3c815bfa4189c0fc4cf1c9b19, RecalculateOnStatChange",
+    "m_Flags": 0,
+    "name": "$RecalculateOnStatChange$6a3ac4b0-eb46-59f3-b052-916842d7184b",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "UseKineticistMainStat": false,
+    "Stat": "BaseAttackBonus"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "815034ff-6e06-5739-ab74-344a243fc503",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "290b5e7f-36ae-5893-9c5d-cae1e19d08e5",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "1081f51087f27eb40b1469a7beb2c892",
+   "fileid": 21300000
+  },
+  "HideInUI": true,
+  "HideInCharacterSheetAndLevelUp": true,
+  "HideNotAvailibleInUI": false,
+  "Groups": [],
+  "Ranks": 1,
+  "ReapplyOnLevelUp": false,
+  "IsClassFeature": true,
+  "IsPrerequisiteFor": [],
+  "name": "SacredArms"
+ }
+}

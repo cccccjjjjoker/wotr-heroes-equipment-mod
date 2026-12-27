@@ -60,7 +60,14 @@ def verify(files):
         if len(delta[lang]) != 6 or delta[lang].keys() & expected[lang].keys() != descriptions:
             raise ValueError("unexpected locale changes " + lang)
         expected[lang].update(delta[lang])
+    release = json.loads(Path('tests/delta-037.json').read_text('utf8'))
+    if hashlib.sha256(files["data/resonance.json"]).hexdigest() != release["resonance"]:
+        raise ValueError("0.3.7 resonance points, tiers, text or spell list changed")
     for group, entries in expected.items():
+        additions = release[group]
+        if group not in ("zhCN", "enGB") and additions.keys() & entries.keys():
+            raise ValueError("old identity replaced: " + group)
+        entries.update(additions)
         diff = [k for k in entries.keys() | actual[group].keys() if entries.get(k) != actual[group].get(k)]
         if diff:
             raise ValueError(f"0.3.6.2 {group} drift: {diff[:10]}")
@@ -74,6 +81,11 @@ def verify(files):
             if not path.endswith(".jbp"):
                 continue
             before, after = old.read(name), files[path]
+            guid = path.split(".")[-2]
+            if guid in release["changed"]:
+                if hashlib.sha256((json.dumps(json.loads(after)['Data'], ensure_ascii=False, indent=1) + '\n').encode()).hexdigest() != release["changed"][guid]:
+                    raise ValueError("unexpected component changes " + path)
+                continue
             if "7e39bc5bfe2b56ed826802c4c61eb9cd" in path:
                 original, updated = json.loads(before), json.loads(after)
                 del updated["Data"]["Components"][-2:]
@@ -85,9 +97,13 @@ def verify(files):
                 royal = b'"m_EquipmentEntity": "!bp_e2be62d89aa0b144daa398cb8e53ef2f"'
                 if before.count(old_model) != 1 or before.replace(old_model, royal) != after:
                     raise ValueError("unexpected Legendary Hero armor change")
+            elif path == "blueprints/guardians-helm.8fccbc83ee6153ad8f8e5457b8519ce9.jbp":
+                preset = b'"m_ForcedRampColorPresetIndex": 3'
+                if before.count(preset) != 1 or before.replace(preset, b'"m_ForcedRampColorPresetIndex": 0') != after:
+                    raise ValueError("unexpected Guardian's Helm change")
             elif before != after:
                 raise ValueError("0.3.6.1 blueprint changed " + path)
-    print("PASS HEM-036-02: 1782 original blueprints + 4 additions, 153 items, vendors, icons and both locales")
+    print("PASS HEM-036-02: 1786 original blueprints + 75 additions, 158 items, vendors, icons and both locales")
 
 
 if __name__ == "__main__":

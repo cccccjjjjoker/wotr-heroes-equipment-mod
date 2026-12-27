@@ -4,7 +4,9 @@
 
 《开拓者：正义之怒》（Pathfinder: Wrath of the Righteous）的英雄无敌题材装备模组，内置简体中文与英文。
 
-**[下载 v0.3.6.3 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.6.3/HeroesEquipmentMod-0.3.6.3.zip)** · [本版更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.6.3) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
+**[下载 v0.3.7 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip)** · [本版更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.7) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
+
+0.3.7 共 61 个共鸣档位，鬼王最高 14 点，其余九系最高 12 点。跨系联动合计至多 +3。三系连咏共用每轮一次的限制，使用次数分别按每次休息 3 + 神话阶层计算。已有第四章存档可在旅店老板处补购基兰之甲、船长帽、迅掠手套和艾尔拉思圣裁大砍刀，在故事讲述人处购买树生箭袋。
 
 ---
 
@@ -12,7 +14,7 @@
 
 本模组将《魔法门之英雄无敌》系列中的经典宝物与兵器引入《开拓者：正义之怒》，分布于序章至终局各章节商人处。
 
-- **153 件装备与专属图标**：包含 32 把随使用者等级逐步觉醒的亚山王朝武器，以及覆盖武斗、法系、射手与辅助流派的武器、护甲、盾牌、饰品和快捷栏道具。
+- **158 件装备与专属图标**：包含 32 把随使用者等级逐步觉醒的亚山王朝武器，以及覆盖武斗、法系、射手与辅助流派的武器、护甲、盾牌、饰品和快捷栏道具。
 - **套装共鸣与内置图鉴**：穿戴同系装备达到指定点数即可解锁额外加成，商店与背包详情页底部可直接预览全部档位（实心菱形为已生效，空心菱形为未生效；备用武器组仅预览不计分）。打开 UMM（`Ctrl + F10`）可展开只读「共鸣图鉴与装备出处」，按共鸣系、章节或关键字检索全包装备出处与持有状态。
 - **定制外观与特效**：核心兵器、盾牌、头饰与护甲配有专属图标、模型或染色外观。
 - **内置可调选项**：安装后可通过 Unity Mod Manager（`Ctrl + F10`）按需开关「冥法连咏」等机制。
@@ -25,9 +27,9 @@
 
 ### 全新安装
 
-1. 退出游戏，下载 [HeroesEquipmentMod-0.3.6.3.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.6.3/HeroesEquipmentMod-0.3.6.3.zip)。
+1. 退出游戏，下载 [HeroesEquipmentMod-0.3.7.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip)。
 2. 将压缩包解压到游戏的 `Mods/` 目录。单一主目录 `HeroesEquipmentMod/` 下应有 Info.json、HeroesEquipmentMod.dll、blueprints/、data/ 和 AssetBundles/。
-3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.6.3` 且处于启用状态。
+3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.7` 且处于启用状态。
 
 ### 版本升级
 

@@ -84,8 +84,10 @@ internal sealed partial class EquipmentLook
     {
         private readonly float r, g, b, lift, rim, keep;
         private readonly bool ice;
+        private readonly byte swatch;
         internal Recipe(EquipmentLook look, int key, int boost, int edge, int blend)
         {
+            swatch = (byte)key;
             ice = key == 4; // Sar-Issus shaft, 75% #C2D4EB
             int main = look.swatches[0], accent = look.swatches[ice ? 2 : key];
             float mix = ice ? 1 : blend * .01f;
@@ -98,6 +100,17 @@ internal sealed partial class EquipmentLook
         }
 
         private static byte Channel(float c) => c <= 0 ? (byte)0 : c >= 255 ? (byte)255 : (byte)(c + .5f);
+        internal Color32 GuardianMask(Color32 mask)
+        {
+            if (swatch == 2) return mask; // Straps and recessed lining.
+            // R = roughness, B = metallic. Preserve fine variation and already metallic fasteners.
+            int roughness = swatch == 0 ? 122 : 102;
+            int metallic = swatch == 0 ? 184 : 210;
+            mask.r = (byte)(roughness + (mask.r - 150) / 2);
+            mask.b = (byte)Math.Max(metallic, (int)mask.b);
+            return mask;
+        }
+
         internal Color32 Paint(Color32 original)
         {
             int light = (original.r * 26 + original.g * 62 + original.b * 12 + 50) / 100;
@@ -115,7 +128,7 @@ internal sealed partial class EquipmentLook
         }
     }
 
-    internal static void Apply(Map map, Color32[] pixels, int width, int height)
+    internal static void Apply(Map map, Color32[] pixels, int width, int height, bool guardianMask = false)
     {
         var columns = new int[width];
         for (int x = 0; x < width; x++) columns[x] = (2*x + 1) * map.Width / (2*width);
@@ -123,7 +136,10 @@ internal sealed partial class EquipmentLook
         {
             int row = (2*y + 1) * map.Height / (2*height) * map.Width;
             for (int x = 0, p = y*width; x < width; x++, p++)
-                pixels[p] = map.RecipeBook[map.Cells[row + columns[x]]].Paint(pixels[p]);
+            {
+                var recipe = map.RecipeBook[map.Cells[row + columns[x]]];
+                pixels[p] = guardianMask ? recipe.GuardianMask(pixels[p]) : recipe.Paint(pixels[p]);
+            }
         }
     }
 }

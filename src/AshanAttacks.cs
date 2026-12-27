@@ -42,6 +42,12 @@ internal sealed partial class ExpansionMechanics
         var w = e.Weapon;
         var u = e.Initiator;
         if (w == null || u?.IsPlayerFaction != true) return;
+        if (w.Blueprint.IsMelee && At(u,4,12)) e.AdditionalCriticalMultiplier.Add(Mod.UntypedStackable,1);
+        if (w.Blueprint.IsMelee && At(u,9,12) && Stack(u,"Charge",20) >= 10)
+            e.AdditionalCriticalMultiplier.Add(Mod.UntypedStackable,1);
+        if (w.Blueprint.IsRanged && At(u,7,10))
+            e.AdditionalCriticalMultiplier.Add(Mod.UntypedStackable,At(u,7,12) && MainHand(u)==2 && Crossbow(w) ? 2 : 1);
+        if (w.Blueprint.IsRanged && Gear(u,"snatching-gloves")) e.AddDamageModifier(6,Origin(u,"snatching-gloves"),Mod.UntypedStackable);
         if (w.Blueprint.IsRanged && Has(u, 34)) e.CriticalEdgeBonus++;
         if (W(w, "dwarven-shield")) e.IncreaseWeaponSize(1);
         if (W(w, "hollow-reaper-scythe") || W(w, "crimson-scythe")) e.CriticalEdgeBonus += 2;
@@ -76,6 +82,13 @@ internal sealed partial class ExpansionMechanics
         }
         if (w.Blueprint.IsRanged)
         {
+            Bonus("captains-hat",3,Mod.Insight);
+            Bonus("snatching-gloves",4,Mod.Competence);
+            if (Archery(w.Blueprint.Category) != 0 && Gear(u,"treeborn-quiver"))
+            {
+                Bonus("treeborn-quiver",2,Mod.UntypedStackable);
+                e.IgnoreRangedPenalty = true;
+            }
             if (W(w, "emerald-yumi-bow") || W(w, "ideal-crossbow") && Turn(u).firstShot)
                 e.IgnoreRangedPenalty = true;
             if (Has(u, 32)) e.AddModifier(2, Source(u, 32), Mod.UntypedStackable);
@@ -112,10 +125,16 @@ internal sealed partial class ExpansionMechanics
     {
         var u = e.Initiator;
         if (u?.IsPlayerFaction != true || e.Weapon == null || e.Target == null) return;
-        if (e.Weapon.Blueprint.IsRanged && Has(u, 35) && Turn(u).shots++ < 2)
+        if (e.Weapon.Blueprint.IsRanged && Has(u, 35) && Turn(u).shots++ < (At(u,7,10) ? 4 : 2))
         {
             e.ReplaceAttackType = true;
             e.AttackTypeReplacement = AttackType.RangedTouch;
+        }
+        if (At(u,4,10) && (e.IsCharge || e.IsFullAttack && e.IsFirstAttack) && First(u,"breaker"))
+        {
+            e.ReplaceAttackType = true;
+            e.AttackTypeReplacement = e.Weapon.Blueprint.IsRanged ? AttackType.RangedTouch : AttackType.Touch;
+            Timed(u,e.Target,"Rout");
         }
     }
 
@@ -132,6 +151,11 @@ internal sealed partial class ExpansionMechanics
             else if (ranged && Gear(t, "cloak-of-sylanna")) e.SetMissChance(25);
         }
         if (!u.IsPlayerFaction || w == null) return;
+        if (ranged && Gear(u,"snatching-gloves")) e.DoNotProvokeAttacksOfOpportunity = true;
+        if (ranged && Gear(u,"captains-hat")) e.CriticalConfirmationBonus += 4;
+        if (At(u,5,10) || ranged && Crossbow(w) && MainHand(u)==2 && At(u,7,12)) e.AutoCriticalConfirmation = true;
+        if (ranged && (At(u,7,10) || Archery(w.Blueprint.Category)!=0 && Gear(u,"treeborn-quiver")
+            && UnitPartConcealment.Calculate(u,t,true)==Concealment.Partial)) e.IgnoreConcealment = true;
         if (W(w, "axe-of-mountain-lords")) Turn(u).mountain = First(u, "mountain");
         int insight = Gear(u, "thunderblades-helmet") || ranged && Gear(u, "all-seeing-crown") ? 4 : 0;
         e.CriticalConfirmationBonus += insight;
@@ -175,6 +199,12 @@ internal sealed partial class ExpansionMechanics
             Gear(t, "pauldrons-of-the-protector") && First(t, "parry")) e.AutoMiss = true;
         if (!e.IsHit && Gear(t, "pirate-armour")) Timed(t, t, "Riposte");
         if (!e.AttackType.IsMelee()) return;
+        if (At(t,3,10) && First(t,"bastion"))
+        {
+            Strike(t,u,Element(8,Energy.Holy));
+            using var protectedUnits = Allies(t);
+            foreach (var ally in protectedUnits.Items) Timed(t,ally,"Bastion",1);
+        }
         if (Has(t, 41) && First(t, "shock"))
             Around(t, t, 15, x => { Strike(t, x, Element(2, Energy.Electricity, true)); Strike(t, x, Element(2, Energy.Sonic)); Timed(t, x, "Shock"); });
         if (Gear(t, "cloak-of-arkath")) Strike(t, u, Element(4, Energy.Fire));
@@ -192,6 +222,8 @@ internal sealed partial class ExpansionMechanics
         if (!_inExtraAttack && e.IsFullAttack && w.Blueprint.IsRanged && Gear(u, "ring-of-swiftness") && First(u, "swiftShot"))
             TriggerFreeExtraAttack(u, t, w);
         if (!roll.IsHit) return;
+        if (w.Blueprint.IsRanged && Gear(u,"kierans-armor")) Timed(u,u,"KieranDodge",1);
+        if (w.Blueprint.IsMelee && At(u,1,12) && !t.State.IsDead) Increase(u,t,"Doom",3);
         bool crit = roll.IsCriticalConfirmed;
         if (Gear(u, "cloak-of-arkath")) Timed(u, t, "Burn");
         if (Gear(u, "cloak-of-ylath")) Timed(u, t, "Storm");
@@ -253,10 +285,20 @@ internal sealed partial class ExpansionMechanics
             bool off = w == u.Body.SecondaryHand.MaybeWeapon;
             if (dual && !_inExtraAttack && First(u, "secondBlade")) TriggerFreeExtraAttack(u, t, u.Body.SecondaryHand.MaybeWeapon);
             if (!dual && First(u, "cleave")) Around(u, t, 10, x => { Strike(u, x, Element(2, Energy.Electricity, true)); Strike(u, x, Physical(2, Form.Piercing)); });
-            if (Has(u, 42)) Increase(u, u, "Charge", 10, dual ? 1 : 2);
+            if (Has(u, 42)) Increase(u, u, "Charge", At(u,9,10) ? 20 : 10, dual ? 1 : 2);
+            if (At(u,9,10) && Stack(u,"Charge",20)==20 && First(u,"overload"))
+                Around(u,t,20,x => { Strike(u,x,Element(12,Energy.Electricity,At(u,9,12))); Strike(u,x,Force(12)); });
             if (Has(u, 43) && First(u, dual && off ? "leftStorm" : "rightStorm"))
             {
-                Strike(u, t, Element(dual ? 3 : 6, Energy.Electricity, true)); Strike(u, t, Force(dual ? 3 : 6));
+                bool storm = At(u,9,12) && Stack(u,"Charge",20) >= 10;
+                var bolt = Element(dual ? 3 : 6, Energy.Electricity, true);
+                var wave = Force(dual ? 3 : 6);
+                if (storm) { bolt.BonusPercent += 50; wave.BonusPercent += 50; }
+                Strike(u,t,bolt);
+                Strike(u,t,wave);
+                if (storm && !t.State.IsDead && !Rulebook.Trigger(new RuleSavingThrow(t,SavingThrowType.Fortitude,
+                    15 + u.Descriptor.Progression.CharacterLevel/2 + u.Stats.GetAttribute(GetBestCombatOrMentalStat(u)).Bonus)).Success)
+                    ApplyTimedBuff(t,u,BlueprintGuid.Parse("09d39b38bb7c6014394b6daced9bacd3"),1);
                 GameHelper.HealDamage(u, u, dual ? 20 : 40, Source(u, 43));
             }
         }
@@ -265,6 +307,7 @@ internal sealed partial class ExpansionMechanics
 
     internal static void AshanBefore(RuleRollD20 e)
     {
+        BestRoll(e);
         if (e.Initiator?.IsPlayerFaction == true && !e.IsFake && Rulebook.CurrentContext?.PreviousEvent is RuleAttackRoll { IsFake: false } && Gear(e.Initiator, "Fortune"))
             e.AddReroll(1, true, Origin(e.Initiator, "Fortune"));
     }

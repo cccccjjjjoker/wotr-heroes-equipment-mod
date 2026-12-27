@@ -69,7 +69,7 @@
   "IsNonRemovable": false,
   "m_EquipmentEntity": "!bp_dbdac8824f516d647816bb2a353ed311",
   "m_EquipmentEntityAlternatives": [],
-  "m_ForcedRampColorPresetIndex": 3,
+  "m_ForcedRampColorPresetIndex": 0,
   "m_Enchantments": [
    "!bp_2d027067c2ab5ba8b8296ecbc8b43a16"
   ],

@@ -230,7 +230,7 @@
    "p": [
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -307,14 +307,15 @@
     0,
     0,
     0,
+    2,
     1,
-    1,
     0,
     0,
     0,
-    0,
+    2,
     0
-   ]
+   ],
+   "divineWeaponOnly": true
   },
   {
    "id": "65df8a5df9015c2cbaa122e92f899eab",
@@ -324,7 +325,7 @@
    "universal": false,
    "p": [
     1,
-    2,
+    3,
     0,
     0,
     0,
@@ -521,9 +522,10 @@
     0,
     0,
     0,
-    0,
+    1,
     0
-   ]
+   ],
+   "divineWeaponOnly": true
   },
   {
    "id": "3712f5d43a885ccb81e415a1dc21d157",
@@ -596,7 +598,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0
    ]
@@ -648,11 +650,11 @@
    "p": [
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0
@@ -692,7 +694,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0
    ]
   },
@@ -951,7 +953,7 @@
    "universal": false,
    "p": [
     0,
-    2,
+    4,
     0,
     0,
     0,
@@ -975,7 +977,7 @@
     0,
     0,
     2,
-    0,
+    1,
     0,
     0,
     0
@@ -996,7 +998,7 @@
     0,
     0,
     0,
-    0,
+    1,
     0
    ]
   },
@@ -1028,11 +1030,11 @@
    "p": [
     0,
     0,
+    2,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0
@@ -1047,13 +1049,13 @@
    "p": [
     0,
     0,
-    2,
+    3,
     0,
     0,
     0,
+    1,
     0,
-    0,
-    0,
+    1,
     0
    ]
   },
@@ -1066,7 +1068,7 @@
    "p": [
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -1085,11 +1087,11 @@
    "p": [
     0,
     0,
+    2,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0
@@ -1162,10 +1164,10 @@
     0,
     0,
     0,
+    2,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
     0,
     0,
     0
@@ -1181,10 +1183,10 @@
     0,
     0,
     0,
+    2,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
     0,
     0,
     0
@@ -1200,10 +1202,10 @@
     0,
     0,
     0,
-    2,
+    3,
     0,
     0,
-    0,
+    1,
     0,
     0,
     0
@@ -1219,10 +1221,10 @@
     0,
     0,
     0,
+    2,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
     0,
     0,
     0
@@ -1258,7 +1260,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -1296,7 +1298,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -1315,7 +1317,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -1334,7 +1336,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -1392,7 +1394,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -1411,8 +1413,8 @@
     0,
     0,
     0,
+    2,
     1,
-    0,
     0,
     0,
     0
@@ -1432,7 +1434,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0
    ]
@@ -1449,8 +1451,8 @@
     0,
     0,
     0,
-    2,
-    0,
+    3,
+    1,
     0,
     0,
     0
@@ -1465,11 +1467,11 @@
    "p": [
     0,
     0,
-    0,
-    0,
-    0,
-    0,
     1,
+    0,
+    0,
+    0,
+    2,
     0,
     0,
     0
@@ -1488,7 +1490,7 @@
     0,
     0,
     0,
-    2,
+    3,
     0,
     0,
     0
@@ -1507,7 +1509,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0
@@ -1522,11 +1524,11 @@
    "p": [
     0,
     0,
-    0,
-    0,
-    0,
-    0,
     1,
+    0,
+    0,
+    0,
+    2,
     0,
     0,
     0
@@ -1541,11 +1543,11 @@
    "p": [
     0,
     0,
+    1,
     0,
     0,
     0,
-    0,
-    2,
+    3,
     0,
     0,
     0
@@ -1717,7 +1719,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0
    ]
@@ -1866,7 +1868,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     1,
     0,
@@ -1884,14 +1886,15 @@
     0,
     0,
     0,
+    2,
     1,
-    1,
     0,
     0,
     0,
-    0,
+    2,
     0
-   ]
+   ],
+   "divineWeaponOnly": true
   },
   {
    "id": "1343a739bc87526d9ad31f8b77be0af3",
@@ -1901,7 +1904,7 @@
    "universal": false,
    "p": [
     1,
-    2,
+    4,
     0,
     0,
     0,
@@ -1928,7 +1931,7 @@
     1,
     0,
     0,
-    1
+    2
    ]
   },
   {
@@ -1942,7 +1945,7 @@
     1,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -1959,13 +1962,13 @@
    "p": [
     0,
     0,
+    1,
     0,
     0,
     0,
     0,
     0,
-    0,
-    2,
+    3,
     0
    ]
   },
@@ -1982,9 +1985,9 @@
     0,
     0,
     0,
+    1,
     0,
-    0,
-    2,
+    3,
     0
    ]
   },
@@ -2003,7 +2006,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0
    ]
   },
@@ -2060,7 +2063,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0
    ]
   },
@@ -2118,7 +2121,7 @@
     1,
     0,
     0,
-    2
+    3
    ]
   },
   {
@@ -2137,7 +2140,7 @@
     0,
     0,
     0,
-    2
+    3
    ]
   },
   {
@@ -2232,7 +2235,7 @@
     0,
     0,
     0,
-    1
+    2
    ]
   },
   {
@@ -2265,7 +2268,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0,
     0,
@@ -2281,7 +2284,7 @@
    "universal": false,
    "p": [
     0,
-    2,
+    3,
     0,
     0,
     0,
@@ -2307,7 +2310,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0
    ]
   },
@@ -2321,14 +2324,15 @@
     0,
     0,
     0,
+    2,
     1,
-    1,
     0,
     0,
     0,
-    0,
+    2,
     0
-   ]
+   ],
+   "divineWeaponOnly": true
   },
   {
    "id": "79e1cf1b10df51198b276513aec5768a",
@@ -2363,7 +2367,7 @@
     0,
     0,
     0,
-    1,
+    2,
     0,
     0
    ]
@@ -2414,7 +2418,7 @@
    "universal": false,
    "p": [
     0,
-    1,
+    3,
     0,
     0,
     1,
@@ -2509,7 +2513,7 @@
    "universal": false,
    "p": [
     1,
-    1,
+    2,
     0,
     0,
     0,
@@ -2918,6 +2922,101 @@
     0,
     0
    ]
+  },
+  {
+   "id": "d1dba3128912503fab10700b1ebcb31d",
+   "name": "基兰之甲",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "975b310ec29b5d12ae17e8b68810a99a",
+   "name": "船长帽",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "c4a7e89e98a252d78a974352a45d2188",
+   "name": "迅掠手套",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "24da428cbed35c5f8829a6b8a709cbde",
+   "name": "树生箭袋",
+   "core": 7,
+   "weapon": false,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "4240f204c828578ebf51546a3404c4f0",
+   "name": "艾尔拉思圣裁大砍刀",
+   "core": -1,
+   "weapon": true,
+   "universal": false,
+   "p": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
   }
  ],
  "tiers": [
@@ -2953,9 +3052,9 @@
    "s": 0,
    "need": 8,
    "title": "亡灵统御",
-   "desc": "友方不死生物的全部属性获得 +6 污邪加值和伤害减免 10/善良。死灵系法术豁免难度等级 +2，心智影响法术豁免难度等级 +3。\n冥法连咏。仅限装备者本人，每场战斗一次。以标准动作成功施放一道五环及以上的死灵系法术，或一道任意环级的巫妖道途专属法术后，本轮内可用自由动作施放下一道一至四环的任意学派法术。两道法术均须来自法术书，照常消耗法术位和材料。",
+   "desc": "友方不死生物的全部属性获得 +6 污邪加值和伤害减免 10/善良。死灵系法术豁免难度等级 +2，心智影响法术豁免难度等级 +3。\n冥法连咏。获得同名主动开关能力，每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放法术书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为自由动作（不限环级，照常消耗法术位，每轮至多触发一次）。",
    "titleEn": "Undead Mastery",
-   "descEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. Once per combat, after successfully casting a necromancy spell of 5th level or higher or an exclusive Lich spell of any level as a standard action, the wearer can cast their next spell of 1st to 4th level from any school as a free action this round. Both spells must come from your spellbook and consume spell slots and material components as usual.",
+   "descEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3.\nNecromantic Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a spell from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a free action this round (consumes spell slots as usual, once per round).",
    "baseZh": "友方不死生物的全部属性获得 +6 污邪加值和伤害减免 10/善良。死灵系法术豁免难度等级 +2，心智影响法术豁免难度等级 +3。",
    "baseEn": "Allied undead gain a +6 profane bonus to all ability scores and DR 10/good. The DC of your necromancy spells increases by 2 and that of your mind-affecting spells increases by 3."
   },
@@ -2964,9 +3063,9 @@
    "s": 0,
    "need": 10,
    "title": "大巫妖",
-   "desc": "智力、感知与魅力各 +4，所有法术豁免难度等级 +3，每次休息已掌握的 1 至 10 环法术位各增加 1 个。免疫流血、毒素、疾病与震慑。死灵系与巫妖道途专属伤害法术的基础伤害骰数提高 35%（可受法术强效与法术极效加成）。",
+   "desc": "智力、感知与魅力各 +4，所有法术豁免难度等级 +3，每次休息已掌握的 1 至 10 环法术位各增加 1 个。免疫流血、毒素、疾病与震慑。死灵系与巫妖道途专属伤害法术的基础伤害骰数提高 35%（可受「法术强效」与「法术极效」加成）。所有超魔专长应用时的环级消耗降低 1 级（单项最低为 +0 环，视同拥有全部「偏好超魔」，同类不叠加）。",
    "titleEn": "Archlich",
-   "descEn": "You gain +4 to Intelligence, Wisdom, and Charisma, +3 to all spell DCs, and +1 spell slot per rest for each spell level you know from 1st to 10th. You are immune to bleed, poison, disease, and stun. The base damage dice of your necromancy and exclusive Lich damage spells increase by 35% (scales with Empower Spell and Maximize Spell)."
+   "descEn": "You gain +4 to Intelligence, Wisdom, and Charisma, +3 to all spell DCs, and +1 spell slot per rest for each spell level you know from 1st to 10th. You are immune to bleed, poison, disease, and stun. The base damage dice of your necromancy and exclusive Lich damage spells increase by 35% (scales with Empower Spell and Maximize Spell). All metamagic feats cost 1 fewer spell level to apply (minimum +0 per metamagic; counts as Favorite Metamagic and does not stack with the same benefit)."
   },
   {
    "id": "1545eee697df5e01a6289412c8fafade",
@@ -2982,9 +3081,9 @@
    "s": 0,
    "need": 14,
    "title": "永恒不朽",
-   "desc": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复已消耗的最高环级法术位 1 个，自 10 环向下顺延。每次休息，7–10 环每环至多恢复 2 个，4–6 环各 3 个，1–3 环各 4 个。无论能否恢复法术位，均为 30 英尺内友方不死生物回复 80 点生命值。\n死域凋零。获得同名自由动作主动能力，每次休息可使用 2 + 神话阶层次。开启后 2 轮内，自身施放的死灵系与巫妖道途专属法术伤害提高 40%。",
+   "desc": "所有法术施法者等级 +1，咒法系法术豁免难度等级 +1。每场战斗首次击杀非召唤敌人时，恢复已消耗的最高环级法术位 1 个，自 10 环向下顺延。每次休息，7–10 环每环至多恢复 2 个，4–6 环各 3 个，1–3 环各 4 个。无论能否恢复法术位，均为 30 英尺内友方不死生物回复 80 点生命值。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。\n死域凋零。获得同名自由动作主动能力，每次休息可使用 2 + 神话阶层次。开启后 2 轮内，自身施放的死灵系与巫妖道途专属法术伤害提高 40%。",
    "titleEn": "Eternal Reign",
-   "descEn": "Caster level +1 and conjuration DC +1. The first non-summoned enemy slain each combat restores your highest expended spell slot, starting at level 10. Per rest, restore up to 2 slots per level at levels 7–10, 3 at 4–6, and 4 at 1–3. Allied undead within 30 feet heal 80 HP even if no slot is restored.\nWithering Domain. You gain an active free action ability usable 2 + Mythic Rank times per rest. For 2 rounds, your necromancy and exclusive Lich spells deal 40% increased damage."
+   "descEn": "Caster level +1 and conjuration DC +1. The first non-summoned enemy slain each combat restores your highest expended spell slot, starting at level 10. Per rest, restore up to 2 slots per level at levels 7–10, 3 at 4–6, and 4 at 1–3. Allied undead within 30 feet heal 80 HP even if no slot is restored. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost.\nWithering Domain. You gain an active free action ability usable 2 + Mythic Rank times per rest. For 2 rounds, your necromancy and exclusive Lich spells deal 40% increased damage."
   },
   {
    "id": "895faa2bed645dcd98eae84842cdfd9b",
@@ -3000,9 +3099,9 @@
    "s": 1,
    "need": 4,
    "title": "四重灾厄",
-   "desc": "30 英尺内敌人陷入迟缓与战栗，力量和敏捷 -4，攻击和豁免检定 -2。自身近战伤害 +6。",
+   "desc": "30 英尺内敌人陷入迟缓与战栗，力量和敏捷 -4，攻击和豁免检定 -2。自身近战伤害 +6。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。",
    "titleEn": "Fourfold Curse",
-   "descEn": "Enemies within 30 feet are slowed and shaken and take a –4 penalty to Strength and Dexterity and a –2 penalty on attack rolls and saving throws. You gain +6 to melee damage."
+   "descEn": "Enemies within 30 feet are slowed and shaken and take a –4 penalty to Strength and Dexterity and a –2 penalty on attack rolls and saving throws. You gain +6 to melee damage. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells."
   },
   {
    "id": "ddbb1883b97351e6829ba160535efaba",
@@ -3036,36 +3135,36 @@
    "s": 2,
    "need": 2,
    "title": "奥术洞察",
-   "desc": "法术穿透检定获得 +4 加值，所有法术的施法者等级获得 +2 加值、豁免难度等级获得 +1 加值。",
+   "desc": "法术穿透检定获得 +4 加值，所有法术的施法者等级获得 +2 加值、豁免难度等级获得 +1 加值。自发施法者应用超魔时不再将施法时间延长为整轮动作。",
    "titleEn": "Arcane Insight",
-   "descEn": "You gain +4 on checks to overcome spell resistance, +2 to caster level and +1 to spell DCs."
+   "descEn": "You gain +4 on checks to overcome spell resistance, +2 to caster level and +1 to spell DCs. Spontaneous casters no longer increase casting time to a full-round action when applying metamagic."
   },
   {
    "id": "65a80bb589db51b1883e623aa85ca745",
    "s": 2,
    "need": 4,
    "title": "魔力涌动",
-   "desc": "所有法术的每个伤害骰额外造成 2 点力场伤害；免疫心智影响效应与麻痹状态；每场战斗首次施放 6 环及以上法术时，目标在该次法术的豁免检定承受 -3 减值。",
+   "desc": "所有法术的每个伤害骰额外造成 2 点力场伤害；免疫心智影响效应与麻痹状态；每场战斗首次施放 6 环及以上法术时，目标在该次法术的豁免检定承受 -3 减值。获得「偏好超魔（增效）」。",
    "titleEn": "Surge of Power",
-   "descEn": "Your spells deal 2 additional points of force damage per damage die. You are immune to mind-affecting effects and paralysis. Each combat, targets take a –3 penalty on saves against your first spell of 6th level or higher."
+   "descEn": "Your spells deal 2 additional points of force damage per damage die. You are immune to mind-affecting effects and paralysis. Each combat, targets take a –3 penalty on saves against your first spell of 6th level or higher. You gain Favorite Metamagic (Bolstered)."
   },
   {
    "id": "8d1db70e083c5422a780034e55900029",
    "s": 2,
    "need": 6,
    "title": "大法师真传",
-   "desc": "智力、感知与魅力属性值各获得 +4 加值，每次休息 6 至 9 环法术位各增加 1 个。每轮限 1 次，施放单体伤害或控制法术时自动向 30 英尺内另一名敌人弹射一次。",
+   "desc": "智力、感知与魅力属性值各获得 +4 加值，每次休息 6 至 9 环法术位各增加 1 个。每轮限 1 次，施放单体伤害或控制法术时自动向 30 英尺内另一名敌人弹射一次。获得「偏好超魔（强效）」。",
    "titleEn": "Archmage’s Legacy",
-   "descEn": "You gain +4 to Intelligence, Wisdom and Charisma and one additional daily spell slot of each level from 6th to 9th. Once per round, a single-target damage or control spell also strikes another enemy within 30 feet."
+   "descEn": "You gain +4 to Intelligence, Wisdom and Charisma and one additional daily spell slot of each level from 6th to 9th. Once per round, a single-target damage or control spell also strikes another enemy within 30 feet. You gain Favorite Metamagic (Empower)."
   },
   {
    "id": "6096dd920df356fd8bf6150697609391",
    "s": 2,
    "need": 8,
    "title": "先知预演",
-   "desc": "每场战斗首次弹射法术使目标进行豁免检定时，掷两次并取较低结果。",
+   "desc": "每场战斗首次弹射法术使目标进行豁免检定时，掷两次并取较低结果。获得「偏好超魔（加剧）」。",
    "titleEn": "Foresight",
-   "descEn": "The first time each combat a target saves against a bouncing spell, it rolls twice and takes the worse result."
+   "descEn": "The first time each combat a target saves against a bouncing spell, it rolls twice and takes the worse result. You gain Favorite Metamagic (Intensified)."
   },
   {
    "id": "c5a588703e965c24a24af2366d1e39c0",
@@ -3081,9 +3180,9 @@
    "s": 3,
    "need": 4,
    "title": "圣堂光辉",
-   "desc": "当前队伍所有友军的攻击检定与所有豁免检定 +3，武器视同善良阵营与寒铁材质。30 英尺内邪恶敌人的攻击检定 -2。",
+   "desc": "当前队伍所有友军的攻击检定与所有豁免检定 +3，武器视同善良阵营与寒铁材质。30 英尺内邪恶敌人的攻击检定 -2。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。",
    "titleEn": "Radiance of Heaven",
-   "descEn": "All party members gain +3 on attack rolls and saving throws. Their weapons count as good-aligned and cold iron. Evil enemies within 30 feet take a –2 penalty on attack rolls."
+   "descEn": "All party members gain +3 on attack rolls and saving throws. Their weapons count as good-aligned and cold iron. Evil enemies within 30 feet take a –2 penalty on attack rolls. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells."
   },
   {
    "id": "d6556a722ed350edbb18f6cc383b2542",
@@ -3180,36 +3279,36 @@
    "s": 6,
    "need": 2,
    "title": "龙血",
-   "desc": "最大生命值提高角色等级×5，所有豁免检定获得 +3 加值，并免疫眩晕与恐惧效应。",
+   "desc": "最大生命值提高角色等级×5，所有豁免检定获得 +3 加值，并免疫眩晕与恐惧效应。自发施法者应用超魔时不再将施法时间延长为整轮动作。",
    "titleEn": "Dragon Blood",
-   "descEn": "Your maximum hit points increase by 5 per character level. You gain +3 on saving throws and immunity to daze and fear."
+   "descEn": "Your maximum hit points increase by 5 per character level. You gain +3 on saving throws and immunity to daze and fear. Spontaneous casters no longer increase casting time to a full-round action when applying metamagic."
   },
   {
    "id": "63d39d14bfed5076b6f3bd0478323423",
    "s": 6,
    "need": 4,
    "title": "龙神降福",
-   "desc": "所有属性各获得 +4 加值，攻击与施法无视常规元素抗性。每场战斗 1 次，承受致命伤害时保留 1 点生命值持续 1 轮并回复 120 点生命值。",
+   "desc": "所有属性各获得 +4 加值，攻击与施法无视常规元素抗性。每场战斗 1 次，承受致命伤害时保留 1 点生命值持续 1 轮并回复 120 点生命值。获得「偏好超魔（增效）」。",
    "titleEn": "Blessing of the Dragon Gods",
-   "descEn": "You gain +4 to all ability scores. Your attacks and spells ignore ordinary elemental resistances. Once per combat, lethal damage instead heals you for 120 hit points and prevents your hit points from falling below 1 for 1 round."
+   "descEn": "You gain +4 to all ability scores. Your attacks and spells ignore ordinary elemental resistances. Once per combat, lethal damage instead heals you for 120 hit points and prevents your hit points from falling below 1 for 1 round. You gain Favorite Metamagic (Bolstered)."
   },
   {
    "id": "ede2e556f3b652b481357f24ba79fc51",
    "s": 6,
    "need": 6,
    "title": "龙息回响",
-   "desc": "首次元素伤害在目标周围 10 英尺对敌方附加同属性 6d6 伤害。每轮一次。",
+   "desc": "首次元素伤害在目标周围 10 英尺对敌方附加同属性 6d6 伤害。每轮一次。获得「偏好超魔（强效）」。",
    "titleEn": "Echoing Breath",
-   "descEn": "Once per round, dealing elemental damage deals another 6d6 points of the same type to enemies within 10 feet of the target."
+   "descEn": "Once per round, dealing elemental damage deals another 6d6 points of the same type to enemies within 10 feet of the target. You gain Favorite Metamagic (Empower)."
   },
   {
    "id": "8074238e54f152939a0e33fedf7de308",
    "s": 6,
    "need": 8,
    "title": "群龙觉醒",
-   "desc": "每场战斗首次使用雷霆龙息或冥龙吐息后 3 轮内，每轮首次以武器或法术伤害敌人时额外造成 10d6 点对应属性伤害。",
+   "desc": "每场战斗首次使用雷霆龙息或冥龙吐息后 3 轮内，每轮首次以武器或法术伤害敌人时额外造成 10d6 点对应属性伤害。获得「偏好超魔（加剧）」。",
    "titleEn": "Awakening of the Dragons",
-   "descEn": "For 3 rounds after your first use of Thunder Breath or Nether Breath each combat, your first damaging weapon hit or spell each round deals an additional 10d6 points of the corresponding damage type."
+   "descEn": "For 3 rounds after your first use of Thunder Breath or Nether Breath each combat, your first damaging weapon hit or spell each round deals an additional 10d6 points of the corresponding damage type. You gain Favorite Metamagic (Intensified)."
   },
   {
    "id": "0862964f13d6557c8d61e6e507c413bc",
@@ -3226,8 +3325,8 @@
    "need": 4,
    "title": "疾风箭雨",
    "titleEn": "Windfall",
-   "desc": "先攻 +4。远程攻击视同寒铁与精金，无视 15 点物理伤害减免。每轮首次远程命中施加「猎物印记」，使目标防御等级 -2，持续 2 轮。",
-   "descEn": "Initiative +4. Ranged attacks count as cold iron and adamantine and bypass 15 DR. Your first ranged hit each round marks the prey, reducing AC by 2 for 2 rounds."
+   "desc": "先攻 +4。远程攻击视同寒铁与精金，无视 15 点物理伤害减免。每轮首次远程命中施加「猎物印记」，使目标防御等级 -2，持续 2 轮。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。",
+   "descEn": "Initiative +4. Ranged attacks count as cold iron and adamantine and bypass 15 DR. Your first ranged hit each round marks the prey, reducing AC by 2 for 2 rounds. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells."
   },
   {
    "id": "6ad452c8c862538e9cd8dc15cbf4d10a",
@@ -3253,8 +3352,8 @@
    "need": 2,
    "title": "神谕启示",
    "titleEn": "Revelation",
-   "desc": "施法者等级 +2，法术穿透检定 +4。1–9 环范围法术自动获得「法术甄选」。",
-   "descEn": "Caster level +2, spell penetration +4. Area spells of levels 1–9 are Selective."
+   "desc": "施法者等级 +2，法术穿透检定 +4，先攻检定 +6。1–9 环范围法术自动获得「法术甄选」，并获得「偏好超魔（甄选）」。",
+   "descEn": "Caster level +2, spell penetration +4, and initiative +6. Area spells of levels 1–9 are automatically Selective, and you gain Favorite Metamagic (Selective)."
   },
   {
    "id": "0bdd11871f7f5917abbcfe7e324147e8",
@@ -3262,8 +3361,8 @@
    "need": 4,
    "title": "真言共鸣",
    "titleEn": "Resounding Word",
-   "desc": "真言、音波及阵营法术的施法者等级 +3，豁免难度等级 +2。4–9 环法术位各 +1。",
-   "descEn": "Words of alignment, sonic and alignment spells gain +3 caster level and +2 DC. One extra spell slot per level from 4th to 9th."
+   "desc": "真言、音波及阵营法术的施法者等级 +3，豁免难度等级 +2。每次休息 1–3 环法术位各增加 5 个，4–6 环法术位各增加 3 个。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。",
+   "descEn": "Words of alignment, sonic, and alignment spells gain +3 caster level and +2 DC. Gain +5 daily spell slots of levels 1–3 and +3 of levels 4–6. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells."
   },
   {
    "id": "cb64727d21315034989ed25b9b1ff407",
@@ -3271,8 +3370,8 @@
    "need": 6,
    "title": "震天敕令",
    "titleEn": "Divine Edict",
-   "desc": "每场战斗首次施放 7 环或以上法术时，改用迅捷动作，法术穿透检定 +15，目标豁免 -4。",
-   "descEn": "The first spell of 7th level or higher each combat is a swift action. It gains +15 spell penetration and imposes –4 on saving throws."
+   "desc": "每场战斗首次施放 7 环或以上法术时，改用迅捷动作，法术穿透检定 +15，目标豁免 -4。\n神谕连咏。获得同名主动开关能力，每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放一道神术时消耗 1 次，使本轮内施放的下一道神术改为自由动作（不限环级，照常消耗法术位，每轮至多触发一次）。",
+   "descEn": "The first spell of 7th level or higher each combat is a swift action, gains +15 spell penetration, and imposes –4 on saving throws.\nDivine Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a divine spell expends 1 use and lets you cast your next divine spell of any level as a free action this round (consumes spell slots as usual, once per round)."
   },
   {
    "id": "cd213fbae43d58d0ac4ef73650b6fe59",
@@ -3280,8 +3379,8 @@
    "need": 8,
    "title": "神言降世",
    "titleEn": "The Word Incarnate",
-   "desc": "施法者等级再 +3。每轮首次施放真言或 7 环以上法术时，为 30 英尺内的友军回复 60 点生命值。",
-   "descEn": "Gain another +3 caster level. The first word of alignment or spell of 7th level or higher each round heals allies within 30 feet for 60 HP."
+   "desc": "施法者等级再 +3。每次休息 4–6 环法术位再各增加 2 个（累计 +5），7–9 环法术位各增加 4 个。每轮首次施放真言或 7 环以上法术时，为 30 英尺内的友军回复 60 点生命值。你的真言、音波与阵营伤害法术无视常规音波/元素抗性与免疫并穿透阵营限制；对免疫目盲、耳聋、麻痹或心智影响的目标额外造成每施法者等级 1d6 点神圣伤害，并使其防御等级与豁免检定 -3，持续 2 轮。",
+   "descEn": "Gain another +3 caster level. Gain an additional +2 daily spell slots of levels 4–6 (+5 total) and +4 of levels 7–9. The first word of alignment or spell of 7th level or higher each round heals allies within 30 feet for 60 HP. Your word, sonic, and alignment damage spells bypass sonic/elemental resistances and immunities and alignment restrictions; targets immune to blindness, deafness, paralysis, or mind-affecting effects instead take 1d6 holy damage per caster level and –3 to AC and saving throws for 2 rounds."
   },
   {
    "id": "89ea321b0391550fb3a9fe1704886c5e",
@@ -3298,8 +3397,8 @@
    "need": 4,
    "title": "疾雷连斩",
    "titleEn": "Rolling Thunder",
-   "desc": "双持时每轮副手以最高基础攻击加值追加 1 击。否则每轮首次近战命中对目标及 10 英尺内敌人造成 2d6 点电击与 2d6 点穿刺伤害。每轮首次受到近战攻击时，15 英尺内敌人受到 2d6 点电击与 2d6 点音波伤害，并战栗 2 轮。",
-   "descEn": "Each round make an extra off-hand attack at full base attack bonus when dual-wielding. Otherwise the first melee hit deals 2d6 electricity and 2d6 piercing damage within 10 feet. The first incoming melee attack each round deals 2d6 electricity and 2d6 sonic damage to enemies within 15 feet and shakes them for 2 rounds."
+   "desc": "双持时每轮副手以最高基础攻击加值追加 1 击。否则每轮首次近战命中对目标及 10 英尺内敌人造成 2d6 点电击与 2d6 点穿刺伤害。每轮首次受到近战攻击时，15 英尺内敌人受到 2d6 点电击与 2d6 点音波伤害，并战栗 2 轮。获得「偏好超魔（延时）」、「持久法术」与「高等持久法术」。",
+   "descEn": "Each round make an extra off-hand attack at full base attack bonus when dual-wielding. Otherwise the first melee hit deals 2d6 electricity and 2d6 piercing damage within 10 feet. The first incoming melee attack each round deals 2d6 electricity and 2d6 sonic damage to enemies within 15 feet and shakes them for 2 rounds. You gain Favorite Metamagic (Extend), Enduring Spells, and Greater Enduring Spells."
   },
   {
    "id": "e680688ec2115c65941bf52a9b13bc22",
@@ -3318,6 +3417,159 @@
    "titleEn": "Titan's Thunder",
    "desc": "每轮每只手首次近战命中造成 3d6 点电击与 3d6 点力场伤害，回复 20 点生命值。非双持时效果翻倍。每战首次受到致命伤害时，保留至少 1 点生命值，持续 1 轮，并回复 120 点生命值。",
    "descEn": "The first melee hit with each hand each round deals 3d6 electricity and 3d6 force damage and restores 20 HP. Double this effect when not dual-wielding. Once per combat, lethal damage leaves you at 1 HP or more for 1 round and heals 120 HP."
+  },
+  {
+   "id": "af849eb72bd15701bc0183c3233c2de9",
+   "s": 1,
+   "need": 12,
+   "title": "永夜死骑",
+   "titleEn": "Eternal Death Knight",
+   "desc": "近战攻击命中时使目标所有豁免检定与防御等级降低 2 点（可叠加至 6 点，持续 2 轮）。每轮首次近战重击或击杀敌人时，获得持续 1 轮的 80 点临时生命值并立即以最高基础攻击加值对 15 英尺内一名敌人追加一次近战攻击。免疫即死效应、能量吸取与麻痹。",
+   "descEn": "Melee hits reduce the target’s saving throws and AC by 2 (stacking up to 6 for 2 rounds). Once per round on a melee critical hit or kill, gain 80 temporary HP for 1 round and make an extra melee attack at full BAB against an enemy within 15 feet. You are immune to death effects, energy drain, and paralysis."
+  },
+  {
+   "id": "3920b1dd0d5651d8af202c201b230c34",
+   "s": 2,
+   "need": 10,
+   "title": "奥术分流",
+   "titleEn": "Arcane Convergence",
+   "desc": "施放单体伤害或控制法术时，在《亚莎八蛇杖》与「大法师真传」弹射之外，再额外向 30 英尺内一名尚未受击的敌人分裂施放一次（完整保留超魔与豁免难度等级）；若范围内无其他合法目标，改为对主目标追加一次 50% 威力的奥术回响直击。\n奥术连咏。获得同名主动开关能力，每次休息可使用 3 + 神话阶层次。开启后，本轮成功施放法术书中的一道法术时消耗 1 次，使本轮内施放的下一道法术书中的任意法术改为自由动作（每轮至多触发一次）。",
+   "descEn": "Single-target damage or control spells split to an additional unhit enemy within 30 feet independently of Staff of Asha’s Eightfold and Archmage’s Legacy (preserving metamagic and DC); if no other valid target exists, the primary target instead suffers an arcane echo for 50% power.\nArcane Chain Casting. You gain an active toggle usable 3 + Mythic Rank times per rest. While enabled, successfully casting a spell from your spellbook expends 1 use and lets you cast your next spell of any level from your spellbook as a free action this round (once per round)."
+  },
+  {
+   "id": "4e978185c5d6571bbd504d21a4b47b28",
+   "s": 2,
+   "need": 12,
+   "title": "至高奥秘",
+   "titleEn": "Supreme Arcana",
+   "desc": "施法者等级 +2，所有法术豁免难度等级 +2，法术穿透检定 +8。被你法术命中或豁免失败的敌人陷入「奥术易伤」，承受的法术伤害提高 20%，持续 2 轮。每场战斗首次触发「奥术连咏」不消耗使用次数。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。",
+   "descEn": "Caster level +2, all spell DCs +2, and spell penetration +8. Enemies hit by or failing a save against your spells become Arcanely Vulnerable, taking 20% increased spell damage for 2 rounds. Your first Arcane Chain Casting each combat does not expend a use. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost."
+  },
+  {
+   "id": "944c048a24515cfbac29d08f191edc3c",
+   "s": 3,
+   "need": 10,
+   "title": "圣城壁垒",
+   "titleEn": "Bastion of Heaven",
+   "desc": "防御等级额外 +4，所有豁免检定掷两次取较高结果。每轮首次受到近战攻击时，对攻击者触发一次 8d6 点神圣伤害的圣光反击，并使 30 英尺内友军获得伤害减免 10/邪恶，持续 1 轮。",
+   "descEn": "Gain an additional +4 to AC and roll all saving throws twice, taking the better result. Once per round when attacked in melee, retaliate for 8d6 holy damage and grant allies within 30 feet DR 10/evil for 1 round."
+  },
+  {
+   "id": "b7a5a5457f32576cbdf18888c600bc17",
+   "s": 3,
+   "need": 12,
+   "title": "天界化身",
+   "titleEn": "Celestial Avatar",
+   "desc": "30 英尺内友军的武器与伤害法术额外附加 4d6 点神圣伤害。每场战斗「天使降临」的濒死救援可额外触发 1 次（每战合计 2 次），且你自身每场战斗首次承受致命伤害时保留 1 点生命值持续 1 轮并立即回复 150 点生命值。",
+   "descEn": "Allies within 30 feet deal an additional 4d6 holy damage with weapons and damaging spells. Angelic Descent’s dying-ally rescue can trigger once more per combat (twice total), and once per combat lethal damage to you leaves you at 1 HP for 1 round and heals 150 HP."
+  },
+  {
+   "id": "b1cc027b76e3546aa6195d6240dd878d",
+   "s": 4,
+   "need": 10,
+   "title": "百战破军",
+   "titleEn": "Breaker of Armies",
+   "desc": "武器攻击无视敌方全部物理伤害减免。每轮首次冲锋或全力攻击的首击自动按目标接触防御等级结算，并使目标在 2 轮内无法触发借机攻击。",
+   "descEn": "Weapon attacks ignore all physical damage reduction. Your first attack on a charge or full attack each round targets touch AC and prevents the target from making attacks of opportunity for 2 rounds."
+  },
+  {
+   "id": "d1cdd3d07595536489373c993f966c46",
+   "s": 4,
+   "need": 12,
+   "title": "战神降世",
+   "titleEn": "Avatar of War",
+   "desc": "近战武器重击倍率提高 1 倍。每轮首次近战击杀敌人后，立即以最高基础攻击加值对攻击范围内另一名敌人追加一次斩击，并使 30 英尺内友军在 1 轮内攻击检定 +4、武器伤害提高 20%。",
+   "descEn": "Your melee weapons gain +1 to critical multiplier. Once per round on a melee kill, immediately make an extra melee attack at full BAB against another enemy within reach, and allies within 30 feet gain +4 on attack rolls and 20% increased weapon damage for 1 round."
+  },
+  {
+   "id": "c9c5d04a4836502ca10838a450dd5c4c",
+   "s": 5,
+   "need": 10,
+   "title": "无影绝杀",
+   "titleEn": "Phantom Lethality",
+   "desc": "你的偷袭攻击无视敌人的偷袭免疫与精准伤害免疫，所有武器重击确认检定自动成功。偷袭伤害额外增加 4d6。",
+   "descEn": "Your sneak attacks bypass immunity to sneak attacks and precision damage, and all weapon critical threats automatically confirm. Gain an additional 4d6 sneak attack damage."
+  },
+  {
+   "id": "2b378c30b05151b282a0d92ded82e4ed",
+   "s": 5,
+   "need": 12,
+   "title": "暗影君王",
+   "titleEn": "Sovereign of Shadows",
+   "desc": "每轮全力攻击时，主手与副手武器各以最高基础攻击加值额外追加 1 次攻击（单持武器时主手追加 1 次）。攻击带有「致命标记」的敌人时武器伤害提高 25%，且你常驻获得 50% 暗影闪避隐蔽（不受普通真实视觉以外的常规反隐破除）。",
+   "descEn": "During a full attack each round, gain 1 extra attack at full BAB with both main-hand and off-hand weapons (1 main-hand extra attack if not dual-wielding). Deal 25% increased weapon damage to enemies with Death Mark, and gain a permanent 50% shadow concealment."
+  },
+  {
+   "id": "0b4de0ce9f6e5cfdbc8fc4c111fb17dd",
+   "s": 6,
+   "need": 10,
+   "title": "真龙蜕变",
+   "titleEn": "Draconic Ascension",
+   "desc": "你施放的所有伤害法术中，基础伤害骰低于 d8 者直接升级为 d8；已为 d8 或更高者改为每个伤害骰额外造成 1 点伤害。\n圣焰转化。获得同名自由切换开关，开启后你造成的全部元素与法术伤害转化为无视抗性与免疫的神圣伤害（邪恶阵营改为污邪伤害）。",
+   "descEn": "Any damaging spell you cast with a damage die lower than d8 upgrades to d8; spells already using d8 or higher instead deal +1 damage per die.\nSacred Flame Conversion. You gain a toggle that converts all elemental and spell damage you deal into holy damage (unholy if evil), bypassing resistances and immunities."
+  },
+  {
+   "id": "42745df056285e0d89ab967a399ea423",
+   "s": 6,
+   "need": 12,
+   "title": "始祖金龙",
+   "titleEn": "Progenitor Gold Dragon",
+   "desc": "伤害法术的基础伤害骰进一步升级：低于 d10 者升级为 d10，已为 d10 或更高者再使每个伤害骰额外造成 1 点伤害（武器附带的元素伤害骰同步享受 d10 升级）。你最高的属性值额外获得 +6 加值；免疫酸蚀、寒冷、电击、火焰、负能量与能量吸取。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。",
+   "descEn": "Damaging spells further upgrade: dice below d10 become d10, and dice already d10 or higher gain an additional +1 damage per die (elemental dice on weapon hits also upgrade to d10). Your highest ability score gains an additional +6 bonus. You are immune to acid, cold, electricity, fire, negative energy, and energy drain. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost."
+  },
+  {
+   "id": "ac75949177b8519fa08cabb455405715",
+   "s": 7,
+   "need": 10,
+   "title": "破风贯穹",
+   "titleEn": "Skybreaker",
+   "desc": "远程武器攻击无视敌方全部物理伤害减免以及常规与高等隐蔽，远程重击倍率提高 1 倍。每轮以接触防御等级结算的远程攻击次数提高至前 4 次。",
+   "descEn": "Ranged weapon attacks ignore all physical DR as well as normal and total concealment, and gain +1 critical multiplier. Your first 4 ranged attacks each round target touch AC."
+  },
+  {
+   "id": "0e399f8578135dc79aeabc42ffe72a62",
+   "s": 7,
+   "need": 12,
+   "title": "神射绝响",
+   "titleEn": "Pinnacle of Archery",
+   "desc": "依据当前主手武器类型自动激活对应终极技巧：\n• 持弓（风语千弦）：每轮全力攻击额外获得 2 次最高基础攻击加值的射击；同轮内每次远程命中使本轮后续箭矢额外附加 +8 点可叠加穿刺与力场伤害。\n• 持弩（穿云裂城）：弩类重击确认自动成功且重击倍率再提高 1 倍；每次弩矢命中额外造成 4d6 点穿刺伤害，并对目标周围 15 英尺内敌人触发等额穿甲溅射冲击。",
+   "descEn": "Automatically activates the matching mastery based on your equipped ranged weapon:\n• Bow (Thousand-String Gale): Gain 2 extra attacks at full BAB during a full attack; each ranged hit grants a stacking +8 piercing and force damage bonus to subsequent arrows this round.\n• Crossbow (Siegebreaker Bolt): Crossbow critical threats automatically confirm and gain an additional +1 critical multiplier; each hit deals an extra 4d6 piercing damage and triggers an armor-piercing shockwave for matching damage to enemies within 15 feet."
+  },
+  {
+   "id": "eeda6146da6956aa871b537eee2180bc",
+   "s": 8,
+   "need": 10,
+   "title": "天律先知",
+   "titleEn": "Prophet of Heaven’s Law",
+   "desc": "先攻检定再 +4 且先攻检定掷两次取较高结果。感知与魅力各 +4，神术豁免难度等级 +2。通过「神谕连咏」施放的自由动作神术额外获得豁免难度等级 +2 且法术穿透检定双骰取高。",
+   "descEn": "Gain an additional +4 initiative and roll initiative twice, taking the better result. Wisdom and Charisma +4, and divine spell DC +2. Free-action spells cast via Divine Chain Casting gain +2 DC and roll spell penetration twice, taking the better result."
+  },
+  {
+   "id": "3db4a5b311375cd6b2c7c67b893d033d",
+   "s": 8,
+   "need": 12,
+   "title": "神权圣域",
+   "titleEn": "Sanctum of Divine Authority",
+   "desc": "你施放的所有真言、音波与神术伤害法术全部转化为无视抗性与免疫的神圣伤害，并将造成伤害的 50% 转化为 30 英尺内友军的生命回复（溢出部分转为持续 1 分钟的临时生命值）。你施放的所有治疗法术自动获得「法术极效」，并同步清除目标身上的麻痹、震慑、困惑、恐惧、失明与临时属性伤害。你法术书中的 10 环法术（无 10 环时改为最高可施放环级）可无消耗应用任意已习得超魔（总环级增幅视为 +0）。",
+   "descEn": "All your word, sonic, and damaging divine spells convert to holy damage bypassing resistances and immunities, healing allies within 30 feet for 50% of the damage dealt (overhealing converts to temporary HP for 1 minute). Your healing spells are automatically Maximized and cleanse paralysis, stun, confusion, fear, blindness, and temporary ability damage. Your 10th-level spells (or your highest castable spell level if you lack 10th-level slots) may apply any known metamagic at +0 total spell level cost."
+  },
+  {
+   "id": "c2dbf48a55a2570e86e0ab822f44cf80",
+   "s": 9,
+   "need": 10,
+   "title": "雷霆过载",
+   "titleEn": "Thunder Overload",
+   "desc": "「泰坦蓄能」上限提高至 20 层，每层额外附加 2 点电击与力场伤害并无视电击抗性。达到 20 层时，每轮首次近战命中释放 20 英尺雷霆震荡，对范围内敌人造成 12d6 点电击与力场伤害。",
+   "descEn": "Titan Charge maximum increases to 20 stacks, each granting an additional +2 electricity and force damage and bypassing electricity resistance. At 20 stacks, your first melee hit each round unleashes a 20-foot thunder shockwave dealing 12d6 electricity and force damage."
+  },
+  {
+   "id": "77ee6317ed425a0faef47bd155e573ec",
+   "s": 9,
+   "need": 12,
+   "title": "泰坦神躯",
+   "titleEn": "Titan’s Apotheosis",
+   "desc": "力量、敏捷与体质额外各 +4，所有电击伤害无视电击免疫。处于 10 层及以上「泰坦蓄能」时，近战重击倍率提高 1 倍，且每轮每只手首次命中触发的「泰坦之雷」伤害再提高 50% 并使目标震慑 1 轮（强韧豁免，难度等级为 15 + 角色等级的一半 + 最高属性调整值）。",
+   "descEn": "Gain an additional +4 Strength, Dexterity, and Constitution, and your electricity damage bypasses electricity immunity. At 10 or more Titan Charge stacks, gain +1 melee critical multiplier, and Titan’s Thunder deals 50% increased damage and stuns targets for 1 round (Fortitude DC 15 + half character level + highest ability modifier)."
   }
  ],
  "legacy": [
@@ -3520,6 +3772,92 @@
   "helmet-of-naga-lord_Ability": "a80ef29a6c7e5b718a51b31fd5dc9fd2",
   "shackles-of-the-last-man_Ability": "18e5d34778da59008d28f00f62910d7a",
   "four-leaf-clover_Ability": "46f7c0142ed052dc826f800031c7b93b",
-  "legions-war-horn_Ability": "c5f31f69272e5edbb17448ceb79501b8"
+  "legions-war-horn_Ability": "c5f31f69272e5edbb17448ceb79501b8",
+  "GraveChainBuff": "c356f78a813c5b72b20d92b9d0433309",
+  "ArcaneChainBuff": "d65b2bac0c5a558aa2675b84a8c1138c",
+  "DivineChainBuff": "815886c9ba77524b9b1237574f436ca3",
+  "HolyFlameBuff": "066b47f6a32b5126b92d999bf4fbbcfd",
+  "PrimalEdgeBuff": "99020f2a2449504c8036d7ffd1f5af4f",
+  "kierans-armor": "a55e281be3005fd68a74a7168059be2a",
+  "captains-hat": "32fe8a96c4205151a8aa0041d042defe",
+  "snatching-gloves": "e07917fd7cb851e1a972aa056825cf44",
+  "treeborn-quiver": "36eba2a282fc50568f781723703c148b",
+  "elraths-judgment-glaive": "6f0789e31f2054e09d27c48aeb33924c",
+  "Charge11": "a9cad88bb623560aa7eb2e9831238f77",
+  "Charge12": "fc4ff85e177c56ea99e9cf0271d4ecad",
+  "Charge13": "62b5e2faa21759449ff3cafb3c9fc9de",
+  "Charge14": "35a41acdd8f55b0c91d019ae9d6916bc",
+  "Charge15": "cd5fb7464b7e548aba1f57010d4159da",
+  "Charge16": "2b7afb39521355ab8d076fbd77d9fb92",
+  "Charge17": "38973361dd6c57cd90989213a9e8bfcd",
+  "Charge18": "3932a5763a6a502b88d079a496d8a491",
+  "Charge19": "92685c5b8b3f5fbba583799087c97072",
+  "Charge20": "5b646184528b57b8ae28391f449abffc",
+  "Doom1": "1f32fce9ed245001ab9d185e43558a93",
+  "Doom2": "726eaa05e185515db875aeb4e0052970",
+  "Doom3": "5d3ad9f49dea5a1d8746dc4ac703357a",
+  "Judgment": "d5fe9e63144852b58a43b52dcd926cdb",
+  "ArcaneExposure": "700bf8708a985a4096112109f3c1fbb4",
+  "KieranDodge": "a25db25bfe09530d915fabfc1e734630",
+  "CaptainFear": "c0203a0f63b4560b9c15d492f98a577c",
+  "Rout": "4da4799b9e8d5bf3a883a50ee3d28d71",
+  "WarCry": "58886a0a35fb5c20978f63cc0d8a1c92",
+  "Bastion": "b09fc01d365a5ba3a8ccffccb631c3b0",
+  "LastLight": "82029672eaf8510682e949681cd2b5b5",
+  "DragonStrength": "35a9fc4a21f45853abad393277d775dc",
+  "DragonDexterity": "fdb0f623a015518297df3f9c410ec92c",
+  "DragonConstitution": "80c3ad6a42e2501d817b8f9df68f5408",
+  "DragonIntelligence": "8a21ababf31259c090253e0ab6948d41",
+  "DragonWisdom": "ea74b7dab69b545fa718630aa4e62d5f",
+  "DragonCharisma": "1d5c2714c6c357d0967502a67e492223"
+ },
+ "divineSpells": {
+  "860038fabb3c5be6baa88e92c2fc94a6": {
+   "e15e5e7045fda2244b98c8f010adfe31": 6,
+   "1f01a098d737ec6419aedc4e7ad61fdd": 9,
+   "c82168800b665324f8b4807b531fea46": 6,
+   "b118f142f9bc88a44acbba737a135382": 8
+  },
+  "70627866e1d553618b046fa42b49dea9": {
+   "3e4ab69ada402d145a5e0ad3ad4b8564": 2,
+   "87a29febd010993419f2a4a9bee11cfc": 8,
+   "1fca0ba2fdfe2994a8c8bc1f0f2fc5b1": 7,
+   "e96424f70ff884947b06f41a765b7658": 8
+  },
+  "c6e1f260f4a15ee881632c4e32ee788c": {
+   "486eaff58293f6441a5c2759c4872f98": 3,
+   "ecaa0def35b38f949bd1976a6c9539e0": 4,
+   "645558d63604747428d55f0dd3a4cb58": 6,
+   "1852a9393a23d5741b650a1ea7078abc": 9
+  },
+  "913de4119a935f96b52d816a6d6e916b": {
+   "20b548bf09bb3ea4bafea78dcb4f3db6": 4,
+   "43740dab07286fe4aa00a6ee104ce7c1": 9,
+   "093ed1d67a539ad4c939d9d05cfe192c": 6,
+   "d8144161e352ca846a73cf90e85bf9ac": 9
+  },
+  "29cc668766aa56ea8d95feb49127ec75": {
+   "486eaff58293f6441a5c2759c4872f98": 3,
+   "df2a0ba6b6dcecf429cbb80a56fee5cf": 8,
+   "1f01a098d737ec6419aedc4e7ad61fdd": 9,
+   "645558d63604747428d55f0dd3a4cb58": 6,
+   "17696c144a0194c478cbe402b496cb23": 8,
+   "e96424f70ff884947b06f41a765b7658": 8
+  },
+  "melee": {
+   "ef768022b0785eb43a18969903c537c4": 1,
+   "779179912e6c6fe458fa4cfb90d96e10": 1,
+   "3e4ab69ada402d145a5e0ad3ad4b8564": 2,
+   "82962a820ebc0e7408b8582fdc3f4c0c": 2,
+   "486eaff58293f6441a5c2759c4872f98": 3,
+   "903092f6488f9ce45a80943923576ab3": 3,
+   "bea9deffd3ab6734c9534153ddc70bde": 4,
+   "ecaa0def35b38f949bd1976a6c9539e0": 4,
+   "e15e5e7045fda2244b98c8f010adfe31": 6,
+   "da1b292d91ba37948893cdbe9ea89e28": 7,
+   "87a29febd010993419f2a4a9bee11cfc": 8,
+   "08ccad78cac525040919d51963f9ac39": 9,
+   "43740dab07286fe4aa00a6ee104ce7c1": 9
+  }
  }
 }

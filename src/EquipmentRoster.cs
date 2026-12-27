@@ -137,6 +137,8 @@ internal sealed class TrackedModifier
 internal static class TemporaryHealth
 {
     internal static TimeSpan Duration(string tag) =>
+        tag == "Evernight" ? TimeSpan.FromSeconds(6) :
+        tag == "Sanctum" ? TimeSpan.FromMinutes(1) :
         TimeSpan.FromHours(tag == "Lich4pcShield" ? 24 : 1);
 
     internal static bool Renew(List<TrackedModifier> modifiers, string tag, int amount, int remaining, TimeSpan now)

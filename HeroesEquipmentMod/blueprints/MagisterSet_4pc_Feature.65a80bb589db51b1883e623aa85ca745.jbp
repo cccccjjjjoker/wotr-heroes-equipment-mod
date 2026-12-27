@@ -30,6 +30,16 @@
     "Condition": "Paralyzed",
     "m_Flags": 0,
     "name": "$AddConditionImmunity$8d946343-9351-5cab-ad8d-fb6dc1d8ed51"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$610bd771-ec6d-5909-b1fa-ec7e60ac0105",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicBolstered"
    }
   ],
   "Comment": "",
@@ -68,8 +78,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "MagisterSet_4pc_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

@@ -1069,5 +1069,40 @@
   "count": 1,
   "cost": 1000,
   "name": "sextant-of-the-sea-elves"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "d1dba3128912503fab10700b1ebcb31d",
+  "count": 1,
+  "cost": 76000,
+  "name": "kierans-armor"
+ },
+ {
+  "table": "C3Exotic",
+  "item": "975b310ec29b5d12ae17e8b68810a99a",
+  "count": 1,
+  "cost": 68000,
+  "name": "captains-hat"
+ },
+ {
+  "table": "C4Innkeeper",
+  "item": "c4a7e89e98a252d78a974352a45d2188",
+  "count": 1,
+  "cost": 118000,
+  "name": "snatching-gloves"
+ },
+ {
+  "table": "C4Storyteller",
+  "item": "24da428cbed35c5f8829a6b8a709cbde",
+  "count": 1,
+  "cost": 125000,
+  "name": "treeborn-quiver"
+ },
+ {
+  "table": "C3Arsinoe",
+  "item": "4240f204c828578ebf51546a3404c4f0",
+  "count": 1,
+  "cost": 108000,
+  "name": "elraths-judgment-glaive"
  }
 ]

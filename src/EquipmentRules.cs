@@ -172,6 +172,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
     public void OnEventAboutToTrigger(RuleCalculateAttacksCount evt)
     {
         var mask = Participants(evt);
+        if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.ExtraAttacks(evt);
         if ((mask & GearMask.InvisibleAttacks) != 0)
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
         if ((mask & GearMask.PirateAttacks) != 0)
@@ -289,6 +290,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
         var mask = Participants(evt);
         // Capture spell chunks before either equipment handler appends its own damage.
         if ((mask & GearMask.LichDamage) != 0) LichDamage.Prepare(evt.ParentRule);
+        if (Main.Enabled) ExpansionMechanics.CelestialDamage(evt);
         if ((mask & GearMask.Expansion) != 0) ExpansionMechanics.AshanBefore(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventAboutToTrigger(evt);
@@ -323,6 +325,7 @@ internal sealed class EquipmentRules : IGlobalRulebookSubscriber, IUnitBuffHandl
 
     public void OnEventDidTrigger(RuleSavingThrow evt)
     {
+        if (Main.Enabled) ExpansionMechanics.Exposure(evt);
         var mask = Participants(evt);
         if ((mask & GearMask.Expansion) != 0 || ExpansionMechanics.NeedsSharedRule(evt))
             ExpansionMechanics.Handler.OnEventDidTrigger(evt);

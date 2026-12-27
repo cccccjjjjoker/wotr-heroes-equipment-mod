@@ -8,8 +8,9 @@ def verify(bp, cfg, loc, gear, frozen):
     names = {d['name']: d for d in bp.values()}
     rows = {i['slug']: i for i in gear.values()}
     new = load('tests/new-items.json')
+    added = load('tests/delta-037.json')['gear']
     check(len(new) == 67 and not (set(new.values()) & frozen.keys()), 'new item IDs')
-    check(all(i['guid'] in frozen for slug, i in rows.items() if slug not in new), 'existing gear IDs')
+    check(all(i['guid'] in frozen for slug, i in rows.items() if slug not in new and slug not in added), 'existing gear IDs')
     check(set(cfg['effects'].values()) <= bp.keys(), 'unknown effect')
     for slug in new:
         i = rows[slug]
@@ -20,7 +21,7 @@ def verify(bp, cfg, loc, gear, frozen):
         part = bp[i.get('armor_component') or i['guid']]
         check('!bp_' + i['enchant'] in part['m_Enchantments'] and part['m_Enchantments'].count('!bp_' + i['enchant']) == 1, slug)
     check(all(gear[i['id']]['shop'] in {'PrologueVendor','C1Barkeep','C1Jorum'}
-              for i in cfg['items'][-15:]), 'early utility gear')
+              for i in cfg['items'][138:153]), 'early utility gear')
     staff = rows['staff-of-cleansing']
     check(staff['shop'] == 'C1Barkeep' and staff['cost'] == 3800, 'cleansing staff')
     for key in load('tests/contracts.json')['cold_toggle']:
@@ -74,7 +75,8 @@ def verify(bp, cfg, loc, gear, frozen):
         check(any(c.get('m_Facts') == [] for c in parts), 'missing migration component ' + key)
     staff_ids = {'c6e1f260f4a15ee881632c4e32ee788c','913de4119a935f96b52d816a6d6e916b',
                  '70627866e1d553618b046fa42b49dea9','860038fabb3c5be6baa88e92c2fc94a6'}
-    check([i['p'] for i in cfg['items'] if i['id'] in staff_ids] == [[0,0,1,0,0,0,0,0,1,0]]*4, 'staff points')
+    check(all(i['p'] == [0,0,1,0,0,0,0,0,2 if i['id'].startswith('860038fa') else 1,0]
+              for i in cfg['items'] if i['id'] in staff_ids), 'staff points')
     check('施法者等级 +2' in re.sub(r'{[^}]+}', '', card('bone-boots')['zhCN']) and 'spell DC +1' in re.sub(r'{[^}]+}', '', card('bone-boots')['enGB']), 'bone boots')
     batch = sorted(k for k in new.values() if gear[k]['shop'] == 'C3Arsinoe')
     frozen_batch = re.findall(r'^        "([a-f0-9]{32})", //',read('src/Arsinoe.cs'), re.M)

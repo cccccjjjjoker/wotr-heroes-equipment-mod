@@ -10,6 +10,16 @@
     "m_Overrides": [],
     "m_Buff": "!bp_40f77fc9abb15a3abc3d63f35617feac",
     "name": "$AuraFeatureComponent$d1ff3e83-346d-5a81-b4a2-e1cf9706d3c3"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$b12fd620-a3b4-5add-a55d-a77946ccab90",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicExtend"
    }
   ],
   "Comment": "",
@@ -48,8 +58,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "Resonance1_4"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

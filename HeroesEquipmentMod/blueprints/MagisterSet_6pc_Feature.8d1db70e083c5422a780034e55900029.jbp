@@ -43,6 +43,16 @@
     ],
     "m_Flags": 0,
     "name": "$AddSpellsPerDay$c965d703-bdca-5511-9cf4-fe166ecc4e92"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$a0e6ab04-6511-5611-a839-7907de5b94cf",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicEmpower"
    }
   ],
   "Comment": "",
@@ -81,8 +91,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "MagisterSet_6pc_Feature"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

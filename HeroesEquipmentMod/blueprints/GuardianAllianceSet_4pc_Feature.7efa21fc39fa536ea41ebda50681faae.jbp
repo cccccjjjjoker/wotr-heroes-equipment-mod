@@ -10,6 +10,16 @@
     "m_Overrides": [],
     "m_Buff": "!bp_455ae94a27625f09a935f983cdbdc607",
     "name": "$AuraFeatureComponent$d554974d-7e3d-5276-ada8-bc20ed353e1c"
+   },
+   {
+    "$type": "05fab0d4998390a4cbf88da0ab1e4123, AddMechanicsFeature",
+    "name": "$AddMechanicsFeature$898d49a0-bae9-54db-b78a-5d42cd01472b",
+    "PrototypeLink": {
+     "guid": "",
+     "name": ""
+    },
+    "m_Overrides": [],
+    "m_Feature": "FavoriteMetamagicExtend"
    }
   ],
   "Comment": "",

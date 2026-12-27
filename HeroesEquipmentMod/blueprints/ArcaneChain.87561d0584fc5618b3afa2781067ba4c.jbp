@@ -1,0 +1,65 @@
+{
+ "AssetId": "87561d0584fc5618b3afa2781067ba4c",
+ "Data": {
+  "$type": "f7bbaafe7a7cbad4693107291c548dcc, BlueprintActivatableAbility",
+  "PrototypeLink": "",
+  "m_Overrides": [],
+  "Components": [
+   {
+    "$type": "22c7a9a55d4f5724b89759d342784915, ActivatableAbilityResourceLogic",
+    "name": "$ActivatableAbilityResourceLogic$09439a54-6dbd-5530-94aa-ace35e2ea809",
+    "m_Flags": 0,
+    "SpendType": "None",
+    "m_RequiredResource": "!bp_00e6e11c10d95075b552be9a70cd1298"
+   }
+  ],
+  "Comment": "",
+  "m_AllowNonContextActions": false,
+  "m_DisplayName": {
+   "m_Key": "90843500-18da-5c25-a2c0-6a9bc8fae6e7",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Description": {
+   "m_Key": "5c3d9f04-6d8d-5ae7-8434-50e7456687ca",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_DescriptionShort": {
+   "m_Key": "",
+   "m_OwnerString": "",
+   "m_OwnerPropertyPath": "",
+   "m_JsonPath": "",
+   "Shared": null
+  },
+  "m_Icon": {
+   "guid": "efdb8e3899fcdd044bc3eeab8e127ee6",
+   "fileid": 21300000
+  },
+  "m_Buff": "!bp_d65b2bac0c5a558aa2675b84a8c1138c",
+  "Group": "None",
+  "WeightInGroup": 1,
+  "IsOnByDefault": false,
+  "DeactivateIfCombatEnded": false,
+  "DeactivateAfterFirstRound": false,
+  "DeactivateImmediately": true,
+  "IsTargeted": false,
+  "DeactivateIfOwnerDisabled": false,
+  "DeactivateIfOwnerUnconscious": false,
+  "OnlyInCombat": false,
+  "DoNotTurnOffOnRest": true,
+  "ActionBarAutoFillIgnored": false,
+  "IsRuntimeOnly": false,
+  "HiddenInUI": false,
+  "ActivationType": "Immediately",
+  "m_ActivateWithUnitCommand": "Free",
+  "m_ActivateOnUnitAction": "Attack",
+  "m_SelectTargetAbility": null,
+  "ResourceAssetIds": [],
+  "name": "ArcaneChain"
+ }
+}

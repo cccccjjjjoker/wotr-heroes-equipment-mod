@@ -152,6 +152,11 @@
   "legions-war-drums": "data/icons/legions-war-drums.png",
   "legions-war-horn": "data/icons/legions-war-horn.png",
   "gauntlets-of-the-minotaur": "data/icons/gauntlets-of-the-minotaur.png",
-  "sextant-of-the-sea-elves": "data/icons/sextant-of-the-sea-elves.png"
+  "sextant-of-the-sea-elves": "data/icons/sextant-of-the-sea-elves.png",
+  "kierans-armor": "data/icons/kierans-armor.png",
+  "captains-hat": "data/icons/captains-hat.png",
+  "snatching-gloves": "data/icons/snatching-gloves.png",
+  "treeborn-quiver": "data/icons/treeborn-quiver.png",
+  "elraths-judgment-glaive": "data/icons/elraths-judgment-glaive.png"
  }
 }

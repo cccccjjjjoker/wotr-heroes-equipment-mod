@@ -4,7 +4,9 @@
 
 An equipment expansion mod for *Pathfinder: Wrath of the Righteous* inspired by the *Heroes of Might and Magic* series. Includes both English and Simplified Chinese localization.
 
-**[Download v0.3.6.3 for UMM](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.6.3/HeroesEquipmentMod-0.3.6.3.zip)** · [Release notes](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.6.3) · [All Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [Changelog (ZH)](CHANGELOG.md) · [Item List & Vendors (ZH)](docs/equipment-035.md)
+**[Download v0.3.7 for UMM](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip)** · [Release notes](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.7) · [All Releases](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [Changelog (ZH)](CHANGELOG.md) · [Item List & Vendors (ZH)](docs/equipment-035.md)
+
+Version 0.3.7 includes 61 resonance tiers. King of the Undead reaches 14 points and other sets reach 12. Linked gear grants up to +3. The three chain casting toggles share a once-per-round limit and each has 3 + Mythic Rank uses per rest. In existing Chapter 4 saves the innkeeper offers Kieran’s Armor, Captain’s Hat, Snatching Gloves and Elrath’s Judgment Glaive. The Storyteller sells Treeborn Quiver.
 
 ---
 
@@ -12,7 +14,7 @@ An equipment expansion mod for *Pathfinder: Wrath of the Righteous* inspired by 
 
 This mod adds classic artifacts and weapons from *Heroes of Might and Magic* to *Pathfinder: Wrath of the Righteous*, distributed across merchants from the Prologue through the late game.
 
-- **153 Items with Custom Icons**: Includes 32 Ashan Dynasty weapons that scale with character level, alongside weapons, armor, shields, accessories, and quick-slot items for martial, caster, ranged, and support builds.
+- **158 Items with Custom Icons**: Includes 32 Ashan Dynasty weapons that scale with character level, alongside weapons, armor, shields, accessories, and quick-slot items for martial, caster, ranged, and support builds.
 - **Set Resonance & In-Game Codex**: Equipping pieces from the same set unlocks tiered bonuses. Shop and inventory tooltips display active and inactive tiers directly (filled vs. hollow diamonds; items in inactive weapon sets show previews without granting points). Open UMM (`Ctrl + F10`) to browse the built-in read-only codex by set, act, or keyword and check vendor sources and party ownership.
 - **Custom Visuals**: Core weapons, shields, headwear, and armor feature dedicated icons, 3D models, or custom tints.
 - **Configurable Options**: Built-in toggles (such as Necromancy Chain Casting) can be managed from the Unity Mod Manager menu (`Ctrl + F10`).
@@ -25,9 +27,9 @@ This mod adds classic artifacts and weapons from *Heroes of Might and Magic* to 
 
 ### Fresh Install
 
-1. Exit the game and download [HeroesEquipmentMod-0.3.6.3.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.6.3/HeroesEquipmentMod-0.3.6.3.zip).
+1. Exit the game and download [HeroesEquipmentMod-0.3.7.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip).
 2. Extract into the game’s `Mods/` folder. The single `HeroesEquipmentMod/` folder contains Info.json, HeroesEquipmentMod.dll, blueprints/, data/ and AssetBundles/.
-3. Launch the game, open the UMM menu (`Ctrl + F10`), and confirm `Heroes of Might and Magic Equipment` shows version `0.3.6.3` and is enabled.
+3. Launch the game, open the UMM menu (`Ctrl + F10`), and confirm `Heroes of Might and Magic Equipment` shows version `0.3.7` and is enabled.
 
 ### Updating
 

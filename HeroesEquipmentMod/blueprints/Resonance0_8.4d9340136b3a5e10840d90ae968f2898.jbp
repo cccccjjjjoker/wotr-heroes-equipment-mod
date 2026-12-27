@@ -23,6 +23,27 @@
     "SpellsOnly": false,
     "m_Flags": 0,
     "name": "$IncreaseSpellDescriptorDC$c59591af-deaa-51b2-ae64-d61e69fbea6c"
+   },
+   {
+    "$type": "6569de6749ae3b749883f9fedbd76ac7, IncreaseResourceAmountBySharedValue",
+    "m_Flags": 0,
+    "name": "$IncreaseResourceAmountBySharedValue$e58759f3-7265-593e-91a2-b15591aadfe8",
+    "m_Resource": "!bp_8d8a8e7b0698518ea78a74160269a618",
+    "Value": {
+     "ValueType": "CasterProperty",
+     "Property": "MythicLevel"
+    },
+    "Decrease": false
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "m_Flags": 0,
+    "name": "$AddFacts$357215ad-1cea-5fac-80de-cc76ee051f49",
+    "m_Facts": [
+     "!bp_6b68cd04982f59c3acb2f0f2fa8509e3"
+    ],
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false
    }
   ],
   "Comment": "",
@@ -61,8 +82,5 @@
   "IsClassFeature": true,
   "IsPrerequisiteFor": [],
   "name": "Resonance0_8"
- },
- "Meta": {
-  "ShadowDeleted": false
  }
 }

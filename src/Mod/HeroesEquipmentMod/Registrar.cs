@@ -67,23 +67,12 @@ internal static class Registrar
 
     private static bool _vendorsDone;
 
-    private static int _vendorAttempts;
 
     private static bool _disjunctionDone;
 
     private static bool _disjunctionWarned;
 
     private static bool _tttTypeCacheReady;
-
-    private static readonly FieldInfo LootItemTypeField = typeof(LootItem).GetField("m_Type", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-
-    private static readonly FieldInfo LootItemItemField = typeof(LootItem).GetField("m_Item", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-
-    private static readonly FieldInfo LootItemLootField = typeof(LootItem).GetField("m_Loot", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-
-    private static readonly FieldInfo PackItemField = typeof(LootItemsPackFixed).GetField("m_Item", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-
-    private static readonly FieldInfo PackCountField = typeof(LootItemsPackFixed).GetField("m_Count", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
 
     // Optional TTT support cannot gate normal equipment, vendors, or saved-game migrations.
     internal static bool IsBootstrapped => _blueprintsReady && LocInjected && _vendorsDone;
@@ -536,109 +525,10 @@ internal static class Registrar
             _vendorsDone = true;
             return;
         }
-        bool flag = false;
-        Dictionary<BlueprintSharedVendorTable, List<BlueprintComponent>> dictionary = new Dictionary<BlueprintSharedVendorTable, List<BlueprintComponent>>();
-        Dictionary<BlueprintSharedVendorTable, HashSet<BlueprintGuid>> dictionary2 = new Dictionary<BlueprintSharedVendorTable, HashSet<BlueprintGuid>>();
-        foreach (VendorEntry vendor in data.Vendors)
-        {
-            try
-            {
-                if (!data.ItemsByGuid.ContainsKey(vendor.ItemGuid)) continue;
-                if (!VendorTableGuids.TryGetValue(vendor.Table ?? "", out var value))
-                {
-                    entry.Logger.Error("unknown vendor table key: " + vendor.Table);
-                    continue;
-                }
-                BlueprintSharedVendorTable blueprintSharedVendorTable = ResourcesLibrary.TryGetBlueprint<BlueprintSharedVendorTable>(value);
-                if (blueprintSharedVendorTable == null)
-                {
-                    flag = true;
-                    continue;
-                }
-                BlueprintItem blueprintItem = TryGetRegisteredBlueprint<BlueprintItem>(vendor.ItemGuid);
-                if (blueprintItem == null)
-                {
-                    flag = true;
-                    continue;
-                }
-                if (!dictionary2.TryGetValue(blueprintSharedVendorTable, out var value2))
-                {
-                    value2 = new HashSet<BlueprintGuid>();
-                    BlueprintComponent[] array = blueprintSharedVendorTable.ComponentsArray ?? Array.Empty<BlueprintComponent>();
-                    for (int i = 0; i < array.Length; i++)
-                    {
-                        if (array[i] is LootItemsPackFixed { Item: not null } pack && LootItemItemField.GetValue(pack.Item) is BlueprintItemReference reference)
-                        {
-                            value2.Add(reference.Guid);
-                        }
-                    }
-                    dictionary2[blueprintSharedVendorTable] = value2;
-                }
-                if (value2.Add(blueprintItem.AssetGuid))
-                {
-                    if (!dictionary.TryGetValue(blueprintSharedVendorTable, out var value3))
-                    {
-                        value3 = (dictionary[blueprintSharedVendorTable] = new List<BlueprintComponent>());
-                    }
-                    value3.Add(MakePack(blueprintSharedVendorTable, blueprintItem, Math.Max(1, vendor.Count)));
-                }
-            }
-            catch (Exception ex)
-            {
-                entry.Logger.Error("vendor inject failed: " + vendor.Table + "/" + vendor.Item + " :: " + ex);
-            }
-        }
-        foreach (KeyValuePair<BlueprintSharedVendorTable, List<BlueprintComponent>> item in dictionary)
-        {
-            BlueprintSharedVendorTable key = item.Key;
-            List<BlueprintComponent> value4 = item.Value;
-            if (value4.Count != 0)
-            {
-                BlueprintComponent[] array2 = key.ComponentsArray ?? Array.Empty<BlueprintComponent>();
-                BlueprintComponent[] array3 = new BlueprintComponent[array2.Length + value4.Count];
-                Array.Copy(array2, 0, array3, 0, array2.Length);
-                for (int j = 0; j < value4.Count; j++)
-                {
-                    array3[array2.Length + j] = value4[j];
-                }
-                key.ComponentsArray = array3;
-                InjectedVendorEntries += value4.Count;
-            }
-        }
-        if (!flag)
-        {
-            _vendorsDone = true;
-        }
-        else if (++_vendorAttempts >= 20)
-        {
-            entry.Logger.Error($"vendor injection still incomplete after {_vendorAttempts} attempts; stopping retries");
-            _vendorsDone = true;
-        }
-    }
-
-    private static LootItemsPackFixed MakePack(BlueprintSharedVendorTable table, BlueprintItem item, int count)
-    {
-        LootItem lootItem = new LootItem();
-        SetCachedField(lootItem, LootItemTypeField, "m_Type", LootItemType.Item);
-        SetCachedField(lootItem, LootItemItemField, "m_Item", BlueprintReference<BlueprintItem>.CreateTyped<BlueprintItemReference>(item));
-        SetCachedField(lootItem, LootItemLootField, "m_Loot", null);
-        LootItemsPackFixed obj = new LootItemsPackFixed
-        {
-            name = (AshanGuids.Contains(item.AssetGuid) ? "$LootItemsPackFixed$HEE_" : "$LootItemsPackFixed$HEM_") + item.AssetGuid,
-            OwnerBlueprint = table
-        };
-        SetCachedField(obj, PackItemField, "m_Item", lootItem);
-        SetCachedField(obj, PackCountField, "m_Count", count);
-        return obj;
-    }
-
-    private static void SetCachedField(object target, FieldInfo cached, string field, object value)
-    {
-        FieldInfo obj = cached ?? target.GetType().GetField(field, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-        if (obj == null)
-        {
-            throw new MissingFieldException(target.GetType().Name + "." + field);
-        }
-        obj.SetValue(target, value);
+        // Keep Owlcat's loot blueprints immutable. Supply the same rows to both
+        // initial loot generation and the native old-save fixed-stock diff.
+        Stock037.Configure(data.Vendors);
+        InjectedVendorEntries = data.Vendors.Count;
+        _vendorsDone = true;
     }
 }

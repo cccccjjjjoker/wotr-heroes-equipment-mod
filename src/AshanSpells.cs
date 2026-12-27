@@ -35,7 +35,7 @@ namespace HeroesEquipmentExpansion;
 internal sealed partial class ExpansionMechanics
 {
     private static readonly ConditionalWeakTable<AbilityExecutionContext, CastBonuses> casts = new();
-    private sealed class CastBonuses { internal int penetration, penalty; }
+    private sealed class CastBonuses { internal int penetration, penalty; internal bool divine; }
     private static bool Word(BlueprintAbility spell) => spell.name is "HolyWord" or "Dictum" or "Blasphemy" or "WordOfChaos";
     private const SpellDescriptor Elements = SpellDescriptor.Acid | SpellDescriptor.Electricity | SpellDescriptor.Cold | SpellDescriptor.Fire | SpellDescriptor.Sonic;
     private const SpellDescriptor AlignmentWords = SpellDescriptor.Good | SpellDescriptor.Evil | SpellDescriptor.Law | SpellDescriptor.Chaos | SpellDescriptor.Sonic;
@@ -66,11 +66,16 @@ internal sealed partial class ExpansionMechanics
             return;
         }
         var desc = b.SpellDescriptor;
-        bool divine = e.Spellbook?.Blueprint.IsArcane == false;
+        bool divine = HeroesEquipmentMod.SacredArms.Divine(e.Spellbook);
         bool area = b.AoERadius.Meters > 0 || b.IsAoEDamage || b.CanTargetPoint;
         bool nature = e.Spellbook?.Blueprint.CharacterClass?.name is "ShamanClass" or "DruidClass" or "HunterClass" or "RangerClass";
         bool word = Word(b);
         int cl = 0, dc = 0;
+        if (At(u,2,12)) { cl+=2; dc+=2; }
+        if (Gear(u,"elraths-judgment-glaive")) { cl+=4; dc+=3; }
+        if (At(u,8,10) && divine) dc+=2;
+        if (At(u,8,12) && (desc & SpellDescriptor.RestoreHP)!=0 && !e.HasMetamagic(Metamagic.Maximize))
+            e.AddMetamagic(Metamagic.Maximize);
         if (Gear(u, "bone-boots")) { cl += 2; dc++; }
         bool selective = Gear(u, "armageddons-blade") && ((desc & SpellDescriptor.Fire) != 0 || b.School == SpellSchool.Evocation);
         if (Has(u, 36))
@@ -103,6 +108,14 @@ internal sealed partial class ExpansionMechanics
     {
         var u = e.Initiator;
         if (u?.IsPlayerFaction != true || e.Context == null || e.Spell?.Blueprint.Type != AbilityType.Spell || e.IsDuplicateSpellApplied) return;
+        if (At(u,2,10) && e.Spell.Spellbook != null && !e.Spell.IsChildSpell && e.Spell.SourceItem == null &&
+            e.SpellTarget?.Unit is { } primary && u.IsEnemy(primary) && IsSingleTargetOffensiveSpell(e.Spell.Blueprint))
+            echoes.GetOrCreateValue(e.Context).Primary = primary;
+        if (HeroesEquipmentMod.ChainCasting.DivineFollow(e.Spell))
+        {
+            e.Context.Params.DC += 2;
+            casts.GetOrCreateValue(e.Context).divine=true;
+        }
         if (SwiftWord(e.Spell) && Once(u, "edict"))
         {
             var cast = casts.GetOrCreateValue(e.Context);
@@ -136,6 +149,8 @@ internal sealed partial class ExpansionMechanics
         if (u?.IsPlayerFaction != true) return;
         int bonus = (Has(u, 36) ? 4 : 0) + (Gear(u, "angelic-voice") ? 5 : 0) + (Gear(u, "staff-of-sar-issus") ? 10 : 0);
         if (e.Reason?.Context?.SourceAbilityContext is { } ctx && casts.TryGetValue(ctx, out var c)) bonus += c.penetration;
+        if (At(u,2,12)) bonus+=8;
+        if (Gear(u,"elraths-judgment-glaive")) bonus+=8;
         if (Gear(e.Target, "GazeEnemy")) bonus += 10;
         if (bonus > 0) e.AddSpellPenetration(bonus, Mod.UntypedStackable);
     }

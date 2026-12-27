@@ -97,7 +97,7 @@ class Check
 
     static void Check035(string path, JObject cfg)
     {
-        Require(cfg["sets"].Count() == 10 && cfg["tiers"].Count() == 44 && cfg["items"].Count() == 153, "Resonance dimensions");
+        Require(cfg["sets"].Count() == 10 && cfg["tiers"].Count() == 61 && cfg["items"].Count() == 158, "Resonance dimensions");
         Require(((JObject)cfg["party"]).Properties().Select(p => (string)p.Value).Distinct().Count() == 22, "13 old and 9 new party effects");
         Require((string)cfg["tiers"][6]["id"] == "7e39bc5bfe2b56ed826802c4c61eb9cd", "Eternal");
         Require(Enumerable.Range(1, 10).Select(HeroesEquipmentExpansion.ExpansionMechanics.RecoveryLimit)
@@ -112,7 +112,7 @@ class Check
 
         var images = Directory.GetFiles(Path.Combine(path,"data/icons"), "*.png")
             .Where(x => Path.GetFileName(Path.GetDirectoryName(x)) == "icons").ToArray();
-        Require(images.Length == 153, "Icon coverage");
+        Require(images.Length == 158, "Icon coverage");
         var hashes = new HashSet<string>();
         using (var sha = System.Security.Cryptography.SHA256.Create())
         foreach (string file in images)
@@ -132,7 +132,7 @@ class Check
                 Require(clear && visible, "Icon alpha " + file);
             }
         }
-        Console.WriteLine("PASS: 153 distinct transparent icons, 10 sets, 44 tiers, 22 party effects, spell recovery, healing and rest income");
+        Console.WriteLine("PASS: 158 distinct transparent icons, 10 sets, 61 tiers, 22 party effects, spell recovery, healing and rest income");
     }
 
 
@@ -164,7 +164,7 @@ class Check
                     ids.Add(BlueprintGuid.Parse(core.id));
                     int initial=scores.Calculate(ids)[set];
                     ids.Add(BlueprintGuid.Parse(staff.id));
-                    Require(scores.Calculate(ids)[set]==initial+(set==3?0:1),staff.name+" core");
+                    Require(scores.Calculate(ids)[set]==initial+staff.p[set],staff.name+" core");
                     ids.Remove(BlueprintGuid.Parse(staff.id));
                 }
             }
@@ -234,7 +234,7 @@ class Check
             classes++;
         }
         Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
-        Require(classes == 50 && hooks == 53 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
+        Require(classes == 68 && hooks == 73 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
         var handlers = asm.GetTypes().Where(t => t.GetInterfaces().Any(i =>
             i.Name.StartsWith("IGlobalRulebookHandler"))).ToArray();
         Require(handlers.Length == 1 && handlers[0] == typeof(EquipmentRules) &&
@@ -317,11 +317,11 @@ class Check
         w.Finish(false);
         Require(w.Pending && w.TryReserve(turn, time), "cancel");
         w.Finish(true);
-        Require(!w.Pending && !w.IsAvailable(turn, time) && !w.Offer(new object(), time), "once");
+        Require(!w.Pending && !w.IsAvailable(turn, time) && !w.Offer(turn,time) && w.Offer(new object(),time), "one per round");
         w = new ChainWindow();
         w.Offer(turn, time);
         Require(!w.IsAvailable(new object(), time) && !w.IsAvailable(null, time), "turn expiry");
-        Require(!ChainCasting.CanFollow(0) && w.IsAvailable(turn, time), "cantrip does not consume");
+        Require(w.IsAvailable(turn, time), "same turn");
         Require(!w.CanUse(turn, time, false) && w.CanUse(turn, time, true), "re-equip within turn");
         w.Expire();
         Require(!w.IsAvailable(turn, time) && !w.Offer(turn, time), "toggle off");
@@ -332,15 +332,9 @@ class Check
         Require(new Settings().EnableChainCasting && ChainCasting.Allowed(true,true,false) &&
             !ChainCasting.Allowed(true,true,true) && !ChainCasting.Allowed(true,false,false) &&
             !ChainCasting.Allowed(false,true,false), "settings");
-        for (int level = 0; level <= 10; level++)
-        {
-            Require(ChainCasting.CanPrime(level,true,false,true,false) == (level >= 5) &&
-                !ChainCasting.CanPrime(level,false,false,true,false) &&
-                ChainCasting.CanPrime(level,false,true,true,false) &&
-                !ChainCasting.CanPrime(level,true,true,false,false) &&
-                !ChainCasting.CanPrime(level,true,true,true,true) &&
-                ChainCasting.CanFollow(level) == (level >= 1 && level <= 4), "level " + level);
-        }
+        Require(ChainCasting.Eligible(0,false) && ChainCasting.Eligible(1,false) &&
+            !ChainCasting.Eligible(2,false) && ChainCasting.Eligible(2,true), "chain channels");
+        Require(w.Offer(null,TimeSpan.FromSeconds(6)), "real-time next round");
         Require(ChainCasting.IsLichSpell(BlueprintGuid.Parse("bbbcaa880ac0fa0479ce3ee8ac937d50")) &&
             !ChainCasting.IsLichSpell(BlueprintGuid.Parse("03944622fbe04824684ec29ff2cec6a7")), "exclusive lich spells");
         var t = Resonance.Tiers.Single(x => x.s == 0 && x.need == 8);
@@ -354,7 +348,7 @@ class Check
         Func<Resonance.Tier,bool> lit = tier => tier.need <= 8;
         var shop = Resonance.Preview(core,null,false,true,true,lit).ToArray();
         var worn = Resonance.Preview(core,score,false,true,false,lit).ToArray();
-        Require(shop.Count(line => line.Contains("◇")) == 7 && shop.Any(line => line.Contains("一至四环"))
+        Require(shop.Count(line => line.Contains("◇")) == 7 && shop.Any(line => line.Contains("不限环级"))
             && worn.First().Contains("8 / 14") && worn.Count(line => line.Contains("◆")) == 4 &&
             worn.Count(line => line.Contains("◇")) == 3 && !worn.Any(line => line.Contains("冥法连咏")), "shop and equipped");
         Require(Resonance.Preview(core,null,true,false,true,lit).First().Contains("not counted") &&
@@ -372,7 +366,7 @@ class Check
             Require(inactive.First().Contains(zh ? "位于备用武器栏（当前未计分）" : "Inactive weapon set (not counted)")
                 && !inactive.First().Contains(" / ") && !inactive.Any(line => line.Contains("◆"))
                 && inactive.Count(line => line.Contains("◇") && line.Contains("#7A7168")) == tiers
-                && equipped.First().Contains("8 / 8") && equipped.Count(line => line.Contains("◆")) == tiers,
+                && equipped.First().Contains("8 / 12") && equipped.Count(line => line.Contains("◆")) == 4,
                 "shield preview in active and inactive hand sets");
         }
         var health = (ModifiableValue)System.Runtime.Serialization.FormatterServices
@@ -531,8 +525,42 @@ class Check
             "lance must keep original held and sheathed materials");
     }
 
+    static void CheckTintedTextureNames()
+    {
+        const string chest = "TS_FullplateMithralArcane_D";
+        Require(EquipmentLook.TintedTextureName(chest, "_HEM_22") == "TS_FullplateMithralArcane_HEM_22_D",
+            "A18 diffuse suffix");
+        const string helm = "HH_FullplateDragonscale_D";
+        foreach (string suffix in new[] { "_HEM_47", "_HEE_Bronze", "_HEM_DarkCyan" })
+        {
+            string tinted = EquipmentLook.TintedTextureName(helm, suffix);
+            Require(tinted != helm && tinted.EndsWith("_D", StringComparison.Ordinal) &&
+                tinted == "HH_FullplateDragonscale" + suffix + "_D", "helmet diffuse suffix " + suffix);
+        }
+        foreach (string name in new[] { "Weapon", "Blade_Detail", "Metal_d" })
+            Require(EquipmentLook.TintedTextureName(name, "_HEM_1") == name + "_HEM_1", "append suffix " + name);
+    }
+
+    static void CheckGuardianMask(EquipmentLook.Map plate)
+    {
+        var sample = new UnityEngine.Color32(150, 37, 0, 71);
+        var pixels = Enumerable.Repeat(sample, plate.Cells.Length).ToArray();
+        // Top-origin samples in the original H14 texture, stored bottom-up by Unity.
+        int shell = (plate.Height - 1 - 136) * plate.Width + 112;
+        int crest = (plate.Height - 1 - 168) * plate.Width + 291;
+        int strap = (plate.Height - 1 - 412) * plate.Width + 170;
+        int rivet = (plate.Height - 1 - 415) * plate.Width + 142;
+        pixels[rivet].b = 255;
+        EquipmentLook.Apply(plate, pixels, plate.Width, plate.Height, true);
+        Require(pixels[shell].r == 122 && pixels[shell].b == 184 &&
+            pixels[crest].r == 102 && pixels[crest].b == 210, "H14 polished steel");
+        Require(pixels[strap].r == sample.r && pixels[strap].b == sample.b && pixels[rivet].b == 255 &&
+            pixels.All(c => c.g == sample.g && c.a == sample.a), "H14 leather, fasteners and mask channels");
+    }
+
     static void CheckLooks(string path)
     {
+        CheckTintedTextureNames();
         var ids = new HashSet<BlueprintGuid>();
         var models = new HashSet<string>();
         var items = Directory.GetFiles(Path.Combine(path,"blueprints"), "*.jbp")
@@ -541,7 +569,19 @@ class Check
         var royal = EquipmentLook.Find(BlueprintGuid.Parse("d8aea9b25e105d6d9e182635541b8fa2"));
         Require(royal != null && royal.Number == 24 && royal.Model == "e2be62d89aa0b144daa398cb8e53ef2f",
             "A21 FullplateRoyal binding");
-        var numbers = Enumerable.Range(1, 46).Where(n => n != 8).ToArray();
+        var helm = EquipmentLook.Find(BlueprintGuid.Parse("8fccbc83ee6153ad8f8e5457b8519ce9"));
+        var armor = EquipmentLook.Find(BlueprintGuid.Parse("2eebbe370877589bbac66de4cff5bf60"));
+        Require(helm != null && helm.Number == 47 && !helm.Hand && helm.Model == "dbdac8824f516d647816bb2a353ed311",
+            "H14 Guardian's Helm binding");
+        Require(armor != null && armor.Number == 22 && !armor.Hand && armor.Model == "4c66bd5edb27a9b48be95e78eabd4bea",
+            "A18 Shantiri armor binding");
+        var swatches = typeof(EquipmentLook).GetField("swatches", All);
+        var silver = (int[])swatches.GetValue(royal);
+        Require(silver.SequenceEqual(new[] { 0xcfd8e2, 0xedf3f9, 0x4a5564, 0xf7fbff }) &&
+            silver.SequenceEqual((int[])swatches.GetValue(helm)), "H14 must match Royal silver");
+        Require(((int[])swatches.GetValue(armor)).SequenceEqual(new[] { 0x3e4c5e, 0xe6bc5c, 0x1f2733, 0x64c8ff }),
+            "A18 steel, gold, lining and ice");
+        var numbers = Enumerable.Range(1, 47).Where(n => n != 8).ToArray();
         Require(EquipmentLook.All.Select(look => look.Number).OrderBy(n => n).SequenceEqual(numbers),
             "preserve dye IDs with 8 retired");
         var resources = typeof(EquipmentLook).Assembly.GetManifestResourceNames()
@@ -561,6 +601,30 @@ class Check
             Require(model == look.Model, "wrong model " + look.Number);
             var maps = look.ReadMaps(); // Also checks the embedded version and look number.
             if (look == royal) CheckRoyalMaps(maps);
+            if (look == helm)
+            {
+                Require((int?)data["m_ForcedRampColorPresetIndex"] == 0, "H14 forced ramp");
+                // Both default links and all 14 distinct race/sex entities share this diffuse and active map.
+                EquipmentLook.Map plate;
+                Require(maps.Count == 1 && maps.TryGetValue("HH_FullplateDragonscale_D", out plate) &&
+                    plate.Width == 584 && plate.Height == 512, "H14 all race and sex variants");
+                CheckGuardianMask(maps["HH_FullplateDragonscale_D"]);
+            }
+            if (look == armor)
+            {
+                Require(maps.Count == 15 && maps.ContainsKey("TS_FullplateMithralArcane_D") &&
+                    maps.ContainsKey("SP_FullplateMithralArcane_D") && maps.ContainsKey("KC_FullplateMithralArcane_D"),
+                    "A18 chest, shoulder and knee maps");
+                // Transparent black texels used to produce a negative normalization index.
+                foreach (var recipe in maps.Values.First().RecipeBook)
+                    Require(recipe.Paint(new UnityEngine.Color32(0, 0, 0, 0)).a == 0, "A18 black texel");
+                var chest = maps["TS_FullplateMithralArcane_D"];
+                var sample = new UnityEngine.Color32(150, 150, 150, 255);
+                Require(chest.Cells.Distinct().Any(i => {
+                    var c = chest.RecipeBook[i].Paint(sample);
+                    return c.b > c.g && c.g > c.r + 50;
+                }), "A18 ice inlay");
+            }
             Require(maps.Count > 0, "missing paint " + look.Number);
             int fingerprint = 0;
             foreach (var layer in maps.Values)
@@ -574,10 +638,10 @@ class Check
             }
             painted.Add(look.Number, fingerprint);
         }
-        Require(ids.Count == 45 && models.Count == 43 && hands == 20 && textures == 105, "appearance inventory");
+        Require(ids.Count == 46 && models.Count == 44 && hands == 20 && textures == 106, "appearance inventory");
         Require(painted[9] != painted[10] && painted[38] != painted[39], "shared model palettes");
         Require(EquipmentLook.Find(BlueprintGuid.Empty) == null, "unrelated item tinted");
-        Console.WriteLine("PASS 0.3.6.3: 45 looks, 20 hand models, 25 outfits, 105 maps, Royal 19/19, native lance, shared colors and opacity");
+        Console.WriteLine("PASS 0.3.6.4: 46 looks, 44 models, 20 hand, 26 outfits, 106 maps, H14 1/1, A18 15/15, Royal 19/19, diffuse texture names, native lance, shared colors and opacity");
     }
 
 
@@ -649,7 +713,7 @@ class Check
                 Require(bp.ContainsKey(id) && parts.Add(id) && !sale.Contains(id) && !batch.Contains(id), "component for sale");
             }
         }
-        Require(sale.Count == 153 && parts.Count == 8 && (string)bp[shield]["m_ArmorComponent"] == "!bp_" + bad, "shield references");
+        Require(sale.Count == 158 && parts.Count == 8 && (string)bp[shield]["m_ArmorComponent"] == "!bp_" + bad, "shield references");
         var tables = new SharedVendorTables();
         var other = Stock(tables, Registrar.VendorTables["C3Arsinoe"]);
         other.Add(Entry(bad));
@@ -675,6 +739,18 @@ class Check
         Require(expected.Count == 1782 && delta.Count == 4 && delta.Properties().All(e => expected[e.Name] == null),
                 "original blueprint GUIDs frozen");
         expected.Merge(delta);
+        var upgrade = JObject.Parse(File.ReadAllText("delta-037.json"));
+        Require(expected.Count == 1786 && ((JObject)baseline["items"]).Count == 153 &&
+            upgrade["blueprints"].Count() == 75 && upgrade["items"].Count() == 5, "frozen baseline");
+        foreach (string group in new[]{"blueprints","items","vendors"})
+        {
+            var records = (JObject)baseline[group];
+            foreach (var pair in ((JObject)upgrade[group]).Properties())
+            {
+                Require(records[pair.Name] == null, "old GUID reused " + pair.Name);
+                records.Add(pair.Name,pair.Value);
+            }
+        }
         var found = new HashSet<string>();
         int weaponLinks = 0;
         foreach (string path in data.BlueprintFiles)
@@ -694,8 +770,8 @@ class Check
                 (string)expected[id][1] == Path.GetFileName(path), "blueprint drift " + id);
         }
         Require(weaponLinks == 6, "expected six custom weapon effect links");
-        Require(found.Count == 1786 && expected.Count == found.Count && data.Ashan.Guids.Count == 506, "blueprint coverage");
-        Require(data.Items.Count == 153 && data.ItemsByGuid.Count == 153 &&
+        Require(found.Count == 1861 && expected.Count == found.Count && data.Ashan.Guids.Count == 569, "blueprint coverage");
+        Require(data.Items.Count == 158 && data.ItemsByGuid.Count == 158 &&
                 data.DynamicAbilities.Count == 50 && data.Ashan.DynamicAbilities.Count == 2 &&
                 data.Ashan.Sets.Count == 5 && data.Ashan.CodexRods.Count == 2, "unified manifest");
         foreach (var item in data.Items)
@@ -705,12 +781,12 @@ class Check
             Require(data.PrimaryItems.ContainsKey(item.ItemGuid) != data.Ashan.ItemsByGuid.ContainsKey(item.ItemGuid),
                 "ambiguous rule ownership " + item.Slug);
         }
-        Require(data.Loc.Count == 2638 && data.Loc.Select(l => l.Key).Distinct().Count() == 2638, "locale coverage");
-        Require(data.Vendors.Count == 153 && data.Vendors.Select(v => v.Item).Distinct().Count() == 153 &&
+        Require(data.Loc.Count == 2759 && data.Loc.Select(l => l.Key).Distinct().Count() == 2759, "locale coverage");
+        Require(data.Vendors.Count == 158 && data.Vendors.Select(v => v.Item).Distinct().Count() == 158 &&
             data.Vendors.All(v => Registrar.VendorTables.ContainsKey(v.Table) && data.ItemsByGuid.ContainsKey(v.ItemGuid) &&
             (string)baseline["vendors"][v.Item][0] == v.Table && (int)baseline["vendors"][v.Item][1] == v.Count &&
             (int)baseline["vendors"][v.Item][2] == v.Cost), "vendor drift");
-        Console.WriteLine("PASS HEM-036-02: {0} installation, one loader, 1782 + 4 IDs, 153 items and vendor rows",
+        Console.WriteLine("PASS HEM-036-02: {0} installation, one loader, 1786 + 75 IDs, 158 items and vendor rows",
             Directory.Exists(Path.Combine(root,"Expansion")) ? "overlay" : "clean");
     }
 
@@ -719,11 +795,11 @@ class Check
         foreach (bool zh in new[]{true,false})
         {
             var rows = CodexPanel.Filter(zh,-1,-1,"");
-            Require(rows.Length == 153 && rows.Select(r => r.Id).Distinct().Count() == 153, "codex IDs");
+            Require(rows.Length == 158 && rows.Select(r => r.Id).Distinct().Count() == 158, "codex IDs");
             Require(rows.All(r => !string.IsNullOrWhiteSpace(r.Name) && !string.IsNullOrWhiteSpace(r.Source) &&
                 !string.IsNullOrWhiteSpace(r.Role) && !string.IsNullOrWhiteSpace(r.Slot)), "codex columns");
             Require(Enumerable.Range(0,5).Select(c => CodexPanel.Filter(zh,-1,c,"").Length)
-                .SequenceEqual(new[]{10,26,28,74,15}), "chapter coverage");
+                .SequenceEqual(new[]{10,26,28,77,17}), "chapter coverage");
             Require(CodexPanel.Filter(zh,10,-1,"").Length == 2 && CodexPanel.Filter(zh,11,-1,"").Length == 6, "universal and utility");
             for (int i = 0; i < 10; i++)
             {
@@ -746,7 +822,7 @@ class Check
         Require(CodexPanel.Status(example,true,out tint) == "已穿戴 · Seelah" && tint.g > tint.b, "equipped");
         CodexPanel.Reset();
         Require(cache.Count == 0 && CodexPanel.Status(example,false,out tint) == "—", "unload");
-        Console.WriteLine("PASS HEM-036-03: 153 bilingual rows, 10 sets, utility, universal, five chapters, search and menu");
+        Console.WriteLine("PASS HEM-036-03: 158 bilingual rows, 10 sets, utility, universal, five chapters, search and menu");
     }
 
     static void CheckPurify()
@@ -930,6 +1006,151 @@ class Check
         }
     }
 
+    static void Check037(ModData data, JObject cfg)
+    {
+        var pin = JObject.Parse(File.ReadAllText("delta-037.json"));
+        var lookup = data.BlueprintFiles.Select(f => JObject.Parse(File.ReadAllText(f)))
+            .ToDictionary(row => (string)row["AssetId"],row=>row["Data"]);
+        var byName = lookup.Values.Where(x=>x["name"]!=null).ToLookup(x=>(string)x["name"]);
+        Func<string,JToken> bp = n => byName[n].Single();
+        var loc = data.Loc.ToDictionary(l=>l.Key);
+        var old = (JObject)JObject.Parse(File.ReadAllText("contracts.json"))["tiers"];
+        Require(old.Count == 44 && pin["tiers"].Count() == 17, "old and new tiers");
+        foreach (var t in Resonance.Tiers)
+        {
+            string slot = t.s + "/" + t.need;
+            Require(t.id==(string)(old[slot] ?? pin["tiers"][slot]), "frozen tier "+slot);
+            var translated=loc[(string)lookup[t.id]["m_Description"]["m_Key"]];
+            Require(translated.Zh==t.desc && translated.En==t.descEn, "tier text "+slot);
+        }
+        for (int s=0;s<10;s++) Require(Resonance.SetTiers(s).Select(x=>x.need)
+            .SequenceEqual(Enumerable.Range(1,s==0?7:6).Select(i=>i*2)), "tier sequence");
+        var items=cfg["items"].ToObject<Resonance.Item[]>();
+        Require(Stock037.Backfill(4,false,5) && !Stock037.Backfill(4,true,5) &&
+            !Stock037.Backfill(3,false,5) && !Stock037.Backfill(4,false,4), "old chapter 4 stock only once");
+        foreach(var pair in (JObject)pin["gear"])
+            Require(Stock037.AtStoryteller(BlueprintGuid.Parse((string)pair.Value))==(pair.Key=="treeborn-quiver"),
+                "old chapter 4 vendor "+pair.Key);
+        var restricted=items.Where(i=>i.divineWeaponOnly).ToArray();
+        Require(restricted.Length==4, "four divine requirements");
+        var scores=new Resonance.Scores();
+        foreach(var item in restricted)
+        {
+            var set = new HashSet<BlueprintGuid>{BlueprintGuid.Parse(items[102].id),BlueprintGuid.Parse(item.id)};
+            Require(scores.Calculate(set,false)[8]==3 && scores.Calculate(set,true)[8]==3+item.p[8] &&
+                string.Join("",Resonance.Preview(item,null,false,true,true,t=>false)).Contains("神术法术书"), item.name);
+        }
+        Require(scores.Calculate(new HashSet<BlueprintGuid>(new[]{41,43,47,50,132}.Select(j=>BlueprintGuid.Parse(items[j-1].id))))[1]==7, "linked cap +3");
+        Require(ResonanceMagic.Top(10,10) && ResonanceMagic.Top(9,9) && !ResonanceMagic.Top(9,10)
+            && !ResonanceMagic.Top(0,0) && ResonanceMagic.Top(6,6), "top spell level");
+        Require(ResonanceMagic.Fast(true,true,false) && !ResonanceMagic.Fast(true,true,true) &&
+            !ResonanceMagic.Fast(false,true,false) && !ResonanceMagic.Fast(true,false,false), "spontaneous casting");
+        Require(Dual.EchoDamage(0)==0 && Dual.EchoDamage(35+36)==35 &&
+            Dual.EchoDamage(100)==50, "single half-damage echo after all rays");
+        var foreign=(Metamagic)0x40000000;
+        Require(ResonanceMagic.Discount(foreign,3,false)==2 && ResonanceMagic.Discount(foreign,0,false)==0 &&
+            ResonanceMagic.Discount(foreign,2,true)==2 && ResonanceMagic.Discount(Metamagic.Heighten,3,false)==3 &&
+            ResonanceMagic.Discount(Metamagic.Empower,1,false)==1, "metamagic floor and exclusions");
+        Require(ResonanceMagic.FreePrice(4)==0 && ResonanceMagic.FreePrice(1)==0 &&
+            ResonanceMagic.FreePrice(0)==0 && ResonanceMagic.FreePrice(-1)==-1, "free metamagic selector price");
+        Func<int,int,Metamagic[],RuleApplyMetamagic> freeRule = (baseLevel, heighten, list) =>
+        {
+            var r = (RuleApplyMetamagic)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(RuleApplyMetamagic));
+            typeof(RuleApplyMetamagic).GetField("BaseLevel", All).SetValue(r, baseLevel);
+            typeof(RuleApplyMetamagic).GetField("HeightenLevel", All).SetValue(r, heighten);
+            typeof(RuleApplyMetamagic).GetField("AppliedMetamagics", All).SetValue(r, new List<Metamagic>(list));
+            var res = new Kingmaker.UnitLogic.Abilities.MetamagicData();
+            foreach (var m in list) res.Add(m);
+            res.HeightenLevel = list.Contains(Metamagic.Heighten) ? heighten : 0;
+            typeof(RuleApplyMetamagic).GetField("Result", All).SetValue(r, res);
+            return r;
+        };
+        var lvl10Fav = freeRule(10, 0, new[] { Metamagic.Intensified, Metamagic.Maximize });
+        lvl10Fav.Result.SpellLevelCost = ResonanceMagic.FreeCost(lvl10Fav);
+        Require(lvl10Fav.Result.SpellLevelCost == 0, "level 10 initial free cost");
+        lvl10Fav.Result.SpellLevelCost -= 1; // Simulate external Postfix favorite reduction
+        lvl10Fav.Result.SpellLevelCost = ResonanceMagic.FreeCost(lvl10Fav);
+        Require(lvl10Fav.Result.SpellLevelCost == 0 && 10 + lvl10Fav.Result.SpellLevelCost == 10, "level 10 stays level 10");
+        var lvl10Normal = freeRule(10, 0, new[] { Metamagic.CompletelyNormal, Metamagic.Intensified, Metamagic.Quicken });
+        lvl10Normal.Result.SpellLevelCost = ResonanceMagic.FreeCost(lvl10Normal) - 1;
+        lvl10Normal.Result.SpellLevelCost = ResonanceMagic.FreeCost(lvl10Normal);
+        Require(lvl10Normal.Result.SpellLevelCost == -1 && 10 + lvl10Normal.Result.SpellLevelCost == 9, "level 10 CompletelyNormal drops to 9");
+        var lvl9Normal = freeRule(9, 0, new[] { Metamagic.CompletelyNormal, Metamagic.Empower });
+        Require(ResonanceMagic.FreeCost(lvl9Normal) == -1 && 9 + ResonanceMagic.FreeCost(lvl9Normal) == 8, "level 9 CompletelyNormal drops to 8");
+        var heightened = freeRule(6, 2, new[] { Metamagic.Heighten, Metamagic.CompletelyNormal, Metamagic.Maximize });
+        Require(ResonanceMagic.FreeCost(heightened) == 1, "heighten combined with CompletelyNormal");
+        var cantripNormal = freeRule(0, 0, new[] { Metamagic.CompletelyNormal });
+        Require(ResonanceMagic.FreeCost(cantripNormal) == 0, "non-negative final spell level floor");
+        foreach (string nested in new[] { "Price", "Cost" })
+        {
+            var post = typeof(ResonanceMagic).GetNestedType(nested, All).GetMethod("Postfix", All);
+            var prio = (HarmonyPriority)post.GetCustomAttributes(typeof(HarmonyPriority), false).Single();
+            Require(prio.info.priority == Priority.Last, nested + ".Postfix must run at Priority.Last");
+        }
+        Require(bp("Resonance0_10")["Components"].Select(x=>(string)x["m_Feature"]).Where(x=>x!=null && x.StartsWith("FavoriteMetamagic")).Distinct().Count()==10,"ten favorites");
+        var chainNames = new[]{"GraveChain","ArcaneChain","DivineChain","HolyFlame"};
+        for(int idx=0;idx<chainNames.Length;idx++)
+        {
+            var n = chainNames[idx];
+            var toggle=bp(n);
+            var toggleId=BlueprintGuid.Parse(lookup.Single(x=>x.Value==toggle).Key);
+            Require((string)toggle["m_ActivateWithUnitCommand"]=="Free" &&
+                (string)lookup[((string)toggle["m_Buff"]).Substring(4)]["name"]==n+"Buff","toggle "+n);
+            Require(ChainCasting.Channel(toggleId)==(n=="HolyFlame" ? -1 : idx), "chain badge channel "+n);
+            if(n=="HolyFlame") continue;
+            var pool=bp(n+"Pool");
+            var id=lookup.Single(x=>x.Value==pool).Key;
+            Require(toggle["Components"].Any(x=>(string)x["m_RequiredResource"]=="!bp_"+id &&
+                (string)x["SpendType"]=="None"),"no double charge "+n);
+            Require((int)pool["m_MaxAmount"]["BaseValue"]==3 && !((bool)pool["m_UseMax"]) &&
+                lookup.Values.SelectMany(x=>x["Components"]).Any(x=>(string)x["m_Resource"]=="!bp_"+id &&
+                    x["Value"] is JObject && (string)x["Value"]["Property"]=="MythicLevel"), "pool "+n);
+        }
+        int plus;
+        Require(Dual.Upgrade(DiceType.D6,false,out plus)==DiceType.D8 && plus==0 &&
+            Dual.Upgrade(DiceType.D8,true,out plus)==DiceType.D10 && plus==0 &&
+            Dual.Upgrade(DiceType.D10,true,out plus)==DiceType.D10 && plus==1 &&
+            Dual.Upgrade(DiceType.D12,false,out plus)==DiceType.D12 && plus==1,"dragon dice");
+        Require(Dual.Archery(Kingmaker.Enums.WeaponCategory.Longbow)==1 &&
+            Dual.Archery(Kingmaker.Enums.WeaponCategory.Shortbow)==1 &&
+            Dual.Archery(Kingmaker.Enums.WeaponCategory.HeavyCrossbow)==2 &&
+            Dual.Archery(Kingmaker.Enums.WeaponCategory.LightCrossbow)==2 &&
+            Dual.Archery(Kingmaker.Enums.WeaponCategory.Glaive)==0,"archery split");
+        // AddSpellsPerDay stores its running total in the save. Preserve the old
+        // 4-9 bonus and grant only the difference through post-load AddFacts.
+        var slots = new int[11];
+        var loaded = new[]{0,0,0,0,1,1,1,1,1,1,0};
+        foreach (int n in new[]{4,8})
+        {
+            var tier=bp("Resonance8_"+n);
+            var grant=tier["Components"].Single(x=>((string)x["$type"]).EndsWith(", AddFacts"));
+            var helper=lookup[((string)grant["m_Facts"][0]).Substring(4)];
+            Require(!(bool)grant["DoNotRestoreMissingFacts"] && (bool)helper["HideInUI"] &&
+                (string)helper["name"]=="ProphetSlots"+n, "old save slot grant");
+            foreach(var owner in new[]{tier,helper})
+                foreach(var component in owner["Components"].Where(x=>((string)x["$type"]).EndsWith(", AddSpellsPerDay")))
+                    foreach(int level in component["Levels"].Values<int>())
+                    {
+                        slots[level]+=(int)component["Amount"];
+                        if(owner==helper) loaded[level]+=(int)component["Amount"];
+                    }
+            var expected=n==4 ? new[]{0,5,5,5,3,3,3,0,0,0,0} : new[]{0,5,5,5,5,5,5,4,4,4,0};
+            Require(slots.SequenceEqual(expected) && loaded.SequenceEqual(expected), "new and loaded divine slots "+n);
+        }
+        var edge=bp("PrimalEdge")["Components"].Single();
+        Require(((string)edge["$type"]).EndsWith("WeaponCriticalEdgeStackable") && (int)edge["Bonus"]==1 &&
+            bp("PrimalEdgeBuff")["Components"].Select(x=>(string)x["Slot"]).SequenceEqual(new[]{"PrimaryHand","SecondaryHand"}),"belt edge");
+        var bab=bp("SacredArms")["Components"];
+        Require((string)bab[0]["Stat"]=="BaseAttackBonus" && (bool)bab[0]["HasMinimal"] && (int)bab[0]["Minimal"]==0 &&
+            (string)bab[1]["Value"]["Getters"][0]["m_StatValueType"]=="ModifiedValue" &&
+            ((string)bab[2]["$type"]).EndsWith("RecalculateOnStatChange"),"native full BAB");
+        Require(Resonance.Spells.Count==6 && Resonance.Spells["melee"].Count==13 &&
+            Resonance.Spells["melee"]["ef768022b0785eb43a18969903c537c4"]==1 &&
+            !Resonance.Spells["melee"].ContainsKey("645558d63604747428d55f0dd3a4cb58") &&
+            Resonance.Spells.Where(k=>k.Key!="melee").Sum(k=>k.Value.Count)==22, "divine lists");
+        Console.WriteLine("PASS 0.3.7: 44 frozen + 17 new tiers, linked cap, divine gate, metamagic, 3 pools, 4 toggles, dragon dice, archery, belt, BAB, chapter 4 stock, new/loaded slot totals and 35 spell grants");
+    }
+
     static void Check0362(ModData data)
     {
         string[] tiers = { "da00a60a835a5de299e16e8829f1191e", "1545eee697df5e01a6289412c8fafade",
@@ -1077,7 +1298,7 @@ class Check
             var main = HeroesEquipmentMod.ModData.Load(path);
             var extra = main.Ashan;
             CheckUnified(path, main);
-            Require(main.PrimaryItems.Count == 51 && extra.Items.Count == 102 &&
+            Require(main.PrimaryItems.Count == 51 && extra.Items.Count == 107 &&
                 main.Mechanics.Count == 299 && extra.Mechanics.Count == 58, "manifest load");
             CheckWilcer(main.BlueprintFiles, main.Vendors.Select(v => v.Item));
             CheckWeaponDamage(main, extra);
@@ -1091,6 +1312,7 @@ class Check
             var cfg = JObject.Parse(File.ReadAllText(path+"/data/resonance.json"));
             Check0351();
             Check035(path, cfg);
+            Check037(main,cfg);
             var ids = cfg["items"].Select(i => BlueprintGuid.Parse((string)i["id"])).ToArray();
             var cases = JArray.Parse(File.ReadAllText("tests.json"));
             var scores = new Resonance.Scores();

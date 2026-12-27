@@ -23,6 +23,10 @@ internal sealed partial class EquipmentLook
     private bool warned;
     private string Suffix => "_HEM_" + Number;
 
+    // CharacterAtlas.Build skips the diffuse pass for shadow-masked textures without a final _D.
+    internal static string TintedTextureName(string name, string suffix) =>
+        name.EndsWith("_D", StringComparison.Ordinal) ? name.Insert(name.Length - 2, suffix) : name + suffix;
+
     internal static EquipmentLook For(ItemEntity item)
     {
         if (item == null) return null;
@@ -39,29 +43,32 @@ internal sealed partial class EquipmentLook
 
     // Load only this item's masks on a cache miss. The decompressed maps live for
     // one outfit/model construction, and no work is scheduled on the update loop.
-    private Texture2D ColorTexture(Texture2D src, ref Dictionary<string, Map> maps)
+    private Texture2D ColorTexture(Texture2D src, ref Dictionary<string, Map> maps, string maskFor = null)
     {
         if (!src) return src;
         string name = src.name;
         if (textures.TryGetValue(name, out var cached) && cached) return cached;
         maps ??= ReadMaps();
-        if (!maps.TryGetValue(name, out var map)) return src;
+        if (!maps.TryGetValue(maskFor ?? name, out var map)) return src;
+        // Packed material data is linear. Reuse the diffuse UV zones without applying sRGB conversion.
+        bool isMask = maskFor != null;
         int width = src.width, height = src.height;
         var active = RenderTexture.active;
-        var temp = RenderTexture.GetTemporary(width, height, 0, RenderTextureFormat.ARGB32, RenderTextureReadWrite.sRGB);
+        var temp = RenderTexture.GetTemporary(width, height, 0, RenderTextureFormat.ARGB32,
+            isMask ? RenderTextureReadWrite.Linear : RenderTextureReadWrite.sRGB);
         Texture2D result = null;
         try
         {
             Graphics.Blit(src, temp);
             RenderTexture.active = temp;
-            result = new Texture2D(width, height, TextureFormat.RGBA32, src.mipmapCount > 1, false)
+            result = new Texture2D(width, height, TextureFormat.RGBA32, src.mipmapCount > 1, isMask)
             {
-                name = name + Suffix, hideFlags = HideFlags.HideAndDontSave,
+                name = TintedTextureName(name, Suffix), hideFlags = HideFlags.HideAndDontSave,
                 wrapMode = src.wrapMode, filterMode = src.filterMode, anisoLevel = src.anisoLevel
             };
             result.ReadPixels(new Rect(0, 0, width, height), 0, 0, false);
             var pixels = result.GetPixels32();
-            Apply(map, pixels, width, height);
+            Apply(map, pixels, width, height, isMask);
             result.SetPixels32(pixels);
             result.Apply(true, true);
             textures[name] = result;
@@ -166,6 +173,9 @@ internal sealed partial class EquipmentLook
                     var diffuse = ColorTexture(t.DiffuseTexture, ref maps);
                     var active = ColorTexture(t.ActiveTexture, ref maps);
                     if (diffuse == t.DiffuseTexture && active == t.ActiveTexture) continue;
+                    // Look 28 shares this helmet texture. Only the Guardian's Helm gets polished steel.
+                    if (Number == 47 && t.MaskTexture && t.MaskTexture.name == "HH_FullplateDragonscale_M")
+                        t.MaskTexture = ColorTexture(t.MaskTexture, ref maps, "HH_FullplateDragonscale_D");
                     t.DiffuseTexture = diffuse;
                     t.ActiveTexture = active ? active : diffuse;
                     t.UseRamp1Mask = t.UseRamp2Mask = t.UseDefaultMask1 = t.UseDefaultMask2 = false;

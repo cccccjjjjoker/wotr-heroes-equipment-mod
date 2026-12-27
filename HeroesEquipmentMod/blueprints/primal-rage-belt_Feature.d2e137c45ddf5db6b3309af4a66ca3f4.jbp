@@ -6,33 +6,6 @@
   "m_Overrides": [],
   "Components": [
    {
-    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "UntypedStackable",
-    "ScaleByBasicAttackBonus": false,
-    "Stat": "Strength",
-    "Value": 8,
-    "m_Flags": 0,
-    "name": "$AddStatBonus$7c853425-01d9-5c20-b919-391ccec8a4fc"
-   },
-   {
-    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "UntypedStackable",
-    "ScaleByBasicAttackBonus": false,
-    "Stat": "Dexterity",
-    "Value": 8,
-    "m_Flags": 0,
-    "name": "$AddStatBonus$d6d0afed-ab1e-5ef0-ad29-671ce1a9bafa"
-   },
-   {
-    "$type": "a2844c135c0324e439072bd3cc2f9260, AddStatBonus",
-    "Descriptor": "UntypedStackable",
-    "ScaleByBasicAttackBonus": false,
-    "Stat": "Constitution",
-    "Value": 8,
-    "m_Flags": 0,
-    "name": "$AddStatBonus$53c5c59c-f95e-5b6b-ac90-5a4b40c9a500"
-   },
-   {
     "$type": "c90fcf2050a28654c8d7dae6e90e204b, AddConditionImmunity",
     "Condition": "Fatigued",
     "m_Flags": 0,
@@ -113,6 +86,16 @@
     "Value": 8,
     "m_Flags": 0,
     "name": "$AddStatBonus$3dfe0939-dbd1-540f-a94a-cee8bd87561b"
+   },
+   {
+    "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+    "m_Flags": 0,
+    "name": "$AddFacts$f3d6bc97-9ccf-5b04-a1a8-56eabd49eb0b",
+    "m_Facts": [
+     "!bp_99020f2a2449504c8036d7ffd1f5af4f"
+    ],
+    "CasterLevel": 0,
+    "DoNotRestoreMissingFacts": false
    }
   ],
   "Comment": "",

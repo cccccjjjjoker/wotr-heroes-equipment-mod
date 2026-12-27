@@ -39,7 +39,7 @@ internal sealed partial class ExpansionMechanics
     private static readonly ConditionalWeakTable<Unit, RoundState> rounds = new();
     private sealed class RoundState
     {
-        public int combat, round, shots;
+        public int combat, round, shots, arrows;
         public bool momentum, firstShot, mountain;
     }
 
@@ -85,7 +85,7 @@ internal sealed partial class ExpansionMechanics
         {
             r.combat = _combatId;
             r.round = now;
-            r.shots = 0;
+            r.shots = r.arrows = 0;
             r.momentum = r.firstShot = r.mountain = false;
         }
         return r;
@@ -162,8 +162,15 @@ internal sealed partial class ExpansionMechanics
         Sustain(u, "TitanShield", guard && Dual(u));
         Sustain(u, "Quick", Gear(u, "ring-of-haste") || Gear(u, "assassins-boots"));
         Sustain(u, "Lifeblood", Gear(u, "lifeblood-pendant"));
-        if (!Has(u, 42)) ClearStack(u, "Charge", 10);
+        if (!Has(u, 42)) ClearStack(u, "Charge", 20);
 
+        else if (!At(u,9,10) && Stack(u,"Charge",20) > 10)
+        {
+            ClearStack(u,"Charge",20);
+            Timed(u,u,"Charge10");
+        }
+        Sustain(u,"CaptainFear",Gear(u,"captains-hat") && MainHand(u) == 2);
+        SyncDragon(u);
         if (!Gear(u, "libram-of-the-prophet")) Sustain(u, "Word", false);
     }
 
@@ -183,13 +190,14 @@ internal sealed partial class ExpansionMechanics
         {
             if (u == null) continue;
             if (combat && Gear(u, "crest-of-honor-aura")) GrantTempHp(u, 30, "CrestOfHonor");
-            if (!combat) ClearStack(u, "Charge", 10);
+            if (!combat) ClearStack(u, "Charge", 20);
         }
     }
     private static readonly Dictionary<string, string[]> ranks = new()
     {
         ["Lock"] = Ranks("Lock", 4),
-        ["Charge"] = Ranks("Charge", 10),
+        ["Charge"] = Ranks("Charge", 20),
+        ["Doom"] = Ranks("Doom", 3),
         ["Mountain"] = Ranks("Mountain", 4),
         ["Bleed"] = Ranks("Bleed", 3)
     };

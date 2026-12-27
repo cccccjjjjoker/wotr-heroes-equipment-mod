@@ -433,6 +433,14 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
                 target.Damage = Math.Max(0, target.MaxHP - 1);
                 return;
             }
+            if (At(target,3,12) && Once(target,"lastLight"))
+            {
+                LastStandActiveUntil[target] = timeSpan + new Rounds(1).Seconds;
+                target.Damage = Math.Max(0,target.MaxHP-1);
+                Timed(target,target,"LastLight",1);
+                GameHelper.HealDamage(target,target,150,TopSource(target,3,12));
+                return;
+            }
             MechanicDef bestActiveMech = null;
             var guards = GetActiveMechs(target, "last_stand_guard");
             if (guards != null)
@@ -448,7 +456,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
                 damageOutcome.Rescue = bestActiveMech;
                 damageOutcome.Saviour = target;
             }
-            else if (WouldDieFromDamage(target, damage) && EnsurePartyAuras().HasAnyPartyBreathOfLife && !PerCombatCounts.ContainsKey((null, "party_bol")))
+            else if (WouldDieFromDamage(target, damage) && EnsurePartyAuras().HasAnyPartyBreathOfLife && !PerCombatCounts.ContainsKey((null, "party_bol_second")))
             {
                 List<UnitEntityData> list = Game.Instance?.Player?.PartyAndPets;
                 if (list != null)
@@ -461,7 +469,9 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
                             int num = bestActiveMech2?.Int("radius") ?? 0;
                             if (bestActiveMech2 != null && (num <= 0 || !(item.DistanceTo(target.Position) > num.Feet().Meters)))
                             {
-                                PerCombatCounts[(null, "party_bol")] = 1;
+                                bool second = PerCombatCounts.ContainsKey((null,"party_bol"));
+                                if (second && !At(item,3,12)) continue;
+                                PerCombatCounts[(null, second ? "party_bol_second" : "party_bol")] = 1;
                                 damageOutcome.Rescue = bestActiveMech2;
                                 damageOutcome.Saviour = item;
                                 break;
@@ -2145,24 +2155,10 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
             ExecuteCustomActiveEffect(caster, evt, value3);
             return;
         }
-        if (blueprint.Type == AbilityType.Spell && evt.Spell.SourceItem == null && IsSingleTargetOffensiveSpell(blueprint) && (evt.Context.Params.Metamagic & Metamagic.Bolstered) == 0)
-        {
-            UnitEntityData targetUnit = evt.SpellTarget?.Unit;
-            if (targetUnit != null && targetUnit != caster && caster.IsEnemy(targetUnit) && !caster.IsAlly(targetUnit))
-            {
-                MechanicDef bestActiveMech = GetBestActiveMech(caster, "arcane_echo_bounce");
-                if (bestActiveMech != null)
-                {
-                    float radiusM = bestActiveMech.Int("radius", 30).Feet().Meters;
-                    IOrderedEnumerable<UnitEntityData> candidates = from u in GameHelper.GetTargetsAround(targetUnit.Position, radiusM, checkLOS: false)
-                                                                    where u != null && u != targetUnit && u != caster && !u.Descriptor.State.IsDead && caster.IsEnemy(u) && !caster.IsAlly(u)
-                                                                    where u.DistanceTo(targetUnit.Position) <= radiusM
-                                                                    orderby u.DistanceTo(targetUnit.Position)
-                                                                    select u;
-                    TriggerSafeAutoSpell(evt, candidates);
-                }
-            }
-        }
+        if (!_inAutoSpell && evt.Spell.SourceItem == null && evt.Spell.Spellbook != null && !evt.Spell.IsChildSpell
+            && IsSingleTargetOffensiveSpell(blueprint) && evt.SpellTarget?.Unit is { } primary &&
+            primary != caster && caster.IsEnemy(primary) && !caster.IsAlly(primary))
+            Split(evt, primary, GetBestActiveMech(caster,"arcane_echo_bounce") != null);
         if (blueprint.Type != 0)
         {
             return;
@@ -2279,55 +2275,60 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
         return false;
     }
 
-    private static void TriggerSafeAutoSpell(RuleCastSpell original, IEnumerable<UnitEntityData> candidates)
+    private static readonly BlueprintGuid Eightfold = BlueprintGuid.Parse("e3599597ee705ca5b2acbbfd69646572");
+
+    private static void Split(RuleCastSpell root, UnitEntityData primary, bool bounce)
     {
-        UnitEntityData initiator = original.Initiator;
+        var u = root.Initiator;
+        bool staff = u.Body.PrimaryHand.MaybeWeapon?.Blueprint.AssetGuid == Eightfold;
+        bool surge = At(u,2,10);
+        if (!staff && !bounce && !surge) return;
         _inAutoSpell = true;
         try
         {
-            AbilityParams @params = original.Context.Params;
-            AbilityData abilityData = new AbilityData(original.Spell.Blueprint, initiator.Descriptor)
+            var p = root.Context.Params;
+            var hit = new HashSet<UnitEntityData> { primary };
+            float radius = 30.Feet().Meters;
+            var targets = GameHelper.GetTargetsAround(primary.Position,radius,checkLOS:true)
+                .Where(x => x != null && x != u && x != primary && u.IsEnemy(x) && !u.IsAlly(x)
+                    && x.DistanceTo(primary.Position) <= radius)
+                .OrderBy(x => x.DistanceTo(primary.Position)).ToArray();
+
+            bool Next(bool oncePerRound)
             {
-                OverrideCasterLevel = @params.CasterLevel,
-                OverrideDC = @params.DC,
-                OverrideSpellLevel = @params.SpellLevel,
-                IsChildSpell = true
-            };
-            foreach (UnitEntityData candidate in candidates)
-            {
-                if (abilityData.CanTarget(candidate))
+                foreach (var x in targets)
                 {
-                    if (ConsumePerRoundFlag(initiator, "arcane_echo"))
+                    if (hit.Contains(x) || x.State.IsDead || x.State.MarkedForDeath || !root.Spell.CanTarget(x)) continue;
+                    if (oncePerRound && !First(u,"arcane_echo")) return false;
+                    hit.Add(x);
+                    var spell = new AbilityData(root.Spell.Blueprint,u.Descriptor)
                     {
-                        RuleCastSpell ruleCastSpell = new RuleCastSpell(abilityData, candidate);
-                        ruleCastSpell.IsDuplicateSpellApplied = true;
-                        OwnEcho.GetOrCreateValue(ruleCastSpell.Context);
-                        ruleCastSpell.Context.Params.CasterLevel = @params.CasterLevel;
-                        ruleCastSpell.Context.Params.DC = @params.DC;
-                        ruleCastSpell.Context.Params.SpellLevel = @params.SpellLevel;
-                        ruleCastSpell.Context.Params.Metamagic = @params.Metamagic;
-                        Rulebook.Trigger(ruleCastSpell);
-                    }
-                    break;
+                        OverrideCasterLevel=p.CasterLevel, OverrideDC=p.DC, OverrideSpellLevel=p.SpellLevel,
+                        IsChildSpell=true, MetamagicData=root.Spell.MetamagicData?.Clone()
+                    };
+                    var copy = new RuleCastSpell(spell,x){IsDuplicateSpellApplied=true};
+                    OwnEcho.GetOrCreateValue(copy.Context);
+                    copy.Context.Params.CasterLevel=p.CasterLevel;
+                    copy.Context.Params.DC=p.DC;
+                    copy.Context.Params.SpellLevel=p.SpellLevel;
+                    copy.Context.Params.Metamagic=p.Metamagic;
+                    Rulebook.Trigger(copy);
+                    return true;
                 }
+                return false;
             }
-        }
-        catch (Exception ex)
-        {
-            ModEntry entry = _entry;
-            if (entry != null)
+            if (staff) Next(false);
+            if (bounce) Next(true);
+            if (surge && !Next(false) && !primary.State.IsDead)
             {
-                ModLogger logger = entry.Logger;
-                if (logger != null)
-                {
-                    logger.Warning("arcane echo auto spell error: " + ex.Message);
-                }
+                var echo = echoes.GetOrCreateValue(root.Context);
+                echo.Primary = primary;
+                echo.Pending = true;
+                if (root.Result == null || root.Result.IsEnded) CompleteEcho(root.Context);
             }
         }
-        finally
-        {
-            _inAutoSpell = false;
-        }
+        catch (Exception ex) { _entry?.Logger.Warning("Spell split failed: "+ex); }
+        finally { _inAutoSpell=false; }
     }
 
     private static void ExecuteCustomActiveEffect(UnitEntityData caster, RuleCastSpell evt, MechanicDef m)
@@ -3832,6 +3833,7 @@ internal sealed partial class ExpansionMechanics : IUnitLifeStateChanged, IGloba
             ScarfReady.Add(u);
         if (weapon != null && evt.AttackRoll != null && evt.AttackRoll.IsHit && !evt.AttackRoll.IsFake)
         {
+            if (weapon.Blueprint.IsMelee) MeleeFinish(u,t,weapon,kill,evt.AttackRoll.IsCriticalConfirmed);
             if (!kill && evt.AttackRoll.IsTargetFlatFooted && Has(u, 26) && ConsumePerRoundFlag(u, "shadowMark")) ApplyTimedBuff(t, u, Mark, 2);
             if (weapon.Blueprint.IsMelee && (kill || evt.AttackRoll.IsCriticalConfirmed) && Has(u, 11) && ConsumePerRoundFlag(u, "terror"))
             {

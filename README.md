@@ -2,57 +2,124 @@
 
 简体中文 | [English](README_EN.md)
 
-《开拓者：正义之怒》（Pathfinder: Wrath of the Righteous）的英雄无敌题材装备模组，内置简体中文与英文。
+[![下载 v0.3.7 安装包](https://img.shields.io/badge/Download-v0.3.7-blue?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip) [![全部发布记录](https://img.shields.io/badge/GitHub-Releases-24292e?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)
 
-**[下载 v0.3.7 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip)** · [本版更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.7) · [全部发布记录](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases) · [更新日志](CHANGELOG.md) · [新增装备与获取方式](docs/equipment-035.md)
+[本版更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.7) · [更新日志](CHANGELOG.md) · [装备获取方式](docs/equipment-035.md)
 
-0.3.7 共 61 个共鸣档位，鬼王最高 14 点，其余九系最高 12 点。跨系联动合计至多 +3。三系连咏共用每轮一次的限制，使用次数分别按每次休息 3 + 神话阶层计算。已有第四章存档可在旅店老板处补购基兰之甲、船长帽、迅掠手套和艾尔拉思圣裁大砍刀，在故事讲述人处购买树生箭袋。
+> **他妈的，玩个正义之怒，为什么还要受装备的气？！**
+>
+> 什么增强加值不能叠加？什么装备槽位冲突？什么专长税？什么施法者等级不够？什么高环法术施放受限？
+>
+> **岂有此理！弱者才向数值低头——我不知道什么叫做游戏平衡，我只知道我的装备他妈的劲！**
+>
+> 如今，我已将《英雄无敌》历代的无上宝物，轰碎次元壁带到了葛拉利昂！
+>
+> **一百五十八件**专属神器！**三十二把**随你不断成长觉醒的王朝圣兵！
+>
+> 天使联盟！鬼王斗篷！泰坦之剑！末日之刃！
+>
+> 专属图标、独立模型与定制染色外观一应俱全，更有暗藏于诸般神兵背后的隐秘伟力，静待真正的强者亲手发掘！
+>
+> 当这些本不应存在于这个世界的力量，尽数集中于一人之身时，究竟能轰到一个怎样的境界呀？！
+>
+> **强而有力！**
+>
+> **无比的强而有力呀！！！**
+>
+> 施法者等级？给我谷上去！
+>
+> 法术豁免难度？给我谷上去！
+>
+> 攻击次数？给我谷上去！
+>
+> 暴击范围、暴击倍率、属性、防御、生命、法术位！**全部给我谷上去呀！！！**
+>
+> 一万匹！十万匹！五十万匹！九十九万九千匹！
+>
+> **磁场转动——一百万匹力量！！！**
+>
+> 什么德斯卡瑞？什么巴弗灭？什么阿瑞露？
+>
+> **你们三个一起上吧，我他妈的赶时间啊！！！**
+>
+> 至于平衡？
+>
+> **那便要看你自己有没有克制欲望的完全境界了。**
 
 ---
 
-## 简介
+本模组为《开拓者：正义之怒》（*Pathfinder: Wrath of the Righteous*）引入 158 件《魔法门之英雄无敌》系列经典武器、护甲、盾牌与传奇宝物，内置简体中文与英文，并在 Unity Mod Manager（`Ctrl + F10`）面板提供只读装备出处图鉴与可调选项。
 
-本模组将《魔法门之英雄无敌》系列中的经典宝物与兵器引入《开拓者：正义之怒》，分布于序章至终局各章节商人处。
+启用本模组保存游戏后，读档需要保持本模组开启；建议在安装或升级前先备份存档与 `Settings.xml`。
 
-- **158 件装备与专属图标**：包含 32 把随使用者等级逐步觉醒的亚山王朝武器，以及覆盖武斗、法系、射手与辅助流派的武器、护甲、盾牌、饰品和快捷栏道具。
-- **套装共鸣与内置图鉴**：穿戴同系装备达到指定点数即可解锁额外加成，商店与背包详情页底部可直接预览全部档位（实心菱形为已生效，空心菱形为未生效；备用武器组仅预览不计分）。打开 UMM（`Ctrl + F10`）可展开只读「共鸣图鉴与装备出处」，按共鸣系、章节或关键字检索全包装备出处与持有状态。
-- **定制外观与特效**：核心兵器、盾牌、头饰与护甲配有专属图标、模型或染色外观。
-- **内置可调选项**：安装后可通过 Unity Mod Manager（`Ctrl + F10`）按需开关「冥法连咏」等机制。
+## 如何安装
 
----
+**前置要求**：[Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)（亦可通过 [ModFinder](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder) 直接搜索 `Heroes of Might and Magic Equipment` 安装与更新）。
 
-## 安装与升级
-
-**前置要求**：[Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
-
-### 全新安装
-
-1. 退出游戏，下载 [HeroesEquipmentMod-0.3.7.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip)。
-2. 将压缩包解压到游戏的 `Mods/` 目录。单一主目录 `HeroesEquipmentMod/` 下应有 Info.json、HeroesEquipmentMod.dll、blueprints/、data/ 和 AssetBundles/。
-3. 启动游戏，按 `Ctrl + F10` 打开 UMM 面板，确认 `Heroes of Might and Magic Equipment` 版本为 `0.3.7` 且处于启用状态。
-
-### 版本升级
-
-- 从 0.3.x 升级时，退出游戏，备份存档和模组目录，再解压到 Mods/ 覆盖原主包，保留 Settings.xml。旧主包中残留的 Expansion/ 会被忽略，无需手动删除。
-- **从更早的旧双包版本升级 / 回退**：
+1. 退出游戏，下载最新安装包 [HeroesEquipmentMod-0.3.7.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip)。
+2. 将压缩包拖入 UMM 的 Mods 页签安装，或手动解压至游戏根目录的 `Mods/` 目录（确保单一主目录 `Mods/HeroesEquipmentMod/` 下包含 `Info.json` 与 `HeroesEquipmentMod.dll`）。
+3. 启动游戏，按 `Ctrl + F10` 打开 UMM 确认模组处于启用状态；从 `0.3.x` 覆盖升级时保留原 `Settings.xml` 即可。
 
 <details>
-<summary>展开查看旧版本迁移与回退步骤</summary>
+<summary>从旧双包或独立连咏版本迁移 / 回退说明</summary>
 
-- **旧双包迁移**：先备份存档、模组目录与 `Settings.xml`。移出旧主包，在 UMM 中停用独立二期 `HeroesEquipmentExpansion` 并重启游戏（或直接移出其目录），再按全新安装步骤解压当前版本，确保 UMM 中仅启用一个主包。
-- **原独立连咏模组**：请停用 `HeroesEquipmentChainCasting` 并重启游戏。两者同时启用时，内置连咏会自动暂停。
-- **版本回退**：退出游戏，移走新版目录，恢复升级前备份的旧版模组、配置文件与存档（[v0.3.0](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.0) / [v0.3.4.1](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.4.1)）。
+- **旧双包迁移**：备份存档、`Mods/` 与 `Settings.xml`。移除旧主包，在 UMM 中停用独立二期 `HeroesEquipmentExpansion` 并重启（或移出其目录），再安装当前统一主包。
+- **独立连咏模组**：停用 `HeroesEquipmentChainCasting` 并重启游戏；两者同时启用时，内置连咏会自动暂停。
+- **版本回退**：退出游戏，移走新版目录，恢复升级前备份的旧版模组、配置与存档（[v0.3.0](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.0) / [v0.3.4.1](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.4.1)）。
 
 </details>
 
 ---
 
+## 新增武器一览
+
+全部 57 把武器分布于序章至终局各章节商人处，可在游戏内 UMM 面板图鉴按章节或关键字查阅具体出处。
+
+* **亚山王朝成长武器（32 把）** —— 随使用者等级逐步觉醒，配备独立 3D 模型
+  * **王朝法杖（15 把）**：冥界手杖、桑德罗法杖、雷鸣法杖、悲歌法杖、水晶玫瑰法杖、鄂加斯的意愿、灵魂掠夺法杖、龙骨法杖、拔都的图腾、潮汐法杖、无名法杖、湮灭法杖、萨-艾格里忒法杖、亚莎八蛇杖、净化法杖
+  * **王朝刀剑（17 把）**：狮鹫之剑、恶狼之剑、铁羽宝剑、天使联盟、摄魂者、束缚之刃、混沌利刃、阿拉克尼宝剑、惠索朋之剑、马拉苏阿切肉刀、海盗王之宝剑、麒麟软剑、完美软剑、刺客之刃、平衡利刃、复仇之刃、炎龙火舌
+* **经典传奇兵器（25 把）**
+  * **刀剑与近战重兵**：末日之刃、泰坦之剑、审判之剑、黑魔剑、月刃、山岭王者之斧、牛头人战斧、暗影斧头、骑士荣耀长枪、泰坦风暴长柄刀、战争替身战戟、艾尔拉思圣裁大砍刀、泰坦三叉戟、无心死神的镰刀、绯红镰刀
+  * **法杖**：天界法杖、萨-伊苏斯法杖
+  * **弓与弩**：独角兽角弓、半人马之弓、翡翠和弓、蕈木弓、神射手之弩、矮人弩、理想弩、海盗弩
+
+---
+
+## 主题套装与宝物一览
+
+全包共收录 **10 套主题装备系列** 以及多件经典通用/实用散件，具体隐藏联动与搭配效果留待游戏内发掘：
+
+* **鬼王（King of the Undead）**
+  * 桑德罗的斗篷、尸巫斗篷、临终祈祷圣契、僵尸靴、命令砂漏、死灵法师十字褡、无悔之戒、巫术护符、黑暗之心、鲜血围巾、骷髅头戒指、胸腔盔甲、白骨靴子、召唤戒指
+* **诅咒铠甲（Armor of the Damned）**
+  * 白骨肩甲、蜘蛛头盔、影钢护甲
+* **魔导师与先知（Magister and Prophet）**
+  * 水晶目镜、先知便鞋、大法师护手、大法师法典、至高魔导师王冠、萨-伊苏斯法袍
+* **圣堂守护与天使联盟（Guardians of Heaven and Angelic Alliance）**
+  * 勇气徽章、荣誉徽章、雄狮盾、天界壁垒、焰金护盾、守护者头盔、守护者胸甲、艾尔拉思披风、太阳十字、传奇英雄之甲
+* **军阀战神（Warlord）**
+  * 美洲豹护符、克拉格·哈克之盔、原始狂怒腰链、独眼巨人护手、牛头人护手、复仇者护腕、矮人盾、战争枷锁、军团战旗、军团战鼓、军团战角
+* **暗影刺客（Shadow Assassin）**
+  * 黑暗斗篷、影子替身、毒液瓶、刺客手套、刺客战靴、刺客面具、迅捷之戒、海盗护甲
+* **龙之祝福（Dragon’s Blessing）**
+  * 龙眼坠饰、龙鳞甲、娜迦领主之盔、水龙披风、阿尔卡斯披风、马拉萨披风、伊拉斯披风、元素龙戒、雷霆圣杯、生命之血挂坠
+* **精灵射手（Elven Archer）**
+  * 西莱纳风语披风、全知之冠、旅人之靴、精灵疾风戒、海精灵护符、冬风稳弦护腕、四叶草、海精灵六分仪、基兰之甲、船长帽、迅掠手套、树生箭袋
+* **圣言先知（Prophet of the Word）**
+  * 先知法袍、天使之音、先知护肩披风、先知谦卑冠巾、祝福凉鞋、先知圣典护腕
+* **杉提瑞与泰坦战装（Shantiri and Titan Regalia）**
+  * 杉提瑞泰坦秘银甲、巨人杀手双锋护手、雷刃头盔、加速之戒、泰坦守护护腕、丰饶之角
+* **经典奇物与实用散件**
+  * 亚莎之泪、杉提瑞月盘、亡龙颅骨、图德哈娜之灰、神圣种子、疯子面具、假面面具、德鲁伊星语手环、布里希加琥珀、无尽金币钱袋 / 袋 / 箱、探险家之靴、矮人镐、金马蹄
+
+---
+
 ## 兼容性
 
-- **存档兼容**：`0.3.x` 系列保持原有装备与蓝图标识不变，升级后可直接读取旧档（仍建议升级前备份存档）。
-- **WeaponFocusPlus / FeatTaxStandalone**：套装赠送的武器专长与前置专长会按同组及已有专长做去重处理，可安全共用。
-- **TabletopTweaks-Base**：可选联动。《湮灭法杖》的「法师裂解术」需要该模组提供对应资源，其余解除魔法效果不依赖此项。
-- **WorldCrawl 等大型规则修改模组**：可同时加载，但涉及法术位回复、自动超魔与额外攻击的结算建议自行核对。
+- **存档兼容**：`0.3.x` 系列保持既有装备与蓝图标识不变，可直接覆盖升级旧档。
+- **WeaponFocusPlus / FeatTaxStandalone**：套装赠送的武器专长与前置专长会自动去重，可安全共用。
+- **TabletopTweaks-Base**：可选联动。《湮灭法杖》的「法师裂解术」需要该模组提供对应资源，其余效果不依赖此项。
+- **WorldCrawl 等大型规则模组**：可共同加载，涉及法术位回复、超魔与额外攻击的结算建议自行核对。
 
 ---
 
@@ -76,7 +143,7 @@
 <details>
 <summary>本地构建与开发文档</summary>
 
-- 文档索引：[开发说明](docs/development.md) · [多 AI 文档整理指导](docs/ai-doc-governance.md) · [0.3.6 需求单](docs/requirements-036.md) · [游戏 API 与蓝图索引](docs/wotr-index.md) · [0.3.0 以前旧版说明](docs/README-before-0.3.0.md)
+- 文档索引：[开发说明](docs/development.md) · [多 AI 文档整理指导](docs/ai-doc-governance.md) · [ModFinder 与发版规范](docs/modfinder-release-guide.md) · [游戏 API 与蓝图索引](docs/wotr-index.md) · [0.3.0 以前旧版说明](docs/README-before-0.3.0.md)
 - 环境要求：Windows、支持 C# 11 的 .NET SDK、.NET Framework 4.8.1 开发包、Python 3.10+，以及已安装 UMM 的游戏本体。
 - 构建命令（输出压缩包位于 `dist/`，不会写入游戏目录）：
 

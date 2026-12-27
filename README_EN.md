@@ -2,20 +2,43 @@
 
 [简体中文](README.md) | English
 
-[![Download v0.3.7](https://img.shields.io/badge/Download-v0.3.7-blue?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip) [![All Releases](https://img.shields.io/badge/GitHub-Releases-24292e?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)
+[![Game Version](https://img.shields.io/badge/WotR-2.7.0x-blue.svg)](https://store.steampowered.com/app/1184370/Pathfinder_Wrath_of_the_Righteous/)
+[![Mod Loader](https://img.shields.io/badge/Loader-UMM%20%2B%20Harmony-orange.svg)](https://www.nexusmods.com/site/mods/21)
+[![Latest Release](https://img.shields.io/github/v/release/cccccjjjjoker/wotr-heroes-equipment-mod?color=brightgreen&label=Release)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/cccccjjjjoker/wotr-heroes-equipment-mod/total?color=purple&label=Downloads)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)
+[![Language](https://img.shields.io/badge/Lang-%E7%AE%80%E4%B8%AD%20%2F%20EN-lightgrey.svg)](README.md)
 
-[Release notes](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.7) · [Changelog (ZH)](CHANGELOG.md) · [Item List & Vendors (ZH)](docs/equipment-035.md)
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) [![All Releases](https://img.shields.io/badge/GitHub-Releases-24292e?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)
 
-This mod brings **158 artifacts, weapons, shields, and armor pieces** from the *Heroes of Might and Magic* series into *Pathfinder: Wrath of the Righteous* — including **32 level-scaling Ashan Dynasty weapons**, **10 themed equipment sets**, custom icons, standalone 3D models, custom armor/weapon tints, and a built-in bilingual (English / Simplified Chinese) item codex in the UMM menu.
+[Latest release notes](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [Changelog (ZH)](CHANGELOG.md) · [Item List & Vendors (ZH)](docs/equipment-035.md)
 
-Once a game is saved with this mod enabled, keep the mod installed to load that save. Back up your saves and `Settings.xml` before installing or updating.
+This mod brings **158 artifacts, weapons, shields, and armor pieces** from the *Heroes of Might and Magic* series into *Pathfinder: Wrath of the Righteous* — including **32 level-scaling Ashan Dynasty weapons**, **10 themed equipment sets**, custom icons, standalone 3D models, custom armor/weapon tints, and a built-in bilingual (English / Simplified Chinese) item codex in the UMM menu (`Ctrl + F10`).
 
-## How to Install
+> [!WARNING]
+> **Once a game is saved with this mod enabled, keep the mod installed to load that save.** Back up your saves and `Mods/HeroesEquipmentMod/Settings.xml` before installing or updating.
 
-**Requirement**: [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21) (also available via [ModFinder](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder) under `Heroes of Might and Magic Equipment`).
+> [!TIP]
+> Available via [ModFinder](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder) under `Heroes of Might and Magic Equipment` for one-click install and updates. Press `Ctrl + F10` in-game to search vendor locations for all 158 items by chapter or keyword.
 
-1. Exit the game and download [HeroesEquipmentMod-0.3.7.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip).
-2. Drop the zip into the UMM Mods tab, or extract it into the game’s `Mods/` directory so that `Mods/HeroesEquipmentMod/` contains `Info.json` and `HeroesEquipmentMod.dll`.
+---
+
+## 📊 Overview
+
+| Category | Count | Details |
+| --- | :---: | --- |
+| **Ashan Dynasty Weapons** | `32` | 15 staves + 17 blades that scale and awaken with character level, with standalone 3D models |
+| **Classic Artifacts & Weapons** | `25` | Swords, axes, polearms, scythes, staves, bows, and crossbows across Prologue to late-game vendors |
+| **Equipment Sets & Relics** | `10 sets + relics` | 158 total items with custom icons, custom tints, and hidden synergies to discover in-game |
+| **Codex & Localization** | `EN / ZH-CN` | Built-in read-only vendor codex in the UMM menu with chapter and keyword filtering |
+
+---
+
+## 📦 Installation & Upgrading
+
+**Requirement**: [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
+
+1. Exit the game and download the latest `HeroesEquipmentMod-*.zip` from [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest).
+2. Drop the zip into the UMM **Mods** tab, or extract it into the game’s `Mods/` directory so that `Mods/HeroesEquipmentMod/` contains `Info.json` and `HeroesEquipmentMod.dll`.
 3. Launch the game and press `Ctrl + F10` to confirm the mod is enabled. Keep your existing `Settings.xml` when updating from `0.3.x`.
 
 <details>
@@ -29,7 +52,7 @@ Once a game is saved with this mod enabled, keep the mod installed to load that 
 
 ---
 
-## Weapons
+## ⚔️ Weapons
 
 57 weapons distributed across merchants from the Prologue through the late game (browse vendor locations in-game via the UMM codex):
 
@@ -43,7 +66,7 @@ Once a game is saved with this mod enabled, keep the mod installed to load that 
 
 ---
 
-## Equipment Sets & Artifacts
+## 🛡️ Equipment Sets & Artifacts
 
 10 themed equipment sets plus classic standalone artifacts (discover hidden synergies in-game):
 
@@ -61,21 +84,24 @@ Once a game is saved with this mod enabled, keep the mod installed to load that 
 
 ---
 
-## Compatibility
+## 🧩 Compatibility
 
-- **Save Compatibility**: All `0.3.x` releases preserve item and blueprint GUIDs for safe in-place updates.
-- **WeaponFocusPlus / FeatTaxStandalone**: Set-granted weapon feats and prerequisites deduplicate against existing facts and weapon groups.
-- **TabletopTweaks-Base**: Optional. *The Oblivion*'s *Mage's Disjunction* uses resources from `TabletopTweaks-Base`; all other effects work standalone.
-- **Major Overhauls (e.g. WorldCrawl)**: Compatible to load together; interactions involving spell slot restoration, metamagic, and extra attacks should be verified in-game.
+| Mod / Scope | Notes |
+| --- | --- |
+| **Save Compatibility (`0.3.x`)** | All `0.3.x` releases preserve item and blueprint GUIDs for safe in-place updates |
+| **WeaponFocusPlus / FeatTaxStandalone** | Set-granted weapon feats and prerequisites deduplicate against existing facts and weapon groups |
+| **TabletopTweaks-Base** | Optional: *The Oblivion*'s *Mage's Disjunction* uses resources from `TabletopTweaks-Base`; all other effects work standalone |
+| **Major Overhauls (e.g. WorldCrawl)** | Compatible to load together; interactions involving spell slot restoration, metamagic, and extra attacks should be verified in-game |
 
 ---
 
-## Advanced Settings & Building
+## 🛠️ Advanced Settings & Building
 
 <details>
-<summary>Performance Troubleshooting Flags (Settings.xml)</summary>
+<summary>Troubleshooting & Performance Flags (UMM Menu / Settings.xml)</summary>
 
-All flags below default to `true`. To isolate a compatibility or display issue, exit the game, set the relevant key to `false` in `Mods/HeroesEquipmentMod/Settings.xml`, and restart (missing keys default to `true`):
+- **Cast and targeting diagnostics (`EnableCastDiagnostics`, default `false`)**: Toggleable in the UMM menu (`Ctrl + F10`); leave off during normal play and enable only when troubleshooting casting or turn-based targeting issues.
+- All performance flags below default to `true`. To isolate a compatibility or display issue, exit the game, set the relevant key to `false` in `Mods/HeroesEquipmentMod/Settings.xml`, and restart (missing keys default to `true`):
 
 | Setting | Behavior when `false` |
 | --- | --- |

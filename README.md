@@ -2,9 +2,15 @@
 
 简体中文 | [English](README_EN.md)
 
-[![下载 v0.3.7 安装包](https://img.shields.io/badge/Download-v0.3.7-blue?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip) [![全部发布记录](https://img.shields.io/badge/GitHub-Releases-24292e?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)
+[![Game Version](https://img.shields.io/badge/WotR-2.7.0x-blue.svg)](https://store.steampowered.com/app/1184370/Pathfinder_Wrath_of_the_Righteous/)
+[![Mod Loader](https://img.shields.io/badge/Loader-UMM%20%2B%20Harmony-orange.svg)](https://www.nexusmods.com/site/mods/21)
+[![Latest Release](https://img.shields.io/github/v/release/cccccjjjjoker/wotr-heroes-equipment-mod?color=brightgreen&label=Release)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/cccccjjjjoker/wotr-heroes-equipment-mod/total?color=purple&label=Downloads)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)
+[![Language](https://img.shields.io/badge/Lang-%E7%AE%80%E4%B8%AD%20%2F%20EN-lightgrey.svg)](README_EN.md)
 
-[本版更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.7) · [更新日志](CHANGELOG.md) · [装备获取方式](docs/equipment-035.md)
+[![下载最新版本](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) [![全部发布记录](https://img.shields.io/badge/GitHub-Releases-24292e?style=for-the-badge)](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases)
+
+[最新更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [更新日志](CHANGELOG.md) · [装备获取方式](docs/equipment-035.md)
 
 > **他妈的，玩个正义之怒，为什么还要受装备的气？！**
 >
@@ -46,22 +52,37 @@
 >
 > **那便要看你自己有没有克制欲望的完全境界了。**
 
----
-
 本模组为《开拓者：正义之怒》（*Pathfinder: Wrath of the Righteous*）引入 158 件《魔法门之英雄无敌》系列经典武器、护甲、盾牌与传奇宝物，内置简体中文与英文，并在 Unity Mod Manager（`Ctrl + F10`）面板提供只读装备出处图鉴与可调选项。
 
-启用本模组保存游戏后，读档需要保持本模组开启；建议在安装或升级前先备份存档与 `Settings.xml`。
+> [!WARNING]
+> **启用本模组保存游戏后，读档需要保持本模组开启。** 建议在安装或覆盖升级前先备份存档与 `Mods/HeroesEquipmentMod/Settings.xml`。
 
-## 如何安装
+> [!TIP]
+> 支持通过 [ModFinder](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder) 搜索 `Heroes of Might and Magic Equipment` 一键安装与更新；游戏内按 `Ctrl + F10` 可随时按章节或关键字查阅全部 158 件装备的获取出处。
 
-**前置要求**：[Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)（亦可通过 [ModFinder](https://github.com/Pathfinder-WOTR-Modding-Community/ModFinder) 直接搜索 `Heroes of Might and Magic Equipment` 安装与更新）。
+---
 
-1. 退出游戏，下载最新安装包 [HeroesEquipmentMod-0.3.7.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.7/HeroesEquipmentMod-0.3.7.zip)。
-2. 将压缩包拖入 UMM 的 Mods 页签安装，或手动解压至游戏根目录的 `Mods/` 目录（确保单一主目录 `Mods/HeroesEquipmentMod/` 下包含 `Info.json` 与 `HeroesEquipmentMod.dll`）。
+## 📊 内容总览
+
+| 类别 | 规模 | 说明 |
+| --- | :---: | --- |
+| **亚山王朝成长武器** | `32 把` | 15 把王朝法杖 + 17 把王朝刀剑，随角色等级成长觉醒，配备独立 3D 模型 |
+| **经典传奇兵器** | `25 把` | 刀剑、重斧、长柄、镰刀、法杖与弓弩，分布于序章至终局各章节商人处 |
+| **主题套装与经典宝物** | `10 套 + 散件` | 全包共 158 件神器与奇物，配备专属图标与定制染色外观，暗藏隐秘联动 |
+| **内置图鉴与双语支持** | `简中 / EN` | UMM 面板内置只读装备出处图鉴，支持按章节与关键字快速检索 |
+
+---
+
+## 📦 安装与升级
+
+**前置要求**：[Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
+
+1. 退出游戏，前往 [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载最新安装包 `HeroesEquipmentMod-*.zip`。
+2. 将压缩包拖入 UMM 的 **Mods** 页签安装，或手动解压至游戏根目录的 `Mods/` 目录（确保单一主目录 `Mods/HeroesEquipmentMod/` 下包含 `Info.json` 与 `HeroesEquipmentMod.dll`）。
 3. 启动游戏，按 `Ctrl + F10` 打开 UMM 确认模组处于启用状态；从 `0.3.x` 覆盖升级时保留原 `Settings.xml` 即可。
 
 <details>
-<summary>从旧双包或独立连咏版本迁移 / 回退说明</summary>
+<summary>从旧双包或独立连咏版本迁移 / 版本回退说明</summary>
 
 - **旧双包迁移**：备份存档、`Mods/` 与 `Settings.xml`。移除旧主包，在 UMM 中停用独立二期 `HeroesEquipmentExpansion` 并重启（或移出其目录），再安装当前统一主包。
 - **独立连咏模组**：停用 `HeroesEquipmentChainCasting` 并重启游戏；两者同时启用时，内置连咏会自动暂停。
@@ -71,7 +92,7 @@
 
 ---
 
-## 新增武器一览
+## ⚔️ 新增武器一览
 
 全部 57 把武器分布于序章至终局各章节商人处，可在游戏内 UMM 面板图鉴按章节或关键字查阅具体出处。
 
@@ -85,7 +106,7 @@
 
 ---
 
-## 主题套装与宝物一览
+## 🛡️ 主题套装与宝物一览
 
 全包共收录 **10 套主题装备系列** 以及多件经典通用/实用散件，具体隐藏联动与搭配效果留待游戏内发掘：
 
@@ -114,21 +135,24 @@
 
 ---
 
-## 兼容性
+## 🧩 兼容性
 
-- **存档兼容**：`0.3.x` 系列保持既有装备与蓝图标识不变，可直接覆盖升级旧档。
-- **WeaponFocusPlus / FeatTaxStandalone**：套装赠送的武器专长与前置专长会自动去重，可安全共用。
-- **TabletopTweaks-Base**：可选联动。《湮灭法杖》的「法师裂解术」需要该模组提供对应资源，其余效果不依赖此项。
-- **WorldCrawl 等大型规则模组**：可共同加载，涉及法术位回复、超魔与额外攻击的结算建议自行核对。
+| 模组 / 场景 | 兼容情况与说明 |
+| --- | --- |
+| **旧版存档（`0.3.x`）** | 保持既有装备与蓝图标识不变，可直接覆盖升级旧档 |
+| **WeaponFocusPlus / FeatTaxStandalone** | 套装赠送的武器专长与前置专长会自动去重，可安全共用 |
+| **TabletopTweaks-Base** | 可选联动：《湮灭法杖》的「法师裂解术」使用该模组资源，其余效果完全独立 |
+| **WorldCrawl 等大型规则模组** | 可共同加载；涉及法术位回复、超魔与额外攻击的跨模组结算建议以游戏内实测为准 |
 
 ---
 
-## 高级配置与开发
+## 🛠️ 高级配置与源码构建
 
 <details>
-<summary>性能排查开关（Settings.xml）</summary>
+<summary>排查与性能开关（UMM 面板 / Settings.xml）</summary>
 
-以下优化开关默认均为 `true`。如需定位特定兼容性或显示问题，可退出游戏后在 `Mods/HeroesEquipmentMod/Settings.xml` 中将对应项改为 `false` 后重启（旧配置缺少字段时按 `true` 处理）：
+- **施法与选敌诊断日志（`EnableCastDiagnostics`，默认 `false`）**：可在游戏内 `Ctrl + F10` 的 UMM 面板中按需开关，仅在排查施法受阻或回合制选敌异常时启用。
+- 以下性能开关默认均为 `true`。如需定位特定兼容性或显示问题，可退出游戏后在 `Mods/HeroesEquipmentMod/Settings.xml` 中将对应项改为 `false` 后重启（旧配置缺少字段时按 `true` 处理）：
 
 | 设置项 | 设为 `false` 后的行为 |
 | --- | --- |

@@ -223,6 +223,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private void MarkChanged(UnitEntityData unit)
     {
+        ResonanceMagic.InvalidatePrices();
         if (unit == null)
         {
             EquipmentMechanics.InvalidateAllCaches();

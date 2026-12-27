@@ -7,6 +7,7 @@ using Kingmaker.UnitLogic;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.EntitySystem.Entities;
+using Kingmaker.Controllers.Clicks;
 using Kingmaker.Localization;
 using Kingmaker.Localization.Shared;
 using Kingmaker.RuleSystem.Rules.Abilities;
@@ -26,6 +27,7 @@ namespace HeroesEquipmentMod
     public sealed class Settings : UnityModManager.ModSettings
     {
         public bool EnableChainCasting = true;
+        public bool EnableCastDiagnostics = false;
         public int StaffEffects = 2;
         public bool IndexTintItems = true;
         public bool FilterEquipmentEvents = true;
@@ -46,15 +48,36 @@ namespace HeroesEquipmentMod
         private static bool warned;
         private static readonly BlueprintGuid SetFeature = BlueprintGuid.Parse(TierId);
         private static readonly Dictionary<UnitEntityData, ChainWindow> Windows = new();
-        private static readonly ConditionalWeakTable<UnitUseAbility, ChainWindow> FreeCommands = new();
+        private static readonly ConditionalWeakTable<UnitUseAbility, ChainCommand> FreeCommands = new();
         [ThreadStatic] private static bool checkingNativeAction;
         [ThreadStatic] private static CastAttempt currentCast;
+
+        internal sealed class ChainCommand
+        {
+            internal ChainWindow Window;
+            internal long Generation;
+            internal AbilityData OriginalSpell;
+            internal AbilityData ConstructedSpell;
+            internal object Turn;
+
+            internal bool Accepts(AbilityData actual)
+            {
+                if (actual == null || ConstructedSpell == null) return false;
+                if (!ReferenceEquals(ConstructedSpell, OriginalSpell) &&
+                    !(ReferenceEquals(ConstructedSpell.ConvertedFrom, OriginalSpell) &&
+                      OriginalSpell.HasMetamagic(Metamagic.Reach) &&
+                      OriginalSpell.Blueprint.StickyTouch?.TouchDeliveryAbility == ConstructedSpell.Blueprint))
+                    return false;
+                return ReferenceEquals(actual, ConstructedSpell) || actual.WasSubstituted;
+            }
+        }
 
         private sealed class CastAttempt
         {
             public CastAttempt Parent;
             public AbilityData Spell;
             public ChainWindow Reservation;
+            public long Generation;
             public bool Priming;
             public bool Succeeded;
             public bool Spent;
@@ -122,6 +145,7 @@ namespace HeroesEquipmentMod
 
         internal static void Rest(UnitEntityData unit)
         {
+            ResonanceMagic.InvalidatePrices();
             if (Game.Instance?.Player?.SettingsList is not { } settings) return;
             for (int i = 0; i < Pools.Length; i++) settings.Remove(SpentKey(unit,i));
         }
@@ -134,6 +158,7 @@ namespace HeroesEquipmentMod
 
         internal static void Sync(UnitEntityData unit)
         {
+            ResonanceMagic.InvalidatePrices();
             for (int i = 0; i < 3; ++i)
             {
                 var pool = ResourcesLibrary.TryGetBlueprint<BlueprintAbilityResource>(Pools[i]);
@@ -211,6 +236,8 @@ namespace HeroesEquipmentMod
 
         internal static void Refresh()
         {
+            ResonanceMagic.InvalidatePrices();
+            CastDiagnostics.Configure(Main.Enabled && settings.EnableCastDiagnostics);
             bool conflict = legacy?.Active == true;
             if (conflict && !warned)
                 Main.ModEntry.Logger.Warning("请关闭独立版「冥法连咏」并重启游戏。Disable standalone HeroesEquipmentChainCasting and restart. Built-in casting is suspended.");
@@ -230,6 +257,14 @@ namespace HeroesEquipmentMod
                 : "Enable a toggle on the action bar. All three share one use per round. Divine spells prefer Divine Chain Casting.");
             if (legacy?.Active == true)
                 UnityEngine.GUILayout.Label(zh ? "请关闭独立版「冥法连咏」并重启游戏。" : "Disable the standalone add-on and restart the game.");
+            bool diagnostics = UnityEngine.GUILayout.Toggle(settings.EnableCastDiagnostics,
+                zh ? "施法与选敌诊断日志（仅排查时开启）" : "Cast and targeting diagnostics (troubleshooting only)");
+            if (diagnostics != settings.EnableCastDiagnostics)
+            {
+                settings.EnableCastDiagnostics = diagnostics;
+                CastDiagnostics.Configure(Main.Enabled && diagnostics);
+                settings.Save(entry);
+            }
             StaffEffects.Draw(settings, entry, zh);
             Arsinoe.Draw(zh);
             CodexPanel.Draw(zh);
@@ -239,7 +274,12 @@ namespace HeroesEquipmentMod
             settings.Save(entry);
         }
 
-        internal static void ResetCombat() => Windows.Clear();
+        internal static void ResetCombat()
+        {
+            Windows.Clear();
+            ResonanceMagic.InvalidatePrices();
+            CastDiagnostics.Reset();
+        }
 
         private static bool SpellbookSpell(AbilityData spell)
         {
@@ -283,9 +323,28 @@ namespace HeroesEquipmentMod
             return window;
         }
 
+        internal static bool KeepTurn(ChainWindow window, object turn, TimeSpan now, bool qualified, bool active) =>
+            turn != null && window.IsAvailable(turn, now) && qualified && active;
+
+        [HarmonyPatch(typeof(TurnController), nameof(TurnController.HasExtraAction), new[] { typeof(UnitEntityData) })]
+        private static class ExtraAction
+        {
+            static void Postfix(TurnController __instance, UnitEntityData __0, ref bool __result)
+            {
+                if (__result || !Enabled || __0 == null || !__0.IsDirectlyControllable ||
+                    !Windows.TryGetValue(__0, out var window) || !window.Pending ||
+                    !CombatMoment(__0, out var turn, out var now) || !ReferenceEquals(turn, __instance)) return;
+                if (KeepTurn(window, turn, now, Qualified(__0, window.Channel),
+                    Resonance.Live(__0, Resonance.Effect(Toggles[window.Channel])))) __result = true;
+            }
+        }
+
+        internal static bool SwiftReady(bool? cooldown) => cooldown != true;
+
         private static void ActionTypePostfix(AbilityData __instance, ref CommandType __result)
         {
-            if (__result == CommandType.Standard && HeroesEquipmentExpansion.ExpansionMechanics.SwiftWord(__instance))
+            if (__result == CommandType.Standard && HeroesEquipmentExpansion.ExpansionMechanics.SwiftWord(__instance)
+                && SwiftReady(__instance.Caster?.Unit?.CombatState?.HasCooldownForCommand(CommandType.Swift)))
                 __result = CommandType.Swift;
             if (Windows.Count != 0 && !checkingNativeAction && __result != CommandType.Free && Ready(__instance) != null)
                 __result = CommandType.Free;
@@ -293,22 +352,28 @@ namespace HeroesEquipmentMod
 
         private static void CommandCreated(UnitUseAbility __instance, CommandType __0, AbilityData __1)
         {
+            if (PointerController.SimulatingClick) return;
+            if (CastDiagnostics.Enabled) CastDiagnostics.Created(__instance, __1);
             if (__0 != CommandType.Free || __1 == null || __instance.Cutscene)
                 return;
 
             var window = Ready(__1);
-            if (window == null)
-                return;
+            if (window == null || !CombatMoment(__1.Caster.Unit, out var turn, out _)) return;
 
+            var previous = checkingNativeAction;
             checkingNativeAction = true;
             try
             {
                 if (__1.RuntimeActionType != CommandType.Free)
-                    FreeCommands.Add(__instance, window);
+                    FreeCommands.Add(__instance, new ChainCommand
+                    {
+                        Window = window, Generation = window.Generation, Turn = turn,
+                        OriginalSpell = __1, ConstructedSpell = __instance.Ability
+                    });
             }
             finally
             {
-                checkingNativeAction = false;
+                checkingNativeAction = previous;
             }
         }
 
@@ -317,15 +382,27 @@ namespace HeroesEquipmentMod
             __state = null;
             var spell = __instance.Ability;
             var unit = __instance.Executor;
-            if (FreeCommands.TryGetValue(__instance, out var window))
+            if (FreeCommands.TryGetValue(__instance, out var cmd))
             {
-                if (__instance.Cutscene || !ReferenceEquals(unit, spell?.Caster?.Unit) || !ReferenceEquals(Ready(spell), window) || !CombatMoment(unit, out var turn, out var now)
-                    || !window.TryReserve(turn, now))
+                // Eligibility belongs to the requested book spell. RuleCastSpell sees the delivered spell.
+                var checkSpell = cmd.OriginalSpell;
+                var window = cmd.Window;
+                string reason = null;
+                if (__instance.Cutscene || !ReferenceEquals(unit, spell?.Caster?.Unit) ||
+                    !ReferenceEquals(unit, checkSpell.Caster?.Unit)) reason = "executor";
+                else if (!cmd.Accepts(spell)) reason = "replacement";
+                else if (!CombatMoment(unit, out var turn, out var now)) reason = "combatMoment";
+                else if (!window.Matches(cmd.Generation, cmd.Turn, turn)) reason = "staleWindow";
+                else if (!ReferenceEquals(Ready(checkSpell), window)) reason = "notReady";
+                else if (!window.TryReserve(turn, now)) reason = "reserveFailed";
+                if (CastDiagnostics.Enabled)
+                    CastDiagnostics.Reservation(__instance, cmd.Generation, window, reason);
+                if (reason != null)
                 {
                     __result = ResultType.Fail;
                     return false;
                 }
-                __state = new CastAttempt { Parent = currentCast, Spell = spell, Reservation = window };
+                __state = new CastAttempt { Parent = currentCast, Spell = spell, Reservation = window, Generation = cmd.Generation };
             }
             else if (Enabled && !__instance.Cutscene && SpellbookSpell(spell)
                 && ReferenceEquals(unit, spell.Caster?.Unit) && !spell.IsChildSpell
@@ -341,6 +418,7 @@ namespace HeroesEquipmentMod
 
         private static void RecordCast(RuleCastSpell __instance)
         {
+            if (CastDiagnostics.Enabled) CastDiagnostics.Rule(__instance);
             var cast = currentCast;
             if (cast == null || __instance.IsCutscene || !ReferenceEquals(cast.Spell, __instance.Spell) || __instance.IsDuplicateSpellApplied)
                 return;
@@ -355,7 +433,8 @@ namespace HeroesEquipmentMod
                 return __exception;
 
             currentCast = __state.Parent;
-            __state.Reservation?.Finish(__state.Spent);
+            if (__state.Reservation?.Generation == __state.Generation)
+                __state.Reservation.Finish(__state.Spent);
             var unit = __instance.Executor;
             if (__exception == null && __state.Priming && __state.Succeeded
                 && CombatMoment(unit, out var turn, out var now))
@@ -384,11 +463,30 @@ namespace HeroesEquipmentMod
         [HarmonyPatch(typeof(UnitUseAbility), "OnAction", new Type[] { })]
         private static class Execute
         {
-            static bool Prefix(UnitUseAbility __instance, ref ResultType __result, out CastAttempt __state) =>
-                BeginCast(__instance, ref __result, out __state);
+            internal struct Execution
+            {
+                public bool Started;
+                public CastAttempt Attempt;
+            }
 
-            static Exception Finalizer(UnitUseAbility __instance, CastAttempt __state, Exception __exception) =>
-                EndCast(__instance, __state, __exception);
+            static bool Prefix(UnitUseAbility __instance, ref ResultType __result, out Execution __state)
+            {
+                __state = new Execution { Started = true };
+                ResonanceMagic.Executing++;
+                if (CastDiagnostics.Enabled) CastDiagnostics.Enter(__instance);
+                return BeginCast(__instance, ref __result, out __state.Attempt);
+            }
+
+            static Exception Finalizer(UnitUseAbility __instance, Execution __state, Exception __exception)
+            {
+                if (!__state.Started) return __exception;
+                try { return EndCast(__instance, __state.Attempt, __exception); }
+                finally
+                {
+                    ResonanceMagic.Executing--;
+                    if (CastDiagnostics.Enabled) CastDiagnostics.Leave(__instance, __exception);
+                }
+            }
         }
 
         [HarmonyPatch(typeof(RuleCastSpell), nameof(RuleCastSpell.OnTrigger),

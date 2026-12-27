@@ -4,6 +4,8 @@ namespace HeroesEquipmentMod
 {
     internal sealed class ChainWindow
     {
+        internal long Generation { get; private set; }
+        internal double Age(TimeSpan now) => (now - openedAt).TotalSeconds;
         internal int Channel;
         internal bool ArcaneUsed;
         private bool offered;
@@ -24,6 +26,7 @@ namespace HeroesEquipmentMod
             if (offered && (reserved || SameRound(currentTurn, now)))
                 return false;
 
+            Generation++;
             offered = true;
             spent = false;
             turn = currentTurn;
@@ -44,6 +47,9 @@ namespace HeroesEquipmentMod
         // Losing the tier suspends use without consuming or extending the window.
         public bool CanUse(object currentTurn, TimeSpan now, bool equipped) =>
             equipped && IsAvailable(currentTurn, now);
+
+        internal bool Matches(long generation, object originalTurn, object currentTurn) =>
+            Generation == generation && ReferenceEquals(originalTurn, currentTurn);
 
         public bool TryReserve(object currentTurn, TimeSpan now)
         {

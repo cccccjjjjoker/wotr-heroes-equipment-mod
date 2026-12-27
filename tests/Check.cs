@@ -183,6 +183,42 @@ class Check
             var attr = type.GetCustomAttributes(typeof(HarmonyPatch), false).Cast<HarmonyPatch>().SingleOrDefault();
             if (methods.Length == 0 && attr == null) continue;
             Require(attr != null && methods.Length != 0, "Incomplete patch " + type);
+            if (type == typeof(CastDiagnostics.DirtyWrites))
+            {
+                Require(methods.Length == 1 && methods[0].Name == "Transpiler" && methods[0].IsStatic, "prediction observer");
+                var targets = CastDiagnostics.DirtyWrites.TargetMethods().ToArray();
+                Require(targets.Length == 12 && targets.Distinct().Count() == 12, "prediction writer count");
+                int writes = 0;
+                foreach (var writer in targets)
+                {
+                    Require(writer != null && writer.GetMethodBody() != null && !writer.IsStatic &&
+                        writer.DeclaringType == typeof(TurnBased.Controllers.TurnController) &&
+                        writer.Name != "IgnoreClick", "prediction target");
+                    var original = PatchProcessor.GetOriginalInstructions(writer);
+                    var observed = CastDiagnostics.DirtyWrites.Transpiler(original, writer).ToArray();
+                    var stores = original.Count(x => x.StoresField(AccessTools.Field(writer.DeclaringType, "m_NeedNewPredictions")));
+                    Require(stores > 0 && observed.Length == original.Count + 4 * stores, "dirty writes " + writer.Name);
+                    int offset = 0;
+                    foreach (var op in original)
+                    {
+                        if (op.StoresField(AccessTools.Field(writer.DeclaringType, "m_NeedNewPredictions")))
+                        {
+                            Require(observed[offset].opcode == System.Reflection.Emit.OpCodes.Dup &&
+                                observed[offset+1].opcode == System.Reflection.Emit.OpCodes.Ldarg_0 &&
+                                observed[offset+2].opcode == System.Reflection.Emit.OpCodes.Ldstr &&
+                                observed[offset+3].opcode == System.Reflection.Emit.OpCodes.Call, "observer stack");
+                            offset += 4;
+                        }
+                        Require(Object.ReferenceEquals(observed[offset++], op), "preserve original instructions");
+                    }
+                    writes += stores;
+                }
+                Require(writes == 16, "all prediction-flag stores " + writes);
+                Console.WriteLine("PASS: 12 prediction writers, 16 read-only probes, original instructions retained");
+                classes++;
+                hooks++;
+                continue;
+            }
             var info = attr.info;
             var custom = type.GetMethod("TargetMethod", All);
             MethodBase target;
@@ -234,7 +270,7 @@ class Check
             classes++;
         }
         Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
-        Require(classes == 68 && hooks == 73 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
+        Require(classes == 83 && hooks == 89 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
         var handlers = asm.GetTypes().Where(t => t.GetInterfaces().Any(i =>
             i.Name.StartsWith("IGlobalRulebookHandler"))).ToArray();
         Require(handlers.Length == 1 && handlers[0] == typeof(EquipmentRules) &&
@@ -1280,6 +1316,119 @@ class Check
         Console.WriteLine("PASS 0.3.6.2: frozen GUIDs, free action, 2 + MythicLevel, 1/2 rounds, FX, locales and previews");
     }
 
+    static void CheckCastingFixes()
+    {
+        var w = new ChainWindow();
+        var t = new object();
+        var now = TimeSpan.Zero;
+        Require(w.Generation == 0 && w.Offer(t, now) && w.Generation == 1, "first generation");
+        long first = w.Generation;
+        Require(!w.Offer(t, now) && w.Generation == first && w.Matches(first,t,t), "same round generation");
+        Require(ChainCasting.KeepTurn(w,t,now,true,true) &&
+            !ChainCasting.KeepTurn(w,t,now,false,true) && !ChainCasting.KeepTurn(w,t,now,true,false) &&
+            !ChainCasting.KeepTurn(w,new object(),now,true,true), "HasExtraAction entitlement and buff");
+        Require(w.TryReserve(t,now) && !ChainCasting.KeepTurn(w,t,now,true,true), "reserved window cannot hold turn");
+        w.Finish(true);
+        Require(!ChainCasting.KeepTurn(w,t,now,true,true), "spent window cannot hold turn");
+        var next = new object();
+        Require(w.Offer(next,now) && w.Generation == 2 && !w.Matches(first,next,next) &&
+            !w.Matches(2,t,next) && w.Matches(2,next,next), "stale command and stale turn");
+        w = new ChainWindow();
+        Require(w.Offer(null,now) && !ChainCasting.KeepTurn(w,null,now,true,true) &&
+            !w.Offer(null,TimeSpan.FromMilliseconds(5999)) && w.Generation == 1 &&
+            w.Offer(null,TimeSpan.FromSeconds(6)) && w.Generation == 2 && !w.Matches(1,null,null), "realtime reopen");
+        var abilityType = typeof(Kingmaker.UnitLogic.Abilities.AbilityData);
+        var original = (Kingmaker.UnitLogic.Abilities.AbilityData)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(abilityType);
+        var replacement = (Kingmaker.UnitLogic.Abilities.AbilityData)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(abilityType);
+        var record = new ChainCasting.ChainCommand { OriginalSpell = original, ConstructedSpell = original };
+        Require(record.Accepts(original) && !record.Accepts(replacement) && !record.Accepts(null), "original vs unrelated spell");
+        replacement.WasSubstituted = true;
+        Require(record.Accepts(replacement), "engine-substituted spell");
+        var extra = typeof(ChainCasting).GetNestedType("ExtraAction", All).GetMethod("Postfix", All);
+        foreach (bool result in new[] { true, false })
+        {
+            object[] args = { null, null, result };
+            extra.Invoke(null,args);
+            Require((bool)args[2] == result, "HasExtraAction null and original result");
+        }
+        Require(!ChainCasting.SwiftReady(true) && ChainCasting.SwiftReady(false) && ChainCasting.SwiftReady(null),
+            "Swift cooldown gates conversion only");
+        Require(typeof(Dual).GetMethod("SwiftWord", All) != null && !Dual.SwiftWord(null), "edict predicate retained");
+
+        var cache = new ResonanceMagic.PriceCache();
+        var unit = new object();
+        var book = new object();
+        var bookId = BlueprintGuid.Parse("d09794fb6f93e4a40929a965b434070d");
+        var id = BlueprintGuid.Parse("7d721be6d74f07f4d952ee8d6f8f44a0");
+        var key = ValueTuple.Create(unit,book,bookId,id,10,Metamagic.Empower,0);
+        int cost;
+        Require(!cache.TryRead(key,false,true,0,out cost), "cold quote");
+        cache.Store(key,0,3);
+        Require(cache.TryRead(key,false,true,1,out cost) && cost == 3 &&
+            cache.TryRead(key,false,true,499,out cost) && cost == 3, "repeated redraw quote");
+        Require(!cache.TryRead(key,false,false,2,out cost) && !cache.TryRead(key,false,true,500,out cost),
+            "real action bypass and timeout");
+        var other = key;
+        other.Item1 = new object();
+        Require(!cache.TryRead(other,false,true,2,out cost), "owner isolation");
+        other = key; other.Item2 = new object();
+        Require(!cache.TryRead(other,false,true,2,out cost), "book isolation");
+        other = key; other.Item3 = id;
+        Require(!cache.TryRead(other,false,true,2,out cost), "book blueprint");
+        other = key; other.Item4 = bookId;
+        Require(!cache.TryRead(other,false,true,2,out cost), "spell blueprint");
+        other = key; other.Item5 = 9;
+        Require(!cache.TryRead(other,false,true,2,out cost), "level isolation");
+        other = key; other.Item6 = Metamagic.Extend;
+        Require(!cache.TryRead(other,false,true,2,out cost), "mask isolation");
+        other = key; other.Item7 = 1;
+        Require(!cache.TryRead(other,false,true,2,out cost), "heighten isolation");
+        Require(cache.TryRead(key,true,true,2,out cost) && cost == 0 &&
+            !cache.TryRead(key,false,true,3,out cost), "restored entitlement overrides and forgets old price");
+        cache.Store(key,4,2);
+        cache.Clear();
+        Require(!cache.TryRead(key,false,true,5,out cost), "explicit invalidation");
+        cache.Store(key,5,0);
+        Require(cache.TryRead(key,false,true,6,out cost) && cost == 0, "new quote after invalidate");
+
+        Require(!new Settings().EnableCastDiagnostics && !CastDiagnostics.Enabled, "diagnostics default off");
+        var fields = typeof(CastDiagnostics).GetNestedType("Fields", All).GetFields(All);
+        Require(fields.Length == 5 && fields.All(f => f.GetValue(null) is FieldInfo), "diagnostic field bindings");
+        var sim = AccessTools.Field(typeof(Kingmaker.Controllers.Clicks.PointerController),"SimulatingClick");
+        foreach (var methodName in new[] { "CommandCreated", "Ready", "ActionTypePostfix" })
+        {
+            var body = PatchProcessor.GetOriginalInstructions(typeof(ChainCasting).GetMethod(methodName, All));
+            Require(body.Any(op => op.LoadsField(sim)) == (methodName == "CommandCreated"), "simulation guard " + methodName);
+        }
+        var draw = PatchProcessor.GetOriginalInstructions(typeof(ChainCasting).GetMethod("DrawSettings",All));
+        Require(draw.Any(op => op.opcode == System.Reflection.Emit.OpCodes.Ldstr && ((string)op.operand).Contains("施法与选敌诊断日志")) &&
+            draw.Any(op => op.opcode == System.Reflection.Emit.OpCodes.Ldstr && ((string)op.operand).Contains("Cast and targeting diagnostics")),
+            "UMM bilingual diagnostic switch");
+        var serializer = new System.Xml.Serialization.XmlSerializer(typeof(Settings));
+        var oldSettings = (Settings)serializer.Deserialize(new StringReader("<Settings><EnableChainCasting>true</EnableChainCasting></Settings>"));
+        Require(!oldSettings.EnableCastDiagnostics, "diagnostics off for existing installs");
+        using (var xml = new MemoryStream())
+        {
+            oldSettings.EnableCastDiagnostics = true;
+            serializer.Serialize(xml,oldSettings);
+            xml.Position = 0;
+            Require(((Settings)serializer.Deserialize(xml)).EnableCastDiagnostics, "diagnostics persists");
+        }
+        CastDiagnostics.Configure(true);
+        Require(CastDiagnostics.Enabled, "diagnostics opt-in");
+        CastDiagnostics.Configure(false);
+        Require(!CastDiagnostics.Enabled, "diagnostics reset");
+        var ring = new CastDiagnostics.ClickHistory();
+        for (int i=1; i<=20; i++)
+            Require(ring.Add(i,true,false,"sample"+i) == (i == 4), "only one dump for sustained dirty state");
+        Require(ring.Count == 16 && ring.Dump().StartsWith("[CLICK] | sample5 |") && ring.Dump().EndsWith("sample20"),
+            "click ring order");
+        Require(ring.Add(20,true,true,"denial") && ring.Count == 16 && ring.Dump().EndsWith("denial"),
+            "denial replaces sample in same frame");
+        Require(!ring.Add(20,true,true,"denial"), "no repeated denial dump in one frame");
+        Console.WriteLine("PASS: generation, replacements guard, automatic end, Swift cooldown, UI price reuse and invalidation, opt-in diagnostics and 16-frame ring");
+    }
+
     static int Main()
     {
         try
@@ -1289,6 +1438,7 @@ class Check
             Require(asm.ManifestModule.ModuleVersionId == Assembly.ReflectionOnlyLoad(
                 File.ReadAllBytes(Path.Combine(path,"HeroesEquipmentMod.dll"))).ManifestModule.ModuleVersionId, "DLL mismatch");
             CheckHooks(asm);
+            CheckCastingFixes();
             Resonance.Load(path);
             Check0353(path);
             CheckLooks(path);

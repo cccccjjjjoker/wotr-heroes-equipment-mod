@@ -1,5 +1,8 @@
 using System;
 using System.Collections.Generic;
+using Kingmaker.UI.MVVM._VM.ActionBar;
+using PriceKey = System.ValueTuple<object, object, Kingmaker.Blueprints.BlueprintGuid,
+    Kingmaker.Blueprints.BlueprintGuid, int, Kingmaker.UnitLogic.Abilities.Metamagic, int>;
 using System.Linq;
 using HarmonyLib;
 using Kingmaker.Blueprints;
@@ -35,7 +38,7 @@ internal static class ResonanceMagic
         return expected;
     }
 
-    private static bool Free(Book book, int level)
+    internal static bool Free(Book book, int level)
     {
         if (book == null || !Top(level, book.MaxSpellLevel)) return false;
         var u = book.Owner.Unit;
@@ -132,12 +135,67 @@ internal static class ResonanceMagic
     {
         static void Postfix(Book __instance, AbilityData __0)
         {
+            InvalidatePrices();
             if (!Main.Enabled || __0.MetamagicData is not { NotEmpty:true } meta ||
                 __0.SpellLevelInSpellbook is not int level || Kingmaker.Game.Instance?.Player?.SettingsList is not { } settings) return;
             var key = CustomKey(__instance,__0,level);
             if (meta.SpellLevelCost == 0 && Free(__instance,level)) settings[key] = true;
             else settings.Remove(key);
         }
+    }
+
+    [HarmonyPatch(typeof(Book), nameof(Book.RemoveCustomSpell))]
+    private static class ForgetCustom
+    {
+        static void Postfix() => InvalidatePrices();
+    }
+
+    // Only the action bar's periodic redraw can reuse a quote. A click, command or rule
+    // outside this scope always recalculates, even within the same frame.
+    [ThreadStatic] static int redraw;
+    [ThreadStatic] internal static int Executing;
+
+    [HarmonyPatch(typeof(ActionBarVM), "OnLateUpdateHandler")]
+    private static class RefreshBar
+    {
+        static void Prefix(out int __state) { __state = redraw; redraw++; }
+        static void Finalizer(int __state) => redraw = __state;
+    }
+
+    internal sealed class PriceCache
+    {
+        readonly Dictionary<PriceKey, (int Stamp, int Cost)> entries = new();
+        internal void Clear() => entries.Clear();
+
+        internal bool TryRead(PriceKey key, bool free, bool ui, int now, out int cost)
+        {
+            cost = 0;
+            if (free)
+            {
+                entries.Remove(key);
+                return true;
+            }
+            if (!ui || !entries.TryGetValue(key, out var quote) ||
+                unchecked((uint)(now - quote.Stamp)) >= 500u) return false;
+            cost = quote.Cost;
+            return true;
+        }
+
+        internal void Store(PriceKey key, int now, int cost)
+        {
+            if (entries.Count >= 128) entries.Clear();
+            entries[key] = (now, cost);
+        }
+    }
+
+    static readonly PriceCache prices = new();
+    internal static void InvalidatePrices() => prices.Clear();
+
+    static bool HasCustom(Book book, AbilityData a, int level, Metamagic mask)
+    {
+        foreach (var x in book.GetCustomSpells(level))
+            if (x.Blueprint == a.Blueprint && x.MetamagicData?.MetamagicMask == mask) return true;
+        return false;
     }
 
     // Retain saved custom entries and their slot indices. Revalidate zero-cost
@@ -149,12 +207,25 @@ internal static class ResonanceMagic
         static void Postfix(AbilityData __instance, ref bool __result)
         {
             var a = __instance;
+            if (CastDiagnostics.Enabled && !checking) CastDiagnostics.Before(a, __result);
             if (!__result || checking || !Main.Enabled || a.MetamagicData is not { NotEmpty:true, SpellLevelCost:0 } meta ||
                 a.Spellbook is not { } book || a.IsChildSpell || a.SourceItem != null ||
-                a.SpellLevelInSpellbook is not int level || !a.Caster.Unit.IsPlayerFaction ||
-                Kingmaker.Game.Instance?.Player?.SettingsList?.ContainsKey(CustomKey(book,a,level)) != true ||
-                Free(book,level) || !book.GetCustomSpells(level).Any(x => x.Blueprint == a.Blueprint &&
-                    x.MetamagicData?.MetamagicMask == meta.MetamagicMask)) return;
+                a.SpellLevelInSpellbook is not int level || !a.Caster.Unit.IsPlayerFaction) return;
+
+            PriceKey key = (book.Owner.Unit, book, book.Blueprint.AssetGuid, a.Blueprint.AssetGuid,
+                level, meta.MetamagicMask, meta.HeightenLevel);
+            bool ui = redraw > 0 && Executing == 0;
+            bool free = Free(book, level);
+            int now = ui ? Environment.TickCount : 0;
+            if (prices.TryRead(key, free, ui, now, out var cost))
+            {
+                if (free) return;
+                if (CastDiagnostics.Enabled) CastDiagnostics.Quote(a, cost);
+                if (cost > 0) __result = false;
+                return;
+            }
+            if (Kingmaker.Game.Instance?.Player?.SettingsList?.ContainsKey(CustomKey(book,a,level)) != true ||
+                !HasCustom(book, a, level, meta.MetamagicMask)) return;
             checking = true;
             try
             {
@@ -166,8 +237,10 @@ internal static class ResonanceMagic
                     list.Add(mask ^ next);
                     mask = next;
                 }
-                if (Rulebook.Trigger(new RuleApplyMetamagic(book,a.Blueprint,list,level,meta.HeightenLevel)).Result.SpellLevelCost > 0)
-                    __result = false;
+                cost = Rulebook.Trigger(new RuleApplyMetamagic(book,a.Blueprint,list,level,meta.HeightenLevel)).Result.SpellLevelCost;
+                if (ui) prices.Store(key, now, cost);
+                if (CastDiagnostics.Enabled) CastDiagnostics.Quote(a, cost);
+                if (cost > 0) __result = false;
             }
             finally { checking = false; }
         }

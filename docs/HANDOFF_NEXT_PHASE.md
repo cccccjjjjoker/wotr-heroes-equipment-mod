@@ -9,25 +9,25 @@
 ## 一、工作区与本机环境基线
 
 ### 1. 主工程目录与最新发布状态
-- **主工程目录**：`E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-mod-0.1.14`
+- **主工程目录**：`work\heroes-equipment-mod-0.1.14`
 - **当前最新稳定版本**：**`0.1.14f`**（共 51 件装备）
-  - 发布包：`E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod-0.1.14f.zip`
-  - 游戏已安装目录：`D:\Steam\steamapps\common\Pathfinder Second Adventure\Mods\HeroesEquipmentMod`（DLL MD5：`d39c7fc6ab7bb1eb970e5d73f76a9b8d`）
+  - 发布包：`outputs\HeroesEquipmentMod-0.1.14f.zip`
+  - 游戏已安装目录：`<游戏目录>\Mods\HeroesEquipmentMod`（DLL MD5：`d39c7fc6ab7bb1eb970e5d73f76a9b8d`）
 - **严禁触碰的历史基线（只读勿改）**：
-  - `E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-mod-0.1.13m`
-  - `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\*v2/v3/v4/v5.xlsx`
+  - `work\heroes-equipment-mod-0.1.13m`
+  - `outputs\*v2/v3/v4/v5.xlsx`
 
 ### 2. 游戏与工具路径（只读查证用）
-- **游戏目录**：`D:\Steam\steamapps\common\Pathfinder Second Adventure`
-- **原版蓝图库**：`D:\Steam\steamapps\common\Pathfinder Second Adventure\blueprints.zip`
-- **官中文本**：`D:\Steam\steamapps\common\Pathfinder Second Adventure\Wrath_Data\StreamingAssets\Localization\zhCN.json`
-- **游戏程序集**：`D:\Steam\steamapps\common\Pathfinder Second Adventure\Wrath_Data\Managed\Assembly-CSharp.dll`（本机已安装 `ilspycmd`，可直接只读反编译核查组件与签名）
-- **存档与日志目录**：`C:\Users\Administrator\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\`
+- **游戏目录**：`<游戏目录>`
+- **原版蓝图库**：`<游戏目录>\blueprints.zip`
+- **官中文本**：`<游戏目录>\Wrath_Data\StreamingAssets\Localization\zhCN.json`
+- **游戏程序集**：`<游戏目录>\Wrath_Data\Managed\Assembly-CSharp.dll`（本机已安装 `ilspycmd`，可直接只读反编译核查组件与签名）
+- **存档与日志目录**：`%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\`
 
 ### 3. 本机已共存的关键配套 Mod（规划时需考虑协同与避重）
 - **独立配套 Mod `LichArchmageRework 2.0.0`**（本会话新建并验收通过）：
-  - 工程目录：`E:\CodexWorkspaces\2026-11-14\new-chat-3\work\lich-archmage-rework`
-  - 规格文档：`E:\CodexWorkspaces\2026-11-14\new-chat-3\work\lich-archmage-rework\SPEC.md`
+  - 工程目录：`work\lich-archmage-rework`
+  - 规格文档：`work\lich-archmage-rework\SPEC.md`
   - 发布包：`dist\LichArchmageRework-2.0.0.zip`（DLL MD5：`bf945b2ab5b68bc49e8fe663f6f7cfdf`）
   - 覆盖范围：巫妖固有底盘（黑暗仪式破法双骰与成长 DC、墓穴之主补智力、无材施法）+ 6 大整合巫妖之力（夺命魔法/魔法吞噬者/大法师秘典/元素之死/操纵恐惧/不朽之骨）+ 默认 5 选点。**与 `HeroesEquipmentMod` 和 `WorldCrawl` 均兼容。**
   - **规划注意**：巫妖/大法师核心施法循环已由该道途 Mod 承接，后续装备 Mod 规划法系/死灵装时避免与道途机制简单重复，应侧重亚山圣物风味、空缺槽位补齐与流派构筑。
@@ -97,11 +97,11 @@
 ### 0. 近期优先修缮待办：桑德罗套装（除王朝法杖外）文本润色 + 接入《桑德罗的斗篷》新图标
 - **文本润色**：二期落地后，桑德罗相关套装（鬼王斗篷套装：`桑德罗的斗篷`、`巫术护符`、`黑暗之心`、`鲜血围巾`、`骷髅头戒指`，以及可顺带一起统查的大巫妖 6 件套、诅咒铠甲 3 件重装、`黑暗斗篷` 等除王朝法杖以外的静态防具/饰品及套装说明）的中文描述偏机械罗列、句式长且可读性偏差。需在严格不改任何数值、加值类型、触发条件和套装计数的前提下，按《正义之怒》官中 PF1e 文风统一润色并落盘至 `data/localization.json`。
 - **接入《桑德罗的斗篷》已定稿新图标（Plan A）**：
-  - 定稿 PNG（`128×128 RGBA` 透明成品）：`E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\桑德罗斗篷图标候选\cloak-of-sandro_A_undead_king_hooded.png`
+  - 定稿 PNG（`128×128 RGBA` 透明成品）：`outputs\桑德罗斗篷图标候选\cloak-of-sandro_A_undead_king_hooded.png`
   - 接入方式：复制为 `data/icons/cloak-of-sandro.png` 并在 `data/icons/manifest.json` 中登记 `"cloak-of-sandro": "data/icons/cloak-of-sandro.png"`，连同文本润色一起走完整编译、校验与打包流程。
 
 ### 1. 已有初步构想文档（可直接查阅）
-- [archmage-lich-expansion-plan.md](file:///E:/CodexWorkspaces/2026-11-14/new-chat-3/work/heroes-equipment-mod-0.1.14/docs/archmage-lich-expansion-plan.md)
+- [archmage-lich-expansion-plan.md](archmage-lich-expansion-plan.md)
   - 已初步盘点了《英雄无敌 6》现成法系/大法师宝物如何填补本 Mod 眼部、快捷栏、手套、头环等空缺槽位：
     - 眼部（Glasses）：《水晶眼镜（`Crystal Eyeglass`）》或面具类（《刺客面具》/《疯子面具》）
     - 快捷栏（UsableSlot）：《大法师法典（`Archmage's Codex`）》/《沙尤里的日志（`Sayuri's Journal`）》/《珊提瑞月盘（`Shantiri Moon Disc`）》
@@ -132,29 +132,29 @@
 
 ## 五、前期整理资料索引（供新会话按需直接查阅）
 
-以下资料均位于 `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\`，规划后续几期与润色文本时可直接按需读取（**注意：所有历史 `v2/v3/v4/v5.xlsx` 仅只读参考，严禁修改**）：
+以下资料均位于 `outputs\`，规划后续几期与润色文本时可直接按需读取（**注意：所有历史 `v2/v3/v4/v5.xlsx` 仅只读参考，严禁修改**）：
 
 ### 1. 总体路线图与开发对齐规范
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\01a1da54-74b3-7341-8329-a04c555d7ff5\正义之怒-英雄无敌装备Mod-设计与路线图.xlsx`（整体设计与多期路线图总表）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod-阶段交接与施工路线文档.md`（前序阶段交接与施工路线）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod开发与原版对齐规范.md`（原版对齐规范与构建约束）
+- `outputs\正义之怒-英雄无敌装备Mod-设计与路线图.xlsx`（整体设计与多期路线图总表）
+- `outputs\HeroesEquipmentMod-阶段交接与施工路线文档.md`（前序阶段交接与施工路线）
+- `outputs\HeroesEquipmentMod开发与原版对齐规范.md`（原版对齐规范与构建约束）
 
 ### 2. PF1e 特效库与强度标尺（规划新套装的核心参考）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\PF1e装备神器特效全览与本Mod强度重塑指导.md`（PF1e 装备/神器机制灵感库与强度基准）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\Wotr-AofS施法机制与本Mod装备DC强度指导总结.md`（施法机制与 DC 强度标尺）
+- `outputs\PF1e装备神器特效全览与本Mod强度重塑指导.md`（PF1e 装备/神器机制灵感库与强度基准）
+- `outputs\Wotr-AofS施法机制与本Mod装备DC强度指导总结.md`（施法机制与 DC 强度标尺）
 
 ### 3. 一期 / 二期施工方案、数据清单与踩坑档案
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod-0.1.14-items.csv`（当前 51 件物品参数速查表）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod-0.1.14-任务施工执行方案手册.md`
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod-死灵套装设计与建模施工规范.md`
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod-0.1.14-工程实现与验收总结.md`
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\HeroesEquipmentMod-0.1.14定稿执行参数表-v5.xlsx`（只读参考，勿改）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\正义之怒-英雄无敌装备Mod-踩坑与故障档案-0.1.12t.md`
+- `outputs\HeroesEquipmentMod-0.1.14-items.csv`（当前 51 件物品参数速查表）
+- `outputs\HeroesEquipmentMod-0.1.14-任务施工执行方案手册.md`
+- `outputs\HeroesEquipmentMod-死灵套装设计与建模施工规范.md`
+- `outputs\HeroesEquipmentMod-0.1.14-工程实现与验收总结.md`
+- `outputs\HeroesEquipmentMod-0.1.14定稿执行参数表-v5.xlsx`（只读参考，勿改）
+- `outputs\正义之怒-英雄无敌装备Mod-踩坑与故障档案-0.1.12t.md`
 
 ### 4. 文本润色与图标素材参考
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\正义之怒-英雄无敌Mod-效果文本校对交付包.md`（及 `正义之怒-英雄无敌装备Mod-Gemini文本交接.md`）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\work\h6-icons-all\`（**本地已备齐 230 张《英雄无敌 6》全套原版宝物带盘原图**，三期/四期新套装可直接从中取图并走 Banana 精修去底）
-- `E:\CodexWorkspaces\2026-11-14\new-chat-3\outputs\死灵套装图标提取预览\`（v3/v4 图标提取与去底规范示例；另记：《桑德罗的斗篷》为 H3 鬼王斗篷原型，H6 图中无同名原图，目前用 WotR 原版披风图标，后续可基于 H3 原图精修补专属图标）
+- `outputs\正义之怒-英雄无敌Mod-效果文本校对交付包.md`（及 `正义之怒-英雄无敌装备Mod-Gemini文本交接.md`）
+- `work\h6-icons-all\`（**本地已备齐 230 张《英雄无敌 6》全套原版宝物带盘原图**，三期/四期新套装可直接从中取图并走 Banana 精修去底）
+- `outputs\死灵套装图标提取预览\`（v3/v4 图标提取与去底规范示例；另记：《桑德罗的斗篷》为 H3 鬼王斗篷原型，H6 图中无同名原图，目前用 WotR 原版披风图标，后续可基于 H3 原图精修补专属图标）
 
 ---
 
@@ -162,10 +162,10 @@
 
 ```markdown
 请先阅读以下交接文档，了解我们《英雄无敌装备移植 Mod（HeroesEquipmentMod）》的当前基线（0.1.14f，51 件装备）、近期文本润色待办以及前期整理的资料索引：
-1. E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-mod-0.1.14\docs\HANDOFF_NEXT_PHASE.md
-2. E:\CodexWorkspaces\2026-11-14\new-chat-3\work\heroes-equipment-mod-0.1.14\docs\archmage-lich-expansion-plan.md
+1. work\heroes-equipment-mod-0.1.14\docs\HANDOFF_NEXT_PHASE.md
+2. work\heroes-equipment-mod-0.1.14\docs\archmage-lich-expansion-plan.md
 
-另外，规划强度与特效时可按需查阅交接文档第五节列出的前期资料（重点是 `outputs\01a1da54-74b3-7341-8329-a04c555d7ff5\正义之怒-英雄无敌装备Mod-设计与路线图.xlsx`、`outputs\PF1e装备神器特效全览与本Mod强度重塑指导.md`、`outputs\Wotr-AofS施法机制与本Mod装备DC强度指导总结.md`、`outputs\HeroesEquipmentMod开发与原版对齐规范.md`）。
+另外，规划强度与特效时可按需查阅交接文档第五节列出的前期资料（重点是 `outputs\正义之怒-英雄无敌装备Mod-设计与路线图.xlsx`、`outputs\PF1e装备神器特效全览与本Mod强度重塑指导.md`、`outputs\Wotr-AofS施法机制与本Mod装备DC强度指导总结.md`、`outputs\HeroesEquipmentMod开发与原版对齐规范.md`）。
 
 先不要修改任何代码或文件。读完后，我们按两件事推进：
 1. 先把桑德罗相关套装（除王朝法杖外）的装备文本可读性润色一下；

@@ -1,14 +1,14 @@
-# 0.3.8 版本需求单（已实现待实机验收）
+# 0.3.8 版本需求单（已发布）
 
 > **配套规范**：[多 AI 文档整理与需求单编写指导](ai-doc-governance.md) · [发版规范](modfinder-release-guide.md)
 > **前置版本**：`0.3.7`（共鸣扩展与神术武备）
-> **范围说明**：`requirements-037.md` 中的视觉光效专题（`HEM-037-01`–`03`）继续**单挂**，不并入 `0.3.8`。本单三项需求均已拍板定稿，当前状态为 `已实现待实机验收`。
+> **范围说明**：`requirements-037.md` 中的视觉光效专题（`HEM-037-01`–`03`）继续**单挂**，不并入 `0.3.8`。本单三项需求均已拍板定稿，已随 [v0.3.8](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.8) 发布。实现提交为 [13efc6f](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/commit/13efc6f)。游戏内验收项仍待复核。
 
 ---
 
 ## HEM-038-01　放宽非盾双持武器同系共鸣计分限制
 
-- **状态**：已实现待实机验收
+- **状态**：已发布（v0.3.8）
 - **归属版本**：`0.3.8`
 - **关联源码**：`src/Resonance.cs`、`src/DualWield.cs`、`src/Mod/HeroesEquipmentMod/CodexPanel.cs`、`HeroesEquipmentMod/data/resonance.json`
 
@@ -31,7 +31,7 @@
 
 ## HEM-038-02　《胸腔盔甲》改为「鬼王 / 诅咒铠甲」双核心且诅咒点数对齐《影钢护甲》
 
-- **状态**：已实现待实机验收
+- **状态**：已发布（v0.3.8）
 - **归属版本**：`0.3.8`
 - **关联源码**：`HeroesEquipmentMod/data/resonance.json`、`src/Resonance.cs`、`src/Mod/HeroesEquipmentMod/CodexPanel.cs`
 
@@ -53,7 +53,7 @@
 
 ## HEM-038-03　重构「核心解锁」规则：仅限制最高档，近战 5 系最高档绑定核心武器
 
-- **状态**：已实现待实机验收
+- **状态**：已发布（v0.3.8）
 - **归属版本**：`0.3.8`
 - **关联源码**：`src/Resonance.cs`、`src/Mod/HeroesEquipmentMod/Driver.cs`、`src/Expansion/HeroesEquipmentExpansion/Driver.cs`、`src/Mod/HeroesEquipmentMod/CodexPanel.cs`、`HeroesEquipmentMod/data/resonance.json`
 

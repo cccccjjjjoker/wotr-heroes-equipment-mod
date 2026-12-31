@@ -1,6 +1,6 @@
 # Heroes of Might and Magic Equipment
 
-Development build `0.3.8` · [Resonance changes (ZH)](CHANGELOG.md) · In-game verification pending
+[Download 0.3.8](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip) · [Release notes](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.8)
 
 [简体中文](README.md) | English
 
@@ -39,7 +39,7 @@ This mod brings **158 artifacts, weapons, shields, and armor pieces** from the *
 
 **Requirement**: [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
 
-1. Exit the game and download the latest `HeroesEquipmentMod-*.zip` from [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest).
+1. Exit the game and download [HeroesEquipmentMod-0.3.8.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip) or visit [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest).
 2. Drop the zip into the UMM **Mods** tab, or extract it into the game’s `Mods/` directory so that `Mods/HeroesEquipmentMod/` contains `Info.json` and `HeroesEquipmentMod.dll`.
 3. Launch the game and press `Ctrl + F10` to confirm the mod is enabled. Keep your existing `Settings.xml` when updating from `0.3.x`.
 

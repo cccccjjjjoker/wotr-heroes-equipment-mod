@@ -1,6 +1,6 @@
 # Heroes of Might and Magic Equipment
 
-开发版 `0.3.8` · [共鸣调整](CHANGELOG.md) · 待实机验收
+[下载 0.3.8 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip) · [更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.8)
 
 简体中文 | [English](README_EN.md)
 
@@ -79,7 +79,7 @@
 
 **前置要求**：[Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
 
-1. 退出游戏，前往 [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载最新安装包 `HeroesEquipmentMod-*.zip`。
+1. 退出游戏，前往 [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载最新版，或直接下载 [HeroesEquipmentMod-0.3.8.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip)。
 2. 将压缩包拖入 UMM 的 **Mods** 页签安装，或手动解压至游戏根目录的 `Mods/` 目录（确保单一主目录 `Mods/HeroesEquipmentMod/` 下包含 `Info.json` 与 `HeroesEquipmentMod.dll`）。
 3. 启动游戏，按 `Ctrl + F10` 打开 UMM 确认模组处于启用状态；从 `0.3.x` 覆盖升级时保留原 `Settings.xml` 即可。
 

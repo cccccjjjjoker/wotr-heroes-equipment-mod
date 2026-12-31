@@ -10,11 +10,11 @@
 
 | 内容 | 绝对路径 |
 |---|---|
-| 安装包（ZIP） | `E:/CodexWorkspaces/2026-11-14/new-chat-3/outputs/HeroesEquipmentMod-0.1.1.zip` |
-| 源码与工具 | `E:/CodexWorkspaces/2026-11-14/new-chat-3/work/heroes-equipment-mod/` |
-| 37 件清单 CSV | `E:/CodexWorkspaces/2026-11-14/new-chat-3/outputs/HeroesEquipmentMod-0.1.1-items.csv` |
-| 静态校验报告 | `E:/CodexWorkspaces/2026-11-14/new-chat-3/work/heroes-equipment-mod/reports/validation.txt` |
-| 本说明的 outputs 副本 | `E:/CodexWorkspaces/2026-11-14/new-chat-3/outputs/HeroesEquipmentMod-0.1.1-验收说明.md` |
+| 安装包（ZIP） | `outputs/HeroesEquipmentMod-0.1.1.zip` |
+| 源码与工具 | `work/heroes-equipment-mod/` |
+| 37 件清单 CSV | `outputs/HeroesEquipmentMod-0.1.1-items.csv` |
+| 静态校验报告 | `work/heroes-equipment-mod/reports/validation.txt` |
+| 本说明的 outputs 副本 | `outputs/HeroesEquipmentMod-0.1.1-验收说明.md` |
 
 ZIP 内容：`Info.json`、`HeroesEquipmentMod.dll`、`README.txt`、`data/{localization,manifest,vendors}.json`、
 `blueprints/*.jbp` 869 个；解压体积 1295125 字节（1.24 MB）。
@@ -299,8 +299,8 @@ python tools/verify_package.py  # 只读 ZIP 复核 RESULT: OK
 
 ### 9.5 0.1.2 交付物
 
-- 安装包：`E:/CodexWorkspaces/2026-11-14/new-chat-3/outputs/HeroesEquipmentMod-0.1.2.zip`
-- 37 件清单 CSV：`E:/CodexWorkspaces/2026-11-14/new-chat-3/outputs/HeroesEquipmentMod-0.1.2-items.csv`
+- 安装包：`outputs/HeroesEquipmentMod-0.1.2.zip`
+- 37 件清单 CSV：`outputs/HeroesEquipmentMod-0.1.2-items.csv`
 
 ### 9.6 0.1.2 未验证 / 遗留
 
@@ -367,8 +367,8 @@ python tools/export_items_csv.py
 
 ### 10.5 0.1.3 交付物
 
-- 安装包：`E:/CodexWorkspaces/2026-11-14/new-chat-3/outputs/HeroesEquipmentMod-0.1.3.zip`
-- 37 件清单 CSV：`E:/CodexWorkspaces/2026-11-14/new-chat-3/outputs/HeroesEquipmentMod-0.1.3-items.csv`
+- 安装包：`outputs/HeroesEquipmentMod-0.1.3.zip`
+- 37 件清单 CSV：`outputs/HeroesEquipmentMod-0.1.3-items.csv`
 
 ### 10.6 0.1.3 未验证 / 遗留
 

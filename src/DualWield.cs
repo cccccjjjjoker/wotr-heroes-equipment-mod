@@ -113,6 +113,12 @@ internal sealed partial class ExpansionMechanics
             Game.Instance?.Player?.SettingsList?.Remove(RouteKey + item.UniqueId);
     }
 
+    private static bool IsBlade(ItemEntityWeapon w) => w != null && !w.IsShield && w.Blueprint.IsMelee &&
+        !w.Blueprint.IsNatural && !w.Blueprint.IsUnarmed;
+
+    internal static bool IsDualMelee(ItemEntityWeapon main, ItemEntityWeapon off) =>
+        !ReferenceEquals(main, off) && IsBlade(main) && IsBlade(off);
+
     internal static void RefreshHands(Unit u)
     {
         if (u?.Body == null || Game.Instance?.Player?.SettingsList == null) return;
@@ -134,9 +140,7 @@ internal sealed partial class ExpansionMechanics
             Bind(set?.PrimaryHand?.MaybeItem); Bind(set?.SecondaryHand?.MaybeItem);
         }
         var training = u.Get<UnitPartWeaponTraining>();
-        bool dual = IsBlade(main) && IsBlade(off);
-        bool IsBlade(ItemEntityWeapon w) => w != null && !w.IsShield && w.Blueprint.IsMelee &&
-            !w.Blueprint.IsNatural && !w.Blueprint.IsUnarmed;
+        bool dual = IsDualMelee(main, off);
         Hand Build(ItemEntityWeapon w)
         {
             if (w == null) return null;

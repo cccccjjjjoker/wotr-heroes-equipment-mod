@@ -1,5 +1,7 @@
 # Heroes of Might and Magic Equipment
 
+Development build `0.3.8` · [Resonance changes (ZH)](CHANGELOG.md) · In-game verification pending
+
 [简体中文](README.md) | English
 
 [![Game Version](https://img.shields.io/badge/WotR-2.7.0x-blue.svg)](https://store.steampowered.com/app/1184370/Pathfinder_Wrath_of_the_Righteous/)

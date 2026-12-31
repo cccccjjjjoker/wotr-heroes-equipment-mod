@@ -314,7 +314,7 @@ def items(key):
             continue
         yield f'  {tree.name}/blueprints/{slug}.{guid}.jbp'
         row = by_id[guid]
-        points = [f'{cfg["sets"][s]} +{n}' + (' 核心' if row['core'] == s else '')
+        points = [f'{cfg["sets"][s]} +{n}' + (' 核心' if s in row.get('cores', [row.get('core')]) else '')
                   for s, n in enumerate(row['p']) if n]
         yield '  ' + ('全系通用' if row['universal'] else ' | '.join(points) or '无共鸣点')
         for entry in i.get('tiers') or [i['static']]:

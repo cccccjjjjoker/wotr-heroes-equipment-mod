@@ -54,6 +54,10 @@ internal static class CodexPanel
 
     private static readonly List<Row> Chinese = new(), English = new();
     private static readonly Dictionary<BlueprintGuid, string> held = new();
+    private static readonly HashSet<BlueprintGuid> backup = new();
+    private static readonly Resonance.Scores scores = new();
+    private static readonly List<string> progress = new();
+    private static bool dirty;
     private static WeakReference<Player> loaded;
     private static bool open, sampled, language, chain;
     private static int selected = All, chapter = All;
@@ -92,9 +96,7 @@ internal static class CodexPanel
             else for (int s = 0; s < sets.Length; s++)
             {
                 if (item.p[s] <= 0) continue;
-                string role = item.weapon ? (zh ? "共鸣武器" : "Weapon") :
-                    item.core == s ? (zh ? "核心部件" : "Core") : (zh ? "跨系联动" : "Linked");
-                if (s == 8 && item.divineWeaponOnly) role += zh ? "（需神术法术书）" : " (divine spellbook required)";
+                string role = Resonance.Role(item, s, zh);
                 roles.Add($"{sets[s]} · {role} +{item.p[s]}");
             }
             return new Row {
@@ -115,6 +117,13 @@ internal static class CodexPanel
         loaded = null;
         sampled = open = false;
         held.Clear();
+        backup.Clear();
+        progress.Clear();
+    }
+
+    internal static void GearChanged()
+    {
+        if (open) dirty = true;
     }
 
     internal static void Loaded(Player player)
@@ -126,7 +135,9 @@ internal static class CodexPanel
     private static void Sample()
     {
         held.Clear();
-        sampled = false;
+        backup.Clear();
+        progress.Clear();
+        dirty = sampled = false;
         if (loaded == null || !loaded.TryGetTarget(out var player) || player != Game.Instance?.Player || player.Inventory == null || player.MainCharacter.Value == null) return;
         void Store(ItemsCollection inventory)
         {
@@ -143,15 +154,29 @@ internal static class CodexPanel
         {
             if (unit?.Body == null) continue;
             Store(unit.Inventory);
-            void Equip(ItemEntity item)
+            if (selected >= 0 && selected < Universal)
             {
-                if (item?.Blueprint != null) held[item.Blueprint.AssetGuid] = unit.CharacterName;
+                scores.ReadGear(unit, null, null);
+                if (scores.Points[selected] > 0 || unit.IsMainCharacter || player.Party.Contains(unit))
+                    progress.Add(unit.CharacterName + " · " + Resonance.Progress(scores, selected, language));
             }
-            foreach (var slot in unit.Body.EquipmentSlots) Equip(slot.MaybeItem);
+            void Equip(ItemEntity item, bool inactive)
+            {
+                if (item?.Blueprint == null) return;
+                var id = item.Blueprint.AssetGuid;
+                if (inactive)
+                {
+                    if (held.TryGetValue(id, out var owner) && owner != null) return;
+                    backup.Add(id);
+                }
+                else backup.Remove(id);
+                held[id] = unit.CharacterName;
+            }
+            for (int i = 0; i < 20; i++) Equip(EquipmentRoster.GetBodySlotItem(unit.Body, i), false);
             foreach (var set in unit.Body.HandsEquipmentSets)
             {
-                Equip(set?.PrimaryHand?.MaybeItem);
-                Equip(set?.SecondaryHand?.MaybeItem);
+                Equip(set?.PrimaryHand?.MaybeItem, true);
+                Equip(set?.SecondaryHand?.MaybeItem, true);
             }
         }
         sampled = true;
@@ -167,6 +192,7 @@ internal static class CodexPanel
             color = new Color(.48f, .79f, 1f);
             return zh ? "背包或仓库" : "Inventory or stash";
         }
+        if (backup.Contains(id)) return (zh ? "备用武器栏 · " : "Inactive set · ") + name;
         color = new Color(.48f, .92f, .56f);
         return (zh ? "已穿戴 · " : "Equipped · ") + name;
     }
@@ -191,10 +217,10 @@ internal static class CodexPanel
         if (GUILayout.Button(zh ? (open ? openZh : closedZh) : (open ? openEn : closedEn)))
         {
             open = !open;
-            if (open) { Sample(); Refresh(zh); }
+            if (open) { Refresh(zh); dirty = true; }
         }
         if (!open) return;
-        if (language != zh || chain != ChainCasting.Enabled) Refresh(zh);
+        if (language != zh || chain != ChainCasting.Enabled) { Refresh(zh); dirty = true; }
         int set = GUILayout.SelectionGrid(selected + 1, tabs, 4, tabStyle ??= new GUIStyle(GUI.skin.button) { wordWrap = true, fixedHeight = 0 }) - 1;
         GUILayout.BeginHorizontal();
         GUILayout.Label(zh ? "关键字" : "Search", GUILayout.ExpandWidth(false));
@@ -204,7 +230,6 @@ internal static class CodexPanel
         GUILayout.EndHorizontal();
         int act = GUILayout.Toolbar(chapter + 1, chapters) - 1;
         bool changed = set != selected || act != chapter;
-        if (changed || refresh) Sample();
         if (changed || text != query)
         {
             selected = set;
@@ -212,9 +237,13 @@ internal static class CodexPanel
             query = text;
             Refresh(zh);
         }
+        if (dirty || changed || refresh) Sample();
+        GUILayout.Label(Resonance.Rules(zh));
         if (tiers.Length > 0)
         {
             tierScroll = GUILayout.BeginScrollView(tierScroll, GUILayout.Height(150));
+            GUILayout.Label(Resonance.Progress(null, selected, zh));
+            foreach (string line in progress) GUILayout.Label(line);
             foreach (string tier in tiers) GUILayout.Label(tier);
             GUILayout.EndScrollView();
         }

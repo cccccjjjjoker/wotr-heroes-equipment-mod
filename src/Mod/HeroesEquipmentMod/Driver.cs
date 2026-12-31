@@ -426,9 +426,9 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             {
                 // Resolve both rule groups from the same active slots.
                 _scores.ReadGear(unit, null, Extra.Worn);
-                bool ok = Extra.TryReconcile(unit, _scores.Points, _origins);
+                bool ok = Extra.TryReconcile(unit, _scores, _origins);
                 _origins.Clear();
-                if (_bootstrapped) Reconcile(unit, _scores.Points);
+                if (_bootstrapped) Reconcile(unit, _scores);
                 if (ok)
                 {
                     ExpansionMechanics.RefreshHands(unit);
@@ -449,6 +449,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             }
         }
         if (!changed) return;
+        CodexPanel.GearChanged();
         if (_bootstrapped && _pendingInventorySweep)
         {
             _pendingInventorySweep = false;
@@ -596,12 +597,12 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         return null;
     }
 
-    private void Reconcile(UnitEntityData unit, int[] points)
+    private void Reconcile(UnitEntityData unit, Resonance.Scores scores)
     {
         // AddFacts removes the old toggle before granting the next tier's copy.
         bool restoreCold = ColdToggle(unit)?.IsOn == true;
         SweepLegacyStubFacts(unit);
-        Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = Desired(unit, points);
+        Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = Desired(unit, scores);
         if (!_applied.TryGetValue(unit, out var value))
         {
             value = new Dictionary<BlueprintGuid, EntityFact>();
@@ -666,7 +667,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                 Warn("grant", "AddFact returned null for " + item.Value.name);
             }
         }
-        if (points[0] >= 14 && Resonance.Live(unit, WitheringDomain.Tier)) WitheringDomain.Grant(unit);
+        if (dictionary.ContainsKey(WitheringDomain.Tier) && Resonance.Live(unit, WitheringDomain.Tier)) WitheringDomain.Grant(unit);
         ReconcileCommanderEnduringSync(unit, dictionary, value);
         SacredArms.Sync(unit);
         ChainCasting.Sync(unit);
@@ -1261,7 +1262,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         return tierDef;
     }
 
-    private Dictionary<BlueprintGuid, BlueprintUnitFact> Desired(UnitEntityData unit, int[] points)
+    private Dictionary<BlueprintGuid, BlueprintUnitFact> Desired(UnitEntityData unit, Resonance.Scores scores)
     {
         _desiredBuffer.Clear();
         _equippedDefsBuffer.Clear();
@@ -1282,7 +1283,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             }
         }
         foreach (var t in Resonance.Tiers)
-            if (t.s < 2 && points[t.s] >= t.need) Add(_desiredBuffer, t.guid, null);
+            if (t.s < 2 && scores.Grants(t)) Add(_desiredBuffer, t.guid, null);
+        var points = scores.Points;
         if (unit.IsMainCharacter || points[1] >= 4 || points[3] >= 4 || points[7] >= 4 || points[8] >= 4 || points[9] >= 4)
         {
             int max = 0; foreach (var n in points) max = Math.Max(max, n);

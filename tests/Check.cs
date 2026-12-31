@@ -16,6 +16,8 @@ using HeroesEquipmentMod;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Loot;
 using Kingmaker.Blueprints.Items;
+using Kingmaker.Blueprints.Items.Weapons;
+using Kingmaker.Items;
 using Kingmaker.UnitLogic.Parts;
 using Kingmaker.RuleSystem;
 using Kingmaker.RuleSystem.Rules;
@@ -152,19 +154,19 @@ class Check
         {
             foreach(var backup in new[]{true,false})
             {
-                var tip = string.Join(" ",Resonance.Preview(staff,new int[10],backup,true,true,t=>false));
+                var tip = string.Join(" ",Resonance.Preview(staff,new Resonance.Scores(),backup,true,true,t=>false));
                 Require(!tip.Contains("圣堂守护与天使联盟") && tip.Contains("魔导师与先知") && tip.Contains("圣言先知"),staff.name);
             }
             foreach(int set in new[]{2,3,8})
             {
                 var ids = new HashSet<BlueprintGuid>();
                 var scores = new Resonance.Scores();
-                foreach(var core in items.Where(i=>i.core==set && i.p[set]>0 && !i.weapon && !i.universal))
+                foreach(var core in items.Where(i=>i.IsCore(set) && i.p[set]>0 && !i.weapon && !i.universal))
                 {
                     ids.Add(BlueprintGuid.Parse(core.id));
-                    int initial=scores.Calculate(ids)[set];
+                    int initial=scores.Calculate(ids,BlueprintGuid.Empty,BlueprintGuid.Empty,false)[set];
                     ids.Add(BlueprintGuid.Parse(staff.id));
-                    Require(scores.Calculate(ids)[set]==initial+staff.p[set],staff.name+" core");
+                    Require(scores.Calculate(ids,BlueprintGuid.Parse(staff.id),BlueprintGuid.Empty,false)[set]==initial+staff.p[set],staff.name+" core");
                     ids.Remove(BlueprintGuid.Parse(staff.id));
                 }
             }
@@ -380,7 +382,9 @@ class Check
             !Resonance.Description(t,false,false).Contains("Chain Casting"), "chain text");
         var core = new Resonance.Item { core = 0, p = new int[] {2,0,0,0,0,0,0} };
         var any = new Resonance.Item { core = -1, universal = true, p = new int[] {1,1,1,1,1,1,1} };
-        var score = new int[] {8,0,0,0,0,0,0};
+        var score = new Resonance.Scores();
+        score.Points[0] = 8;
+        score.CanUnlockTop[0] = true;
         Func<Resonance.Tier,bool> lit = tier => tier.need <= 8;
         var shop = Resonance.Preview(core,null,false,true,true,lit).ToArray();
         var worn = Resonance.Preview(core,score,false,true,false,lit).ToArray();
@@ -389,11 +393,12 @@ class Check
             worn.Count(line => line.Contains("◇")) == 3 && !worn.Any(line => line.Contains("冥法连咏")), "shop and equipped");
         Require(Resonance.Preview(core,null,true,false,true,lit).First().Contains("not counted") &&
             Resonance.Preview(any,null,false,true,true,lit).Count() == 2 &&
-            Resonance.Preview(any,new int[7],false,true,true,lit).Count() == 2 &&
+            Resonance.Preview(any,new Resonance.Scores(),false,true,true,lit).Count() == 2 &&
             Resonance.Preview(any,score,false,false,true,lit).Count(line => line.Contains("[Resonance")) == 1, "universal and backup");
         // Both shields are Sanctuary core items, not weapons. A backup shield only previews tiers.
         var shield = new Resonance.Item { weapon = false, core = 3, p = new int[] {0,0,0,1,0,0,0} };
-        var shieldScore = new int[] {0,0,0,8,0,0,0};
+        var shieldScore = new Resonance.Scores();
+        shieldScore.Points[3] = 8;
         foreach (bool zh in new[] { true, false })
         {
             var inactive = Resonance.Preview(shield, null, true, zh, true, lit).ToArray();
@@ -840,7 +845,7 @@ class Check
             for (int i = 0; i < 10; i++)
             {
                 var members = CodexPanel.Filter(zh,i,-1,"");
-                Require(members.Any(r => r.Member.core == i) && members.All(r => r.Member.p[i] > 0), "set filter");
+                Require(members.Any(r => r.Member.IsCore(i)) && members.All(r => r.Member.p[i] > 0), "set filter");
                 Require(Resonance.SetTiers(i).All(t => !string.IsNullOrEmpty(Resonance.Description(t,zh,true))), "tier descriptions");
             }
             UnityEngine.Color color;
@@ -856,8 +861,12 @@ class Check
         Require(CodexPanel.Status(example,false,out tint) == "Inventory or stash" && tint.b > tint.r, "stored");
         cache[example] = "Seelah";
         Require(CodexPanel.Status(example,true,out tint) == "已穿戴 · Seelah" && tint.g > tint.b, "equipped");
+        var inactive = (HashSet<BlueprintGuid>)typeof(CodexPanel).GetField("backup", All).GetValue(null);
+        inactive.Add(example);
+        Require(CodexPanel.Status(example,true,out tint) == "备用武器栏 · Seelah" &&
+            CodexPanel.Status(example,false,out tint) == "Inactive set · Seelah", "backup codex status");
         CodexPanel.Reset();
-        Require(cache.Count == 0 && CodexPanel.Status(example,false,out tint) == "—", "unload");
+        Require(inactive.Count == 0 && cache.Count == 0 && CodexPanel.Status(example,false,out tint) == "—", "unload");
         Console.WriteLine("PASS HEM-036-03: 158 bilingual rows, 10 sets, utility, universal, five chapters, search and menu");
     }
 
@@ -1042,6 +1051,163 @@ class Check
         }
     }
 
+    static ItemEntityWeapon TestWeapon(AttackType attack, bool shield = false, bool natural = false, bool unarmed = false)
+    {
+        var type = new BlueprintWeaponType();
+        AccessTools.Field(typeof(BlueprintWeaponType), "m_AttackType").SetValue(type, attack);
+        AccessTools.Field(typeof(BlueprintWeaponType), "m_IsNatural").SetValue(type, natural);
+        AccessTools.Field(typeof(BlueprintWeaponType), "m_IsUnarmed").SetValue(type, unarmed);
+        var reference = new BlueprintWeaponTypeReference();
+        typeof(BlueprintReferenceBase).GetProperty("Cached", All).SetValue(reference, type, null);
+        var bp = new BlueprintItemWeapon();
+        AccessTools.Field(typeof(BlueprintItemWeapon), "m_Type").SetValue(bp, reference);
+        var w = (ItemEntityWeapon)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(ItemEntityWeapon));
+        typeof(ItemEntity).GetField("m_Blueprint", All).SetValue(w, bp);
+        if (shield) typeof(ItemEntityWeapon).GetProperty("Shield", All).SetValue(w,
+            System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(ItemEntityShield)), null);
+        return w;
+    }
+
+    static void Check038(ModData data)
+    {
+        var blade = TestWeapon(AttackType.Melee);
+        Require(Dual.IsDualMelee(blade, TestWeapon(AttackType.Melee)) && !Dual.IsDualMelee(blade, blade),
+            "two distinct melee weapons");
+        foreach (var other in new[] { null, TestWeapon(AttackType.Ranged), TestWeapon(AttackType.Melee, shield:true),
+            TestWeapon(AttackType.Melee, natural:true), TestWeapon(AttackType.Melee, unarmed:true) })
+            Require(!Dual.IsDualMelee(blade, other) && !Dual.IsDualMelee(other, blade), "both hands must be eligible");
+
+        var empty = BlueprintGuid.Empty;
+        var items = data.Items.ToDictionary(i => i.ItemGuid, i => Resonance.Membership(i.ItemGuid));
+        Func<string,BlueprintGuid> id = slug => data.Items.Single(i => i.Slug == slug).ItemGuid;
+        var scores = new Resonance.Scores();
+        int[] melee = { 1, 3, 4, 5, 9 };
+        var weapons = items.Where(x => x.Value.weapon).Select(x => x.Key).ToArray();
+        var gear = new HashSet<BlueprintGuid>();
+        foreach (var main in weapons)
+        foreach (var off in weapons)
+        foreach (bool dual in new[] { false, true })
+        {
+            // Stress both aggregators independently of the actual weapon-type check above.
+            scores.Calculate(gear, main, off, dual, true);
+            for (int s = 0; s < 10; s++)
+            {
+                int a = items[main].p[s], b = items[off].p[s];
+                Require(scores.Points[s] == (dual ? Math.Min(a+b,4) : Math.Max(a,b)), "weapon aggregation");
+                Require(scores.CanUnlockTop[s] == (melee.Contains(s) && (a > 0 || b > 0)), "weapon gate");
+            }
+        }
+        var sword = id("sword-of-judgement");
+        var shield = id("dwarven-shield");
+        gear.Add(shield);
+        scores.Calculate(gear, sword, shield, false);
+        Require(scores.Points[4] == 2 && scores.Points[9] == 1 && scores.CanUnlockTop[4] &&
+            !scores.CanUnlockTop[9] && scores.Points[8] == 0, "sword and shield, divine points excluded");
+        gear.Clear();
+        scores.Calculate(gear, sword, id("knights-honor-lance"), true);
+        Require(scores.Points[3] == 4 && scores.Points[8] == 0 && scores.CanUnlockTop[3], "dual divine restriction");
+        scores.Calculate(gear, empty, id("pirate-crossbow"), false);
+        Require(scores.CanUnlockTop[4] && !scores.CanUnlockTop[7], "any held +1 weapon, even a crossbow");
+        Console.WriteLine("PASS HEM-038-01: hand exclusions, shield, divine restriction, {0} weapon pairs in both modes",
+            weapons.Length * weapons.Length);
+
+        var rib = id("ribcage-armor");
+        var shadow = items.Single(x => x.Value.name == "影钢护甲").Key;
+        Require(items.Count == 158 && items.Values.Count(i => i.cores != null) == 1 &&
+            items[rib].IsCore(0) && items[rib].IsCore(1) && !items[rib].IsCore(2) &&
+            items[shadow].IsCore(1) && !items[shadow].IsCore(0), "dual and legacy core schema");
+        foreach (var pair in items)
+        {
+            var row = pair.Value;
+            Require(row.p.Length == 10 && row.p.All(p => p >= 0) && row.core >= -1 && row.core < 10 &&
+                (row.cores == null || row.cores.SequenceEqual(new[] {0,1})) &&
+                Enumerable.Range(0,10).All(s => !row.IsCore(s) || (!row.weapon && !row.universal && row.p[s] > 0)),
+                "membership " + row.name);
+        }
+        gear.Add(rib);
+        scores.Calculate(gear, empty, empty, false);
+        Require(scores.Points[0] == 1 && scores.Points[1] == 4 && scores.CanUnlockTop[0] && !scores.CanUnlockTop[1],
+            "Ribcage core points do not replace a held weapon");
+        gear.Add(id("bone-boots"));
+        var black = id("blackshard-dead-knight");
+        scores.Calculate(gear, black, black, true);
+        Require(scores.Points[0] == 2 && scores.Points[1] == 10, "duplicate blades capped separately from core and links");
+        gear.Remove(rib);
+        gear.Add(shadow);
+        scores.Calculate(gear, black, black, true);
+        Require(scores.Points[0] == 1 && scores.Points[1] == 10, "swap to Shadowsteel");
+        foreach (bool zh in new[] { true, false })
+        {
+            string label = zh ? "双核心" : "dual core";
+            var row = CodexPanel.Filter(zh,1,-1,label).Single(r => r.Id == rib);
+            var lines = Resonance.Preview(items[rib],null,false,zh,true,null).ToArray();
+            Require(row.Role.Split('\n').Count(x => x.Contains(label)) == 2 &&
+                row.Role.Contains("+1") && row.Role.Contains("+4") && lines.Count(x => x.Contains(label)) == 2 &&
+                lines.Last().Contains(Resonance.Rules(zh)) && lines.Last().Contains("4"), "bilingual dual core and rules");
+        }
+        Console.WriteLine("PASS HEM-038-02: 158 memberships, dual and legacy cores, armor swap, bilingual codex and tooltip");
+
+        // The current table cannot reach every threshold without cores. Test every boundary independently.
+        for (int s = 0; s < 10; s++)
+        {
+            int top = s == 0 ? 14 : 12;
+            Require(Resonance.Top(s) == top && Resonance.NeedsWeapon(s) == melee.Contains(s), "top definition");
+            foreach (bool unlocked in new[] { false, true })
+            for (int p = 0; p <= top + 2; p++)
+            {
+                scores.Points[s] = p;
+                scores.CanUnlockTop[s] = unlocked;
+                foreach (var tier in Resonance.SetTiers(s))
+                    Require(scores.Grants(tier) == (p >= tier.need && (tier.need < top || unlocked)), "tier boundary");
+            }
+        }
+        // Synthetic full wardrobe exercises real lookup, reconciliation decisions and reuse across hand changes.
+        gear = new HashSet<BlueprintGuid>(items.Keys);
+        var axe = id("axe-of-mountain-lords");
+        var assassin = id("moonblade");
+        scores.Calculate(gear, empty, empty, false);
+        foreach (int s in melee)
+            Require(scores.Points[s] >= 12 && !scores.CanUnlockTop[s] &&
+                Resonance.SetTiers(s).Count(scores.Grants) == 5, "backup cannot unlock " + s);
+        foreach (int s in new[] {0,2,6,7,8})
+            Require(scores.CanUnlockTop[s] && Resonance.SetTiers(s).All(scores.Grants), "core without weapon " + s);
+        int previous = scores.Points[4];
+        scores.Calculate(gear, axe, assassin, true);
+        Require(scores.Points[4] == previous + 2 && melee.All(s =>
+            scores.Grants(Resonance.SetTiers(s).Last()) == (s == 4 || s == 5 || s == 9)), "two hands unlock three sets");
+        scores.Calculate(gear, axe, empty, false);
+        Require(!scores.CanUnlockTop[5] && scores.CanUnlockTop[9] && scores.CanUnlockTop[4], "remove off-hand");
+        scores.Calculate(gear, black, empty, false);
+        Require(melee.All(s => scores.CanUnlockTop[s] == (s == 1)), "switch to a single-set weapon");
+        foreach (bool zh in new[] { true, false })
+        {
+            var tip = Resonance.Preview(items[rib], scores, false, zh, true, t=>true).ToArray();
+            Require(tip.Count(x => x.Contains("◆")) == 13 && tip.Any(x => x.Contains(Resonance.Progress(scores,1,zh))) &&
+                tip.Any(x => x.Contains(zh ? "最高档已解锁" : "Top tier unlocked")), "both top tiers lit");
+            var backup = Resonance.Preview(items[axe], scores, true, zh, true, t=>true).ToArray();
+            Require(!backup.Any(x => x.Contains("◆") || x.Contains(" / ")) &&
+                backup.Any(x => x.Contains(zh ? "备用武器栏" : "not counted")), "backup preview");
+        }
+        scores.Calculate(gear, empty, empty, false);
+        foreach (bool zh in new[] { true, false })
+        {
+            var tip = Resonance.Preview(items[rib], scores, false, zh, true, t=>true).ToArray();
+            Require(tip.Count(x => x.Contains("◆")) == 12 && tip.Any(x => x.Contains(scores.Points[1]+" / 12") &&
+                x.Contains(zh ? "未手持本系核心武器" : "no core weapon")), "uncapped locked tooltip");
+        }
+        gear.Clear();
+        scores.Calculate(gear, id("staff-of-sar-issus"), empty, false);
+        Require(!scores.CanUnlockTop.Any(x => x) && scores.Grants(Resonance.SetTiers(2)[0]) &&
+            scores.Grants(Resonance.SetTiers(8)[0]) && Resonance.Progress(scores,2,true).Contains("缺少本系核心部件"),
+            "no core, no score carryover, lower tiers active");
+        gear.Add(rib);
+        scores.Calculate(gear, empty, empty, false);
+        Require(scores.CanUnlockTop[0] && !scores.Grants(Resonance.SetTiers(0).Last()) &&
+            Resonance.Progress(scores,0,true).Contains("还差 13 点") &&
+            Resonance.Progress(scores,0,false).Contains("13 pts to top tier"), "core present but points short");
+        Console.WriteLine("PASS HEM-038-03: 61 tiers, 10 gates, single and multi-set weapons, backups, switches, bilingual lock state");
+    }
+
     static void Check037(ModData data, JObject cfg)
     {
         var pin = JObject.Parse(File.ReadAllText("delta-037.json"));
@@ -1073,10 +1239,11 @@ class Check
         foreach(var item in restricted)
         {
             var set = new HashSet<BlueprintGuid>{BlueprintGuid.Parse(items[102].id),BlueprintGuid.Parse(item.id)};
-            Require(scores.Calculate(set,false)[8]==3 && scores.Calculate(set,true)[8]==3+item.p[8] &&
+            Require(scores.Calculate(set,BlueprintGuid.Parse(item.id),BlueprintGuid.Empty,false,false)[8]==3 &&
+                scores.Calculate(set,BlueprintGuid.Parse(item.id),BlueprintGuid.Empty,false,true)[8]==3+item.p[8] &&
                 string.Join("",Resonance.Preview(item,null,false,true,true,t=>false)).Contains("神术法术书"), item.name);
         }
-        Require(scores.Calculate(new HashSet<BlueprintGuid>(new[]{41,43,47,50,132}.Select(j=>BlueprintGuid.Parse(items[j-1].id))))[1]==7, "linked cap +3");
+        Require(scores.Calculate(new HashSet<BlueprintGuid>(new[]{41,43,47,50,132}.Select(j=>BlueprintGuid.Parse(items[j-1].id))),BlueprintGuid.Empty,BlueprintGuid.Empty,false)[1]==7, "linked cap +3");
         Require(ResonanceMagic.Top(10,10) && ResonanceMagic.Top(9,9) && !ResonanceMagic.Top(9,10)
             && !ResonanceMagic.Top(0,0) && ResonanceMagic.Top(6,6), "top spell level");
         Require(ResonanceMagic.Fast(true,true,false) && !ResonanceMagic.Fast(true,true,true) &&
@@ -1463,16 +1630,21 @@ class Check
             Check0351();
             Check035(path, cfg);
             Check037(main,cfg);
+            Check038(main);
             var ids = cfg["items"].Select(i => BlueprintGuid.Parse((string)i["id"])).ToArray();
             var cases = JArray.Parse(File.ReadAllText("tests.json"));
             var scores = new Resonance.Scores();
             foreach (var c in cases)
             {
                 var gear = new HashSet<BlueprintGuid>(c["items"].Select(x => ids[(int)x-1]));
-                string line = string.Join(",",scores.Calculate(gear));
+                var weapons = gear.Where(id => Resonance.Membership(id).weapon).ToArray();
+                Require(weapons.Length <= 2, "outfit hands");
+                string line = string.Join(",",scores.Calculate(gear, weapons.FirstOrDefault(),
+                    weapons.Skip(1).FirstOrDefault(), (bool?)c["dual"] ?? false));
                 Require(line == (string)c["expect"], c["name"] + " actual " + line);
             }
-            Require(scores.Calculate(new HashSet<BlueprintGuid>()).All(p => p == 0), "no score carryover");
+            Require(scores.Calculate(new HashSet<BlueprintGuid>(),BlueprintGuid.Empty,BlueprintGuid.Empty,false).All(p => p == 0) &&
+                !scores.CanUnlockTop.Any(x => x), "no score carryover");
             Console.WriteLine("PASS: incremental updates, shared scores, " + cases.Count + " outfits, parsed mechanics, chain casting, shields, legacy loading, flame targets, shields in active and backup slots and resonance previews");
             return 0;
         }

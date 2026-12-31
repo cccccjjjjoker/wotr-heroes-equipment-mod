@@ -142,11 +142,11 @@ internal sealed class Driver
         ExpansionMechanics.SyncPartyWide();
     }
 
-    internal bool TryReconcile(UnitEntityData unit, int[] points, FactOrigins origins)
+    internal bool TryReconcile(UnitEntityData unit, Resonance.Scores scores, FactOrigins origins)
     {
         try
         {
-            Reconcile(unit, points, origins);
+            Reconcile(unit, scores, origins);
             return true;
         }
         catch (Exception ex)
@@ -156,9 +156,9 @@ internal sealed class Driver
         }
     }
 
-    private void Reconcile(UnitEntityData unit, int[] points, FactOrigins origins)
+    private void Reconcile(UnitEntityData unit, Resonance.Scores scores, FactOrigins origins)
     {
-        Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = EvaluateDesired(points);
+        Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = EvaluateDesired(scores);
         if (!_applied.TryGetValue(unit, out var value))
         {
             value = new Dictionary<BlueprintGuid, EntityFact>();
@@ -244,11 +244,11 @@ internal sealed class Driver
         }
     }
 
-    private Dictionary<BlueprintGuid, BlueprintUnitFact> EvaluateDesired(int[] points)
+    private Dictionary<BlueprintGuid, BlueprintUnitFact> EvaluateDesired(Resonance.Scores scores)
     {
         _desiredBuffer.Clear();
         foreach (var t in Resonance.Tiers)
-            if (t.s >= 2 && points[t.s] >= t.need && HeroesEquipmentMod.Registrar.AshanGuids.Contains(t.guid)) AddDesired(_desiredBuffer, t.guid, null);
+            if (t.s >= 2 && scores.Grants(t) && HeroesEquipmentMod.Registrar.AshanGuids.Contains(t.guid)) AddDesired(_desiredBuffer, t.guid, null);
         return _desiredBuffer;
     }
 

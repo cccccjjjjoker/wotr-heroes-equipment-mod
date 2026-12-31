@@ -22,7 +22,17 @@ using System.Linq;
 
 internal static class Resonance
 {
-    internal sealed class Item { public string id, name; public bool weapon, universal, divineWeaponOnly; public int core; public int[] p; }
+    internal sealed class Item
+    {
+        public string id, name;
+        public bool weapon, universal, divineWeaponOnly;
+        public int core = -1;
+        public int[] cores, p;
+        internal bool IsCore(int set) => cores == null ? core == set : Array.IndexOf(cores, set) >= 0;
+    }
+
+    internal static bool NeedsWeapon(int set) => set is 1 or 3 or 4 or 5 or 9;
+    internal static int Top(int set) => bySet[set][bySet[set].Length - 1].need;
     internal sealed class Tier { public string id, title, desc, titleEn, descEn, baseZh, baseEn; public int s, need; public BlueprintGuid guid; }
     sealed class Config { public Dictionary<string,string> party, effects; public Dictionary<string,Dictionary<string,int>> divineSpells; public string[] sets, setsEn, legacy; public Item[] items; public Tier[] tiers; }
     static Config data;
@@ -76,12 +86,16 @@ internal static class Resonance
         foreach (var id in data.legacy) BaseFacts.Add(BlueprintGuid.Parse(id));
         foreach (var t in Tiers) { t.guid = BlueprintGuid.Parse(t.id); if (t.s < 2) BaseFacts.Add(t.guid); }
     }
-    // Each owner reuses its own scratch space. Only the final score can escape to a caller.
+    // Each owner reuses its own scratch space. Scores and gates describe the same loadout.
     internal sealed class Scores
     {
         private readonly HashSet<BlueprintGuid> ids = new();
-        private readonly int[] weapon = new int[10], link = new int[10];
+        private readonly int[] link = new int[10];
         internal readonly int[] Points = new int[10];
+        internal readonly bool[] CanUnlockTop = new bool[10];
+
+        internal bool Grants(Tier tier) => Points[tier.s] >= tier.need &&
+            (tier.need != Top(tier.s) || CanUnlockTop[tier.s]);
 
         internal bool ReadGear(UnitEntityData unit, ItemEntity inspected, HashSet<ItemEntity> worn)
         {
@@ -98,32 +112,53 @@ internal static class Resonance
                 worn?.Add(item);
                 ids.Add(item.Blueprint.AssetGuid);
             }
-            if (!backup) Calculate(ids, Divine(unit));
+            if (!backup)
+            {
+                var main = body?.PrimaryHand?.MaybeWeapon;
+                var off = body?.SecondaryHand?.MaybeWeapon;
+                Calculate(ids, main?.Blueprint.AssetGuid ?? BlueprintGuid.Empty, off?.Blueprint.AssetGuid ?? BlueprintGuid.Empty,
+                    HeroesEquipmentExpansion.ExpansionMechanics.IsDualMelee(main, off), Divine(unit));
+            }
             return backup;
         }
 
-        internal int[] Calculate(HashSet<BlueprintGuid> equipped, bool divine = false)
+        private static int WeaponPoints(Item item, int set, bool divine) =>
+            item == null || !item.weapon || (set == 8 && item.divineWeaponOnly && !divine) ? 0 : item.p[set];
+
+        // Only active hands can contribute weapons. Two distinct copies may share a blueprint.
+        internal int[] Calculate(HashSet<BlueprintGuid> equipped, BlueprintGuid main, BlueprintGuid off, bool dual, bool divine = false)
         {
             Array.Clear(Points, 0, 10);
-            Array.Clear(weapon, 0, 10);
+            Array.Clear(CanUnlockTop, 0, 10);
             Array.Clear(link, 0, 10);
-            int unlocked = 0, universal = 0;
+            int universal = 0;
             foreach (var g in equipped)
             {
-                if (!lookup.TryGetValue(g, out var item)) continue;
+                if (!lookup.TryGetValue(g, out var item) || item.weapon) continue;
                 if (item.universal) { universal++; continue; }
-                if (item.core >= 0 && item.p[item.core] > 0) unlocked |= 1 << item.core;
                 for (int s = 0; s < 10; s++)
                 {
-                    if (s == 8 && item.divineWeaponOnly && !divine) continue;
                     int p = item.p[s];
-                    if (item.weapon) weapon[s] = Math.Max(weapon[s], p);
-                    else if (item.core == s) Points[s] += p;
+                    if (p <= 0) continue;
+                    if (item.IsCore(s))
+                    {
+                        Points[s] += p;
+                        if (!NeedsWeapon(s)) CanUnlockTop[s] = true;
+                    }
                     else link[s] += p;
                 }
             }
+            lookup.TryGetValue(main, out var primary);
+            lookup.TryGetValue(off, out var secondary);
             for (int s = 0; s < 10; s++)
-                Points[s] = (unlocked & (1 << s)) == 0 ? 0 : Points[s] + weapon[s] + Math.Min(3, link[s]) + universal;
+            {
+                int a = WeaponPoints(primary, s, divine), b = WeaponPoints(secondary, s, divine);
+                int weapon = dual ? Math.Min(4, a + b) : Math.Max(a, b);
+                if (NeedsWeapon(s)) CanUnlockTop[s] = weapon > 0;
+                Points[s] += weapon + Math.Min(3, link[s]);
+                // Universal relics augment existing points, but cannot start a set by themselves.
+                if (Points[s] > 0) Points[s] += universal;
+            }
             return Points;
         }
     }
@@ -150,60 +185,87 @@ internal static class Resonance
     }
     internal static bool Live(UnitEntityData u, BlueprintGuid id) => LiveFact(u, id) != null;
     internal static bool Has(UnitEntityData u, int tier) => u != null && u.IsPlayerFaction && Live(u, Tiers[tier].guid);
-    internal static bool HasPoints(int[] points, int except = -1)
+    internal static bool HasPoints(int[] points)
     {
         for (int i = 0; i < points.Length; i++)
-            if (i != except && points[i] > 0) return true;
+            if (points[i] > 0) return true;
         return false;
     }
 
-    internal static IEnumerable<string> Preview(Item item, int[] scores, bool backup, bool zh,
+    internal static string Role(Item item, int s, bool zh)
+    {
+        if (item.universal) return zh ? "全系通用" : "Universal";
+        if (item.weapon)
+        {
+            if (NeedsWeapon(s)) return zh ? "核心武器" : "Core weapon";
+            if (s == 8 && item.divineWeaponOnly)
+                return zh ? "共鸣武器（需神术法术书）" : "Weapon (divine spellbook required)";
+            return zh ? "共鸣武器" : "Weapon";
+        }
+        if (!item.IsCore(s)) return zh ? "跨系联动" : "Linked";
+        if (item.cores?.Length > 1) return zh ? "核心部件（双核心）" : "Core (dual core)";
+        return zh ? "核心部件" : "Core";
+    }
+
+    internal static string Rules(bool zh) => zh
+        ? "双持两把近战武器时，同系武器点数相加，最多 4 点。持盾等其他情况只取较高值。跨系联动每系最多 3 点。仅最高档需要核心。"
+        : "Two melee weapons add up to 4 points per set. With a shield or any other setup, only the higher weapon bonus counts. Linked items add up to 3 points per set. Only the top tier requires a core.";
+
+    internal static string Progress(Scores scores, int s, bool zh)
+    {
+        int max = Top(s);
+        bool weapon = NeedsWeapon(s);
+        if (scores == null)
+            return weapon
+                ? (zh ? $"{max} 点档需手持为本系提供至少 1 点的核心武器" : $"At {max} pts, wield a weapon worth at least 1 point in this set")
+                : (zh ? $"{max} 点档需装备本系核心部件" : $"At {max} pts, equip a core item from this set");
+        int points = scores.Points[s];
+        string state;
+        if (!scores.CanUnlockTop[s])
+            state = weapon ? (zh ? "最高档锁定，未手持本系核心武器" : "Top tier locked, no core weapon in hand")
+                           : (zh ? "最高档锁定，缺少本系核心部件" : "Top tier locked, core item missing");
+        else if (points < max)
+            state = zh ? $"核心条件已满足，距最高档还差 {max - points} 点" : $"Core ready, {max - points} pts to top tier";
+        else state = zh ? "最高档已解锁" : "Top tier unlocked";
+        return (zh ? $"当前 {points} / {max} 点" : $"{points} / {max} pts") + " · " + state;
+    }
+
+    internal static IEnumerable<string> Preview(Item item, Scores scores, bool backup, bool zh,
         bool chain, Func<Tier, bool> active, UnitEntityData wearer = null)
     {
         string L(string cn, string en) => zh ? cn : en;
         bool worn = scores != null && !backup;
-        if (item.universal && (!worn || !HasPoints(scores)))
+        if (item.universal && (!worn || !HasPoints(scores.Points)))
         {
             yield return "<b><color=#5C2A14>" + L("【通用共鸣】", "[Resonance]") +
                 "</color></b>  <color=#6B4E2E>" + L("全系通用 +1 点", "Universal +1 pt") + "</color>";
-            yield return worn ? L("尚未装备任何共鸣系的核心部件。", "No core item equipped.")
-                : L("置于快捷栏时，为每个已激活的共鸣系额外提供 1 点共鸣。", "Place in a quick slot to add 1 point to each active set.");
+            yield return worn ? L("尚无其他装备提供共鸣点数。", "No other equipment grants resonance points.")
+                : L("置于快捷栏时，已有点数的每个共鸣系额外获得 1 点。", "In a quick slot, adds 1 point to each set with points from other gear.");
             yield break;
         }
         for (int s = 0; s < item.p.Length; s++)
         {
             int points = item.p[s];
-            if (points == 0 || (item.universal && scores[s] <= 0)) continue;
-            string label = item.universal ? L("全系通用", "Universal") :
-                item.weapon ? L("共鸣武器（同系取高）", "Weapon (highest counts)") :
-                item.core == s ? L("核心部件", "Core") : L("跨系联动", "Linked");
-            if (s == 8 && item.divineWeaponOnly)
-                label += L("（仅限拥有神术法术书者）", " (requires a divine spellbook)");
+            if (points == 0 || (item.universal && scores.Points[s] <= 0)) continue;
+            string label = Role(item, s, zh);
             string heading = L($"【套装共鸣 · {data.sets[s]}】", $"[Resonance · {data.setsEn[s]}]");
             string header = $"<b><color=#5C2A14>{heading}</color></b>  <color=#6B4E2E>{label} +{points}" +
                 L(" 点", points == 1 ? " pt" : " pts") + "</color>";
             if (backup)
                 header += "\n<color=#7A7168>" + L("位于备用武器栏（当前未计分）", "Inactive weapon set (not counted)") + "</color>";
-            else if (worn)
-            {
-                int max = bySet[s][bySet[s].Length - 1].need;
-                header += "  <b><color=#1F5E2C>" + L($"当前 {scores[s]} / {max} 点", $"{scores[s]} / {max} pts") + "</color></b>";
-            }
+            string color = worn && scores.CanUnlockTop[s] ? "#1F5E2C" : "#6B4E2E";
+            header += $"\n<color={color}>{Progress(worn ? scores : null, s, zh)}</color>";
             yield return header;
             foreach (var tier in bySet[s])
             {
                 string name = L($"[{tier.need} 点] {tier.title}", $"[{tier.need} pts] {tier.titleEn}");
                 string body = L("：", ": ") + Description(tier, zh, chain);
-                yield return worn && (active != null ? active(tier) : Live(wearer, tier.guid))
+                yield return worn && scores.Grants(tier) && (active != null ? active(tier) : Live(wearer, tier.guid))
                     ? $"<color=#1F5E2C><b>◆ {name}</b></color><color=#26211C>{body}</color>"
                     : $"<color=#7A7168>◇ {name}{body}</color>";
             }
         }
-        if (!worn || item.core < 0 || HasPoints(item.p, item.core))
-            yield return "<size=85%><color=#7A7168>" +
-                L("每系需至少 1 件核心部件。共鸣武器同系取最高值，跨系联动合计至多 +3 点。",
-                  "Requires a core item. Only the highest weapon bonus counts. Linked items grant up to +3 pts per set.") +
-                "</color></size>";
+        yield return "<size=85%><color=#6B4E2E>" + Rules(zh) + "</color></size>";
     }
 
     [HarmonyPatch(typeof(TooltipTemplateItem), "GetBody")]
@@ -231,7 +293,7 @@ internal static class Resonance
                 }
                 bool zh = LocalizationManager.CurrentPack?.Locale == Locale.zhCN;
                 var bricks = new List<ITooltipBrick>(8) { new TooltipBrickSeparator(TooltipBrickElementType.Medium) };
-                foreach (var line in Preview(item, backup ? null : work?.Points, backup, zh, ChainCasting.Enabled, null, u))
+                foreach (var line in Preview(item, backup ? null : work, backup, zh, ChainCasting.Enabled, null, u))
                     bricks.Add(new TooltipBrickText(line));
                 __result = Append(__result, bricks);
             }

@@ -2489,12 +2489,15 @@
   {
    "id": "7ea41481381954c987814e460842ec94",
    "name": "胸腔盔甲",
-   "core": 0,
+   "cores": [
+    0,
+    1
+   ],
    "weapon": false,
    "universal": false,
    "p": [
     1,
-    1,
+    4,
     0,
     0,
     0,

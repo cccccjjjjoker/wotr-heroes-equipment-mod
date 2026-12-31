@@ -1,5 +1,7 @@
 # Heroes of Might and Magic Equipment
 
+开发版 `0.3.8` · [共鸣调整](CHANGELOG.md) · 待实机验收
+
 简体中文 | [English](README_EN.md)
 
 [![Game Version](https://img.shields.io/badge/WotR-2.7.0x-blue.svg)](https://store.steampowered.com/app/1184370/Pathfinder_Wrath_of_the_Righteous/)

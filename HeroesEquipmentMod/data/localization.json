@@ -423,14 +423,14 @@
   {
    "Key": "e993e5f3-e117-5f4d-8273-105a38b7f439",
    "SimpleName": "netherworld-staff.reso3.abil.name",
-   "enGB": "CorruptedBlood (Lich resonance)",
-   "zhCN": "腐化之血（巫妖共鸣）"
+   "enGB": "Corrupted Blood",
+   "zhCN": "腐化之血"
   },
   {
    "Key": "e1b397ab-2507-59c3-9ce6-eb16fbe08086",
    "SimpleName": "netherworld-staff.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Lich path only.",
-   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对 15 英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "You corrupt an enemy's blood, making it contagious. The target is {g|ConditionNauseated}nauseated{/g} for 1 {g|Encyclopedia:Combat_Round}round{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. If the target dies while nauseated, it deals {g|Encyclopedia:Dice}6d6{/g} {g|Encyclopedia:Damage}damage{/g} to all creatures in a 15-foot radius and applies the effects of corrupted blood to them. If the {g|Encyclopedia:Saving_Throw}saving throw{/g} is successful, the target instead becomes {g|ConditionSickened}sickened{/g}.\nEach round it can make a new saving throw against this condition.",
+   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对15英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。"
   },
   {
    "Key": "d94f8bd0-d5b6-5204-adbd-95cfd1a94c00",
@@ -453,14 +453,14 @@
   {
    "Key": "02a1863f-a5b2-533f-93d6-668d08b10d73",
    "SimpleName": "netherworld-staff.reso4.abil.name",
-   "enGB": "CorruptedBlood (Lich resonance)",
-   "zhCN": "腐化之血（巫妖共鸣）"
+   "enGB": "Corrupted Blood",
+   "zhCN": "腐化之血"
   },
   {
    "Key": "7fd704da-44b1-5fd3-aa65-7cdd1002356e",
    "SimpleName": "netherworld-staff.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Lich path only.",
-   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对 15 英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "You corrupt an enemy's blood, making it contagious. The target is {g|ConditionNauseated}nauseated{/g} for 1 {g|Encyclopedia:Combat_Round}round{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. If the target dies while nauseated, it deals {g|Encyclopedia:Dice}6d6{/g} {g|Encyclopedia:Damage}damage{/g} to all creatures in a 15-foot radius and applies the effects of corrupted blood to them. If the {g|Encyclopedia:Saving_Throw}saving throw{/g} is successful, the target instead becomes {g|ConditionSickened}sickened{/g}.\nEach round it can make a new saving throw against this condition.",
+   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对15英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。"
   },
   {
    "Key": "0a9ec278-bf63-5cc1-945c-10e7c505ca32",
@@ -483,14 +483,14 @@
   {
    "Key": "07c7813d-ecae-5fe6-8253-72c5608bbcc8",
    "SimpleName": "netherworld-staff.reso5.abil.name",
-   "enGB": "CorruptedBlood (Lich resonance)",
-   "zhCN": "腐化之血（巫妖共鸣）"
+   "enGB": "Corrupted Blood",
+   "zhCN": "腐化之血"
   },
   {
    "Key": "76b27cb4-3fc0-59f6-af32-bad3cbf726a0",
    "SimpleName": "netherworld-staff.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Lich path only.",
-   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对 15 英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "You corrupt an enemy's blood, making it contagious. The target is {g|ConditionNauseated}nauseated{/g} for 1 {g|Encyclopedia:Combat_Round}round{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. If the target dies while nauseated, it deals {g|Encyclopedia:Dice}6d6{/g} {g|Encyclopedia:Damage}damage{/g} to all creatures in a 15-foot radius and applies the effects of corrupted blood to them. If the {g|Encyclopedia:Saving_Throw}saving throw{/g} is successful, the target instead becomes {g|ConditionSickened}sickened{/g}.\nEach round it can make a new saving throw against this condition.",
+   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对15英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。"
   },
   {
    "Key": "e0714c3b-8cc0-5527-8d23-3d9fb7be9196",
@@ -789,14 +789,14 @@
   {
    "Key": "0ab41148-2962-5e0c-959f-2c2df75d1f27",
    "SimpleName": "sandro-staff.reso3.abil.name",
-   "enGB": "SiphonLife (Lich resonance)",
-   "zhCN": "汲取生命（巫妖共鸣）"
+   "enGB": "Siphon Life",
+   "zhCN": "汲取生命"
   },
   {
    "Key": "78048ed2-aa45-5bea-aca2-62d8d0ac86d8",
    "SimpleName": "sandro-staff.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Lich path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as {g|SpellsVampiricTouch}vampiric touch{/g}, except it's a ranged {g|Encyclopedia:TouchAttack}touch attack{/g} in medium range and the amount of {g|Encyclopedia:Damage}damage{/g} is {g|Encyclopedia:Dice}1d6{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。"
   },
   {
    "Key": "7829217a-0d9e-5669-bd63-c9a1d7ec7f87",
@@ -819,14 +819,14 @@
   {
    "Key": "b3d310e0-f4bd-58f1-a1c9-60bf1ad7a5df",
    "SimpleName": "sandro-staff.reso4.abil.name",
-   "enGB": "SiphonLife (Lich resonance)",
-   "zhCN": "汲取生命（巫妖共鸣）"
+   "enGB": "Siphon Life",
+   "zhCN": "汲取生命"
   },
   {
    "Key": "d5e95b94-81ca-5cab-8a41-80d71a7b4b28",
    "SimpleName": "sandro-staff.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Lich path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as {g|SpellsVampiricTouch}vampiric touch{/g}, except it's a ranged {g|Encyclopedia:TouchAttack}touch attack{/g} in medium range and the amount of {g|Encyclopedia:Damage}damage{/g} is {g|Encyclopedia:Dice}1d6{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。"
   },
   {
    "Key": "3746e7bc-e116-5408-a015-ebb765f5cc28",
@@ -849,14 +849,14 @@
   {
    "Key": "07a25fab-16ac-59b2-b2ac-08cc7c6acd43",
    "SimpleName": "sandro-staff.reso5.abil.name",
-   "enGB": "SiphonLife (Lich resonance)",
-   "zhCN": "汲取生命（巫妖共鸣）"
+   "enGB": "Siphon Life",
+   "zhCN": "汲取生命"
   },
   {
    "Key": "491aa81d-ac28-52c1-8ae4-f15b84f6b7e7",
    "SimpleName": "sandro-staff.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Lich path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as {g|SpellsVampiricTouch}vampiric touch{/g}, except it's a ranged {g|Encyclopedia:TouchAttack}touch attack{/g} in medium range and the amount of {g|Encyclopedia:Damage}damage{/g} is {g|Encyclopedia:Dice}1d6{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。"
   },
   {
    "Key": "c4a3ab32-5afa-5faa-9234-3e4a24f13068",
@@ -1179,14 +1179,14 @@
   {
    "Key": "8aaa6006-fcf8-533c-bea0-bef68f1db30b",
    "SimpleName": "thunder-staff.reso3.abil.name",
-   "enGB": "RainbowArrows (Azata resonance)",
-   "zhCN": "虹彩箭（灵使共鸣）"
+   "enGB": "Rainbow Arrows",
+   "zhCN": "虹彩箭"
   },
   {
    "Key": "d4e8e465-0e50-5e6b-aa4d-279b99d1428a",
    "SimpleName": "thunder-staff.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Azata path only.",
-   "zhCN": "灵使创造出在目标之前弹射的虹彩箭矢，弹射次数至多为每 4 个{g|Encyclopedia:Caster_Level}施法者等级{/g}1 次，造成每 2 个施法者等级{g|Encyclopedia:Dice}1d12{/g}点{g|Encyclopedia:Damage}伤害{/g}，伤害类型在酸蚀、寒冷、电击、火焰和音波中随机选择。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "The Azata creates a rainbow arrow that jumps from target to target up to one time per four {g|Encyclopedia:Caster_Level}caster levels{/g}, dealing {g|Encyclopedia:Dice}1d12{/g} per two caster levels {g|Encyclopedia:Damage}damage{/g} with one energy randomly chosen between acid, cold, electricity, fire, or sound.",
+   "zhCN": "灵使创造出在目标之前弹射的虹彩箭矢，弹射次数至多为每4个{g|Encyclopedia:Caster_Level}施法者等级{/g}1次，造成每2个施法者等级{g|Encyclopedia:Dice}1d12{/g}点{g|Encyclopedia:Damage}伤害{/g}，伤害类型在酸蚀、寒冷、电击、火焰和音波中随机选择。"
   },
   {
    "Key": "4e7d3393-d1fe-598f-b78a-96256268a4f6",
@@ -1209,14 +1209,14 @@
   {
    "Key": "fc88d623-984d-5a16-af6d-69bca0ffa2cb",
    "SimpleName": "thunder-staff.reso4.abil.name",
-   "enGB": "RainbowArrows (Azata resonance)",
-   "zhCN": "虹彩箭（灵使共鸣）"
+   "enGB": "Rainbow Arrows",
+   "zhCN": "虹彩箭"
   },
   {
    "Key": "734fb69b-ea3d-57d8-a0e6-626dda58c45f",
    "SimpleName": "thunder-staff.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Azata path only.",
-   "zhCN": "灵使创造出在目标之前弹射的虹彩箭矢，弹射次数至多为每 4 个{g|Encyclopedia:Caster_Level}施法者等级{/g}1 次，造成每 2 个施法者等级{g|Encyclopedia:Dice}1d12{/g}点{g|Encyclopedia:Damage}伤害{/g}，伤害类型在酸蚀、寒冷、电击、火焰和音波中随机选择。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "The Azata creates a rainbow arrow that jumps from target to target up to one time per four {g|Encyclopedia:Caster_Level}caster levels{/g}, dealing {g|Encyclopedia:Dice}1d12{/g} per two caster levels {g|Encyclopedia:Damage}damage{/g} with one energy randomly chosen between acid, cold, electricity, fire, or sound.",
+   "zhCN": "灵使创造出在目标之前弹射的虹彩箭矢，弹射次数至多为每4个{g|Encyclopedia:Caster_Level}施法者等级{/g}1次，造成每2个施法者等级{g|Encyclopedia:Dice}1d12{/g}点{g|Encyclopedia:Damage}伤害{/g}，伤害类型在酸蚀、寒冷、电击、火焰和音波中随机选择。"
   },
   {
    "Key": "f2020377-dbed-56db-8805-3f2e58056e22",
@@ -1239,14 +1239,14 @@
   {
    "Key": "f4d70a43-fb1b-59b6-9185-1aeba1c14a24",
    "SimpleName": "thunder-staff.reso5.abil.name",
-   "enGB": "RainbowArrows (Azata resonance)",
-   "zhCN": "虹彩箭（灵使共鸣）"
+   "enGB": "Rainbow Arrows",
+   "zhCN": "虹彩箭"
   },
   {
    "Key": "fd9fdd6d-a96d-5515-a54f-563a7dc24d8e",
    "SimpleName": "thunder-staff.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Azata path only.",
-   "zhCN": "灵使创造出在目标之前弹射的虹彩箭矢，弹射次数至多为每 4 个{g|Encyclopedia:Caster_Level}施法者等级{/g}1 次，造成每 2 个施法者等级{g|Encyclopedia:Dice}1d12{/g}点{g|Encyclopedia:Damage}伤害{/g}，伤害类型在酸蚀、寒冷、电击、火焰和音波中随机选择。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "The Azata creates a rainbow arrow that jumps from target to target up to one time per four {g|Encyclopedia:Caster_Level}caster levels{/g}, dealing {g|Encyclopedia:Dice}1d12{/g} per two caster levels {g|Encyclopedia:Damage}damage{/g} with one energy randomly chosen between acid, cold, electricity, fire, or sound.",
+   "zhCN": "灵使创造出在目标之前弹射的虹彩箭矢，弹射次数至多为每4个{g|Encyclopedia:Caster_Level}施法者等级{/g}1次，造成每2个施法者等级{g|Encyclopedia:Dice}1d12{/g}点{g|Encyclopedia:Damage}伤害{/g}，伤害类型在酸蚀、寒冷、电击、火焰和音波中随机选择。"
   },
   {
    "Key": "5fcec824-6932-5af3-ad5b-fdcfe061ab09",
@@ -1707,14 +1707,14 @@
   {
    "Key": "e69d523d-772c-5fa9-9c2a-3285768844ac",
    "SimpleName": "heartrending-song.reso3.abil.name",
-   "enGB": "AngelFortressOfTheFaithful (Angel resonance)",
-   "zhCN": "信仰堡垒（天使共鸣）"
+   "enGB": "Fortress of the Faithful",
+   "zhCN": "信仰堡垒"
   },
   {
    "Key": "6a55381b-adbd-5f59-a17a-2a90e8cfbdf8",
    "SimpleName": "heartrending-song.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Angel path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似信仰后盾，区别在于它可影响 20 英尺半径内的所有盟友，持续 1 小时。\n\n道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as aegis of the faithful, but affects all allies in a 20-foot radius and lasts for 1 hour.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似信仰后盾，区别在于它可影响20英尺半径内的所有盟友，持续1小时。"
   },
   {
    "Key": "89c40b13-1722-597d-a7e3-0b7548dbf9bc",
@@ -1737,14 +1737,14 @@
   {
    "Key": "3c932dc9-2331-578d-8861-91afde141ca2",
    "SimpleName": "heartrending-song.reso4.abil.name",
-   "enGB": "AngelFortressOfTheFaithful (Angel resonance)",
-   "zhCN": "信仰堡垒（天使共鸣）"
+   "enGB": "Fortress of the Faithful",
+   "zhCN": "信仰堡垒"
   },
   {
    "Key": "a154aaae-0b0b-5dd8-be4e-ce4e1852e0af",
    "SimpleName": "heartrending-song.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Angel path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似信仰后盾，区别在于它可影响 20 英尺半径内的所有盟友，持续 1 小时。\n\n道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as aegis of the faithful, but affects all allies in a 20-foot radius and lasts for 1 hour.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似信仰后盾，区别在于它可影响20英尺半径内的所有盟友，持续1小时。"
   },
   {
    "Key": "8f003d53-c0ca-5528-a55d-c254a340be30",
@@ -1767,14 +1767,14 @@
   {
    "Key": "47809475-f6d6-5adf-a5d0-62ba2ca6a199",
    "SimpleName": "heartrending-song.reso5.abil.name",
-   "enGB": "AngelFortressOfTheFaithful (Angel resonance)",
-   "zhCN": "信仰堡垒（天使共鸣）"
+   "enGB": "Fortress of the Faithful",
+   "zhCN": "信仰堡垒"
   },
   {
    "Key": "6bf9f51d-83c7-53f1-a474-ac538de149df",
    "SimpleName": "heartrending-song.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Angel path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似信仰后盾，区别在于它可影响 20 英尺半径内的所有盟友，持续 1 小时。\n\n道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as aegis of the faithful, but affects all allies in a 20-foot radius and lasts for 1 hour.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似信仰后盾，区别在于它可影响20英尺半径内的所有盟友，持续1小时。"
   },
   {
    "Key": "40828433-85e7-564c-bd5c-056820640e5f",
@@ -1947,14 +1947,14 @@
   {
    "Key": "4d8c927c-2f97-56c5-9169-110d42262e41",
    "SimpleName": "staff-of-crystal-roses.reso3.abil.name",
-   "enGB": "FieldOfFlowers (Azata resonance)",
-   "zhCN": "繁花原野（灵使共鸣）"
+   "enGB": "Field of Flowers",
+   "zhCN": "繁花原野"
   },
   {
    "Key": "c37407c8-9ab6-5b9e-a710-6f0b26248a59",
    "SimpleName": "staff-of-crystal-roses.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Azata path only.",
-   "zhCN": "使徒创造出一片鲜花盛开的 30 英尺区域。鲜花会{g|ConditionEntangled}纠缠{/g}并安抚敌人，使敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}。留在效果范围内的每一{g|Encyclopedia:Combat_Round}轮{/g}，他们都需要尝试豁免检定。如果敌人在第一次豁免检定中失败，会被鲜花扰乱。被扰乱的敌人的{g|Encyclopedia:Attack}攻击{/g}和{g|Encyclopedia:Damage}伤害检定{/g}承受–2{g|Encyclopedia:Penalty}减值{/g}。如果敌人第二次豁免检定失败，会陷入{g|ConditionStaggered}恍惚{/g}状态。如果敌人第三次豁免检定失败，会陷入{g|Encyclopedia:Dice}1d4{/g}轮的睡眠状态。敌人在从睡眠中醒来后，将免疫此{g|Encyclopedia:Spell}法术{/g}的恍惚和睡眠效应，但减值依旧有效。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "The Azata creates a 30-foot area of blossoming flowers. The flowers {g|ConditionEntangled}entangle{/g} and calm enemies, forcing them to make a {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} each {g|Encyclopedia:Combat_Round}round{/g} while they are within the affected area. The first time an enemy fails their saving throw, they are distracted by the flowers. Distracted enemies receive a –2 {g|Encyclopedia:Penalty}penalty{/g} on {g|Encyclopedia:Attack}attack{/g} and {g|Encyclopedia:Damage}damage{/g} rolls. If the enemy fails the saving throw a second time, they become {g|ConditionStaggered}staggered{/g}. If they fail the saving throw a third time, they fall asleep for {g|Encyclopedia:Dice}1d4{/g} rounds. After the enemy awakes from their sleep, they become immune to being staggered or falling asleep due to the effects of this {g|Encyclopedia:Spell}spell{/g} but still suffer the penalties.",
+   "zhCN": "使徒创造出一片鲜花盛开的30英尺区域。鲜花会{g|ConditionEntangled}纠缠{/g}并安抚敌人，使敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}。留在效果范围内的每一{g|Encyclopedia:Combat_Round}轮{/g}，他们都需要尝试豁免检定。如果敌人在第一次豁免检定中失败，会被鲜花扰乱。被扰乱的敌人的{g|Encyclopedia:Attack}攻击{/g}和{g|Encyclopedia:Damage}伤害检定{/g}承受–2{g|Encyclopedia:Penalty}减值{/g}。如果敌人第二次豁免检定失败，会陷入{g|ConditionStaggered}恍惚{/g}状态。如果敌人第三次豁免检定失败，会陷入{g|Encyclopedia:Dice}1d4{/g}轮的睡眠状态。敌人在从睡眠中醒来后，将免疫此{g|Encyclopedia:Spell}法术{/g}的恍惚和睡眠效应，但减值依旧有效。"
   },
   {
    "Key": "7dde2b64-c25b-5324-a830-58aafac71331",
@@ -1977,14 +1977,14 @@
   {
    "Key": "704f4426-f492-56a8-925c-ef1228195a5d",
    "SimpleName": "staff-of-crystal-roses.reso4.abil.name",
-   "enGB": "FieldOfFlowers (Azata resonance)",
-   "zhCN": "繁花原野（灵使共鸣）"
+   "enGB": "Field of Flowers",
+   "zhCN": "繁花原野"
   },
   {
    "Key": "237ce036-b007-58cb-bacf-c5e9f7358c07",
    "SimpleName": "staff-of-crystal-roses.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Azata path only.",
-   "zhCN": "使徒创造出一片鲜花盛开的 30 英尺区域。鲜花会{g|ConditionEntangled}纠缠{/g}并安抚敌人，使敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}。留在效果范围内的每一{g|Encyclopedia:Combat_Round}轮{/g}，他们都需要尝试豁免检定。如果敌人在第一次豁免检定中失败，会被鲜花扰乱。被扰乱的敌人的{g|Encyclopedia:Attack}攻击{/g}和{g|Encyclopedia:Damage}伤害检定{/g}承受–2{g|Encyclopedia:Penalty}减值{/g}。如果敌人第二次豁免检定失败，会陷入{g|ConditionStaggered}恍惚{/g}状态。如果敌人第三次豁免检定失败，会陷入{g|Encyclopedia:Dice}1d4{/g}轮的睡眠状态。敌人在从睡眠中醒来后，将免疫此{g|Encyclopedia:Spell}法术{/g}的恍惚和睡眠效应，但减值依旧有效。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "The Azata creates a 30-foot area of blossoming flowers. The flowers {g|ConditionEntangled}entangle{/g} and calm enemies, forcing them to make a {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} each {g|Encyclopedia:Combat_Round}round{/g} while they are within the affected area. The first time an enemy fails their saving throw, they are distracted by the flowers. Distracted enemies receive a –2 {g|Encyclopedia:Penalty}penalty{/g} on {g|Encyclopedia:Attack}attack{/g} and {g|Encyclopedia:Damage}damage{/g} rolls. If the enemy fails the saving throw a second time, they become {g|ConditionStaggered}staggered{/g}. If they fail the saving throw a third time, they fall asleep for {g|Encyclopedia:Dice}1d4{/g} rounds. After the enemy awakes from their sleep, they become immune to being staggered or falling asleep due to the effects of this {g|Encyclopedia:Spell}spell{/g} but still suffer the penalties.",
+   "zhCN": "使徒创造出一片鲜花盛开的30英尺区域。鲜花会{g|ConditionEntangled}纠缠{/g}并安抚敌人，使敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}。留在效果范围内的每一{g|Encyclopedia:Combat_Round}轮{/g}，他们都需要尝试豁免检定。如果敌人在第一次豁免检定中失败，会被鲜花扰乱。被扰乱的敌人的{g|Encyclopedia:Attack}攻击{/g}和{g|Encyclopedia:Damage}伤害检定{/g}承受–2{g|Encyclopedia:Penalty}减值{/g}。如果敌人第二次豁免检定失败，会陷入{g|ConditionStaggered}恍惚{/g}状态。如果敌人第三次豁免检定失败，会陷入{g|Encyclopedia:Dice}1d4{/g}轮的睡眠状态。敌人在从睡眠中醒来后，将免疫此{g|Encyclopedia:Spell}法术{/g}的恍惚和睡眠效应，但减值依旧有效。"
   },
   {
    "Key": "7d408c1d-29be-546d-8886-74d0276c7d7a",
@@ -2007,14 +2007,14 @@
   {
    "Key": "6887c75c-75e5-58ce-b992-4598b04c6318",
    "SimpleName": "staff-of-crystal-roses.reso5.abil.name",
-   "enGB": "FieldOfFlowers (Azata resonance)",
-   "zhCN": "繁花原野（灵使共鸣）"
+   "enGB": "Field of Flowers",
+   "zhCN": "繁花原野"
   },
   {
    "Key": "b8899f0b-f492-55df-890e-056a51973c53",
    "SimpleName": "staff-of-crystal-roses.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Azata path only.",
-   "zhCN": "使徒创造出一片鲜花盛开的 30 英尺区域。鲜花会{g|ConditionEntangled}纠缠{/g}并安抚敌人，使敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}。留在效果范围内的每一{g|Encyclopedia:Combat_Round}轮{/g}，他们都需要尝试豁免检定。如果敌人在第一次豁免检定中失败，会被鲜花扰乱。被扰乱的敌人的{g|Encyclopedia:Attack}攻击{/g}和{g|Encyclopedia:Damage}伤害检定{/g}承受–2{g|Encyclopedia:Penalty}减值{/g}。如果敌人第二次豁免检定失败，会陷入{g|ConditionStaggered}恍惚{/g}状态。如果敌人第三次豁免检定失败，会陷入{g|Encyclopedia:Dice}1d4{/g}轮的睡眠状态。敌人在从睡眠中醒来后，将免疫此{g|Encyclopedia:Spell}法术{/g}的恍惚和睡眠效应，但减值依旧有效。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "The Azata creates a 30-foot area of blossoming flowers. The flowers {g|ConditionEntangled}entangle{/g} and calm enemies, forcing them to make a {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} each {g|Encyclopedia:Combat_Round}round{/g} while they are within the affected area. The first time an enemy fails their saving throw, they are distracted by the flowers. Distracted enemies receive a –2 {g|Encyclopedia:Penalty}penalty{/g} on {g|Encyclopedia:Attack}attack{/g} and {g|Encyclopedia:Damage}damage{/g} rolls. If the enemy fails the saving throw a second time, they become {g|ConditionStaggered}staggered{/g}. If they fail the saving throw a third time, they fall asleep for {g|Encyclopedia:Dice}1d4{/g} rounds. After the enemy awakes from their sleep, they become immune to being staggered or falling asleep due to the effects of this {g|Encyclopedia:Spell}spell{/g} but still suffer the penalties.",
+   "zhCN": "使徒创造出一片鲜花盛开的30英尺区域。鲜花会{g|ConditionEntangled}纠缠{/g}并安抚敌人，使敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}。留在效果范围内的每一{g|Encyclopedia:Combat_Round}轮{/g}，他们都需要尝试豁免检定。如果敌人在第一次豁免检定中失败，会被鲜花扰乱。被扰乱的敌人的{g|Encyclopedia:Attack}攻击{/g}和{g|Encyclopedia:Damage}伤害检定{/g}承受–2{g|Encyclopedia:Penalty}减值{/g}。如果敌人第二次豁免检定失败，会陷入{g|ConditionStaggered}恍惚{/g}状态。如果敌人第三次豁免检定失败，会陷入{g|Encyclopedia:Dice}1d4{/g}轮的睡眠状态。敌人在从睡眠中醒来后，将免疫此{g|Encyclopedia:Spell}法术{/g}的恍惚和睡眠效应，但减值依旧有效。"
   },
   {
    "Key": "40fafd27-dad9-5b5b-9e54-7ba64483ed5c",
@@ -2331,14 +2331,14 @@
   {
    "Key": "f1d1230c-36ad-582d-84be-7546957a6c7a",
    "SimpleName": "will-of-urgash.reso3.abil.name",
-   "enGB": "AbyssalStorm (Demon resonance)",
-   "zhCN": "深渊风暴（恶魔共鸣）"
+   "enGB": "Abyssal Storm",
+   "zhCN": "深渊风暴"
   },
   {
    "Key": "862e3a6f-d3b3-53dc-bd1e-09079942dc86",
    "SimpleName": "will-of-urgash.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Demon path only.",
-   "zhCN": "你创造出深渊能量组成的毁灭性风暴，对你周围 40 英尺半径内的所有生物造成每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}电击伤害{/g}和 1d6 点污邪伤害。通过{g|Encyclopedia:Saving_Throw}反射豁免{/g}可减半该伤害。\n\n道途共鸣（恶魔，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "You create a devastating storm of Abyssal energies, which deals {g|Encyclopedia:Dice}1d6{/g} electricity and 1d6 {g|Encyclopedia:Energy_Damage}unholy damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} to every creature in a 40-foot radius around you. A successful {g|Encyclopedia:Saving_Throw}Reflex save{/g} halves the damage.",
+   "zhCN": "你创造出深渊能量组成的毁灭性风暴，对你周围40英尺半径内的所有生物造成每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}电击伤害{/g}和1d6点污邪伤害。通过{g|Encyclopedia:Saving_Throw}反射豁免{/g}可减半该伤害。"
   },
   {
    "Key": "ddccd484-78bc-54a3-9327-3f3ede0e59e6",
@@ -2361,14 +2361,14 @@
   {
    "Key": "2c3659c8-218e-5f68-b34a-c2f8b5579bc5",
    "SimpleName": "will-of-urgash.reso4.abil.name",
-   "enGB": "AbyssalStorm (Demon resonance)",
-   "zhCN": "深渊风暴（恶魔共鸣）"
+   "enGB": "Abyssal Storm",
+   "zhCN": "深渊风暴"
   },
   {
    "Key": "d0927bf5-6514-5979-818a-5a12b99e55d0",
    "SimpleName": "will-of-urgash.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Demon path only.",
-   "zhCN": "你创造出深渊能量组成的毁灭性风暴，对你周围 40 英尺半径内的所有生物造成每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}电击伤害{/g}和 1d6 点污邪伤害。通过{g|Encyclopedia:Saving_Throw}反射豁免{/g}可减半该伤害。\n\n道途共鸣（恶魔，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "You create a devastating storm of Abyssal energies, which deals {g|Encyclopedia:Dice}1d6{/g} electricity and 1d6 {g|Encyclopedia:Energy_Damage}unholy damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} to every creature in a 40-foot radius around you. A successful {g|Encyclopedia:Saving_Throw}Reflex save{/g} halves the damage.",
+   "zhCN": "你创造出深渊能量组成的毁灭性风暴，对你周围40英尺半径内的所有生物造成每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}电击伤害{/g}和1d6点污邪伤害。通过{g|Encyclopedia:Saving_Throw}反射豁免{/g}可减半该伤害。"
   },
   {
    "Key": "d5d82c17-9caa-5a93-870c-9dd932a26c93",
@@ -2391,14 +2391,14 @@
   {
    "Key": "20a3af7e-5aeb-5b69-b84f-3fd224f20904",
    "SimpleName": "will-of-urgash.reso5.abil.name",
-   "enGB": "AbyssalStorm (Demon resonance)",
-   "zhCN": "深渊风暴（恶魔共鸣）"
+   "enGB": "Abyssal Storm",
+   "zhCN": "深渊风暴"
   },
   {
    "Key": "79d87cb6-b02c-5235-a5d4-e727eabcc6e2",
    "SimpleName": "will-of-urgash.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Demon path only.",
-   "zhCN": "你创造出深渊能量组成的毁灭性风暴，对你周围 40 英尺半径内的所有生物造成每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}电击伤害{/g}和 1d6 点污邪伤害。通过{g|Encyclopedia:Saving_Throw}反射豁免{/g}可减半该伤害。\n\n道途共鸣（恶魔，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "You create a devastating storm of Abyssal energies, which deals {g|Encyclopedia:Dice}1d6{/g} electricity and 1d6 {g|Encyclopedia:Energy_Damage}unholy damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} to every creature in a 40-foot radius around you. A successful {g|Encyclopedia:Saving_Throw}Reflex save{/g} halves the damage.",
+   "zhCN": "你创造出深渊能量组成的毁灭性风暴，对你周围40英尺半径内的所有生物造成每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}电击伤害{/g}和1d6点污邪伤害。通过{g|Encyclopedia:Saving_Throw}反射豁免{/g}可减半该伤害。"
   },
   {
    "Key": "75ec24a0-1335-5a00-b5e0-7da2da8c87cd",
@@ -2613,14 +2613,14 @@
   {
    "Key": "1c1b6194-6da4-54eb-9c3a-4daefcdf52a9",
    "SimpleName": "soulreaver-staff.reso3.abil.name",
-   "enGB": "CorruptedBlood (Lich resonance)",
-   "zhCN": "腐化之血（巫妖共鸣）"
+   "enGB": "Corrupted Blood",
+   "zhCN": "腐化之血"
   },
   {
    "Key": "a9e87371-8a3d-562c-bfcb-aed4848e7908",
    "SimpleName": "soulreaver-staff.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Lich path only.",
-   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对 15 英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "You corrupt an enemy's blood, making it contagious. The target is {g|ConditionNauseated}nauseated{/g} for 1 {g|Encyclopedia:Combat_Round}round{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. If the target dies while nauseated, it deals {g|Encyclopedia:Dice}6d6{/g} {g|Encyclopedia:Damage}damage{/g} to all creatures in a 15-foot radius and applies the effects of corrupted blood to them. If the {g|Encyclopedia:Saving_Throw}saving throw{/g} is successful, the target instead becomes {g|ConditionSickened}sickened{/g}.\nEach round it can make a new saving throw against this condition.",
+   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对15英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。"
   },
   {
    "Key": "32793a88-1e38-5677-9e88-ce45518e628d",
@@ -2643,14 +2643,14 @@
   {
    "Key": "75d489f0-5be8-582a-993f-7cb2c937cf5c",
    "SimpleName": "soulreaver-staff.reso4.abil.name",
-   "enGB": "CorruptedBlood (Lich resonance)",
-   "zhCN": "腐化之血（巫妖共鸣）"
+   "enGB": "Corrupted Blood",
+   "zhCN": "腐化之血"
   },
   {
    "Key": "fe062cd1-f976-57b2-8dea-5d2f7044480c",
    "SimpleName": "soulreaver-staff.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Lich path only.",
-   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对 15 英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "You corrupt an enemy's blood, making it contagious. The target is {g|ConditionNauseated}nauseated{/g} for 1 {g|Encyclopedia:Combat_Round}round{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. If the target dies while nauseated, it deals {g|Encyclopedia:Dice}6d6{/g} {g|Encyclopedia:Damage}damage{/g} to all creatures in a 15-foot radius and applies the effects of corrupted blood to them. If the {g|Encyclopedia:Saving_Throw}saving throw{/g} is successful, the target instead becomes {g|ConditionSickened}sickened{/g}.\nEach round it can make a new saving throw against this condition.",
+   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对15英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。"
   },
   {
    "Key": "69cd395e-2a19-5687-8ae1-3a66e235d3c7",
@@ -2673,14 +2673,14 @@
   {
    "Key": "38bad92a-58da-5a2d-b50d-496b7c496d91",
    "SimpleName": "soulreaver-staff.reso5.abil.name",
-   "enGB": "CorruptedBlood (Lich resonance)",
-   "zhCN": "腐化之血（巫妖共鸣）"
+   "enGB": "Corrupted Blood",
+   "zhCN": "腐化之血"
   },
   {
    "Key": "0468b65e-de3a-58d9-a51b-066dcb7f79e2",
    "SimpleName": "soulreaver-staff.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Lich path only.",
-   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对 15 英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "You corrupt an enemy's blood, making it contagious. The target is {g|ConditionNauseated}nauseated{/g} for 1 {g|Encyclopedia:Combat_Round}round{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. If the target dies while nauseated, it deals {g|Encyclopedia:Dice}6d6{/g} {g|Encyclopedia:Damage}damage{/g} to all creatures in a 15-foot radius and applies the effects of corrupted blood to them. If the {g|Encyclopedia:Saving_Throw}saving throw{/g} is successful, the target instead becomes {g|ConditionSickened}sickened{/g}.\nEach round it can make a new saving throw against this condition.",
+   "zhCN": "你腐化一个敌人的血液，使其具有传染性。目标在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}内陷入{g|ConditionNauseated}反胃{/g}状态。如果目标在反胃期间死去，就会对15英尺半径范围内的所有生物造成{g|Encyclopedia:Dice}6d6{/g}点{g|Encyclopedia:Damage}伤害{/g}，并施加腐化之血效果。如果{g|Encyclopedia:Saving_Throw}豁免{/g}成功，目标改为陷入{g|ConditionSickened}恶心{/g}状态。\n目标每轮可以再次尝试豁免检定，以摆脱此效果。"
   },
   {
    "Key": "cf818620-b6ec-5ef0-a06f-51eb5731aa05",
@@ -2703,14 +2703,14 @@
   {
    "Key": "c22588fd-192f-5e39-a92b-05a2a189322c",
    "SimpleName": "soulreaver-staff.reso3_aeon.abil.name",
-   "enGB": "ZoneOfPredetermination (Aeon resonance)",
-   "zhCN": "预定之域（御衡者共鸣）"
+   "enGB": "Zone of Predetermination",
+   "zhCN": "预定之域"
   },
   {
    "Key": "1d2d7862-21d8-50a0-9496-63408aeeaa7a",
    "SimpleName": "soulreaver-staff.reso3_aeon.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Aeon path only.",
-   "zhCN": "你创造出一个区域，区域内的所有生物将在每次{g|Encyclopedia:Dice}d20{/g}检定中骰出 11 的结果。该区域持续每 4 个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "You create a zone where every creature {g|Encyclopedia:Dice}rolls{/g} 11 on every d20 roll they make. The zone lasts for 1 {g|Encyclopedia:Combat_Round}round{/g} per four {g|Encyclopedia:Caster_Level}caster levels{/g}.",
+   "zhCN": "你创造出一个区域，区域内的所有生物将在每次{g|Encyclopedia:Dice}d20{/g}检定中骰出11的结果。该区域持续每4个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。"
   },
   {
    "Key": "d4d9edae-1b55-5843-b95e-c24cfbc18e89",
@@ -2733,14 +2733,14 @@
   {
    "Key": "9e5c3913-2339-59c6-a6e8-0b2650714e5e",
    "SimpleName": "soulreaver-staff.reso4_aeon.abil.name",
-   "enGB": "ZoneOfPredetermination (Aeon resonance)",
-   "zhCN": "预定之域（御衡者共鸣）"
+   "enGB": "Zone of Predetermination",
+   "zhCN": "预定之域"
   },
   {
    "Key": "ea5bd1bf-6595-5775-a696-ff2d7a3f3ed7",
    "SimpleName": "soulreaver-staff.reso4_aeon.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Aeon path only.",
-   "zhCN": "你创造出一个区域，区域内的所有生物将在每次{g|Encyclopedia:Dice}d20{/g}检定中骰出 11 的结果。该区域持续每 4 个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "You create a zone where every creature {g|Encyclopedia:Dice}rolls{/g} 11 on every d20 roll they make. The zone lasts for 1 {g|Encyclopedia:Combat_Round}round{/g} per four {g|Encyclopedia:Caster_Level}caster levels{/g}.",
+   "zhCN": "你创造出一个区域，区域内的所有生物将在每次{g|Encyclopedia:Dice}d20{/g}检定中骰出11的结果。该区域持续每4个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。"
   },
   {
    "Key": "d9742344-f367-57ea-bb20-f49ada1db576",
@@ -2763,14 +2763,14 @@
   {
    "Key": "2f2c2c81-eb44-5470-b8f5-658ee7e53e52",
    "SimpleName": "soulreaver-staff.reso5_aeon.abil.name",
-   "enGB": "ZoneOfPredetermination (Aeon resonance)",
-   "zhCN": "预定之域（御衡者共鸣）"
+   "enGB": "Zone of Predetermination",
+   "zhCN": "预定之域"
   },
   {
    "Key": "f6fb5adf-c687-5669-8cc9-1be2f9cc2e4a",
    "SimpleName": "soulreaver-staff.reso5_aeon.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Aeon path only.",
-   "zhCN": "你创造出一个区域，区域内的所有生物将在每次{g|Encyclopedia:Dice}d20{/g}检定中骰出 11 的结果。该区域持续每 4 个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "You create a zone where every creature {g|Encyclopedia:Dice}rolls{/g} 11 on every d20 roll they make. The zone lasts for 1 {g|Encyclopedia:Combat_Round}round{/g} per four {g|Encyclopedia:Caster_Level}caster levels{/g}.",
+   "zhCN": "你创造出一个区域，区域内的所有生物将在每次{g|Encyclopedia:Dice}d20{/g}检定中骰出11的结果。该区域持续每4个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。"
   },
   {
    "Key": "3febbf2c-44c4-5e60-bdfa-8c7fb662582f",
@@ -3003,14 +3003,14 @@
   {
    "Key": "f6ba0d57-7ec1-5893-a8aa-13264607d825",
    "SimpleName": "dragonbone-staff.reso3.abil.name",
-   "enGB": "SiphonLife (Lich resonance)",
-   "zhCN": "汲取生命（巫妖共鸣）"
+   "enGB": "Siphon Life",
+   "zhCN": "汲取生命"
   },
   {
    "Key": "99456b55-9178-5026-a4bc-163da63e0201",
    "SimpleName": "dragonbone-staff.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Lich path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as {g|SpellsVampiricTouch}vampiric touch{/g}, except it's a ranged {g|Encyclopedia:TouchAttack}touch attack{/g} in medium range and the amount of {g|Encyclopedia:Damage}damage{/g} is {g|Encyclopedia:Dice}1d6{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。"
   },
   {
    "Key": "d352345d-de85-56c6-b09b-b585a8e926fa",
@@ -3033,14 +3033,14 @@
   {
    "Key": "a84a694c-d8b5-5201-9038-1f22ad82171c",
    "SimpleName": "dragonbone-staff.reso4.abil.name",
-   "enGB": "SiphonLife (Lich resonance)",
-   "zhCN": "汲取生命（巫妖共鸣）"
+   "enGB": "Siphon Life",
+   "zhCN": "汲取生命"
   },
   {
    "Key": "fc1ed29d-ba5c-5d3f-9339-3050be782147",
    "SimpleName": "dragonbone-staff.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Lich path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as {g|SpellsVampiricTouch}vampiric touch{/g}, except it's a ranged {g|Encyclopedia:TouchAttack}touch attack{/g} in medium range and the amount of {g|Encyclopedia:Damage}damage{/g} is {g|Encyclopedia:Dice}1d6{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。"
   },
   {
    "Key": "db528eb4-2269-5d78-962a-543514697737",
@@ -3063,14 +3063,14 @@
   {
    "Key": "8dd4709e-f75b-597e-8906-2dd13abc75cc",
    "SimpleName": "dragonbone-staff.reso5.abil.name",
-   "enGB": "SiphonLife (Lich resonance)",
-   "zhCN": "汲取生命（巫妖共鸣）"
+   "enGB": "Siphon Life",
+   "zhCN": "汲取生命"
   },
   {
    "Key": "a908ca6c-d499-5da0-b15f-e2481346b3a6",
    "SimpleName": "dragonbone-staff.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Lich path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as {g|SpellsVampiricTouch}vampiric touch{/g}, except it's a ranged {g|Encyclopedia:TouchAttack}touch attack{/g} in medium range and the amount of {g|Encyclopedia:Damage}damage{/g} is {g|Encyclopedia:Dice}1d6{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}效果类似于{g|SpellsVampiricTouch}吸血鬼之触{/g}，区别在于它是中距的远程{g|Encyclopedia:TouchAttack}接触攻击{/g}，{g|Encyclopedia:Damage}伤害{/g}值为每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点。"
   },
   {
    "Key": "6ee482be-9574-5c4f-bd93-9a54ec163c78",
@@ -3093,14 +3093,14 @@
   {
    "Key": "8e1f2e70-fadf-5b68-8e32-4e542b598e7a",
    "SimpleName": "dragonbone-staff.reso3_golddragon.abil.name",
-   "enGB": "GoldenDragonBreathAbility (GoldDragon resonance)",
-   "zhCN": "金龙吐息（金龙共鸣）"
+   "enGB": "Gold Dragon Breath",
+   "zhCN": "金龙吐息"
   },
   {
    "Key": "67aad9a2-345f-562a-82bd-9dd487640154",
    "SimpleName": "dragonbone-staff.reso3_golddragon.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); GoldDragon path only.",
-   "zhCN": "你获得喷吐神圣能量的能力，可波及 50 英尺锥形范围内的所有敌人，造成（{g|Encyclopedia:Character_Level}角色等级{/g}加一半神话阶层）{g|Encyclopedia:Dice}d8{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。{g|Encyclopedia:Saving_Throw}反射豁免{/g}（{g|Encyclopedia:DC}难度等级{/g}=10+你的角色等级的一半+你的神话阶层+你最高的属性调整值）成功可使伤害减半。\n任何被你的喷吐击中的敌人还会在所有d20 检定中承受–1{g|Encyclopedia:Penalty}减值{/g}，而反射豁免失败的敌人承受–2 减值。\n你每 1d4{g|Encyclopedia:Combat_Round}轮{/g}可施展一次喷吐。神话阶层达到 9 阶后，冷却时间降低到 1d2 轮。神话阶层达到 10 阶后，每轮都可施展此能力。\n\n道途共鸣（金龙，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "You gain the ability to breathe holy energy, engulfing all enemies in a 50-foot cone and dealing ({g|Encyclopedia:Character_Level}character level{/g} + half your mythic rank){g|Encyclopedia:Dice}d8{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g}. A successful {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} ({g|Encyclopedia:DC}DC{/g} = 10 + half your character level + your mythic rank + your highest ability modifier) halves the damage.\nAny enemy struck by your breath also gains a –1 {g|Encyclopedia:Penalty}penalty{/g} on all d20 rolls, while all enemies who failed the Reflex saving throw gain a –2 penalty.\nYou can use your breath once every 1d4 {g|Encyclopedia:Combat_Round}rounds{/g}. At 9th mythic rank, the cooldown is reduced to 1d2 rounds. At 10th mythic rank, this ability can be used every round.",
+   "zhCN": "你获得喷吐神圣能量的能力，可波及50英尺锥形范围内的所有敌人，造成（{g|Encyclopedia:Character_Level}角色等级{/g}加一半神话阶层）{g|Encyclopedia:Dice}d8{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。{g|Encyclopedia:Saving_Throw}反射豁免{/g}（{g|Encyclopedia:DC}难度等级{/g}=10+你的角色等级的一半+你的神话阶层+你最高的属性调整值）成功可使伤害减半。\n任何被你的喷吐击中的敌人还会在所有d20检定中承受–1{g|Encyclopedia:Penalty}减值{/g}，而反射豁免失败的敌人承受–2减值。\n你每1d4{g|Encyclopedia:Combat_Round}轮{/g}可施展一次喷吐。神话阶层达到9阶后，冷却时间降低到1d2轮。神话阶层达到10阶后，每轮都可施展此能力。"
   },
   {
    "Key": "cbf6528f-9b92-5658-af93-8b3c14928895",
@@ -3123,14 +3123,14 @@
   {
    "Key": "77211243-c38c-53e3-9eb6-411f1ee6e7d9",
    "SimpleName": "dragonbone-staff.reso4_golddragon.abil.name",
-   "enGB": "GoldenDragonBreathAbility (GoldDragon resonance)",
-   "zhCN": "金龙吐息（金龙共鸣）"
+   "enGB": "Gold Dragon Breath",
+   "zhCN": "金龙吐息"
   },
   {
    "Key": "fb472420-6126-5f99-b636-a702cfa8528c",
    "SimpleName": "dragonbone-staff.reso4_golddragon.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); GoldDragon path only.",
-   "zhCN": "你获得喷吐神圣能量的能力，可波及 50 英尺锥形范围内的所有敌人，造成（{g|Encyclopedia:Character_Level}角色等级{/g}加一半神话阶层）{g|Encyclopedia:Dice}d8{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。{g|Encyclopedia:Saving_Throw}反射豁免{/g}（{g|Encyclopedia:DC}难度等级{/g}=10+你的角色等级的一半+你的神话阶层+你最高的属性调整值）成功可使伤害减半。\n任何被你的喷吐击中的敌人还会在所有d20 检定中承受–1{g|Encyclopedia:Penalty}减值{/g}，而反射豁免失败的敌人承受–2 减值。\n你每 1d4{g|Encyclopedia:Combat_Round}轮{/g}可施展一次喷吐。神话阶层达到 9 阶后，冷却时间降低到 1d2 轮。神话阶层达到 10 阶后，每轮都可施展此能力。\n\n道途共鸣（金龙，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "You gain the ability to breathe holy energy, engulfing all enemies in a 50-foot cone and dealing ({g|Encyclopedia:Character_Level}character level{/g} + half your mythic rank){g|Encyclopedia:Dice}d8{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g}. A successful {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} ({g|Encyclopedia:DC}DC{/g} = 10 + half your character level + your mythic rank + your highest ability modifier) halves the damage.\nAny enemy struck by your breath also gains a –1 {g|Encyclopedia:Penalty}penalty{/g} on all d20 rolls, while all enemies who failed the Reflex saving throw gain a –2 penalty.\nYou can use your breath once every 1d4 {g|Encyclopedia:Combat_Round}rounds{/g}. At 9th mythic rank, the cooldown is reduced to 1d2 rounds. At 10th mythic rank, this ability can be used every round.",
+   "zhCN": "你获得喷吐神圣能量的能力，可波及50英尺锥形范围内的所有敌人，造成（{g|Encyclopedia:Character_Level}角色等级{/g}加一半神话阶层）{g|Encyclopedia:Dice}d8{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。{g|Encyclopedia:Saving_Throw}反射豁免{/g}（{g|Encyclopedia:DC}难度等级{/g}=10+你的角色等级的一半+你的神话阶层+你最高的属性调整值）成功可使伤害减半。\n任何被你的喷吐击中的敌人还会在所有d20检定中承受–1{g|Encyclopedia:Penalty}减值{/g}，而反射豁免失败的敌人承受–2减值。\n你每1d4{g|Encyclopedia:Combat_Round}轮{/g}可施展一次喷吐。神话阶层达到9阶后，冷却时间降低到1d2轮。神话阶层达到10阶后，每轮都可施展此能力。"
   },
   {
    "Key": "d54fcb58-f1e6-5e00-8a66-850d22539fc2",
@@ -3153,14 +3153,14 @@
   {
    "Key": "80ca6189-2731-5629-bdcd-d2716711edc9",
    "SimpleName": "dragonbone-staff.reso5_golddragon.abil.name",
-   "enGB": "GoldenDragonBreathAbility (GoldDragon resonance)",
-   "zhCN": "金龙吐息（金龙共鸣）"
+   "enGB": "Gold Dragon Breath",
+   "zhCN": "金龙吐息"
   },
   {
    "Key": "0bae8c2f-5d7d-580c-b1d7-af932f034c21",
    "SimpleName": "dragonbone-staff.reso5_golddragon.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); GoldDragon path only.",
-   "zhCN": "你获得喷吐神圣能量的能力，可波及 50 英尺锥形范围内的所有敌人，造成（{g|Encyclopedia:Character_Level}角色等级{/g}加一半神话阶层）{g|Encyclopedia:Dice}d8{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。{g|Encyclopedia:Saving_Throw}反射豁免{/g}（{g|Encyclopedia:DC}难度等级{/g}=10+你的角色等级的一半+你的神话阶层+你最高的属性调整值）成功可使伤害减半。\n任何被你的喷吐击中的敌人还会在所有d20 检定中承受–1{g|Encyclopedia:Penalty}减值{/g}，而反射豁免失败的敌人承受–2 减值。\n你每 1d4{g|Encyclopedia:Combat_Round}轮{/g}可施展一次喷吐。神话阶层达到 9 阶后，冷却时间降低到 1d2 轮。神话阶层达到 10 阶后，每轮都可施展此能力。\n\n道途共鸣（金龙，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "You gain the ability to breathe holy energy, engulfing all enemies in a 50-foot cone and dealing ({g|Encyclopedia:Character_Level}character level{/g} + half your mythic rank){g|Encyclopedia:Dice}d8{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g}. A successful {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} ({g|Encyclopedia:DC}DC{/g} = 10 + half your character level + your mythic rank + your highest ability modifier) halves the damage.\nAny enemy struck by your breath also gains a –1 {g|Encyclopedia:Penalty}penalty{/g} on all d20 rolls, while all enemies who failed the Reflex saving throw gain a –2 penalty.\nYou can use your breath once every 1d4 {g|Encyclopedia:Combat_Round}rounds{/g}. At 9th mythic rank, the cooldown is reduced to 1d2 rounds. At 10th mythic rank, this ability can be used every round.",
+   "zhCN": "你获得喷吐神圣能量的能力，可波及50英尺锥形范围内的所有敌人，造成（{g|Encyclopedia:Character_Level}角色等级{/g}加一半神话阶层）{g|Encyclopedia:Dice}d8{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。{g|Encyclopedia:Saving_Throw}反射豁免{/g}（{g|Encyclopedia:DC}难度等级{/g}=10+你的角色等级的一半+你的神话阶层+你最高的属性调整值）成功可使伤害减半。\n任何被你的喷吐击中的敌人还会在所有d20检定中承受–1{g|Encyclopedia:Penalty}减值{/g}，而反射豁免失败的敌人承受–2减值。\n你每1d4{g|Encyclopedia:Combat_Round}轮{/g}可施展一次喷吐。神话阶层达到9阶后，冷却时间降低到1d2轮。神话阶层达到10阶后，每轮都可施展此能力。"
   },
   {
    "Key": "d5d3d0a6-dfed-5edf-a25a-406bb191bb2f",
@@ -3459,14 +3459,14 @@
   {
    "Key": "2b563267-1c91-586a-bfbb-c5bb372c7347",
    "SimpleName": "batu-totem.reso3.abil.name",
-   "enGB": "AbsoluteOrderFall (Aeon resonance)",
-   "zhCN": "绝对指令（倒）（御衡者共鸣）"
+   "enGB": "Absolute Order — Fall",
+   "zhCN": "绝对指令（倒）"
   },
   {
    "Key": "9e88cb8d-2deb-5906-b9ec-94fef095bbd2",
    "SimpleName": "batu-totem.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Aeon path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响 30 英尺半径内的多个生物，并且效果可持续超过 1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as command, except it affects multiple enemies in a 30-foot radius, and the effects continue beyond 1 {g|Encyclopedia:Combat_Round}round{/g}. At the start of each commanded creature's turn after the first, it gets another {g|Encyclopedia:Saving_Throw}Will save{/g} to attempt to break free from the spell. Each creature must receive the same command.\nIf the creature failed the initial saving throw, when it succeeds at a saving throw to break free from the spell, it takes {g|Encyclopedia:Dice}2d6{/g} {g|Encyclopedia:Energy_Damage}divine damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} for disobeying your order.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响30英尺半径内的多个生物，并且效果可持续超过1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。"
   },
   {
    "Key": "6419ad7b-f95f-528e-9f86-1ae83488aab6",
@@ -3489,14 +3489,14 @@
   {
    "Key": "425f8a77-1e59-51f2-a5c6-730e6e684a36",
    "SimpleName": "batu-totem.reso4.abil.name",
-   "enGB": "AbsoluteOrderFall (Aeon resonance)",
-   "zhCN": "绝对指令（倒）（御衡者共鸣）"
+   "enGB": "Absolute Order — Fall",
+   "zhCN": "绝对指令（倒）"
   },
   {
    "Key": "4b21c2f5-ad3c-570c-9823-57afc91292f0",
    "SimpleName": "batu-totem.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Aeon path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响 30 英尺半径内的多个生物，并且效果可持续超过 1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as command, except it affects multiple enemies in a 30-foot radius, and the effects continue beyond 1 {g|Encyclopedia:Combat_Round}round{/g}. At the start of each commanded creature's turn after the first, it gets another {g|Encyclopedia:Saving_Throw}Will save{/g} to attempt to break free from the spell. Each creature must receive the same command.\nIf the creature failed the initial saving throw, when it succeeds at a saving throw to break free from the spell, it takes {g|Encyclopedia:Dice}2d6{/g} {g|Encyclopedia:Energy_Damage}divine damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} for disobeying your order.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响30英尺半径内的多个生物，并且效果可持续超过1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。"
   },
   {
    "Key": "8fe19940-91a8-555a-a16d-1325c4eaa381",
@@ -3519,14 +3519,14 @@
   {
    "Key": "58623871-dc89-576f-8007-d6ebfb14ee3e",
    "SimpleName": "batu-totem.reso5.abil.name",
-   "enGB": "AbsoluteOrderFall (Aeon resonance)",
-   "zhCN": "绝对指令（倒）（御衡者共鸣）"
+   "enGB": "Absolute Order — Fall",
+   "zhCN": "绝对指令（倒）"
   },
   {
    "Key": "7a0999a5-3b1c-5345-bce3-4977fd3a2a6f",
    "SimpleName": "batu-totem.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Aeon path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响 30 英尺半径内的多个生物，并且效果可持续超过 1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as command, except it affects multiple enemies in a 30-foot radius, and the effects continue beyond 1 {g|Encyclopedia:Combat_Round}round{/g}. At the start of each commanded creature's turn after the first, it gets another {g|Encyclopedia:Saving_Throw}Will save{/g} to attempt to break free from the spell. Each creature must receive the same command.\nIf the creature failed the initial saving throw, when it succeeds at a saving throw to break free from the spell, it takes {g|Encyclopedia:Dice}2d6{/g} {g|Encyclopedia:Energy_Damage}divine damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} for disobeying your order.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响30英尺半径内的多个生物，并且效果可持续超过1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。"
   },
   {
    "Key": "064f270f-b640-5cd6-8084-41f427331411",
@@ -3789,14 +3789,14 @@
   {
    "Key": "8cf6843b-11ca-54eb-bc45-8fd6c93f06b5",
    "SimpleName": "staff-of-the-tides.reso3.abil.name",
-   "enGB": "Waterfall (Azata resonance)",
-   "zhCN": "低温瀑布（灵使共鸣）"
+   "enGB": "Waterfall",
+   "zhCN": "低温瀑布"
   },
   {
    "Key": "8b307bb8-7465-5ae5-8e96-7e711a492ec0",
    "SimpleName": "staff-of-the-tides.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Azata path only.",
-   "zhCN": "灵使创造出瀑布，造成每四个灵使{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d10{/g}点{g|Encyclopedia:Damage_Type}钝击伤害{/g}。受影响生物必须进行{g|Encyclopedia:Saving_Throw}强韧豁免检定{/g}，失败将俯卧 1{g|Encyclopedia:Combat_Round}轮{/g}，并在每个灵使施法者等级 1 分钟内具有寒冷{g|Encyclopedia:Energy_Vulnerability}易伤{/g}。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "The Azata creates a waterfall that deals {g|Encyclopedia:Dice}1d10{/g} {g|Encyclopedia:Damage_Type}bludgeoning damage{/g} per four {g|Encyclopedia:Caster_Level}caster levels{/g}. The affected creature must succeed at a {g|Encyclopedia:Saving_Throw}Fortitude saving throw{/g} or be knocked prone for 1 {g|Encyclopedia:Combat_Round}round{/g} and become {g|Encyclopedia:Energy_Vulnerability}vulnerable{/g} to cold for 1 minute per caster level.",
+   "zhCN": "灵使创造出瀑布，造成每四个灵使{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d10{/g}点{g|Encyclopedia:Damage_Type}钝击伤害{/g}。受影响生物必须进行{g|Encyclopedia:Saving_Throw}强韧豁免检定{/g}，失败将俯卧1{g|Encyclopedia:Combat_Round}轮{/g}，并在每个灵使施法者等级1分钟内具有寒冷{g|Encyclopedia:Energy_Vulnerability}易伤{/g}。"
   },
   {
    "Key": "ee195367-98b0-573f-adca-57cacba28101",
@@ -3819,14 +3819,14 @@
   {
    "Key": "0c8bbf21-9613-5135-9ab5-811ac043038d",
    "SimpleName": "staff-of-the-tides.reso4.abil.name",
-   "enGB": "Waterfall (Azata resonance)",
-   "zhCN": "低温瀑布（灵使共鸣）"
+   "enGB": "Waterfall",
+   "zhCN": "低温瀑布"
   },
   {
    "Key": "2801fd72-84e4-5930-ad50-c71c112f71c4",
    "SimpleName": "staff-of-the-tides.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Azata path only.",
-   "zhCN": "灵使创造出瀑布，造成每四个灵使{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d10{/g}点{g|Encyclopedia:Damage_Type}钝击伤害{/g}。受影响生物必须进行{g|Encyclopedia:Saving_Throw}强韧豁免检定{/g}，失败将俯卧 1{g|Encyclopedia:Combat_Round}轮{/g}，并在每个灵使施法者等级 1 分钟内具有寒冷{g|Encyclopedia:Energy_Vulnerability}易伤{/g}。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "The Azata creates a waterfall that deals {g|Encyclopedia:Dice}1d10{/g} {g|Encyclopedia:Damage_Type}bludgeoning damage{/g} per four {g|Encyclopedia:Caster_Level}caster levels{/g}. The affected creature must succeed at a {g|Encyclopedia:Saving_Throw}Fortitude saving throw{/g} or be knocked prone for 1 {g|Encyclopedia:Combat_Round}round{/g} and become {g|Encyclopedia:Energy_Vulnerability}vulnerable{/g} to cold for 1 minute per caster level.",
+   "zhCN": "灵使创造出瀑布，造成每四个灵使{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d10{/g}点{g|Encyclopedia:Damage_Type}钝击伤害{/g}。受影响生物必须进行{g|Encyclopedia:Saving_Throw}强韧豁免检定{/g}，失败将俯卧1{g|Encyclopedia:Combat_Round}轮{/g}，并在每个灵使施法者等级1分钟内具有寒冷{g|Encyclopedia:Energy_Vulnerability}易伤{/g}。"
   },
   {
    "Key": "a0e3b035-5876-5d11-b8e3-d100afd88e58",
@@ -3849,14 +3849,14 @@
   {
    "Key": "3317eea8-3979-5385-89fa-c3c7716fda74",
    "SimpleName": "staff-of-the-tides.reso5.abil.name",
-   "enGB": "Waterfall (Azata resonance)",
-   "zhCN": "低温瀑布（灵使共鸣）"
+   "enGB": "Waterfall",
+   "zhCN": "低温瀑布"
   },
   {
    "Key": "25cf5a3c-f854-57fd-89f2-a09429d52205",
    "SimpleName": "staff-of-the-tides.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Azata path only.",
-   "zhCN": "灵使创造出瀑布，造成每四个灵使{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d10{/g}点{g|Encyclopedia:Damage_Type}钝击伤害{/g}。受影响生物必须进行{g|Encyclopedia:Saving_Throw}强韧豁免检定{/g}，失败将俯卧 1{g|Encyclopedia:Combat_Round}轮{/g}，并在每个灵使施法者等级 1 分钟内具有寒冷{g|Encyclopedia:Energy_Vulnerability}易伤{/g}。\n\n道途共鸣（灵使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "The Azata creates a waterfall that deals {g|Encyclopedia:Dice}1d10{/g} {g|Encyclopedia:Damage_Type}bludgeoning damage{/g} per four {g|Encyclopedia:Caster_Level}caster levels{/g}. The affected creature must succeed at a {g|Encyclopedia:Saving_Throw}Fortitude saving throw{/g} or be knocked prone for 1 {g|Encyclopedia:Combat_Round}round{/g} and become {g|Encyclopedia:Energy_Vulnerability}vulnerable{/g} to cold for 1 minute per caster level.",
+   "zhCN": "灵使创造出瀑布，造成每四个灵使{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d10{/g}点{g|Encyclopedia:Damage_Type}钝击伤害{/g}。受影响生物必须进行{g|Encyclopedia:Saving_Throw}强韧豁免检定{/g}，失败将俯卧1{g|Encyclopedia:Combat_Round}轮{/g}，并在每个灵使施法者等级1分钟内具有寒冷{g|Encyclopedia:Energy_Vulnerability}易伤{/g}。"
   },
   {
    "Key": "5a796b6e-efe7-595a-9458-d9ad296a15e2",
@@ -4161,14 +4161,14 @@
   {
    "Key": "925dd54d-0f78-5e28-834a-15648d3ef069",
    "SimpleName": "nameless-staff.reso3.abil.name",
-   "enGB": "TricksterPhantasmalHealer (Trickster resonance)",
-   "zhCN": "魅影医师（诡计大师共鸣）"
+   "enGB": "Phantasmal Healer",
+   "zhCN": "魅影医师"
   },
   {
    "Key": "75196103-328b-5269-b8fd-f0bd9c4f5c4c",
    "SimpleName": "nameless-staff.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Trickster path only.",
-   "zhCN": "你召唤出一位魅影医师，在原地停留每四个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。每轮它都会为 30 英尺半径内的所有活物{g|Encyclopedia:Healing}治疗{/g}每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点生命值。这些生物通过{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}可减半治疗值。\n\n道途共鸣（诡计大师，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "You summon a Phantasmal Healer, who stays in place for a number of {g|Encyclopedia:Combat_Round}rounds{/g} equal to 1 per four {g|Encyclopedia:Caster_Level}caster levels{/g}. Each round, it {g|Encyclopedia:Healing}heals{/g} every living creature in a 30-foot radius for {g|Encyclopedia:Dice}1d6{/g} per four caster levels. The creatures make a {g|Encyclopedia:Saving_Throw}Will saving throw{/g} to halve the amount.",
+   "zhCN": "你召唤出一位魅影医师，在原地停留每四个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。每轮它都会为30英尺半径内的所有活物{g|Encyclopedia:Healing}治疗{/g}每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点生命值。这些生物通过{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}可减半治疗值。"
   },
   {
    "Key": "cb69a21f-b9d5-550d-a4b9-29adbf2e400e",
@@ -4191,14 +4191,14 @@
   {
    "Key": "009b8b0c-7ffa-58a7-90f7-9f1e3341d9e7",
    "SimpleName": "nameless-staff.reso4.abil.name",
-   "enGB": "TricksterPhantasmalHealer (Trickster resonance)",
-   "zhCN": "魅影医师（诡计大师共鸣）"
+   "enGB": "Phantasmal Healer",
+   "zhCN": "魅影医师"
   },
   {
    "Key": "a5b83d33-65e7-5377-9da6-90815aa1737c",
    "SimpleName": "nameless-staff.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Trickster path only.",
-   "zhCN": "你召唤出一位魅影医师，在原地停留每四个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。每轮它都会为 30 英尺半径内的所有活物{g|Encyclopedia:Healing}治疗{/g}每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点生命值。这些生物通过{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}可减半治疗值。\n\n道途共鸣（诡计大师，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "You summon a Phantasmal Healer, who stays in place for a number of {g|Encyclopedia:Combat_Round}rounds{/g} equal to 1 per four {g|Encyclopedia:Caster_Level}caster levels{/g}. Each round, it {g|Encyclopedia:Healing}heals{/g} every living creature in a 30-foot radius for {g|Encyclopedia:Dice}1d6{/g} per four caster levels. The creatures make a {g|Encyclopedia:Saving_Throw}Will saving throw{/g} to halve the amount.",
+   "zhCN": "你召唤出一位魅影医师，在原地停留每四个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。每轮它都会为30英尺半径内的所有活物{g|Encyclopedia:Healing}治疗{/g}每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点生命值。这些生物通过{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}可减半治疗值。"
   },
   {
    "Key": "ee595983-fa00-5406-8743-5e643b228edd",
@@ -4221,14 +4221,14 @@
   {
    "Key": "1d2cb8a7-85ef-54d4-b969-5c82e356e5e3",
    "SimpleName": "nameless-staff.reso5.abil.name",
-   "enGB": "TricksterPhantasmalHealer (Trickster resonance)",
-   "zhCN": "魅影医师（诡计大师共鸣）"
+   "enGB": "Phantasmal Healer",
+   "zhCN": "魅影医师"
   },
   {
    "Key": "dd494e4a-edc1-5a2a-bf93-1bec811143a6",
    "SimpleName": "nameless-staff.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Trickster path only.",
-   "zhCN": "你召唤出一位魅影医师，在原地停留每四个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。每轮它都会为 30 英尺半径内的所有活物{g|Encyclopedia:Healing}治疗{/g}每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点生命值。这些生物通过{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}可减半治疗值。\n\n道途共鸣（诡计大师，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "You summon a Phantasmal Healer, who stays in place for a number of {g|Encyclopedia:Combat_Round}rounds{/g} equal to 1 per four {g|Encyclopedia:Caster_Level}caster levels{/g}. Each round, it {g|Encyclopedia:Healing}heals{/g} every living creature in a 30-foot radius for {g|Encyclopedia:Dice}1d6{/g} per four caster levels. The creatures make a {g|Encyclopedia:Saving_Throw}Will saving throw{/g} to halve the amount.",
+   "zhCN": "你召唤出一位魅影医师，在原地停留每四个{g|Encyclopedia:Caster_Level}施法者等级{/g}1{g|Encyclopedia:Combat_Round}轮{/g}。每轮它都会为30英尺半径内的所有活物{g|Encyclopedia:Healing}治疗{/g}每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点生命值。这些生物通过{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}可减半治疗值。"
   },
   {
    "Key": "cbb0d839-c084-5e67-a39e-5958ed43a0f6",
@@ -6063,14 +6063,14 @@
   {
    "Key": "efbf29dd-b9a4-5de6-8577-4ce271e95099",
    "SimpleName": "angelic-alliance.reso3.abil.name",
-   "enGB": "AngelSunMarked (Angel resonance)",
-   "zhCN": "太阳印记（天使共鸣）"
+   "enGB": "Sun Marked",
+   "zhCN": "太阳印记"
   },
   {
    "Key": "677a8959-d3e6-5129-be31-36f1b64bf39b",
    "SimpleName": "angelic-alliance.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Angel path only.",
-   "zhCN": "在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}一分钟内，目标的{g|Encyclopedia:Attack}攻击{/g}可额外造成每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}，任何用近战攻击命中目标的生物造成正常{g|Encyclopedia:Damage}伤害{/g}，但也会受到 1d6+每个施法者等级 1 点火焰伤害。\n\n道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "For 1 minute per {g|Encyclopedia:Caster_Level}caster level{/g}, the target's {g|Encyclopedia:Attack}attacks{/g} deal an additional {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g} per four caster levels, and any creature striking the target in melee deals normal {g|Encyclopedia:Damage}damage{/g}, but also takes 1d6 points of fire damage + 1 point per caster level.",
+   "zhCN": "在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}一分钟内，目标的{g|Encyclopedia:Attack}攻击{/g}可额外造成每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}，任何用近战攻击命中目标的生物造成正常{g|Encyclopedia:Damage}伤害{/g}，但也会受到1d6+每个施法者等级1点火焰伤害。"
   },
   {
    "Key": "ccdb01b0-4649-51e9-a3b4-fd79e0245434",
@@ -6093,14 +6093,14 @@
   {
    "Key": "b0eef0a6-4423-5230-923c-a393f0fe1fe2",
    "SimpleName": "angelic-alliance.reso4.abil.name",
-   "enGB": "AngelSunMarked (Angel resonance)",
-   "zhCN": "太阳印记（天使共鸣）"
+   "enGB": "Sun Marked",
+   "zhCN": "太阳印记"
   },
   {
    "Key": "6a971270-15af-58ab-95b7-67761a03f17c",
    "SimpleName": "angelic-alliance.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Angel path only.",
-   "zhCN": "在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}一分钟内，目标的{g|Encyclopedia:Attack}攻击{/g}可额外造成每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}，任何用近战攻击命中目标的生物造成正常{g|Encyclopedia:Damage}伤害{/g}，但也会受到 1d6+每个施法者等级 1 点火焰伤害。\n\n道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "For 1 minute per {g|Encyclopedia:Caster_Level}caster level{/g}, the target's {g|Encyclopedia:Attack}attacks{/g} deal an additional {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g} per four caster levels, and any creature striking the target in melee deals normal {g|Encyclopedia:Damage}damage{/g}, but also takes 1d6 points of fire damage + 1 point per caster level.",
+   "zhCN": "在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}一分钟内，目标的{g|Encyclopedia:Attack}攻击{/g}可额外造成每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}，任何用近战攻击命中目标的生物造成正常{g|Encyclopedia:Damage}伤害{/g}，但也会受到1d6+每个施法者等级1点火焰伤害。"
   },
   {
    "Key": "f3b05586-e199-5d27-a3d5-2dedf2bcae49",
@@ -6123,14 +6123,14 @@
   {
    "Key": "baf14d7f-3750-5831-b94d-bad76ded1742",
    "SimpleName": "angelic-alliance.reso5.abil.name",
-   "enGB": "AngelSunMarked (Angel resonance)",
-   "zhCN": "太阳印记（天使共鸣）"
+   "enGB": "Sun Marked",
+   "zhCN": "太阳印记"
   },
   {
    "Key": "ae47c94f-4f44-5b0e-b191-fb62240963e5",
    "SimpleName": "angelic-alliance.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Angel path only.",
-   "zhCN": "在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}一分钟内，目标的{g|Encyclopedia:Attack}攻击{/g}可额外造成每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}，任何用近战攻击命中目标的生物造成正常{g|Encyclopedia:Damage}伤害{/g}，但也会受到 1d6+每个施法者等级 1 点火焰伤害。\n\n道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "For 1 minute per {g|Encyclopedia:Caster_Level}caster level{/g}, the target's {g|Encyclopedia:Attack}attacks{/g} deal an additional {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g} per four caster levels, and any creature striking the target in melee deals normal {g|Encyclopedia:Damage}damage{/g}, but also takes 1d6 points of fire damage + 1 point per caster level.",
+   "zhCN": "在每个{g|Encyclopedia:Caster_Level}施法者等级{/g}一分钟内，目标的{g|Encyclopedia:Attack}攻击{/g}可额外造成每四个施法者等级{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}，任何用近战攻击命中目标的生物造成正常{g|Encyclopedia:Damage}伤害{/g}，但也会受到1d6+每个施法者等级1点火焰伤害。"
   },
   {
    "Key": "df554f72-54e1-585e-b038-d44be2c590fa",
@@ -6363,14 +6363,14 @@
   {
    "Key": "b240dc2d-d91f-594a-a0c7-6c823bbd7b31",
    "SimpleName": "souldrinker.reso3.abil.name",
-   "enGB": "VampiricBlade (Lich resonance)",
-   "zhCN": "吸血鬼之刃（巫妖共鸣）"
+   "enGB": "Vampiric Blade",
+   "zhCN": "吸血鬼之刃"
   },
   {
    "Key": "bfa315e0-bb3f-5a65-a58c-6fb6cb01ec45",
    "SimpleName": "souldrinker.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Lich path only.",
-   "zhCN": "你的武器变得嗜血。它将额外造成{g|Encyclopedia:Dice}1d6{/g}+{g|Encyclopedia:Caster_Level}施法者等级{/g}的{g|Encyclopedia:Damage}伤害{/g}，并{g|Encyclopedia:Healing}治疗{/g}持用者相同的生命值。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "Your weapon becomes bloodthirsty. It deals ({g|Encyclopedia:Dice}1d6{/g} + {g|Encyclopedia:Caster_Level}caster level{/g}) additional {g|Encyclopedia:Damage}damage{/g}, {g|Encyclopedia:Healing}healing{/g} the wielder for the same amount.",
+   "zhCN": "你的武器变得嗜血。它将额外造成{g|Encyclopedia:Dice}1d6{/g}+{g|Encyclopedia:Caster_Level}施法者等级{/g}的{g|Encyclopedia:Damage}伤害{/g}，并{g|Encyclopedia:Healing}治疗{/g}持用者相同的生命值。"
   },
   {
    "Key": "3ab9d7e0-895d-59aa-878e-1fb82fc66731",
@@ -6393,14 +6393,14 @@
   {
    "Key": "6e67b63e-1656-5023-b6ce-ad17cca70235",
    "SimpleName": "souldrinker.reso4.abil.name",
-   "enGB": "VampiricBlade (Lich resonance)",
-   "zhCN": "吸血鬼之刃（巫妖共鸣）"
+   "enGB": "Vampiric Blade",
+   "zhCN": "吸血鬼之刃"
   },
   {
    "Key": "cb83735a-c8d3-5592-ac8c-f377ba6e0c3f",
    "SimpleName": "souldrinker.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Lich path only.",
-   "zhCN": "你的武器变得嗜血。它将额外造成{g|Encyclopedia:Dice}1d6{/g}+{g|Encyclopedia:Caster_Level}施法者等级{/g}的{g|Encyclopedia:Damage}伤害{/g}，并{g|Encyclopedia:Healing}治疗{/g}持用者相同的生命值。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "Your weapon becomes bloodthirsty. It deals ({g|Encyclopedia:Dice}1d6{/g} + {g|Encyclopedia:Caster_Level}caster level{/g}) additional {g|Encyclopedia:Damage}damage{/g}, {g|Encyclopedia:Healing}healing{/g} the wielder for the same amount.",
+   "zhCN": "你的武器变得嗜血。它将额外造成{g|Encyclopedia:Dice}1d6{/g}+{g|Encyclopedia:Caster_Level}施法者等级{/g}的{g|Encyclopedia:Damage}伤害{/g}，并{g|Encyclopedia:Healing}治疗{/g}持用者相同的生命值。"
   },
   {
    "Key": "3d7baa27-cf05-5004-9410-37602569b6e2",
@@ -6423,14 +6423,14 @@
   {
    "Key": "7c2a527d-65a4-56ed-9865-d539a6feaf5a",
    "SimpleName": "souldrinker.reso5.abil.name",
-   "enGB": "VampiricBlade (Lich resonance)",
-   "zhCN": "吸血鬼之刃（巫妖共鸣）"
+   "enGB": "Vampiric Blade",
+   "zhCN": "吸血鬼之刃"
   },
   {
    "Key": "58460688-1db0-5930-9358-b688c0aaa635",
    "SimpleName": "souldrinker.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Lich path only.",
-   "zhCN": "你的武器变得嗜血。它将额外造成{g|Encyclopedia:Dice}1d6{/g}+{g|Encyclopedia:Caster_Level}施法者等级{/g}的{g|Encyclopedia:Damage}伤害{/g}，并{g|Encyclopedia:Healing}治疗{/g}持用者相同的生命值。\n\n道途共鸣（巫妖，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "Your weapon becomes bloodthirsty. It deals ({g|Encyclopedia:Dice}1d6{/g} + {g|Encyclopedia:Caster_Level}caster level{/g}) additional {g|Encyclopedia:Damage}damage{/g}, {g|Encyclopedia:Healing}healing{/g} the wielder for the same amount.",
+   "zhCN": "你的武器变得嗜血。它将额外造成{g|Encyclopedia:Dice}1d6{/g}+{g|Encyclopedia:Caster_Level}施法者等级{/g}的{g|Encyclopedia:Damage}伤害{/g}，并{g|Encyclopedia:Healing}治疗{/g}持用者相同的生命值。"
   },
   {
    "Key": "85bcc0b5-bec1-5c58-8a99-d0caa846c0ec",
@@ -8853,14 +8853,14 @@
   {
    "Key": "5f2c07ea-1489-512a-a236-4c7bb5b3ebe6",
    "SimpleName": "edge-of-balance.reso3.abil.name",
-   "enGB": "AbsoluteOrderHalt (Aeon resonance)",
-   "zhCN": "绝对指令（停）（御衡者共鸣）"
+   "enGB": "Absolute Order — Halt",
+   "zhCN": "绝对指令（停）"
   },
   {
    "Key": "6a3002fc-5c24-56d2-bfa4-67ee9d7a1b9a",
    "SimpleName": "edge-of-balance.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Aeon path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响 30 英尺半径内的多个生物，并且效果可持续超过 1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as command, except it affects multiple enemies in a 30-foot radius, and the effects continue beyond 1 {g|Encyclopedia:Combat_Round}round{/g}. At the start of each commanded creature's turn after the first, it gets another {g|Encyclopedia:Saving_Throw}Will save{/g} to attempt to break free from the spell. Each creature must receive the same command.\nIf the creature failed the initial saving throw, when it succeeds at a saving throw to break free from the spell, it takes {g|Encyclopedia:Dice}2d6{/g} {g|Encyclopedia:Energy_Damage}divine damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} for disobeying your order.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响30英尺半径内的多个生物，并且效果可持续超过1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。"
   },
   {
    "Key": "d0b377b4-e6ff-5489-bdbc-d5917ca855bd",
@@ -8883,14 +8883,14 @@
   {
    "Key": "32bf9dee-2257-5c25-a7e0-6a593c517902",
    "SimpleName": "edge-of-balance.reso4.abil.name",
-   "enGB": "AbsoluteOrderHalt (Aeon resonance)",
-   "zhCN": "绝对指令（停）（御衡者共鸣）"
+   "enGB": "Absolute Order — Halt",
+   "zhCN": "绝对指令（停）"
   },
   {
    "Key": "d3082651-8c91-5589-8f97-bb70fa547545",
    "SimpleName": "edge-of-balance.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Aeon path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响 30 英尺半径内的多个生物，并且效果可持续超过 1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as command, except it affects multiple enemies in a 30-foot radius, and the effects continue beyond 1 {g|Encyclopedia:Combat_Round}round{/g}. At the start of each commanded creature's turn after the first, it gets another {g|Encyclopedia:Saving_Throw}Will save{/g} to attempt to break free from the spell. Each creature must receive the same command.\nIf the creature failed the initial saving throw, when it succeeds at a saving throw to break free from the spell, it takes {g|Encyclopedia:Dice}2d6{/g} {g|Encyclopedia:Energy_Damage}divine damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} for disobeying your order.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响30英尺半径内的多个生物，并且效果可持续超过1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。"
   },
   {
    "Key": "f509bbac-fde6-5c2b-8db4-f6f9380d858c",
@@ -8913,14 +8913,14 @@
   {
    "Key": "9204c199-b769-5753-9862-aa1561b3b882",
    "SimpleName": "edge-of-balance.reso5.abil.name",
-   "enGB": "AbsoluteOrderHalt (Aeon resonance)",
-   "zhCN": "绝对指令（停）（御衡者共鸣）"
+   "enGB": "Absolute Order — Halt",
+   "zhCN": "绝对指令（停）"
   },
   {
    "Key": "b93a5ad1-d419-5954-b40d-70e6063db95f",
    "SimpleName": "edge-of-balance.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Aeon path only.",
-   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响 30 英尺半径内的多个生物，并且效果可持续超过 1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "This {g|Encyclopedia:Spell}spell{/g} functions as command, except it affects multiple enemies in a 30-foot radius, and the effects continue beyond 1 {g|Encyclopedia:Combat_Round}round{/g}. At the start of each commanded creature's turn after the first, it gets another {g|Encyclopedia:Saving_Throw}Will save{/g} to attempt to break free from the spell. Each creature must receive the same command.\nIf the creature failed the initial saving throw, when it succeeds at a saving throw to break free from the spell, it takes {g|Encyclopedia:Dice}2d6{/g} {g|Encyclopedia:Energy_Damage}divine damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g} for disobeying your order.",
+   "zhCN": "此{g|Encyclopedia:Spell}法术{/g}和命令术效果类似，区别在于它能够影响30英尺半径内的多个生物，并且效果可持续超过1{g|Encyclopedia:Combat_Round}轮{/g}。执行命令的生物第一个回合结束后，接下来的每个回合开始前都会获得额外的一次{g|Encyclopedia:Saving_Throw}意志豁免检定{/g}机会，以尝试摆脱此法术影响。所有生物接收的命令必须相同。\n若生物在最初的豁免检定中失败，在成功通过豁免检定摆脱此法术时，该生物会因违背指令而受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}2d6{/g}点{g|Encyclopedia:Energy_Damage}神力伤害{/g}。"
   },
   {
    "Key": "f232ecc3-8e15-51be-88e2-9e41fcceef8c",
@@ -9945,14 +9945,14 @@
   {
    "Key": "856b3daa-7432-5036-ac2e-924e0f2f4c5c",
    "SimpleName": "staff-of-ashas-eightfold.reso3.abil.name",
-   "enGB": "TrueForm (Aeon resonance)",
-   "zhCN": "回归原形（御衡者共鸣）"
+   "enGB": "True Form",
+   "zhCN": "回归原形"
   },
   {
    "Key": "ae10e47e-3296-5ad4-92da-3cfad41ea883",
    "SimpleName": "staff-of-ashas-eightfold.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Aeon path only.",
-   "zhCN": "你解除目标身上的石化状态，以及敌人施加的变化系{g|Encyclopedia:Spell}法术{/g}和效果。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "You dispel petrification and enemy transmutation {g|Encyclopedia:Spell}spells{/g} and effects from the target.",
+   "zhCN": "你解除目标身上的石化状态，以及敌人施加的变化系{g|Encyclopedia:Spell}法术{/g}和效果。"
   },
   {
    "Key": "e5bb656f-f4ca-55e5-8f1b-4302ba3fd4ae",
@@ -9975,14 +9975,14 @@
   {
    "Key": "08779c1a-1275-59a7-b58c-5ae8d577a15e",
    "SimpleName": "staff-of-ashas-eightfold.reso4.abil.name",
-   "enGB": "TrueForm (Aeon resonance)",
-   "zhCN": "回归原形（御衡者共鸣）"
+   "enGB": "True Form",
+   "zhCN": "回归原形"
   },
   {
    "Key": "2ec6023e-8e53-5af4-9c58-0d9d2a8e6c12",
    "SimpleName": "staff-of-ashas-eightfold.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Aeon path only.",
-   "zhCN": "你解除目标身上的石化状态，以及敌人施加的变化系{g|Encyclopedia:Spell}法术{/g}和效果。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "You dispel petrification and enemy transmutation {g|Encyclopedia:Spell}spells{/g} and effects from the target.",
+   "zhCN": "你解除目标身上的石化状态，以及敌人施加的变化系{g|Encyclopedia:Spell}法术{/g}和效果。"
   },
   {
    "Key": "4f6f11b8-e029-5f69-9905-f4cd0f43f7aa",
@@ -10005,14 +10005,14 @@
   {
    "Key": "0ae45bfa-5848-5a4a-8ae5-133a664237e0",
    "SimpleName": "staff-of-ashas-eightfold.reso5.abil.name",
-   "enGB": "TrueForm (Aeon resonance)",
-   "zhCN": "回归原形（御衡者共鸣）"
+   "enGB": "True Form",
+   "zhCN": "回归原形"
   },
   {
    "Key": "df828a55-ca99-5250-a68d-83bdc7b4a7de",
    "SimpleName": "staff-of-ashas-eightfold.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Aeon path only.",
-   "zhCN": "你解除目标身上的石化状态，以及敌人施加的变化系{g|Encyclopedia:Spell}法术{/g}和效果。\n\n道途共鸣（御衡者，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "You dispel petrification and enemy transmutation {g|Encyclopedia:Spell}spells{/g} and effects from the target.",
+   "zhCN": "你解除目标身上的石化状态，以及敌人施加的变化系{g|Encyclopedia:Spell}法术{/g}和效果。"
   },
   {
    "Key": "2e43c9f7-726e-55f9-a450-c4271d4eedcf",
@@ -10311,14 +10311,14 @@
   {
    "Key": "6f22ce21-fe3e-52a3-8b6f-c9eb7b53daa0",
    "SimpleName": "staff-of-cleansing.reso3.abil.name",
-   "enGB": "AngelCleansingFlames (Angel resonance)",
-   "zhCN": "净化烈焰（天使共鸣）"
+   "enGB": "Cleansing Flames",
+   "zhCN": "净化烈焰"
   },
   {
    "Key": "4da5422a-b3ff-526c-a836-1adf02509c70",
    "SimpleName": "staff-of-cleansing.reso3.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (3 per rest); Angel path only.",
-   "zhCN": "位于此{g|Encyclopedia:Spell}法术{/g}半径范围内的所有敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}，失败将受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。盟友会受到每个施法者等级 1 点神圣伤害，但所有{g|Encyclopedia:AbilityDamage}属性伤害{/g}，以及{g|ConditionBlind}目盲{/g}、{g|ConditionConfusion}困惑{/g}、{g|ConditionDazzled}目眩{/g}、{g|ConditionExhausted}力竭{/g}、{g|ConditionFatigued}疲劳{/g}、{g|ConditionNauseated}反胃{/g}、{g|ConditionSickened}恶心{/g}状态都会被立即治愈。此外，此法术还会尝试解除盟友所受的所有疾病、毒素和诅咒效应。{g|Encyclopedia:Healing}{/g}道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 3 次。"
+   "enGB": "Every enemy in the radius of the {g|Encyclopedia:Spell}spell{/g} must succeed at a {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} or suffer {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. Allies take 1 holy damage per caster level but are automatically {g|Encyclopedia:Healing}healed{/g} from any {g|Encyclopedia:AbilityDamage}ability score damage{/g}, {g|ConditionBlind}blindness{/g}, {g|ConditionConfusion}confusion{/g}, and {g|ConditionDazzled}dazzled{/g}, {g|ConditionExhausted}exhausted{/g}, {g|ConditionFatigued}fatigued{/g}, {g|ConditionNauseated}nauseated{/g}, and {g|ConditionSickened}sickened{/g} conditions. Additionally, it attempts to dispel all diseases, poisons, and curses from those allies.",
+   "zhCN": "位于此{g|Encyclopedia:Spell}法术{/g}半径范围内的所有敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}，失败将受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。盟友会受到每个施法者等级1点神圣伤害，但所有{g|Encyclopedia:AbilityDamage}属性伤害{/g}，以及{g|ConditionBlind}目盲{/g}、{g|ConditionConfusion}困惑{/g}、{g|ConditionDazzled}目眩{/g}、{g|ConditionExhausted}力竭{/g}、{g|ConditionFatigued}疲劳{/g}、{g|ConditionNauseated}反胃{/g}、{g|ConditionSickened}恶心{/g}状态都会被立即{g|Encyclopedia:Healing}治愈{/g}。此外，此法术还会尝试解除盟友所受的所有疾病、毒素和诅咒效应。"
   },
   {
    "Key": "d3d9592a-ab67-57d9-98f5-eacdd60ac4d6",
@@ -10341,14 +10341,14 @@
   {
    "Key": "7a60d137-6e3b-5c95-890f-e29aab47f9e0",
    "SimpleName": "staff-of-cleansing.reso4.abil.name",
-   "enGB": "AngelCleansingFlames (Angel resonance)",
-   "zhCN": "净化烈焰（天使共鸣）"
+   "enGB": "Cleansing Flames",
+   "zhCN": "净化烈焰"
   },
   {
    "Key": "983a63d1-e0a6-56b1-a5d7-f8a75f32eb13",
    "SimpleName": "staff-of-cleansing.reso4.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (4 per rest); Angel path only.",
-   "zhCN": "位于此{g|Encyclopedia:Spell}法术{/g}半径范围内的所有敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}，失败将受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。盟友会受到每个施法者等级 1 点神圣伤害，但所有{g|Encyclopedia:AbilityDamage}属性伤害{/g}，以及{g|ConditionBlind}目盲{/g}、{g|ConditionConfusion}困惑{/g}、{g|ConditionDazzled}目眩{/g}、{g|ConditionExhausted}力竭{/g}、{g|ConditionFatigued}疲劳{/g}、{g|ConditionNauseated}反胃{/g}、{g|ConditionSickened}恶心{/g}状态都会被立即治愈。此外，此法术还会尝试解除盟友所受的所有疾病、毒素和诅咒效应。{g|Encyclopedia:Healing}{/g}道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 4 次。"
+   "enGB": "Every enemy in the radius of the {g|Encyclopedia:Spell}spell{/g} must succeed at a {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} or suffer {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. Allies take 1 holy damage per caster level but are automatically {g|Encyclopedia:Healing}healed{/g} from any {g|Encyclopedia:AbilityDamage}ability score damage{/g}, {g|ConditionBlind}blindness{/g}, {g|ConditionConfusion}confusion{/g}, and {g|ConditionDazzled}dazzled{/g}, {g|ConditionExhausted}exhausted{/g}, {g|ConditionFatigued}fatigued{/g}, {g|ConditionNauseated}nauseated{/g}, and {g|ConditionSickened}sickened{/g} conditions. Additionally, it attempts to dispel all diseases, poisons, and curses from those allies.",
+   "zhCN": "位于此{g|Encyclopedia:Spell}法术{/g}半径范围内的所有敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}，失败将受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。盟友会受到每个施法者等级1点神圣伤害，但所有{g|Encyclopedia:AbilityDamage}属性伤害{/g}，以及{g|ConditionBlind}目盲{/g}、{g|ConditionConfusion}困惑{/g}、{g|ConditionDazzled}目眩{/g}、{g|ConditionExhausted}力竭{/g}、{g|ConditionFatigued}疲劳{/g}、{g|ConditionNauseated}反胃{/g}、{g|ConditionSickened}恶心{/g}状态都会被立即{g|Encyclopedia:Healing}治愈{/g}。此外，此法术还会尝试解除盟友所受的所有疾病、毒素和诅咒效应。"
   },
   {
    "Key": "8118d2c1-4d40-56bc-9126-4f8c39633135",
@@ -10371,14 +10371,14 @@
   {
    "Key": "f1687614-f278-57a1-b33c-b38396b70d84",
    "SimpleName": "staff-of-cleansing.reso5.abil.name",
-   "enGB": "AngelCleansingFlames (Angel resonance)",
-   "zhCN": "净化烈焰（天使共鸣）"
+   "enGB": "Cleansing Flames",
+   "zhCN": "净化烈焰"
   },
   {
    "Key": "9b0c93d6-d517-595a-87f5-b48cc8053e54",
    "SimpleName": "staff-of-cleansing.reso5.abil.desc",
-   "enGB": "Free action, spends one resonance charge of this item (5 per rest); Angel path only.",
-   "zhCN": "位于此{g|Encyclopedia:Spell}法术{/g}半径范围内的所有敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}，失败将受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。盟友会受到每个施法者等级 1 点神圣伤害，但所有{g|Encyclopedia:AbilityDamage}属性伤害{/g}，以及{g|ConditionBlind}目盲{/g}、{g|ConditionConfusion}困惑{/g}、{g|ConditionDazzled}目眩{/g}、{g|ConditionExhausted}力竭{/g}、{g|ConditionFatigued}疲劳{/g}、{g|ConditionNauseated}反胃{/g}、{g|ConditionSickened}恶心{/g}状态都会被立即治愈。此外，此法术还会尝试解除盟友所受的所有疾病、毒素和诅咒效应。{g|Encyclopedia:Healing}{/g}道途共鸣（天使，13 级且神话 6 阶，{g|Encyclopedia:Free_Action}自由动作{/g}）：每次休息 5 次。"
+   "enGB": "Every enemy in the radius of the {g|Encyclopedia:Spell}spell{/g} must succeed at a {g|Encyclopedia:Saving_Throw}Reflex saving throw{/g} or suffer {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}holy damage{/g} per {g|Encyclopedia:Caster_Level}caster level{/g}. Allies take 1 holy damage per caster level but are automatically {g|Encyclopedia:Healing}healed{/g} from any {g|Encyclopedia:AbilityDamage}ability score damage{/g}, {g|ConditionBlind}blindness{/g}, {g|ConditionConfusion}confusion{/g}, and {g|ConditionDazzled}dazzled{/g}, {g|ConditionExhausted}exhausted{/g}, {g|ConditionFatigued}fatigued{/g}, {g|ConditionNauseated}nauseated{/g}, and {g|ConditionSickened}sickened{/g} conditions. Additionally, it attempts to dispel all diseases, poisons, and curses from those allies.",
+   "zhCN": "位于此{g|Encyclopedia:Spell}法术{/g}半径范围内的所有敌人必须进行{g|Encyclopedia:Saving_Throw}反射豁免检定{/g}，失败将受到每个{g|Encyclopedia:Caster_Level}施法者等级{/g}{g|Encyclopedia:Dice}1d6{/g}点{g|Encyclopedia:Energy_Damage}神圣伤害{/g}。盟友会受到每个施法者等级1点神圣伤害，但所有{g|Encyclopedia:AbilityDamage}属性伤害{/g}，以及{g|ConditionBlind}目盲{/g}、{g|ConditionConfusion}困惑{/g}、{g|ConditionDazzled}目眩{/g}、{g|ConditionExhausted}力竭{/g}、{g|ConditionFatigued}疲劳{/g}、{g|ConditionNauseated}反胃{/g}、{g|ConditionSickened}恶心{/g}状态都会被立即{g|Encyclopedia:Healing}治愈{/g}。此外，此法术还会尝试解除盟友所受的所有疾病、毒素和诅咒效应。"
   },
   {
    "Key": "0eccf9d2-afb3-51a2-bf00-0258edbdc48c",

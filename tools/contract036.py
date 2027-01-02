@@ -61,8 +61,12 @@ def verify(files):
             raise ValueError("unexpected locale changes " + lang)
         expected[lang].update(delta[lang])
     release = json.loads(Path('tests/delta-037.json').read_text('utf8'))
-    # Undo only the approved 0.3.8 row delta before checking the frozen 0.3.7 digest.
+    # Undo only the approved armor and scythe deltas before checking the frozen 0.3.7 digest.
     cfg = json.loads(files["data/resonance.json"])
+    scythe = next(i for i in cfg["items"] if i["id"] == "1343a739bc87526d9ad31f8b77be0af3")
+    if scythe["p"] != [1, 4, 0, 0, 1, 0, 0, 0, 0, 0]:
+        raise ValueError("unexpected 0.3.8.1 Hollow Reaper's Scythe points")
+    scythe["p"][4] = 0
     rib = next(i for i in cfg["items"] if i["id"] == "7ea41481381954c987814e460842ec94")
     if rib.get("cores") != [0, 1] or "core" in rib or rib["p"][:2] != [1, 4]:
         raise ValueError("unexpected 0.3.8 Ribcage Armor cores or points")
@@ -73,12 +77,23 @@ def verify(files):
     rib.update(("core", 0) if key == "cores" else (key, value) for key, value in fields)
     original = (json.dumps(cfg, ensure_ascii=False, indent=1) + '\n').encode()
     if hashlib.sha256(original).hexdigest() != release["resonance"]:
-        raise ValueError("unexpected resonance change outside the 0.3.8 delta")
+        raise ValueError("unexpected resonance change outside the approved armor and scythe deltas")
+    approved = json.loads(Path('tests/delta-0383.json').read_text('utf8'))
+    abilities = {b["ability"] for item in json.loads(files["data/manifest.json"])["items"]
+                 for rule in item.get("resonances") or [item.get("resonance")]
+                 if rule and rule["kind"] == "active" for b in rule["buckets"]}
+    keys = {json.loads(value)["Data"][field]["m_Key"] for path, value in files.items()
+            if path.endswith(".jbp") and path.split(".")[-2] in abilities
+            for field in ("m_DisplayName", "m_Description")}
+    if len(abilities) != 54 or len(keys) != 108 or any(set(approved[k]) != keys for k in ("zhCN", "enGB")):
+        raise ValueError("Unexpected active path localization scope")
     for group, entries in expected.items():
         additions = release[group]
         if group not in ("zhCN", "enGB") and additions.keys() & entries.keys():
             raise ValueError("old identity replaced: " + group)
         entries.update(additions)
+        if group in ("zhCN", "enGB"):
+            entries.update(approved[group])
         diff = [k for k in entries.keys() | actual[group].keys() if entries.get(k) != actual[group].get(k)]
         if diff:
             raise ValueError(f"0.3.6.2 {group} drift: {diff[:10]}")

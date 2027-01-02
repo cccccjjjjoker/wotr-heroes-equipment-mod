@@ -25,7 +25,7 @@ using UnityModManagerNet;
 
 namespace HeroesEquipmentMod;
 
-internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubscriber, ISubscriber, IUnitActiveEquipmentSetHandler, ILevelUpCompleteUIHandler, IAreaActivationHandler, IAreaHandler, IPartyCombatHandler, IFullScreenUIHandler, IUnitSpawnHandler
+internal sealed partial class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubscriber, ISubscriber, IUnitActiveEquipmentSetHandler, ILevelUpCompleteUIHandler, IUnitChangedAfterRespecHandler, IAreaActivationHandler, IAreaHandler, IPartyCombatHandler, IFullScreenUIHandler, IUnitSpawnHandler
 {
     private sealed class UnitSnapshot
     {
@@ -85,8 +85,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private readonly EquipmentChanges<UnitEntityData> _changes = new();
     private readonly Resonance.Scores _scores = new();
-    private readonly Expansion.Driver.FactOrigins _origins = new();
-    private readonly Expansion.Driver Extra = new();
+    private readonly HashSet<ItemEntity> _worn = new();
 
     private bool _pendingCombatSettle;
 
@@ -118,7 +117,6 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     private readonly HashSet<EntityFact> _validModAbilitySet = new HashSet<EntityFact>();
 
-    private readonly HashSet<BlueprintGuid> _seenDesiredDirectGuids = new HashSet<BlueprintGuid>();
 
     private readonly List<EntityFact> _orphanAbilitiesToRemove = new List<EntityFact>();
 
@@ -148,7 +146,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         _instance = this;
         _data = data;
-        Extra.Init(data.Ashan, entry);
+        _catalog.Load(data);
         dynastyFeatures.Clear();
         foreach (var item in data.Items)
             if (!item.IsStatic)
@@ -219,6 +217,9 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
 
     public void HandleLevelUpComplete(UnitEntityData unit, bool isChargen) => MarkChanged(unit);
 
+    // Respec can replace the facts without changing the level, unit or equipped slots.
+    public void HandleUnitChangedAfterRespec(UnitEntityData unit) => MarkChanged(unit);
+
     internal static void QueueHands(UnitEntityData unit) => _instance?.MarkChanged(unit);
 
     private void MarkChanged(UnitEntityData unit)
@@ -269,7 +270,8 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         _legacySwept.Clear();
         ChainCasting.ResetCombat();
         EquipmentMechanics.OnAreaUnload();
-        Extra.Unload();
+        _worn.Clear();
+        ExpansionMechanics.OnAreaUnload();
         Resonance.ClearFactTypes();
         EquipmentIndex.Clear();
         _changes.Reset();
@@ -370,7 +372,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
                     return;
                 }
                 _bootstrapped = Registrar.IsBootstrapped;
-                if (_bootstrapped) Extra.VerifyRods();
+                if (_bootstrapped) Expansion.MetamagicPatches.VerifyCodexMasterpieceBlueprints(_data.Ashan, _entry);
                 _changes.RefreshAll();
             }
             catch (Exception ex)
@@ -424,28 +426,27 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             }
             try
             {
-                // Resolve both rule groups from the same active slots.
-                _scores.ReadGear(unit, null, Extra.Worn);
-                bool ok = Extra.TryReconcile(unit, _scores, _origins);
-                _origins.Clear();
-                if (_bootstrapped) Reconcile(unit, _scores);
-                if (ok)
+                if (!_bootstrapped || unit.Body == null || unit.Facts?.List == null)
                 {
-                    ExpansionMechanics.RefreshHands(unit);
-                    UpdateSnapshot(unit, false);
-                    if (_bootstrapped) EquipmentIndex.Publish(unit, Extra.Worn);
+                    _snapshots.Remove(unit);
+                    continue;
                 }
-                else _snapshots.Remove(unit);
+                _scores.ReadGear(unit, null, _worn);
+                Reconcile(unit, _scores);
+                ExpansionMechanics.RefreshHands(unit);
+                UpdateSnapshot(unit, false);
+                EquipmentIndex.Publish(unit, _worn);
             }
             catch (Exception ex)
             {
                 // Keep the unit eligible for the next periodic retry, without a hot retry loop.
                 _snapshots.Remove(unit);
+                EquipmentIndex.Invalidate(unit);
                 Warn("unit-sync", unit.CharacterName + ": " + ex.Message);
             }
             finally
             {
-                _origins.Clear();
+                ResetPass();
             }
         }
         if (!changed) return;
@@ -456,7 +457,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             SweepInventoryDynastyWeapons(player);
         }
         PruneStaleUnits(_trackedUnitsSeen);
-        Extra.Finish(_trackedUnitsSeen);
+        ExpansionMechanics.SyncPartyWide();
         if (_bootstrapped) EquipmentMechanics.SyncPartyWide();
     }
 
@@ -601,79 +602,22 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     {
         // AddFacts removes the old toggle before granting the next tier's copy.
         bool restoreCold = ColdToggle(unit)?.IsOn == true;
+        var desired = Desired(unit, scores);
         SweepLegacyStubFacts(unit);
-        Dictionary<BlueprintGuid, BlueprintUnitFact> dictionary = Desired(unit, scores);
-        if (!_applied.TryGetValue(unit, out var value))
-        {
-            value = new Dictionary<BlueprintGuid, EntityFact>();
-            _applied[unit] = value;
-        }
-        foreach (var guid in Resonance.BaseFacts)
-        {
-            var found = _origins.Direct(unit, guid);
-            if (found != null) value[guid] = found; else value.Remove(guid);
-        }
-        _removeFactKeys.Clear();
-        foreach (BlueprintGuid key2 in value.Keys)
-        {
-            if (!dictionary.ContainsKey(key2))
-            {
-                _removeFactKeys.Add(key2);
-            }
-        }
-        for (int i = 0; i < _removeFactKeys.Count; i++)
-        {
-            BlueprintGuid key = _removeFactKeys[i];
-            if (key == WitheringDomain.Tier) WitheringDomain.Withdraw(unit);
-            EntityFact entityFact = value[key];
-            value.Remove(key);
-            if (entityFact != null)
-            {
-                unit.Descriptor.RemoveFact(entityFact);
-            }
-        }
-        for (int j = 0; j < _data.PathResourceFeatureGuids.Count; j++)
-        {
-            BlueprintGuid blueprintGuid = _data.PathResourceFeatureGuids[j];
-            if (dictionary.ContainsKey(blueprintGuid))
-            {
-                continue;
-            }
-            BlueprintUnitFact blueprintUnitFact = Fact(blueprintGuid);
-            if (blueprintUnitFact != null)
-            {
-                EntityFact fact = unit.Descriptor.GetFact(blueprintUnitFact);
-                if (fact != null)
-                {
-                    unit.Descriptor.RemoveFact(fact);
-                }
-            }
-        }
-        foreach (KeyValuePair<BlueprintGuid, BlueprintUnitFact> item in dictionary)
-        {
-            if (value.ContainsKey(item.Key))
-            {
-                continue;
-            }
-            if (unit.HasFact(item.Value))
-            {
-                value[item.Key] = null;
-                continue;
-            }
-            EntityFact entityFact2 = unit.Descriptor.AddFact(item.Value);
-            value[item.Key] = entityFact2;
-            if (entityFact2 == null)
-            {
-                Warn("grant", "AddFact returned null for " + item.Value.name);
-            }
-        }
-        if (dictionary.ContainsKey(WitheringDomain.Tier) && Resonance.Live(unit, WitheringDomain.Tier)) WitheringDomain.Grant(unit);
-        ReconcileCommanderEnduringSync(unit, dictionary, value);
-        SacredArms.Sync(unit);
-        ChainCasting.Sync(unit);
+        if (!_applied.TryGetValue(unit, out var applied))
+            _applied.Add(unit, applied = new());
+        RefreshGrants(unit, desired, applied);
+        if (desired.ContainsKey(WitheringDomain.Tier) && Resonance.Live(unit, WitheringDomain.Tier))
+            WitheringDomain.Grant(unit);
+        ReconcileCommanderEnduringSync(unit, desired, applied);
         ReconcileEnchantments(unit);
         SweepDynastyFeatures(unit);
-        SweepOrphanModAbilities(unit, dictionary, value);
+        SweepOrphanModAbilities(unit, applied);
+        SacredArms.Sync(unit);
+        ChainCasting.Sync(unit);
+        ExpansionMechanics.InvalidateUnit(unit);
+        ExpansionMechanics.SyncUnit(unit);
+        ExpansionMechanics.SyncAshan(unit);
         EquipmentMechanics.SyncUnit(unit);
         var cold = ColdToggle(unit);
         if (restoreCold && cold != null && !cold.IsOn) cold.IsOn = true;
@@ -704,7 +648,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             {
                 unit.Descriptor.RemoveFact(value2);
             }
-            applied[carrierGuid] = unit.Descriptor.AddFact(value);
+            applied[carrierGuid] = unit.Descriptor.AddFact(value) ?? throw new InvalidOperationException("Missing carrier " + carrierGuid);
         }
     }
 
@@ -732,128 +676,6 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
     // side effects, but use SetSlot for writes so the game balances both counters.
     private static readonly System.Reflection.FieldInfo SavedSlots =
         typeof(UnitUISettings).GetField("m_Slots", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
-
-    internal static bool RebindColdShortcut(UnitUISettings ui, ActivatableAbility stale, ActivatableAbility live)
-    {
-        if (ui == null || stale == null || live == null || ReferenceEquals(stale, live) ||
-            SavedSlots?.GetValue(ui) is not MechanicActionBarSlot[] slots) return false;
-        bool bound = false;
-        foreach (var slot in slots)
-            if (slot is MechanicActionBarSlotActivableAbility key && ReferenceEquals(key.ActivatableAbility, live))
-                bound = true;
-
-        bool changed = false;
-        for (int i = 0; i < slots.Length; i++)
-        {
-            if (slots[i] is not MechanicActionBarSlotActivableAbility key ||
-                !ReferenceEquals(key.ActivatableAbility, stale)) continue;
-            ui.SetSlot(null, i);
-            if (!bound)
-            {
-                key.ActivatableAbility = live;
-                ui.SetSlot(key, i);
-                bound = true;
-            }
-            changed = true;
-        }
-        return changed;
-    }
-
-    private void SweepOrphanModAbilities(UnitEntityData unit, Dictionary<BlueprintGuid, BlueprintUnitFact> desired, Dictionary<BlueprintGuid, EntityFact> applied)
-    {
-        if (Registrar.RegisteredModGuids.Count == 0)
-        {
-            return;
-        }
-        List<EntityFact> list = unit.Facts?.List;
-        if (list == null || list.Count == 0)
-        {
-            return;
-        }
-        _validModAbilitySet.Clear();
-        _seenDesiredDirectGuids.Clear();
-        _orphanAbilitiesToRemove.Clear();
-        for (int i = 0; i < list.Count; i++)
-        {
-            EntityFact entityFact = list[i];
-            if (entityFact == null || !entityFact.IsActive)
-            {
-                continue;
-            }
-            List<EntityFactComponent> components = entityFact.Components;
-            if (components == null || components.Count == 0)
-            {
-                continue;
-            }
-            for (int j = 0; j < components.Count; j++)
-            {
-                EntityFactComponent entityFactComponent = components[j];
-                if (entityFactComponent == null || !entityFactComponent.TryGetData<AddFactsData>(out var outData) || outData?.AppliedFacts == null)
-                {
-                    continue;
-                }
-                List<UnitFact> appliedFacts = outData.AppliedFacts;
-                for (int k = 0; k < appliedFacts.Count; k++)
-                {
-                    UnitFact unitFact = appliedFacts[k];
-                    if (unitFact != null)
-                    {
-                        _validModAbilitySet.Add(unitFact);
-                    }
-                }
-            }
-        }
-        foreach (KeyValuePair<BlueprintGuid, EntityFact> item in applied)
-        {
-            if (item.Value != null)
-            {
-                _validModAbilitySet.Add(item.Value);
-                _seenDesiredDirectGuids.Add(item.Key);
-            }
-        }
-        bool shortcutsChanged = false;
-        foreach (var fact in list)
-        {
-            if (fact is not (Ability or ActivatableAbility) || fact.IsDisposed || fact.Blueprint == null)
-                continue;
-            var guid = fact.Blueprint.AssetGuid;
-            if (!Registrar.RegisteredModGuids.Contains(guid) || _validModAbilitySet.Contains(fact))
-                continue;
-
-            if (fact is ActivatableAbility stale && guid == ColdSwitch)
-            {
-                // Only search for a replacement if a saved shortcut actually lost its grant.
-                if (stale.HasActionBarSlot)
-                {
-                    foreach (var granted in _validModAbilitySet)
-                    {
-                        if (granted is not ActivatableAbility live || live.Blueprint?.AssetGuid != ColdSwitch ||
-                            !LiveColdToggle(live)) continue;
-                        shortcutsChanged |= RebindColdShortcut(unit.UISettings, stale, live);
-                        break;
-                    }
-                    // A disabled shortcut without a replacement belongs to the backup set.
-                    if (stale.HasActionBarSlot && !LiveColdToggle(stale)) continue;
-                }
-            }
-            else if (!fact.IsActive || IsAbilityTemporarilyDisabled(fact)) continue;
-
-            if (!desired.ContainsKey(guid) || !_seenDesiredDirectGuids.Add(guid))
-                _orphanAbilitiesToRemove.Add(fact);
-        }
-        for (int m = 0; m < _orphanAbilitiesToRemove.Count; m++)
-        {
-            EntityFact entityFact3 = _orphanAbilitiesToRemove[m];
-            if (entityFact3.IsDisposed || (entityFact3 is ActivatableAbility toggle &&
-                toggle.Blueprint.AssetGuid == ColdSwitch && toggle.HasActionBarSlot && !LiveColdToggle(toggle))) continue;
-            Warn("cleanup", $"removed orphan/duplicate mod ability {entityFact3.Blueprint.name} ({entityFact3.Blueprint.AssetGuid}) from {unit.CharacterName}");
-            unit.Descriptor.RemoveFact(entityFact3);
-        }
-        if (shortcutsChanged) unit.UISettings.SetDirty();
-        _validModAbilitySet.Clear();
-        _seenDesiredDirectGuids.Clear();
-        _orphanAbilitiesToRemove.Clear();
-    }
 
     private static bool IsAbilityTemporarilyDisabled(EntityFact fact)
     {
@@ -1183,63 +1005,13 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         {
             return;
         }
-        List<ResonanceDef> resonances = def.Resonances;
-        if (resonances == null || resonances.Count == 0)
+        foreach (var rule in def.Resonances)
         {
-            return;
-        }
-        for (int i = 0; i < resonances.Count; i++)
-        {
-            ResonanceDef resonanceDef = resonances[i];
-            if (resonanceDef == null || resonanceDef.Kind == "skipped" || (resonanceDef.Kind != "path_resource" && !PathMatches(unit, resonanceDef.Path)))
-            {
-                continue;
-            }
-            switch (resonanceDef.Kind)
-            {
-                case "active":
-                    {
-                        BucketDef bucketDef3 = null;
-                        for (int k = 0; k < resonanceDef.Buckets.Count; k++)
-                        {
-                            BucketDef bucketDef4 = resonanceDef.Buckets[k];
-                            if (mythicLevel >= bucketDef4.Rank && (bucketDef3 == null || bucketDef4.Rank > bucketDef3.Rank))
-                            {
-                                bucketDef3 = bucketDef4;
-                            }
-                        }
-                        if (bucketDef3 != null && bucketDef3.EnchantGuid != BlueprintGuid.Empty)
-                        {
-                            output.Add(bucketDef3.EnchantGuid);
-                        }
-                        break;
-                    }
-                case "passive":
-                case "rage_plus":
-                    if (resonanceDef.EnchantGuid != BlueprintGuid.Empty)
-                    {
-                        output.Add(resonanceDef.EnchantGuid);
-                    }
-                    break;
-                case "path_resource":
-                    {
-                        string a = unit.Descriptor.Progression.LastMythicClass?.name;
-                        BucketDef bucketDef = null;
-                        for (int j = 0; j < resonanceDef.Buckets.Count; j++)
-                        {
-                            BucketDef bucketDef2 = resonanceDef.Buckets[j];
-                            if (mythicLevel >= bucketDef2.Rank && bucketDef2.Path != null && MythicClassMarkers.TryGetValue(bucketDef2.Path, out var value) && string.Equals(a, value, StringComparison.OrdinalIgnoreCase) && (bucketDef == null || bucketDef2.Rank > bucketDef.Rank))
-                            {
-                                bucketDef = bucketDef2;
-                            }
-                        }
-                        if (bucketDef != null && bucketDef.EnchantGuid != BlueprintGuid.Empty)
-                        {
-                            output.Add(bucketDef.EnchantGuid);
-                        }
-                        break;
-                    }
-            }
+            if (!Eligible(unit, characterLevel, mythicLevel, rule)) continue;
+            var enchant = rule.Kind is "active" or "path_resource"
+                ? SelectBucket(unit, mythicLevel, rule)?.EnchantGuid ?? BlueprintGuid.Empty
+                : rule.EnchantGuid;
+            if (enchant != BlueprintGuid.Empty) output.Add(enchant);
         }
     }
 
@@ -1283,7 +1055,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             }
         }
         foreach (var t in Resonance.Tiers)
-            if (t.s < 2 && scores.Grants(t)) Add(_desiredBuffer, t.guid, null);
+            if (scores.Grants(t) && (t.s < 2 || Registrar.AshanGuids.Contains(t.guid))) Add(_desiredBuffer, t.guid, null);
         var points = scores.Points;
         if (unit.IsMainCharacter || points[1] >= 4 || points[3] >= 4 || points[7] >= 4 || points[8] >= 4 || points[9] >= 4)
         {
@@ -1319,7 +1091,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         {
             return;
         }
-        if (value.Disjunction != null && tierDef.Stage == value.Disjunction.Stage)
+        if (value.Disjunction != null && !value.Disjunction.Failed && tierDef.Stage == value.Disjunction.Stage)
         {
             Add(_desiredBuffer, value.Disjunction.FactGuid, value.Disjunction.Guid);
         }
@@ -1336,55 +1108,40 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
         }
     }
 
-    private void EvaluateResonance(UnitEntityData unit, int level, int mythic, ResonanceDef resonance)
+    private static bool Eligible(UnitEntityData unit, int level, int mythic, ResonanceDef r) =>
+        r != null && r.Kind != "skipped" && level >= 13 && mythic >= 6 &&
+        (r.Kind == "path_resource" || PathMatches(unit, r.Path));
+
+    internal static BucketDef SelectBucket(UnitEntityData unit, int mythic, ResonanceDef rule)
     {
-        if (resonance == null || resonance.Kind == "skipped" || level < 13 || mythic < 6 || (resonance.Kind != "path_resource" && !PathMatches(unit, resonance.Path)))
+        var path = rule.Kind == "path_resource" ? unit.Descriptor.Progression.LastMythicClass?.name : null;
+        BucketDef best = null;
+        foreach (var b in rule.Buckets)
         {
-            return;
+            if (b.Rank > mythic || (best != null && best.Rank >= b.Rank)) continue;
+            if (rule.Kind == "path_resource" && (b.Path == null || !MythicClassMarkers.TryGetValue(b.Path, out var marker)
+                || !string.Equals(path, marker, StringComparison.OrdinalIgnoreCase))) continue;
+            best = b;
         }
-        switch (resonance.Kind)
+        return best;
+    }
+
+    private void EvaluateResonance(UnitEntityData unit, int level, int mythic, ResonanceDef rule)
+    {
+        if (!Eligible(unit, level, mythic, rule)) return;
+        switch (rule.Kind)
         {
             case "active":
-                {
-                    BucketDef bucketDef3 = null;
-                    for (int j = 0; j < resonance.Buckets.Count; j++)
-                    {
-                        BucketDef bucketDef4 = resonance.Buckets[j];
-                        if (mythic >= bucketDef4.Rank && (bucketDef3 == null || bucketDef4.Rank > bucketDef3.Rank))
-                        {
-                            bucketDef3 = bucketDef4;
-                        }
-                    }
-                    if (bucketDef3 != null)
-                    {
-                        Add(_desiredBuffer, bucketDef3.FeatureGuid, bucketDef3.Feature);
-                    }
-                    break;
-                }
+            case "path_resource":
+                var b = SelectBucket(unit, mythic, rule);
+                if (b != null) Add(_desiredBuffer, b.FeatureGuid, b.Feature);
+                break;
             case "passive":
-                Add(_desiredBuffer, resonance.NativeBlueprintGuid, resonance.NativeGuid);
+                Add(_desiredBuffer, rule.NativeBlueprintGuid, rule.NativeGuid);
                 break;
             case "rage_plus":
-                Add(_desiredBuffer, resonance.FeatureGuid, resonance.Feature);
+                Add(_desiredBuffer, rule.FeatureGuid, rule.Feature);
                 break;
-            case "path_resource":
-                {
-                    string a = unit.Descriptor.Progression.LastMythicClass?.name;
-                    BucketDef bucketDef = null;
-                    for (int i = 0; i < resonance.Buckets.Count; i++)
-                    {
-                        BucketDef bucketDef2 = resonance.Buckets[i];
-                        if (mythic >= bucketDef2.Rank && bucketDef2.Path != null && MythicClassMarkers.TryGetValue(bucketDef2.Path, out var value) && string.Equals(a, value, StringComparison.OrdinalIgnoreCase) && (bucketDef == null || bucketDef2.Rank > bucketDef.Rank))
-                        {
-                            bucketDef = bucketDef2;
-                        }
-                    }
-                    if (bucketDef != null)
-                    {
-                        Add(_desiredBuffer, bucketDef.FeatureGuid, bucketDef.Feature);
-                    }
-                    break;
-                }
         }
     }
 
@@ -1395,7 +1152,7 @@ internal sealed class Driver : MonoBehaviour, IUnitEquipmentHandler, IGlobalSubs
             BlueprintUnitFact blueprintUnitFact = Fact(guid);
             if (blueprintUnitFact == null)
             {
-                Warn("missing-fact", rawGuid ?? guid.ToString());
+                throw new InvalidOperationException("Missing grant: " + (rawGuid ?? guid.ToString()));
             }
             else
             {

@@ -8,6 +8,8 @@ internal sealed class BucketDef
 
     public int Max;
 
+    public BlueprintGuid AbilityGuid;
+    public BlueprintGuid ResourceGuid;
     public string Ability;
 
     public string Resource;

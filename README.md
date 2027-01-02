@@ -1,6 +1,6 @@
 # Heroes of Might and Magic Equipment
 
-[下载 0.3.8 安装包](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip) · [更新说明](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.8)
+**0.3.8.3** · [下载正式版](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [更新说明](CHANGELOG.md)
 
 简体中文 | [English](README_EN.md)
 
@@ -73,13 +73,21 @@
 | **主题套装与经典宝物** | `10 套 + 散件` | 全包共 158 件神器与奇物，配备专属图标与定制染色外观，暗藏隐秘联动 |
 | **内置图鉴与双语支持** | `简中 / EN` | UMM 面板内置只读装备出处图鉴，支持按章节与关键字快速检索 |
 
+### 套装共鸣
+
+装备提供的点数达到门槛后，对应的共鸣效果生效。◆ 表示已生效，◇ 表示未生效。
+
+- **最高档**另有核心要求。诅咒铠甲、圣堂守护与天使联盟、军阀战神、暗影刺客、杉提瑞与泰坦战装需要手持为该系提供至少 1 点的武器。其余五系需要穿戴该系的核心部件。胸腔盔甲同时属于鬼王和诅咒铠甲。
+- **武器**只计算当前武器组。双持两把近战武器时，同系点数相加，最多 4 点。持盾等其他情况取较高值。
+- **跨系联动**每系最多 3 点。亚莎之泪和杉提瑞月盘放入快捷栏后，各为已有点数的每个系增加 1 点。
+
 ---
 
 ## 📦 安装与升级
 
 **前置要求**：[Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
 
-1. 退出游戏，前往 [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载最新版，或直接下载 [HeroesEquipmentMod-0.3.8.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip)。
+1. 退出游戏，前往 [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) 下载最新版。
 2. 将压缩包拖入 UMM 的 **Mods** 页签安装，或手动解压至游戏根目录的 `Mods/` 目录（确保单一主目录 `Mods/HeroesEquipmentMod/` 下包含 `Info.json` 与 `HeroesEquipmentMod.dll`）。
 3. 启动游戏，按 `Ctrl + F10` 打开 UMM 确认模组处于启用状态；从 `0.3.x` 覆盖升级时保留原 `Settings.xml` 即可。
 

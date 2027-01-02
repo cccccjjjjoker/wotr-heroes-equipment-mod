@@ -1,6 +1,6 @@
 # Heroes of Might and Magic Equipment
 
-[Download 0.3.8](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip) · [Release notes](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/tag/v0.3.8)
+**0.3.8.3** · [Latest release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest) · [Changelog](CHANGELOG.md)
 
 [简体中文](README.md) | English
 
@@ -33,13 +33,21 @@ This mod brings **158 artifacts, weapons, shields, and armor pieces** from the *
 | **Equipment Sets & Relics** | `10 sets + relics` | 158 total items with custom icons, custom tints, and hidden synergies to discover in-game |
 | **Codex & Localization** | `EN / ZH-CN` | Built-in read-only vendor codex in the UMM menu with chapter and keyword filtering |
 
+### Set resonance
+
+Each tier takes effect when you reach its point threshold. ◆ marks an active tier and ◇ an inactive one.
+
+- **Top tiers** also require a core. For Armor of the Damned, Guardians of Heaven and Angelic Alliance, Warlord, Shadow Assassin, and Shantiri and Titan Regalia, wield a weapon worth at least 1 point in that set. For the other five sets, equip a core item from the set. Ribcage Armor is a core item for both King of the Undead and Armor of the Damned.
+- **Weapons** count only in the active weapon set. Two melee weapons contribute up to 4 points per set combined. With a shield or any other setup, only the higher weapon value counts.
+- **Linked items** contribute up to 3 points per set. In quick slots, the Tear of Asha and Shantiri Moon Disc each add 1 point to every set that already has points.
+
 ---
 
 ## 📦 Installation & Upgrading
 
 **Requirement**: [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21)
 
-1. Exit the game and download [HeroesEquipmentMod-0.3.8.zip](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/download/v0.3.8/HeroesEquipmentMod-0.3.8.zip) or visit [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest).
+1. Exit the game and download the mod from [Latest Release](https://github.com/cccccjjjjoker/wotr-heroes-equipment-mod/releases/latest).
 2. Drop the zip into the UMM **Mods** tab, or extract it into the game’s `Mods/` directory so that `Mods/HeroesEquipmentMod/` contains `Info.json` and `HeroesEquipmentMod.dll`.
 3. Launch the game and press `Ctrl + F10` to confirm the mod is enabled. Keep your existing `Settings.xml` when updating from `0.3.x`.
 

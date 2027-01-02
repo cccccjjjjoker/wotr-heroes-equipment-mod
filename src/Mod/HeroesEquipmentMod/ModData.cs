@@ -25,7 +25,6 @@ internal sealed class ModData
 
     public readonly Dictionary<BlueprintGuid, ItemDef> ItemsByGuid = new Dictionary<BlueprintGuid, ItemDef>();
 
-    public readonly List<BlueprintGuid> PathResourceFeatureGuids = new List<BlueprintGuid>();
 
     public readonly List<MechanicDef> Mechanics = new List<MechanicDef>();
 
@@ -117,7 +116,6 @@ internal sealed class ModData
             TryParseGuid((string)jObject6["t1"], out modData.Sets.CommanderEnduringT1);
             TryParseGuid((string)jObject6["t2"], out modData.Sets.CommanderEnduringT2);
         }
-        HashSet<BlueprintGuid> hashSet = new HashSet<BlueprintGuid>();
         foreach (JToken item2 in (JArray)jObject["items"])
         {
             modData.Items.Add(ParseItem((JObject)item2));
@@ -135,37 +133,6 @@ internal sealed class ModData
                 if (modData.Ashan.Guids.Contains(item3.ItemGuid))
                     modData.Ashan.Index(item3);
                 else modData.PrimaryItems.Add(item3.ItemGuid, item3);
-            }
-            if (item3.Resonances.Count > 0)
-            {
-                foreach (ResonanceDef resonance in item3.Resonances)
-                {
-                    if (resonance?.Kind != "path_resource")
-                    {
-                        continue;
-                    }
-                    foreach (BucketDef bucket in resonance.Buckets)
-                    {
-                        if (bucket.FeatureGuid != BlueprintGuid.Empty && hashSet.Add(bucket.FeatureGuid))
-                        {
-                            modData.PathResourceFeatureGuids.Add(bucket.FeatureGuid);
-                        }
-                    }
-                }
-            }
-            else
-            {
-                if (!(item3.Resonance?.Kind == "path_resource"))
-                {
-                    continue;
-                }
-                foreach (BucketDef bucket2 in item3.Resonance.Buckets)
-                {
-                    if (bucket2.FeatureGuid != BlueprintGuid.Empty && hashSet.Add(bucket2.FeatureGuid))
-                    {
-                        modData.PathResourceFeatureGuids.Add(bucket2.FeatureGuid);
-                    }
-                }
             }
         }
         if (jObject["mechanics"] is JArray jArray2)

@@ -192,7 +192,7 @@ internal static class Resonance
         return false;
     }
 
-    internal static string Role(Item item, int s, bool zh)
+    private static string Role(Item item, int s, bool zh)
     {
         if (item.universal) return zh ? "全系通用" : "Universal";
         if (item.weapon)
@@ -203,31 +203,37 @@ internal static class Resonance
             return zh ? "共鸣武器" : "Weapon";
         }
         if (!item.IsCore(s)) return zh ? "跨系联动" : "Linked";
-        if (item.cores?.Length > 1) return zh ? "核心部件（双核心）" : "Core (dual core)";
+        if (item.cores?.Length > 1) return "";
         return zh ? "核心部件" : "Core";
     }
 
-    internal static string Rules(bool zh) => zh
-        ? "双持两把近战武器时，同系武器点数相加，最多 4 点。持盾等其他情况只取较高值。跨系联动每系最多 3 点。仅最高档需要核心。"
-        : "Two melee weapons add up to 4 points per set. With a shield or any other setup, only the higher weapon bonus counts. Linked items add up to 3 points per set. Only the top tier requires a core.";
-
-    internal static string Progress(Scores scores, int s, bool zh)
+    internal static string Contribution(Item item, int s, bool zh)
     {
-        int max = Top(s);
-        bool weapon = NeedsWeapon(s);
-        if (scores == null)
-            return weapon
-                ? (zh ? $"{max} 点档需手持为本系提供至少 1 点的核心武器" : $"At {max} pts, wield a weapon worth at least 1 point in this set")
-                : (zh ? $"{max} 点档需装备本系核心部件" : $"At {max} pts, equip a core item from this set");
-        int points = scores.Points[s];
-        string state;
-        if (!scores.CanUnlockTop[s])
-            state = weapon ? (zh ? "最高档锁定，未手持本系核心武器" : "Top tier locked, no core weapon in hand")
-                           : (zh ? "最高档锁定，缺少本系核心部件" : "Top tier locked, core item missing");
-        else if (points < max)
-            state = zh ? $"核心条件已满足，距最高档还差 {max - points} 点" : $"Core ready, {max - points} pts to top tier";
-        else state = zh ? "最高档已解锁" : "Top tier unlocked";
-        return (zh ? $"当前 {points} / {max} 点" : $"{points} / {max} pts") + " · " + state;
+        string role = Role(item, s, zh);
+        int points = item.p[s];
+        string amount = zh ? $"+{points} 点" : $"+{points} " + (points == 1 ? "pt" : "pts");
+        return role.Length == 0 ? amount : role + " " + amount;
+    }
+
+    internal static string Progress(Scores scores, int s, bool zh) =>
+        zh ? $"当前 {scores.Points[s]} / {Top(s)} 点" : $"{scores.Points[s]} / {Top(s)} pts";
+
+    // The codex has no per-character diamonds. Only annotate a tier the score alone would overstate.
+    internal static string Summary(Scores scores, int s, bool zh, Func<Tier, bool> active)
+    {
+        string total = Progress(scores, s, zh);
+        var tiers = bySet[s];
+        int earned = 0;
+        for (int i = tiers.Length - 1; i >= 0; i--)
+        {
+            var tier = tiers[i];
+            if (tier.need > scores.Points[s]) continue;
+            if (earned == 0) earned = tier.need;
+            if (!scores.Grants(tier) || !active(tier)) continue;
+            if (tier.need == earned) return total;
+            return total + (zh ? $" · 生效 {tier.need} 点档" : $" · {tier.need}-pt tier active");
+        }
+        return earned == 0 ? total : total + (zh ? " · 未生效" : " · Inactive");
     }
 
     internal static IEnumerable<string> Preview(Item item, Scores scores, bool backup, bool zh,
@@ -247,14 +253,12 @@ internal static class Resonance
         {
             int points = item.p[s];
             if (points == 0 || (item.universal && scores.Points[s] <= 0)) continue;
-            string label = Role(item, s, zh);
             string heading = L($"【套装共鸣 · {data.sets[s]}】", $"[Resonance · {data.setsEn[s]}]");
-            string header = $"<b><color=#5C2A14>{heading}</color></b>  <color=#6B4E2E>{label} +{points}" +
-                L(" 点", points == 1 ? " pt" : " pts") + "</color>";
+            string header = $"<b><color=#5C2A14>{heading}</color></b>  <color=#6B4E2E>{Contribution(item, s, zh)}</color>";
             if (backup)
                 header += "\n<color=#7A7168>" + L("位于备用武器栏（当前未计分）", "Inactive weapon set (not counted)") + "</color>";
-            string color = worn && scores.CanUnlockTop[s] ? "#1F5E2C" : "#6B4E2E";
-            header += $"\n<color={color}>{Progress(worn ? scores : null, s, zh)}</color>";
+            else if (worn)
+                header += $"\n<color=#6B4E2E>{Progress(scores, s, zh)}</color>";
             yield return header;
             foreach (var tier in bySet[s])
             {
@@ -265,7 +269,6 @@ internal static class Resonance
                     : $"<color=#7A7168>◇ {name}{body}</color>";
             }
         }
-        yield return "<size=85%><color=#6B4E2E>" + Rules(zh) + "</color></size>";
     }
 
     [HarmonyPatch(typeof(TooltipTemplateItem), "GetBody")]

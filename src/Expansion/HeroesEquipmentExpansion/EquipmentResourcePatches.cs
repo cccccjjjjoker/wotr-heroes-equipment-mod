@@ -59,6 +59,7 @@ internal static class EquipmentResourcePatches
 
     private static bool IsExpansionEquipmentResource(BlueprintScriptableObject blueprint)
     {
+        if (HeroesEquipmentMod.PathCharges.Owns(blueprint)) return true;
         if (blueprint is BlueprintAbilityResource && EquipmentResourceGuids.Contains(blueprint.AssetGuid))
         {
             return HeroesEquipmentMod.Registrar.AshanGuids.Contains(blueprint.AssetGuid);

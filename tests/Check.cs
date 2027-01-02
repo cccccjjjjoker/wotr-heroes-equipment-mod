@@ -13,6 +13,9 @@ using Kingmaker.UI.UnitSettings;
 using Kingmaker.UnitLogic.ActivatableAbilities;
 using Kingmaker.EntitySystem.Stats;
 using HeroesEquipmentMod;
+using EntityFact = Kingmaker.EntitySystem.EntityFact;
+using UnitEntityData = Kingmaker.EntitySystem.Entities.UnitEntityData;
+using Feature = Kingmaker.UnitLogic.Feature;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Loot;
 using Kingmaker.Blueprints.Items;
@@ -53,17 +56,32 @@ class Check
         var neighbor = new MechanicActionBarSlotActivableAbility { ActivatableAbility = other };
         ui.SetSlot(old, 30);
         ui.SetSlot(neighbor, 31);
-        Require(!Driver.RebindColdShortcut(ui, stale, null) && stale.HasActionBarSlot, "Keep backup shortcut");
-        Require(Driver.RebindColdShortcut(ui, stale, live) && !stale.HasActionBarSlot && live.HasActionBarSlot
+        Require(!Driver.RebindShortcut(ui, stale, null, false) && stale.HasActionBarSlot, "Keep backup shortcut");
+        Require(Driver.RebindShortcut(ui, stale, live, true) && !stale.HasActionBarSlot && live.HasActionBarSlot
             && ReferenceEquals(old.ActivatableAbility, live), "Reconnect disabled shortcut");
         ui.SetSlot(new MechanicActionBarSlotActivableAbility { ActivatableAbility = stale }, 29);
-        Require(Driver.RebindColdShortcut(ui, stale, live), "Remove stale duplicate");
+        Require(Driver.RebindShortcut(ui, stale, live, true), "Remove stale duplicate");
         var slots = (MechanicActionBarSlot[])typeof(UnitUISettings).GetField("m_Slots", All).GetValue(ui);
-        Require(slots[29] == null && ReferenceEquals(slots[30], old) && ReferenceEquals(slots[31], neighbor)
+        Require(slots[29] is MechanicActionBarSlotEmpty && ReferenceEquals(slots[30], old) && ReferenceEquals(slots[31], neighbor)
             && !stale.HasActionBarSlot && live.HasActionBarSlot && other.HasActionBarSlot
-            && !Driver.RebindColdShortcut(ui, stale, live), "Preserve neighbor and avoid repeat updates");
+            && !Driver.RebindShortcut(ui, stale, live, true), "Preserve neighbor and avoid repeat updates");
         ui.SetSlot(null, 30);
         Require(!live.HasActionBarSlot, "Shortcut reference count balanced");
+
+        var cold = TestToggle();
+        typeof(EntityFact).GetProperty("IsActive", All).SetValue(cold, true, null);
+        cold.TemporarilyDisabled = true;
+        Require(!Driver.KeepColdShortcut(cold, true), "no unbound cold placeholder");
+        ui.SetSlot(new MechanicActionBarSlotActivableAbility { ActivatableAbility = cold }, 30);
+        Require(Driver.KeepColdShortcut(cold, true) && !Driver.KeepColdShortcut(cold, false),
+            "only a retained staff may keep a disabled shortcut");
+        cold.TemporarilyDisabled = false;
+        Require(Driver.KeepColdShortcut(cold, true), "bound but turned off between sets");
+        typeof(EntityFact).GetProperty("IsTurnedOn", All).SetValue(cold, true, null);
+        Require(!Driver.KeepColdShortcut(cold, true), "live orphan cannot sustain cold conversion");
+        Require(Driver.RebindShortcut(ui, cold, null, true) && !cold.HasActionBarSlot &&
+            !Driver.KeepColdShortcut(cold, true), "release stale cold toggle before detach");
+        Console.WriteLine("PASS HEM-0383 cold switch: unbound, disabled, retained, missing staff, live orphan, detach");
     }
 
     static void Check0351()
@@ -272,7 +290,7 @@ class Check
             classes++;
         }
         Console.WriteLine("Harmony: " + classes + " classes, " + hooks + " hooks resolved.");
-        Require(classes == 83 && hooks == 89 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
+        Require(classes == 84 && hooks == 91 && attach == 1 && detach == 1 && locale == 1, "Patch inventory");
         var handlers = asm.GetTypes().Where(t => t.GetInterfaces().Any(i =>
             i.Name.StartsWith("IGlobalRulebookHandler"))).ToArray();
         Require(handlers.Length == 1 && handlers[0] == typeof(EquipmentRules) &&
@@ -283,8 +301,7 @@ class Check
     static void CheckEquipmentUpdates()
     {
         Require(typeof(UnityEngine.MonoBehaviour).IsAssignableFrom(typeof(HeroesEquipmentMod.Driver))
-            && !typeof(UnityEngine.MonoBehaviour).IsAssignableFrom(typeof(HeroesEquipmentExpansion.Driver))
-            && typeof(HeroesEquipmentExpansion.Driver).GetMethod("Update", All) == null,
+            && typeof(Driver).Assembly.GetType("HeroesEquipmentExpansion.Driver") == null,
             "one equipment update loop");
         var party = new List<int>();
         var roster = new List<int> { 1, 2, 3 };
@@ -1138,12 +1155,18 @@ class Check
         Require(scores.Points[0] == 1 && scores.Points[1] == 10, "swap to Shadowsteel");
         foreach (bool zh in new[] { true, false })
         {
-            string label = zh ? "双核心" : "dual core";
-            var row = CodexPanel.Filter(zh,1,-1,label).Single(r => r.Id == rib);
             var lines = Resonance.Preview(items[rib],null,false,zh,true,null).ToArray();
-            Require(row.Role.Split('\n').Count(x => x.Contains(label)) == 2 &&
-                row.Role.Contains("+1") && row.Role.Contains("+4") && lines.Count(x => x.Contains(label)) == 2 &&
-                lines.Last().Contains(Resonance.Rules(zh)) && lines.Last().Contains("4"), "bilingual dual core and rules");
+            var labels = Resonance.SetNames(zh);
+            foreach (int s in new[] {0,1})
+            {
+                string bonus = s == 0 ? "+1" : "+4";
+                var row = CodexPanel.Filter(zh,s,-1,labels[s]).Single(r => r.Id == rib);
+                Require(row.Role.Split('\n').Single(x => x.Contains(labels[s])).Contains(labels[s]+" "+bonus) &&
+                    lines.Single(x => x.Contains(labels[s]) && x.StartsWith("<b>")).Contains(">"+bonus+" "),
+                    "bilingual armor contributions by set");
+            }
+            Require(lines.Length == 15 && !lines.Where(x => x.StartsWith("<b>")).Any(x =>
+                x.Contains(" / ") || x.Contains("\n") || x.Contains(zh ? "双核心" : "dual core")), "two unadorned armor headers and 13 tiers");
         }
         Console.WriteLine("PASS HEM-038-02: 158 memberships, dual and legacy cores, armor swap, bilingual codex and tooltip");
 
@@ -1183,7 +1206,8 @@ class Check
         {
             var tip = Resonance.Preview(items[rib], scores, false, zh, true, t=>true).ToArray();
             Require(tip.Count(x => x.Contains("◆")) == 13 && tip.Any(x => x.Contains(Resonance.Progress(scores,1,zh))) &&
-                tip.Any(x => x.Contains(zh ? "最高档已解锁" : "Top tier unlocked")), "both top tiers lit");
+                tip.Length == 15 && Resonance.Summary(scores,1,zh,t=>true) == Resonance.Progress(scores,1,zh),
+                "both top tiers lit, no redundant rule or status");
             var backup = Resonance.Preview(items[axe], scores, true, zh, true, t=>true).ToArray();
             Require(!backup.Any(x => x.Contains("◆") || x.Contains(" / ")) &&
                 backup.Any(x => x.Contains(zh ? "备用武器栏" : "not counted")), "backup preview");
@@ -1192,20 +1216,245 @@ class Check
         foreach (bool zh in new[] { true, false })
         {
             var tip = Resonance.Preview(items[rib], scores, false, zh, true, t=>true).ToArray();
-            Require(tip.Count(x => x.Contains("◆")) == 12 && tip.Any(x => x.Contains(scores.Points[1]+" / 12") &&
-                x.Contains(zh ? "未手持本系核心武器" : "no core weapon")), "uncapped locked tooltip");
+            Require(tip.Count(x => x.Contains("◆")) == 12 && tip.Any(x => x.Contains(scores.Points[1]+" / 12")) &&
+                Resonance.Summary(scores,1,zh,t=>true).Contains("10"), "uncapped score and effective tier");
         }
         gear.Clear();
         scores.Calculate(gear, id("staff-of-sar-issus"), empty, false);
         Require(!scores.CanUnlockTop.Any(x => x) && scores.Grants(Resonance.SetTiers(2)[0]) &&
-            scores.Grants(Resonance.SetTiers(8)[0]) && Resonance.Progress(scores,2,true).Contains("缺少本系核心部件"),
+            scores.Grants(Resonance.SetTiers(8)[0]) && !scores.Grants(Resonance.SetTiers(2).Last()),
             "no core, no score carryover, lower tiers active");
         gear.Add(rib);
         scores.Calculate(gear, empty, empty, false);
         Require(scores.CanUnlockTop[0] && !scores.Grants(Resonance.SetTiers(0).Last()) &&
-            Resonance.Progress(scores,0,true).Contains("还差 13 点") &&
-            Resonance.Progress(scores,0,false).Contains("13 pts to top tier"), "core present but points short");
-        Console.WriteLine("PASS HEM-038-03: 61 tiers, 10 gates, single and multi-set weapons, backups, switches, bilingual lock state");
+            Resonance.Progress(scores,0,true).Contains("1 / 14") &&
+            Resonance.Progress(scores,0,false).Contains("1 / 14"), "core present but points short");
+        Console.WriteLine("PASS HEM-038-03: 61 tiers, 10 gates, single and multi-set weapons, backups, switches");
+    }
+
+    static void CheckRespec(Resonance.Scores scores)
+    {
+        Require(typeof(Kingmaker.PubSubSystem.IUnitChangedAfterRespecHandler).IsAssignableFrom(typeof(Driver)),
+            "respec notification must schedule a refresh even if level and gear are unchanged");
+        Func<Feature> make = delegate {
+            var feature = (Feature)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(Feature));
+            typeof(EntityFact).GetProperty("IsActive", All).SetValue(feature, true, null);
+            return feature;
+        };
+        var tiers = Resonance.Tiers.Where(scores.Grants).ToArray();
+        var top = Resonance.SetTiers(4).Last().guid;
+        var old = tiers.Where(t => t.guid != top).ToDictionary(t => t.guid, t => (EntityFact)make());
+        var current = tiers.Where(t => t.s < 2 || t.guid == top).ToDictionary(t => t.guid, t => make());
+        var applied = new Dictionary<BlueprintGuid, EntityFact>(old);
+        Action refresh = () => Driver.AdoptCurrent(applied, current.ToDictionary(p => p.Key, p => (EntityFact)p.Value));
+        refresh();
+        Require(applied.Count == 10 && applied[top] == current[top] && old.Values.All(f => f.IsActive && !f.IsDisposed),
+            "discard detached instances, replace existing tiers across both groups");
+        Require(current.All(p => applied[p.Key] == p.Value), "replace old instances under the same GUID");
+        var missing = tiers.Where(t => !applied.ContainsKey(t.guid)).ToArray();
+        Require(missing.Length == 16 && missing.All(t => t.s >= 2 && t.guid != top),
+            "only the 16 missing tiers need granting");
+        foreach (var tier in missing) current.Add(tier.guid, make());
+        refresh();
+        refresh();
+        Require(applied.Count == 26 && current.All(p => applied[p.Key] == p.Value), "repeat refresh needs no more grants");
+        current.Clear();
+        refresh();
+        Require(applied.Count == 0, "no detached instances to withdraw after unequip");
+        Console.WriteLine("PASS HEM-0381-05: respec, 16 stale grants, replacement, ownership, repeat sync and removal");
+    }
+
+    static Kingmaker.UnitLogic.Abilities.Ability TestAbility()
+    {
+        var type = typeof(Kingmaker.UnitLogic.Abilities.Ability);
+        var dataType = typeof(Kingmaker.UnitLogic.Abilities.AbilityData);
+        var a = (Kingmaker.UnitLogic.Abilities.Ability)System.Runtime.Serialization.FormatterServices.GetUninitializedObject(type);
+        var data = System.Runtime.Serialization.FormatterServices.GetUninitializedObject(dataType);
+        dataType.GetProperty("HasActionBarSlot", All).SetValue(data, new Kingmaker.Utility.CountableFlag(), null);
+        type.GetField("Data", All).SetValue(a, data);
+        return a;
+    }
+
+    static void Check0383(ModData data, string path)
+    {
+        Require(data.Items.Single(i=>i.Slug=="staff-of-the-tides").ItemGuid == Driver.TidesStaff,
+            "cold switch belongs to the Staff of the Tides");
+        var cat = new GrantCatalog();
+        cat.Load(data);
+        Require(cat.Direct.Count == 153 && cat.Active.Count == 18 &&
+            cat.ByAbility.Count == 54 && PathCharges.Groups.Count == 54, "grant domains");
+        Require(cat.Direct.Contains(data.Ashan.CommanderEnduringT1) &&
+            cat.Direct.Contains(data.Ashan.CommanderEnduringT2), "migrate legacy carriers");
+        foreach (var g in cat.Active)
+        {
+            foreach (var rank in new[] { 5, 6, 7, 8, 9, 10, 8, 6, 5 })
+            {
+                var b = Driver.SelectBucket(null, rank, g);
+                Require(rank < 6 ? b == null : b.Max == rank / 2 && cat.Direct.Contains(b.FeatureGuid)
+                    && cat.ByAbility[b.AbilityGuid] == g && PathCharges.Groups[b.ResourceGuid] == g, "path tier");
+            }
+        }
+        foreach(var item in data.Items) foreach(var rule in item.Resonances)
+            if(rule.Kind == "passive") Require(!cat.Direct.Contains(rule.NativeBlueprintGuid), "native passive");
+        Require(PathCharges.Balance(4, PathCharges.Used(3,1)) == 2 &&
+            PathCharges.Balance(3, PathCharges.Used(5,0)) == 0 &&
+            PathCharges.Balance(5, PathCharges.Used(5,0)) == 0, "spent charges");
+        var ui = new UnitUISettings(null);
+        var stale = TestToggle();
+        ui.SetSlot(new MechanicActionBarSlotActivableAbility { ActivatableAbility = stale }, 20);
+        Require(Driver.RebindShortcut(ui, stale, null, true) && !stale.HasActionBarSlot,
+            "confirmed stale instance detachable only after release");
+        var spell = TestAbility();
+        var next = TestAbility();
+        Require(Driver.IsDirectCandidate(next), "direct ability is eligible for recovery");
+        typeof(EntityFact).GetProperty("SourceFact", All).SetValue(spell,next,null);
+        Require(!Driver.IsDirectCandidate(spell), "a child cannot be adopted as a direct grant");
+        var nextBp = (Kingmaker.UnitLogic.Abilities.Blueprints.BlueprintAbility)
+            System.Runtime.Serialization.FormatterServices.GetUninitializedObject(typeof(Kingmaker.UnitLogic.Abilities.Blueprints.BlueprintAbility));
+        typeof(EntityFact).GetProperty("Blueprint", All).SetValue(next,nextBp,null);
+        var slot = new MechanicActionBarSlotAbility { Ability = spell.Data };
+        ui.SetSlot(slot, 14);
+        Require(Driver.RebindShortcut(ui, spell, next, true) && !spell.Data.HasActionBarSlot &&
+            next.Data.HasActionBarSlot && ReferenceEquals(slot.Ability, next.Data), "ordinary slot migration");
+        ui.SetSlot(new MechanicActionBarSlotAbility { Ability = spell.Data }, 21);
+        Require(Driver.RebindShortcut(ui, spell, next, true) && !spell.Data.HasActionBarSlot &&
+            next.Data.HasActionBarSlot, "retain existing legal spell slot");
+        var auto = (HashSet<Kingmaker.Blueprints.Facts.BlueprintUnitFact>)
+            typeof(UnitUISettings).GetField("m_AlreadyAutomaticallyAdded", All).GetValue(ui);
+        Require(auto.Count==1 && auto.Contains(nextBp), "a rebound slot is already autofilled");
+        Require(Driver.KeepItemShortcut(false,true,true,false) &&
+            Driver.KeepItemShortcut(true,false,false,false) &&
+            !Driver.KeepItemShortcut(false,false,true,false) &&
+            !Driver.KeepItemShortcut(false,true,true,true), "preserve legal inventory placeholders only");
+        var native = new Driver.NativeGrants();
+        var passive = cat.Native.First();
+        native.Record("hero",passive,"borrowed");
+        Require(native.Owns("hero",passive,"borrowed") && !native.Owns("ally",passive,"borrowed") &&
+            !native.Owns("hero",passive,"learned"),"area change keeps only the owned instance");
+        native.Forget("hero",passive,"borrowed");
+        Require(!native.Owns("hero",passive,"borrowed"),"released borrowed instance");
+        Require(cat.ToggleSets.Count==4 && cat.Disjunctions.Count==1 && cat.Native.Count==2,"special sources");
+        var families = new[] { "the-oblivion_oblivion_greater_dispel", "thunder-staff_ElementSwitch",
+            "angelic-alliance_HearthAbil", "arachne_StickyWeb", "malathua-cleaver_cleaver_frenzy",
+            "perfect-silksword_gap_touch", "StaffRod_Extend", "StaffRod_Asha" };
+        var files = Directory.GetFiles(Path.Combine(path,"blueprints"), "*.jbp");
+        var byId = files.ToDictionary(f=>Path.GetFileNameWithoutExtension(f).Split('.').Last());
+        var grants = new Dictionary<string,ItemDef>();
+        foreach (var item in data.Items)
+            foreach (var tier in item.Tiers)
+            {
+                string filename;
+                if (!byId.TryGetValue(tier.FeatureGuid.ToString(),out filename)) continue;
+                var feature = JObject.Parse(File.ReadAllText(filename))["Data"];
+                foreach(var component in feature["Components"])
+                    if (component["m_Facts"] is JArray)
+                        foreach(var child in component["m_Facts"].Values<string>())
+                            if(child != null && child.StartsWith("!bp_")) grants[child.Substring(4)]=item;
+            }
+        int checkedIds = 0;
+        foreach (var family in families)
+        {
+            var ids = grants.Keys.Where(id=>byId.ContainsKey(id) &&
+                Path.GetFileName(byId[id]).StartsWith(family, StringComparison.Ordinal)).ToArray();
+            Require(ids.Length >= 2 && ids.All(id => Driver.SpellFamily(grants[id],BlueprintGuid.Parse(id))==family),
+                "one-to-one replacement " + family);
+            checkedIds += ids.Length;
+        }
+        Require(checkedIds==24, "growth ability families");
+        var sandro = data.Items.Single(x=>x.Slug=="sandro-staff");
+        foreach (var file in files.Where(f=>Path.GetFileName(f).StartsWith("StaffRod_SandroT3")))
+            Require(Driver.SpellFamily(sandro,BlueprintGuid.Parse(Path.GetFileNameWithoutExtension(file).Split('.').Last()))==null,
+                "no arbitrary assignment for Sandro switches");
+        Console.WriteLine("PASS HEM-0383 review: autofill, native transfers, inventory, 24 tier IDs in 8 lines");
+        var low = Driver.SelectBucket(null, 6, cat.Active[0]);
+        var mid = Driver.SelectBucket(null, 8, cat.Active[0]);
+        var high = Driver.SelectBucket(null, 10, cat.Active[0]);
+        foreach (var reverse in new[]{true,false})
+        {
+            var pick = new PathCharges.Selection();
+            if (reverse) pick.Consider(new PathCharges.Usage(low,3,0),true,mid);
+            pick.Consider(new PathCharges.Usage(mid,4,3),true,mid);
+            if (!reverse) pick.Consider(new PathCharges.Usage(low,3,0),true,mid);
+            Require(pick.Result.Tier == mid && pick.Result.Spent == 1, "valid current tier wins in either order");
+        }
+        var drop = new PathCharges.Selection();
+        drop.Consider(new PathCharges.Usage(high,5,0),false,high);
+        drop.Consider(new PathCharges.Usage(low,3,0),true,high);
+        Require(PathCharges.Balance(5,drop.Result.Spent)==0,"downgrade overflow survives");
+        var recovered = new PathCharges.Selection();
+        recovered.Consider(new PathCharges.Usage(high,5,0),false,low);
+        recovered.Consider(new PathCharges.Usage(low,3,2),true,low);
+        Require(recovered.Result.Tier==low && recovered.Result.Spent==1,"live charges take priority after partial restoration");
+        var rest = new PathCharges.Selection();
+        rest.Consider(new PathCharges.Usage(high,5,5),false,high);
+        rest.Consider(new PathCharges.Usage(low,3,3),true,high);
+        Require(PathCharges.Balance(5,rest.Result.Spent)==5,"rest clears overflow");
+        var away = new PathCharges.Selection();
+        away.Consider(new PathCharges.Usage(low,3,1),false,mid);
+        Require(PathCharges.Balance(4,away.Result.Spent)==2,"unequip, promote, re-equip");
+        Console.WriteLine("PASS HEM-0383: 153 grant IDs, 18 active groups, 54 pools, rank transitions, shortcut detach");
+    }
+
+    static void Check0381(ModData data)
+    {
+        Func<string, BlueprintGuid> id = slug => data.Items.Single(i => i.Slug == slug).ItemGuid;
+        var scythe = id("hollow-reaper-scythe");
+        var weapon = Resonance.Membership(scythe);
+        var empty = BlueprintGuid.Empty;
+        var scores = new Resonance.Scores();
+        var gear = new HashSet<BlueprintGuid>(new[] {
+            "shadowsteel-armor", "crag-hack-helmet", "assassins-mask", "cloak-of-darkness",
+            "hourglass-of-order", "pauldrons-of-the-avenger", "gauntlets-of-the-cyclops",
+            "primal-rage-belt", "assassins-boots", "ring-of-celerity", "ring-of-the-unrepentant",
+            "heart-of-darkness", "shantiri-moon-disc", "tear-of-asha", "legions-war-banner",
+            "vial-of-poison", "cup-of-thunder"
+        }.Select(id));
+        scores.Calculate(gear, scythe, empty, false);
+        Require(scores.Points.SequenceEqual(new[] {6,12,4,0,13,12,8,0,0,0}) &&
+            scores.Grants(Resonance.SetTiers(1).Last()) && scores.Grants(Resonance.SetTiers(4).Last()) &&
+            !scores.Grants(Resonance.SetTiers(5).Last()) && Resonance.Tiers.Count(scores.Grants) == 26,
+            "scythe grants Armor and Warlord, Shadow stops at 10");
+        CheckRespec(scores);
+        foreach (bool zh in new[] {true,false})
+        {
+            string plain = Resonance.Progress(scores,6,zh);
+            Require(plain.Contains("8 / 12") && !plain.Contains("·") && Resonance.Summary(scores,6,zh,t=>true) == plain,
+                "Dragon progress needs only the score");
+            var tip = Resonance.Preview(weapon,scores,false,zh,true,t=>true).ToArray();
+            Require(tip.Any(x=>x.Contains("13 / 12")) && tip.Count(x=>x.Contains("◆")) == 15 &&
+                !tip.Any(x=>x.Contains(Resonance.SetNames(zh)[5])), "equipped scythe: three sets, uncapped points");
+            string summary = Resonance.Summary(scores,5,zh,t=>true);
+            Require(summary.Contains("12 / 12") && summary.Contains("10") &&
+                Resonance.Summary(scores,4,zh,t=>t.need<=8).Contains("8") &&
+                Resonance.Summary(scores,4,zh,t=>false) != Resonance.Progress(scores,4,zh),
+                "codex shows the actual tier even when points suffice");
+            var ring = Resonance.Membership(id("ring-of-celerity"));
+            var shadowTip = Resonance.Preview(ring,scores,false,zh,true,t=>true).ToArray();
+            Require(shadowTip.Any(x=>x.Contains("12 / 12")) &&
+                shadowTip.Single(x=>x.Contains(zh ? "[12 点] "+Resonance.SetTiers(5).Last().title : "[12 pts] "+Resonance.SetTiers(5).Last().titleEn)).Contains("◇"),
+                "unavailable Shadow top tier stays dim");
+        }
+        gear.Remove(id("shadowsteel-armor"));
+        gear.Add(id("ribcage-armor"));
+        scores.Calculate(gear,scythe,empty,false);
+        Require(scores.Points[0]==7 && scores.Points[1]==12 && scores.Grants(Resonance.SetTiers(1).Last()),
+            "armor swap retains cursed top tier");
+        scores.Calculate(gear,empty,empty,false);
+        Require(scores.Points[4]==12 && !scores.Grants(Resonance.SetTiers(4).Last()) &&
+            !scores.Grants(Resonance.SetTiers(1).Last()), "sheathed scythe no longer unlocks either set");
+        var baseGear = new HashSet<BlueprintGuid>(new[] {
+            "hourglass-of-order", "ring-of-the-unrepentant", "heart-of-darkness", "tear-of-asha", "shantiri-moon-disc"
+        }.Select(id));
+        foreach (string armor in new[] { "shadowsteel-armor", "ribcage-armor", "shadowsteel-armor" })
+        {
+            baseGear.Add(id(armor));
+            scores.Calculate(baseGear, scythe, empty, false);
+            Require(scores.Points[0] == (armor == "ribcage-armor" ? 7 : 6) && scores.Points[1] == 12 &&
+                Resonance.SetTiers(0).Last(scores.Grants).need == 6 && scores.Grants(Resonance.SetTiers(1).Last()),
+                "seven-item armor swap and restore");
+            baseGear.Remove(id(armor));
+        }
+        Console.WriteLine("PASS HEM-0381: scythe loadout, armor swap, effective tiers, concise bilingual preview");
     }
 
     static void Check037(ModData data, JObject cfg)
@@ -1631,6 +1880,8 @@ class Check
             Check035(path, cfg);
             Check037(main,cfg);
             Check038(main);
+            Check0381(main);
+            Check0383(main,path);
             var ids = cfg["items"].Select(i => BlueprintGuid.Parse((string)i["id"])).ToArray();
             var cases = JArray.Parse(File.ReadAllText("tests.json"));
             var scores = new Resonance.Scores();

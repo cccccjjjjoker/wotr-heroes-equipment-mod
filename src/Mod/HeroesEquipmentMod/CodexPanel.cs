@@ -96,8 +96,7 @@ internal static class CodexPanel
             else for (int s = 0; s < sets.Length; s++)
             {
                 if (item.p[s] <= 0) continue;
-                string role = Resonance.Role(item, s, zh);
-                roles.Add($"{sets[s]} · {role} +{item.p[s]}");
+                roles.Add($"{sets[s]} {Resonance.Contribution(item, s, zh)}");
             }
             return new Row {
                 Id = id, Member = item, Chapter = shop.act, Name = zh ? cn : en, Slot = zh ? position.zh : position.en,
@@ -158,7 +157,8 @@ internal static class CodexPanel
             {
                 scores.ReadGear(unit, null, null);
                 if (scores.Points[selected] > 0 || unit.IsMainCharacter || player.Party.Contains(unit))
-                    progress.Add(unit.CharacterName + " · " + Resonance.Progress(scores, selected, language));
+                    progress.Add(unit.CharacterName + " · " + Resonance.Summary(scores, selected, language,
+                        tier => Resonance.Live(unit, tier.guid)));
             }
             void Equip(ItemEntity item, bool inactive)
             {
@@ -238,11 +238,9 @@ internal static class CodexPanel
             Refresh(zh);
         }
         if (dirty || changed || refresh) Sample();
-        GUILayout.Label(Resonance.Rules(zh));
         if (tiers.Length > 0)
         {
             tierScroll = GUILayout.BeginScrollView(tierScroll, GUILayout.Height(150));
-            GUILayout.Label(Resonance.Progress(null, selected, zh));
             foreach (string line in progress) GUILayout.Label(line);
             foreach (string tier in tiers) GUILayout.Label(tier);
             GUILayout.EndScrollView();

@@ -133,6 +133,25 @@ internal sealed partial class EquipmentLook
         }
     }
 
+    // The ornate glaive donor has an identity mesh rotation. Match the fauchard's
+    // quarter turn around its shaft, keeping both grip and off-hand IK unchanged.
+    private static void AlignStormFauchard(GameObject instance)
+    {
+        if (!instance) return;
+        Transform root = instance.transform;
+        Transform blade = root.Find("THW_GlaiveOrnate");
+        if (!blade || Quaternion.Angle(blade.localRotation, Quaternion.identity) > 0.01f) return;
+        Quaternion turn = Quaternion.AngleAxis(90f, Vector3.up);
+        blade.localRotation = turn;
+        for (int i = 0; i < root.childCount; i++)
+        {
+            var child = root.GetChild(i);
+            if (!child.name.StartsWith("Locator_Weapon", StringComparison.Ordinal)) continue;
+            child.localPosition = turn * child.localPosition;
+            child.localRotation = turn * child.localRotation;
+        }
+    }
+
     [HarmonyPatch(typeof(UnitViewHandSlotData), "RecreateModel", new Type[] { })]
     private static class OnModelCreated
     {
@@ -145,6 +164,7 @@ internal sealed partial class EquipmentLook
             {
                 look = For(__instance.VisibleItem);
                 if (look == null || !look.Hand) return;
+                if (look.Number == 11) AlignStormFauchard(__instance.VisualModel);
                 Dictionary<string, Map> maps = null;
                 look.PaintHeld(__instance.VisualModel, ref maps);
                 look.PaintHeld(__instance.SheathVisualModel, ref maps);
